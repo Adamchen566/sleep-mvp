@@ -1,12 +1,15 @@
 import React,{useRef} from 'react';
 import {catalog} from '../data/catalog';
-import {clamp,defaultPoint,visual,type BubbleItem,type Point} from '../data/bubble-design';
+import {clamp,defaultPoint,openSpot,visual,type BubbleItem,type Point} from '../data/bubble-design';
 type Props={items:BubbleItem[];width:number;height:number;volume:(id:string,value:number)=>void;position:(id:string,point:Point)=>void;detail:(item:BubbleItem,element:HTMLElement)=>void};
 // One finger moves a bubble, two fingers pinch it to change its size (= volume); a mouse uses the corner handle or the wheel.
 export function BubbleStage({items,width,height,volume,position,detail}:Props){
   const gesture=useRef<{id:string;pointer:number;x:number;y:number;cx:number;cy:number;r:number;volume:number;point:Point;resize:boolean;moved:boolean}|null>(null);
   const pointers=useRef(new Map<number,{x:number;y:number}>()),pinch=useRef<{id:string;distance:number;diameter:number}|null>(null);
-  const mobile=width<650,coefficient=mobile?1.02:1.65,base=mobile?100:150;
+  // Bubbles shrink as more sounds are added so a dozen still fit on a phone.
+  const mobile=width<650,shrink=Math.max(.5,Math.sqrt(3/Math.max(3,items.length))),coefficient=(mobile?1.02:1.65)*shrink,base=(mobile?100:150)*shrink;
+  const placed=items.flatMap(item=>item.position?[item.position]:[]);
+  const points=items.map((item,index)=>{if(item.position)return item.position;const p=items.length<=3?defaultPoint(index,mobile):openSpot(placed,mobile,width,height);placed.push(p);return p;});
   const spread=()=>{const [a,b]=[...pointers.current.values()];return Math.max(1,Math.hypot(a.x-b.x,a.y-b.y));};
   const startPinch=(stage:HTMLElement)=>{const [a,b]=[...pointers.current.values()],mx=(a.x+b.x)/2,my=(a.y+b.y)/2;
     // The bubble the first finger is holding, otherwise the bubble nearest to the middle of the two fingers.
@@ -20,7 +23,7 @@ export function BubbleStage({items,width,height,volume,position,detail}:Props){
     onPointerMove={event=>{if(!pointers.current.has(event.pointerId))return;pointers.current.set(event.pointerId,{x:event.clientX,y:event.clientY});const p=pinch.current;if(p&&pointers.current.size>=2)volume(p.id,(p.diameter*spread()/p.distance-base)/coefficient);}}
     onPointerUp={release} onPointerCancel={release}
     onWheel={event=>{const id=(event.target as Element).closest<HTMLElement>('[data-id]')?.dataset.id,item=items.find(x=>x.id===id);if(item&&event.deltaY)volume(item.id,item.volume-Math.sign(event.deltaY)*4);}}>
-    {items.map((item,index)=>{const c=catalog.find(c=>c.id===item.id);if(!c)return null;const v=visual(c),diameter=base+item.volume*coefficient,point=item.position??defaultPoint(index,mobile),margin=diameter/2+12,left=clamp(point.x*width,margin,Math.max(margin,width-margin)),top=clamp(point.y*height,margin,Math.max(margin,height-margin));return <div key={item.id} className={'bubble-position theme-'+v.theme} data-id={item.id} style={{'--rgb':v.rgb,'--delay':-index*2.4+'s',width:diameter,height:diameter,left,top} as React.CSSProperties}><div className="bubble" role="slider" tabIndex={0} aria-label={c.title+'音量，双指捏合或方向键调节，Enter打开设置'} aria-valuemin={0} aria-valuemax={100} aria-valuenow={item.volume} aria-valuetext={item.volume+'%'}
+    {items.map((item,index)=>{const c=catalog.find(c=>c.id===item.id);if(!c)return null;const v=visual(c),diameter=base+item.volume*coefficient,point=points[index],margin=diameter/2+12,left=clamp(point.x*width,margin,Math.max(margin,width-margin)),top=clamp(point.y*height,margin,Math.max(margin,height-margin));return <div key={item.id} className={'bubble-position theme-'+v.theme} data-id={item.id} style={{'--rgb':v.rgb,'--delay':-index*2.4+'s',width:diameter,height:diameter,left,top} as React.CSSProperties}><div className="bubble" role="slider" tabIndex={0} aria-label={c.title+'音量，双指捏合或方向键调节，Enter打开设置'} aria-valuemin={0} aria-valuemax={100} aria-valuenow={item.volume} aria-valuetext={item.volume+'%'}
       onPointerDown={event=>{if(event.button!==0||pointers.current.size>0)return;const rect=event.currentTarget.getBoundingClientRect(),cx=rect.left+rect.width/2,cy=rect.top+rect.height/2,r=Math.hypot(event.clientX-cx,event.clientY-cy);gesture.current={id:item.id,pointer:event.pointerId,x:event.clientX,y:event.clientY,cx,cy,r,volume:item.volume,point,resize:!!(event.target as Element).closest('.resize-handle'),moved:false};event.currentTarget.setPointerCapture(event.pointerId);}}
       onPointerMove={event=>{const g=gesture.current;if(!g||g.id!==item.id||g.pointer!==event.pointerId)return;const dx=event.clientX-g.x,dy=event.clientY-g.y;if(Math.hypot(dx,dy)<8&&!g.moved)return;g.moved=true;event.currentTarget.parentElement?.classList.add('manipulating');if(g.resize)volume(item.id,g.volume+(Math.hypot(event.clientX-g.cx,event.clientY-g.cy)-g.r)*2/coefficient);else position(item.id,{x:clamp(g.point.x+dx/width,margin/width,Math.max(margin/width,1-margin/width)),y:clamp(g.point.y+dy/height,margin/height,Math.max(margin/height,1-margin/height))});}}
       onPointerUp={event=>{const g=gesture.current;if(!g||g.pointer!==event.pointerId)return;gesture.current=null;event.currentTarget.parentElement?.classList.remove('manipulating');if(!g.moved)detail(item,event.currentTarget);}}

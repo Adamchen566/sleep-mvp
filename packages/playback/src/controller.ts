@@ -1,8 +1,12 @@
 import type {Layer} from '@sleep/contracts';
 export {SessionClock,DEFAULT_DURATION_MS,FADE_MS} from './clock';
 export const TRACK_HEADROOM=Math.pow(10,-1/20)/3;
+// A practical ceiling (one decoder per sound on phones), not a product rule.
+export const MAX_LAYERS=12;
+// Up to three sounds keep the original headroom; beyond that each track shares it so the mix still cannot clip.
+export const trackHeadroom=(count:number)=>TRACK_HEADROOM*3/Math.max(3,count);
 export function validateLayers(layers:Layer[]):void{
-  if(layers.length>3)throw new Error('最多同时播放3种声音，请先移除或替换一种。');
+  if(layers.length>MAX_LAYERS)throw new Error('最多同时播放'+MAX_LAYERS+'种声音，请先移除一种。');
   if(new Set(layers.map(x=>x.contentId)).size!==layers.length)throw new Error('这条声音已经在组合中了。');
   for(const x of layers)if(!x.contentId||!Number.isFinite(x.gain)||x.gain<0||x.gain>1)throw new Error('声音或音量设置无效。');
 }

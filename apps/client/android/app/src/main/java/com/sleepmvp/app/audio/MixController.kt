@@ -82,8 +82,8 @@ class MixController(private val context: Context, private val changed: (JSObject
         .put("previewing", previewing).put("error", error ?: org.json.JSONObject.NULL)
         .put("layers", JSArray().apply { layers.forEach { put(JSObject().put("contentId", it.contentId).put("gain", it.gain).put("loop", it.loop)) } })
     fun select(next: List<Layer>, trigger: String, success: (JSObject) -> Unit, failure: (String) -> Unit) {
-        if (next.size > 3 || next.map { it.contentId }.distinct().size != next.size || next.any { !it.gain.isFinite() || it.gain !in 0f..1f || !catalog.containsKey(it.contentId) }) {
-            failure("最多3种声音，请检查声音和音量。"); return
+        if (next.size > 12 || next.map { it.contentId }.distinct().size != next.size || next.any { !it.gain.isFinite() || it.gain !in 0f..1f || !catalog.containsKey(it.contentId) }) {
+            failure("最多12种声音，请检查声音和音量。"); return
         }
         cancelPending?.invoke(); cancelPending = null
         cancelPreview(); val id = ++revision
@@ -135,7 +135,7 @@ class MixController(private val context: Context, private val changed: (JSObject
         }
         handler.postDelayed({ if (!completed && id == revision) fail("声音加载超时，原播放已保留。") }, 15_000)
     }
-    private fun applyVolumes() { val fade = timer.gain(); for (layer in layers) players[layer.contentId]?.volume = (layer.gain * headroom * fade).coerceIn(0f, 1f) }
+    private fun applyVolumes() { val fade = timer.gain(); for (layer in layers) players[layer.contentId]?.volume = (layer.gain * headroom * 3f / maxOf(3, layers.size) * fade).coerceIn(0f, 1f) }
     fun resume() {
         cancelPreview(); resumeAfterFocus = false
         if (layers.isEmpty()) { error = "先选择一种声音。"; emit(); return }
