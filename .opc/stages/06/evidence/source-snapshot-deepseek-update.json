@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-29 Australia/Sydney",
+  "folder": "C:\\Users\\20563\\Documents\\眠屿网页\\已接入App源码",
+  "updated": [
+    ".env.example",
+    "apps/api/src/app.ts",
+    "apps/api/src/db.ts",
+    "apps/client/src/BubbleApp.tsx",
+    "apps/client/src/bubbles.css",
+    "README.md",
+    "tests/browser/backend-server.mjs",
+    "tools/android-build.mjs"
+  ],
+  "added": [
+    "apps/api/src/recommendations.ts",
+    "apps/client/src/services/recommendations.ts",
+    "docs/DeepSeek推荐接入.md",
+    "tests/browser/recommendations.py",
+    "tests/integration/recommendation.test.ts",
+    "tools/update-web-snapshot.py"
+  ],
+  "conflicts_preserved": [],
+  "verified_files": 144,
+  "secrets_and_user_data_copied": false
+}

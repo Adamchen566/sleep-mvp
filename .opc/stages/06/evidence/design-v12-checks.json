@@ -1,0 +1,143 @@
+{
+  "date": "2026-10-28 Australia/Sydney",
+  "checks": [
+    {
+      "name": "Home has exactly the reference two resting buttons",
+      "passed": true
+    },
+    {
+      "name": "Default bubbles are rain,fire,andpages",
+      "passed": true
+    },
+    {
+      "name": "A normal first touch unlocks three real audio sources",
+      "passed": true
+    },
+    {
+      "name": "Bubble opens an anchored glass settings panel",
+      "passed": true
+    },
+    {
+      "name": "Precise volume changes actual engine gain",
+      "passed": true
+    },
+    {
+      "name": "Bubble diameter follows the reference linear volume mapping",
+      "passed": true
+    },
+    {
+      "name": "Future preference does not change current gain",
+      "passed": true
+    },
+    {
+      "name": "Refresh restores volume and preference",
+      "passed": true
+    },
+    {
+      "name": "Keyboard adjusts actual bubble volume",
+      "passed": true
+    },
+    {
+      "name": "Dragging the center moves the bubble without changing volume",
+      "passed": true
+    },
+    {
+      "name": "Dragging the rim changes actual volume",
+      "passed": true
+    },
+    {
+      "name": "All27 new playable content items remain in the icon library",
+      "passed": true
+    },
+    {
+      "name": "All16 manuscripts remain reachable",
+      "passed": true
+    },
+    {
+      "name": "Category filter still exposes12 natural recordings",
+      "passed": true
+    },
+    {
+      "name": "Fourth track is rejected",
+      "passed": true
+    },
+    {
+      "name": "Replacing a sound updates real playback",
+      "passed": true
+    },
+    {
+      "name": "Volume changes preserve the60minute deadline",
+      "passed": true
+    },
+    {
+      "name": "Knowledge manuscripts stay accessible",
+      "passed": true
+    },
+    {
+      "name": "Reading retains real text and honest no-TTS status",
+      "passed": true
+    },
+    {
+      "name": "All6new recipes stay available",
+      "passed": true
+    },
+    {
+      "name": "A recipe keeps independent real tracks",
+      "passed": true
+    },
+    {
+      "name": "The current composition can still be saved",
+      "passed": true
+    },
+    {
+      "name": "Saved combinations can still be renamed",
+      "passed": true
+    },
+    {
+      "name": "Deletion still requires explicit confirmation",
+      "passed": true
+    },
+    {
+      "name": "The timer still stops all sources",
+      "passed": true
+    },
+    {
+      "name": "Unrelated touches never restart an expired session",
+      "passed": true
+    },
+    {
+      "name": "360px layout has no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "360px bottom entry stays visible",
+      "passed": true
+    },
+    {
+      "name": "320px layout has no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "320px bottom entry stays visible",
+      "passed": true
+    },
+    {
+      "name": "1440px layout has no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "1440px bottom entry stays visible",
+      "passed": true
+    },
+    {
+      "name": "Reduced motion disables floating animation",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime errors",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

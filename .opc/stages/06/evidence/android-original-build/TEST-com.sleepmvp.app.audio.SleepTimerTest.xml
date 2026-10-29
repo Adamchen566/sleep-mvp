@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.sleepmvp.app.audio.SleepTimerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-10-28T11:26:37.797Z" hostname="ADAMC" time="0.008">
+  <properties/>
+  <testcase name="pauseDoesNotFreezeDeadline" classname="com.sleepmvp.app.audio.SleepTimerTest" time="0.007"/>
+  <testcase name="customDurationStartsAtSelectionTime" classname="com.sleepmvp.app.audio.SleepTimerTest" time="0.001"/>
+  <testcase name="finalTenSecondsFadeToSilence" classname="com.sleepmvp.app.audio.SleepTimerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

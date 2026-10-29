@@ -1,0 +1,72 @@
+{
+  "date": "2026-10-28 Australia/Sydney",
+  "environment": "Windows installed Chrome, headless",
+  "checks": [
+    {
+      "name": "User click starts actual AudioContext and one source",
+      "passed": true
+    },
+    {
+      "name": "Timer changes to 60 minutes",
+      "passed": true
+    },
+    {
+      "name": "Three actual audio sources run",
+      "passed": true
+    },
+    {
+      "name": "Manual composition resets custom timer to 30 minutes",
+      "passed": true
+    },
+    {
+      "name": "Fourth track is rejected",
+      "passed": true
+    },
+    {
+      "name": "Independent gain change retains deadline",
+      "passed": true
+    },
+    {
+      "name": "Favorite and combination appear after saving",
+      "passed": true
+    },
+    {
+      "name": "IndexedDB persists saved combination across reload",
+      "passed": true
+    },
+    {
+      "name": "Paused session continues counting down with no sounding sources",
+      "passed": true
+    },
+    {
+      "name": "Resume preserves the original deadline",
+      "passed": true
+    },
+    {
+      "name": "Failed switch keeps old three sources and deadline",
+      "passed": true
+    },
+    {
+      "name": "Scheduled fade reaches zero and all tracks stop at expiry",
+      "passed": true
+    },
+    {
+      "name": "Explicit replay starts a fresh 30-minute session",
+      "passed": true
+    },
+    {
+      "name": "390px layout has no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "320px layout has no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "No uncaught browser exceptions",
+      "passed": true
+    }
+  ],
+  "page_errors": [],
+  "phone_lock_test": false
+}

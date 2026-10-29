@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-28 Australia/Sydney",
+  "requirement_count": 15,
+  "acceptance_count": 37,
+  "mapped_requirement_count": 15,
+  "mapped_acceptance_count": 37,
+  "missing_requirements": [],
+  "missing_acceptance": [],
+  "unexpected_acceptance": [],
+  "template_markers": {
+    "approval.md": false,
+    "architecture.md": false,
+    "discussion.md": false,
+    "environment-audit.md": false,
+    "tasks.md": false,
+    "tts-comparison-20261028.md": false
+  },
+  "task_count": 10,
+  "application_tests_executed": false,
+  "paid_calls": 0,
+  "structural_plan_check_passed": true
+}

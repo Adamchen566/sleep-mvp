@@ -1,0 +1,14 @@
+{
+  "source": "\\\\?\\C:\\Users\\20563\\.codex\\visualizations\\2026\\10\\27\\01a17c09-cc64-71c2-829b-830f971e977f\\sleep-mvp",
+  "destination": "D:\\sleep",
+  "verified_file_count": 9640,
+  "sha256_mismatches": [],
+  "original_retained": true,
+  "dependency_links": {
+    "api": "apps/api",
+    "client": "apps/client",
+    "contracts": "packages/contracts",
+    "playback": "packages/playback"
+  },
+  "completed": true
+}

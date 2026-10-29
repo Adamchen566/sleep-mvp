@@ -1,0 +1,37 @@
+[
+  {
+    "from": "docs\\个性化推荐方案.md",
+    "sha256": "4A50E6FDAEC6EB4AD7037EEB5DBB0B4544C894D825A8186635FF22CD630A5F0B",
+    "to": "docs\\product\\个性化推荐方案.md"
+  },
+  {
+    "from": "docs\\内容搜集与制作任务书.md",
+    "sha256": "98CB235B1913BF0AC2F6323A242DAE66CA099B9187FDA0F210EA1660BD21BE42",
+    "to": "docs\\content\\内容搜集与制作任务书.md"
+  },
+  {
+    "from": "docs\\DeepSeek推荐接入.md",
+    "sha256": "321E4D532B86DCF333077F60EDADD1815AE99F311075222E6D3EDB43E0CDB6AE",
+    "to": "docs\\development\\DeepSeek推荐接入.md"
+  },
+  {
+    "from": "助眠app开发问卷－默认报告.docx",
+    "sha256": "7B37B56CBFD15047D28A47D8AF5C36609385A038B4E065BC8D877C8DC3C376E2",
+    "to": "docs\\research\\助眠app开发问卷－默认报告.docx"
+  },
+  {
+    "from": ".tools\\frontend-before-minimal.tsx",
+    "sha256": "39CE5A3E3D64D8915EAB4DF23A7E1BF77F32FA346ACD467CF44BD3D402DA64E0",
+    "to": ".opc\\stages\\06\\source-history\\App-before-minimal.tsx"
+  },
+  {
+    "from": ".tools\\android-build.log",
+    "sha256": "CEE26B5576F846FA9C410A74A4B791A449C3052B1CFA1A19AF86D4B329940E0F",
+    "to": ".opc\\stages\\06\\evidence\\android-original-build\\android-build.log"
+  },
+  {
+    "from": ".tools\\android-sync.log",
+    "sha256": "CD1475E855D8D9525DBBF0D42F5858BBB50797FA40A5E50C1994411542EABA52",
+    "to": ".opc\\stages\\06\\evidence\\android-original-build\\android-sync.log"
+  }
+]

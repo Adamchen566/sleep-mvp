@@ -1,0 +1,374 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-10-28",
+  "items": [
+    {
+      "recipe_id": "recipe-rain-reading",
+      "title": "雨夜读书",
+      "tracks": [
+        {
+          "content_id": "nature-rain-01",
+          "gain_linear": 0.8,
+          "gain_db": -1.938,
+          "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+          "target_rms_dbfs": -32,
+          "predicted_rms_dbfs": -33.55,
+          "file_path": "assets/distribution/nature-rain-01.mp3"
+        },
+        {
+          "content_id": "asmr-pages-01",
+          "gain_linear": 0.4458,
+          "gain_db": -7.017,
+          "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+          "target_rms_dbfs": -38,
+          "predicted_rms_dbfs": -38.0,
+          "file_path": "assets/distribution/asmr-pages-01.mp3"
+        }
+      ],
+      "max_tracks": 3,
+      "editable": true,
+      "ready_for_integration": false,
+      "status": "数值配平并生成真实预览；待人工试听调整",
+      "preview": {
+        "path": "assets/previews/recipe-rain-reading.mp3",
+        "bytes": 307052,
+        "sha256": "1ca5f0b95425c39abb789f7ea3ec5b30e6419f786714bcd55f08d8400bb2dae3",
+        "duration_seconds": 12.720979166666666,
+        "container_duration_seconds": 12.720979,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -14.145638068000704,
+        "rms_dbfs": -30.603611366648714,
+        "clipped_samples": 0,
+        "boundary_step": 0.06573112308979034,
+        "internal_step_p999": 0.08820631653070518,
+        "prominent_windows_seconds": [
+          0.7000000000000001,
+          1.8,
+          0.2,
+          12.100000000000001,
+          0.6000000000000001
+        ],
+        "decode": "passed"
+      },
+      "preview_loudness": {
+        "integrated_lufs": -25.9,
+        "true_peak_dbfs": -14.1,
+        "log": "evidence/audio/recipe-rain-reading-loudness.log"
+      },
+      "preview_note": "取两条真实分发音频从起点开始的共同长度（最多60秒），不重复短ASMR凑时长；页面可分别播放/调音。预览混音不计独立内容。",
+      "listening_notes": "未实际试听。须核对主次、舒适度、近景瞬态、循环衔接。刷擦配方在听前不保证柔和。",
+      "third_track_test": "未在应用内验证；最终接入端完成"
+    },
+    {
+      "recipe_id": "recipe-ocean-rest",
+      "title": "海边放空",
+      "tracks": [
+        {
+          "content_id": "nature-ocean-01",
+          "gain_linear": 0.5682,
+          "gain_db": -4.91,
+          "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+          "target_rms_dbfs": -32,
+          "predicted_rms_dbfs": -32.0,
+          "file_path": "assets/distribution/nature-ocean-01.mp3"
+        },
+        {
+          "content_id": "noise-pink-01",
+          "gain_linear": 0.271,
+          "gain_db": -11.341,
+          "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+          "target_rms_dbfs": -38,
+          "predicted_rms_dbfs": -38.0,
+          "file_path": "assets/distribution/noise-pink-01.mp3"
+        }
+      ],
+      "max_tracks": 3,
+      "editable": true,
+      "ready_for_integration": false,
+      "status": "数值配平并生成真实预览；待人工试听调整",
+      "preview": {
+        "path": "assets/previews/recipe-ocean-rest.mp3",
+        "bytes": 1441196,
+        "sha256": "088ee3ee76806b9dd35f10eb7be8058207177ee8c00d7b2ba82395443e645fa4",
+        "duration_seconds": 60.0,
+        "container_duration_seconds": 60.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -16.23089473819054,
+        "rms_dbfs": -31.123036242416696,
+        "clipped_samples": 0,
+        "boundary_step": 0.022679390385746956,
+        "internal_step_p999": 0.04124390269815875,
+        "prominent_windows_seconds": [
+          31.8,
+          34.800000000000004,
+          31.900000000000002,
+          14.200000000000001,
+          34.5
+        ],
+        "decode": "passed"
+      },
+      "preview_loudness": {
+        "integrated_lufs": -27.5,
+        "true_peak_dbfs": -16.2,
+        "log": "evidence/audio/recipe-ocean-rest-loudness.log"
+      },
+      "preview_note": "取两条真实分发音频从起点开始的共同长度（最多60秒），不重复短ASMR凑时长；页面可分别播放/调音。预览混音不计独立内容。",
+      "listening_notes": "未实际试听。须核对主次、舒适度、近景瞬态、循环衔接。刷擦配方在听前不保证柔和。",
+      "third_track_test": "未在应用内验证；最终接入端完成"
+    },
+    {
+      "recipe_id": "recipe-forest-stream",
+      "title": "林间溪流",
+      "tracks": [
+        {
+          "content_id": "nature-forest-02",
+          "gain_linear": 0.7323,
+          "gain_db": -2.706,
+          "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+          "target_rms_dbfs": -32,
+          "predicted_rms_dbfs": -32.0,
+          "file_path": "assets/distribution/nature-forest-02.mp3"
+        },
+        {
+          "content_id": "nature-stream-01",
+          "gain_linear": 0.4094,
+          "gain_db": -7.757,
+          "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+          "target_rms_dbfs": -38,
+          "predicted_rms_dbfs": -38.0,
+          "file_path": "assets/distribution/nature-stream-01.mp3"
+        }
+      ],
+      "max_tracks": 3,
+      "editable": true,
+      "ready_for_integration": false,
+      "status": "数值配平并生成真实预览；待人工试听调整",
+      "preview": {
+        "path": "assets/previews/recipe-forest-stream.mp3",
+        "bytes": 1441196,
+        "sha256": "52333d0149d68450878778996f0330a07fcf6266796d91431aa11ff0b382a485",
+        "duration_seconds": 60.0,
+        "container_duration_seconds": 60.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -13.93999460947117,
+        "rms_dbfs": -29.425748052748975,
+        "clipped_samples": 0,
+        "boundary_step": 0.0256914384663105,
+        "internal_step_p999": 0.11557108472287633,
+        "prominent_windows_seconds": [
+          6.9,
+          16.5,
+          17.2,
+          47.6,
+          17.400000000000002
+        ],
+        "decode": "passed"
+      },
+      "preview_loudness": {
+        "integrated_lufs": -23.4,
+        "true_peak_dbfs": -13.8,
+        "log": "evidence/audio/recipe-forest-stream-loudness.log"
+      },
+      "preview_note": "取两条真实分发音频从起点开始的共同长度（最多60秒），不重复短ASMR凑时长；页面可分别播放/调音。预览混音不计独立内容。",
+      "listening_notes": "未实际试听。须核对主次、舒适度、近景瞬态、循环衔接。刷擦配方在听前不保证柔和。",
+      "third_track_test": "未在应用内验证；最终接入端完成"
+    },
+    {
+      "recipe_id": "recipe-fire-writing",
+      "title": "炉边书写",
+      "tracks": [
+        {
+          "content_id": "nature-fire-02",
+          "gain_linear": 0.8,
+          "gain_db": -1.938,
+          "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+          "target_rms_dbfs": -32,
+          "predicted_rms_dbfs": -40.87,
+          "file_path": "assets/distribution/nature-fire-02.mp3"
+        },
+        {
+          "content_id": "asmr-writing-01",
+          "gain_linear": 0.3486,
+          "gain_db": -9.153,
+          "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+          "target_rms_dbfs": -38,
+          "predicted_rms_dbfs": -38.0,
+          "file_path": "assets/distribution/asmr-writing-01.mp3"
+        }
+      ],
+      "max_tracks": 3,
+      "editable": true,
+      "ready_for_integration": false,
+      "status": "数值配平并生成真实预览；待人工试听调整",
+      "preview": {
+        "path": "assets/previews/recipe-fire-writing.mp3",
+        "bytes": 782828,
+        "sha256": "9cfcb43edea1275059a5438dcead14679370d2bf65851bb1461ad657bd05aca8",
+        "duration_seconds": 32.55827083333333,
+        "container_duration_seconds": 32.558271,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -13.648945412158612,
+        "rms_dbfs": -36.269444610242026,
+        "clipped_samples": 0,
+        "boundary_step": 0.004822465591132641,
+        "internal_step_p999": 0.10295964583754541,
+        "prominent_windows_seconds": [
+          9.8,
+          28.900000000000002,
+          7.6000000000000005,
+          25.1,
+          9.4
+        ],
+        "decode": "passed"
+      },
+      "preview_loudness": {
+        "integrated_lufs": -31.7,
+        "true_peak_dbfs": -13.4,
+        "log": "evidence/audio/recipe-fire-writing-loudness.log"
+      },
+      "preview_note": "取两条真实分发音频从起点开始的共同长度（最多60秒），不重复短ASMR凑时长；页面可分别播放/调音。预览混音不计独立内容。",
+      "listening_notes": "未实际试听。须核对主次、舒适度、近景瞬态、循环衔接。刷擦配方在听前不保证柔和。",
+      "third_track_test": "未在应用内验证；最终接入端完成"
+    },
+    {
+      "recipe_id": "recipe-soft-brushing",
+      "title": "刷擦与低噪",
+      "tracks": [
+        {
+          "content_id": "asmr-brushing-01",
+          "gain_linear": 0.6179,
+          "gain_db": -4.182,
+          "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+          "target_rms_dbfs": -32,
+          "predicted_rms_dbfs": -32.0,
+          "file_path": "assets/distribution/asmr-brushing-01.mp3"
+        },
+        {
+          "content_id": "noise-brown-01",
+          "gain_linear": 0.2383,
+          "gain_db": -12.458,
+          "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+          "target_rms_dbfs": -38,
+          "predicted_rms_dbfs": -38.0,
+          "file_path": "assets/distribution/noise-brown-01.mp3"
+        }
+      ],
+      "max_tracks": 3,
+      "editable": true,
+      "ready_for_integration": false,
+      "status": "数值配平并生成真实预览；待人工试听调整",
+      "preview": {
+        "path": "assets/previews/recipe-soft-brushing.mp3",
+        "bytes": 305900,
+        "sha256": "9bea3ef650a13c876d0fd76d5c1a376866da1403c3f16342d6e66837dfe687c9",
+        "duration_seconds": 12.6868125,
+        "container_duration_seconds": 12.686813,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -14.933371656367278,
+        "rms_dbfs": -31.243687861205807,
+        "clipped_samples": 0,
+        "boundary_step": 0.011753013357520103,
+        "internal_step_p999": 0.1045973961800338,
+        "prominent_windows_seconds": [
+          6.9,
+          12.0,
+          7.9,
+          4.0,
+          2.1
+        ],
+        "decode": "passed"
+      },
+      "preview_loudness": {
+        "integrated_lufs": -25.3,
+        "true_peak_dbfs": -14.8,
+        "log": "evidence/audio/recipe-soft-brushing-loudness.log"
+      },
+      "preview_note": "取两条真实分发音频从起点开始的共同长度（最多60秒），不重复短ASMR凑时长；页面可分别播放/调音。预览混音不计独立内容。",
+      "listening_notes": "未实际试听。须核对主次、舒适度、近景瞬态、循环衔接。刷擦配方在听前不保证柔和。",
+      "third_track_test": "未在应用内验证；最终接入端完成"
+    },
+    {
+      "recipe_id": "recipe-tapping-wind",
+      "title": "轻敲与风",
+      "tracks": [
+        {
+          "content_id": "nature-wind-01",
+          "gain_linear": 0.8,
+          "gain_db": -1.938,
+          "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+          "target_rms_dbfs": -32,
+          "predicted_rms_dbfs": -32.66,
+          "file_path": "assets/distribution/nature-wind-01.mp3"
+        },
+        {
+          "content_id": "asmr-tapping-01",
+          "gain_linear": 0.3712,
+          "gain_db": -8.608,
+          "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+          "target_rms_dbfs": -38,
+          "predicted_rms_dbfs": -38.0,
+          "file_path": "assets/distribution/asmr-tapping-01.mp3"
+        }
+      ],
+      "max_tracks": 3,
+      "editable": true,
+      "ready_for_integration": false,
+      "status": "数值配平并生成真实预览；待人工试听调整",
+      "preview": {
+        "path": "assets/previews/recipe-tapping-wind.mp3",
+        "bytes": 354860,
+        "sha256": "38041aca0813f265e57ed1010878bf179a64e6091c2b222f603d15ace6004f65",
+        "duration_seconds": 14.7254375,
+        "container_duration_seconds": 14.725438,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -13.146269649503115,
+        "rms_dbfs": -29.350712906832154,
+        "clipped_samples": 0,
+        "boundary_step": 0.004037174396216869,
+        "internal_step_p999": 0.11184603070467697,
+        "prominent_windows_seconds": [
+          6.2,
+          6.5,
+          6.300000000000001,
+          6.4,
+          7.2
+        ],
+        "decode": "passed"
+      },
+      "preview_loudness": {
+        "integrated_lufs": -24.2,
+        "true_peak_dbfs": -13.1,
+        "log": "evidence/audio/recipe-tapping-wind-loudness.log"
+      },
+      "preview_note": "取两条真实分发音频从起点开始的共同长度（最多60秒），不重复短ASMR凑时长；页面可分别播放/调音。预览混音不计独立内容。",
+      "listening_notes": "未实际试听。须核对主次、舒适度、近景瞬态、循环衔接。刷擦配方在听前不保证柔和。",
+      "third_track_test": "未在应用内验证；最终接入端完成"
+    }
+  ],
+  "approval": "draft_requires_listening",
+  "recipe_count": 6
+}

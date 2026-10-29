@@ -1,0 +1,61 @@
+{
+  "recipe_id": "recipe-forest-stream",
+  "title": "林间溪流",
+  "tracks": [
+    {
+      "content_id": "nature-forest-02",
+      "gain_linear": 0.7323,
+      "gain_db": -2.706,
+      "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+      "target_rms_dbfs": -32,
+      "predicted_rms_dbfs": -32.0,
+      "file_path": "assets/distribution/nature-forest-02.mp3"
+    },
+    {
+      "content_id": "nature-stream-01",
+      "gain_linear": 0.4094,
+      "gain_db": -7.757,
+      "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+      "target_rms_dbfs": -38,
+      "predicted_rms_dbfs": -38.0,
+      "file_path": "assets/distribution/nature-stream-01.mp3"
+    }
+  ],
+  "max_tracks": 3,
+  "editable": true,
+  "ready_for_integration": false,
+  "status": "数值配平并生成真实预览；待人工试听调整",
+  "preview": {
+    "path": "assets/previews/recipe-forest-stream.mp3",
+    "bytes": 1441196,
+    "sha256": "52333d0149d68450878778996f0330a07fcf6266796d91431aa11ff0b382a485",
+    "duration_seconds": 60.0,
+    "container_duration_seconds": 60.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": 192000,
+    "bits_per_sample": 0,
+    "sample_peak_dbfs": -13.93999460947117,
+    "rms_dbfs": -29.425748052748975,
+    "clipped_samples": 0,
+    "boundary_step": 0.0256914384663105,
+    "internal_step_p999": 0.11557108472287633,
+    "prominent_windows_seconds": [
+      6.9,
+      16.5,
+      17.2,
+      47.6,
+      17.400000000000002
+    ],
+    "decode": "passed"
+  },
+  "preview_loudness": {
+    "integrated_lufs": -23.4,
+    "true_peak_dbfs": -13.8,
+    "log": "evidence/audio/recipe-forest-stream-loudness.log"
+  },
+  "preview_note": "取两条真实分发音频从起点开始的共同长度（最多60秒），不重复短ASMR凑时长；页面可分别播放/调音。预览混音不计独立内容。",
+  "listening_notes": "未实际试听。须核对主次、舒适度、近景瞬态、循环衔接。刷擦配方在听前不保证柔和。",
+  "third_track_test": "未在应用内验证；最终接入端完成"
+}

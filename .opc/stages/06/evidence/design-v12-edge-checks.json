@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-28 Australia/Sydney",
+  "checks": [
+    {
+      "name": "Keyboard can open the icon library",
+      "passed": true
+    },
+    {
+      "name": "Removing all bubbles creates real silence",
+      "passed": true
+    },
+    {
+      "name": "A quiet empty scene stays empty after reload",
+      "passed": true
+    },
+    {
+      "name": "480ms hold opens the library",
+      "passed": true
+    },
+    {
+      "name": "Pointer selection auto-closes after inactivity",
+      "passed": true
+    },
+    {
+      "name": "Dragging a real sound into the stage adds it and closes editing",
+      "passed": true
+    },
+    {
+      "name": "Invalid drops leave the actual composition unchanged",
+      "passed": true
+    },
+    {
+      "name": "Keyboard editing never triggers pointer inactivity close",
+      "passed": true
+    },
+    {
+      "name": "Preference editing alone never replaces the playing mix",
+      "passed": true
+    },
+    {
+      "name": "Explicit preference composition includes the favored category",
+      "passed": true
+    },
+    {
+      "name": "Storage denial still allows real default playback",
+      "passed": true
+    },
+    {
+      "name": "No runtime errors in edge scenarios",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

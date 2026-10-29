@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-28 Australia/Sydney",
+  "url": "http://localhost:5176/?preview=1",
+  "checks": [
+    {
+      "name": "Preview opens directly to the home screen",
+      "passed": true
+    },
+    {
+      "name": "Preview plays real audio",
+      "passed": true
+    },
+    {
+      "name": "Tonight state choices expand",
+      "passed": true
+    },
+    {
+      "name": "390px no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "390px primary play action is above the fixed player",
+      "passed": true
+    },
+    {
+      "name": "320px no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "320px primary play action is above the fixed player",
+      "passed": true
+    },
+    {
+      "name": "Mix controls are interactive",
+      "passed": true
+    },
+    {
+      "name": "Main controls have minimum 48px targets",
+      "passed": true
+    },
+    {
+      "name": "Favorites are functional",
+      "passed": true
+    },
+    {
+      "name": "No uncaught browser exceptions",
+      "passed": true
+    }
+  ],
+  "page_errors": []
+}

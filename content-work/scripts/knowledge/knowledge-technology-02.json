@@ -1,0 +1,43 @@
+{
+  "content_id": "knowledge-technology-02",
+  "title": "卫星送来的时间",
+  "kind": "knowledge",
+  "category": "technology",
+  "intro": "不用地图画面，理解接收机如何从时间信号估计位置。",
+  "tags": [
+    "卫星",
+    "GPS",
+    "计时"
+  ],
+  "risk": "低；编辑判断，待人工确认",
+  "body_path": "scripts/knowledge/knowledge-technology-02.txt",
+  "unicode_codepoints": 1379,
+  "language": "zh-CN",
+  "audio_path": null,
+  "tts_status": "deferred_supplier_not_selected",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "human_review_result": "待人工事实复核",
+  "status": "draft_awaiting_review",
+  "production_date": "2026-10-28",
+  "generation": "Codex 本会话新撰稿；未调用外部TTS或生成服务；未复制外部文章正文",
+  "usage_terms_reference": "evidence/research/openai-output.txt",
+  "duration_estimate_minutes": [
+    5.3,
+    7.26
+  ],
+  "duration_note": "仅用Unicode码点/190—260估算（含空白标点，非实际发声字数）；未选音色，未实测，低于5分钟者后续按正常语速修订；不以静音补时长",
+  "sha256": "94fb8b4e482c4a005700f2c7906efaf02d5076899ff5bd988afae6c9b9f0f905",
+  "suspense": false,
+  "horror": false,
+  "unknown_preference_recommendation": true,
+  "subjective_labels_status": "AI编辑初判，待真人确认",
+  "information_density": "中",
+  "emotional_stimulation": "低；编辑判断，待人工确认",
+  "source_ids": [
+    "faa-gps",
+    "nist-gps"
+  ],
+  "review_path": "scripts/knowledge/knowledge-technology-02.review.md",
+  "narration_audio_status": "not_created"
+}

@@ -1,0 +1,141 @@
+{
+  "date": "2026-10-29",
+  "items": [
+    {
+      "field": "astronomy",
+      "field_zh": "天文",
+      "planned_topics": [
+        "银河系里太阳的位置",
+        "星系由哪些东西组成"
+      ],
+      "source_url": "https://science.nasa.gov/universe/galaxies/",
+      "publisher": "NASA",
+      "source_status": "official_page_retrieved_not_factchecked",
+      "evidence_path": "voice-topics/astronomy.source.html",
+      "status": "选题及依据准备；尚非稿件或音频",
+      "body_path": "",
+      "audio_path": "",
+      "human_fact_review": "not_performed",
+      "tts": "deferred_supplier_not_selected",
+      "source_title": "Galaxy Basics",
+      "topic_card_path": "voice-topics/astronomy.md"
+    },
+    {
+      "field": "geography",
+      "field_zh": "地理",
+      "planned_topics": [
+        "河流为什么会弯曲",
+        "弯道怎样留下地形痕迹"
+      ],
+      "source_url": "https://www.usgs.gov/educational-resources/find-feature-meander",
+      "publisher": "USGS",
+      "source_status": "official_page_retrieved_not_factchecked",
+      "evidence_path": "voice-topics/geography.source.html",
+      "status": "选题及依据准备；尚非稿件或音频",
+      "body_path": "",
+      "audio_path": "",
+      "human_fact_review": "not_performed",
+      "tts": "deferred_supplier_not_selected",
+      "source_title": "Find-A-Feature: Meander",
+      "topic_card_path": "voice-topics/geography.md"
+    },
+    {
+      "field": "psychology",
+      "field_zh": "心理学",
+      "planned_topics": [
+        "记忆怎样被保存和提取",
+        "短时记忆与工作记忆"
+      ],
+      "source_url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+      "publisher": "OpenStax Psychology 2e",
+      "source_status": "official_page_retrieved_not_factchecked",
+      "evidence_path": "voice-topics/psychology.source.html",
+      "status": "选题及依据准备；尚非稿件或音频",
+      "body_path": "",
+      "audio_path": "",
+      "human_fact_review": "not_performed",
+      "tts": "deferred_supplier_not_selected",
+      "source_title": "8.1 How Memory Functions",
+      "topic_card_path": "voice-topics/psychology.md"
+    },
+    {
+      "field": "literature",
+      "field_zh": "文学",
+      "planned_topics": [
+        "十四行诗为什么是十四行",
+        "同一种诗体中的不同安排"
+      ],
+      "source_url": "https://www.poetryfoundation.org/education/glossary/sonnet",
+      "publisher": "Poetry Foundation",
+      "source_status": "official_page_retrieved_not_factchecked",
+      "evidence_path": "voice-topics/literature.source.html",
+      "status": "选题及依据准备；尚非稿件或音频",
+      "body_path": "",
+      "audio_path": "",
+      "human_fact_review": "not_performed",
+      "tts": "deferred_supplier_not_selected",
+      "source_title": "Glossary of Poetic Terms",
+      "topic_card_path": "voice-topics/literature.md"
+    },
+    {
+      "field": "philosophy",
+      "field_zh": "哲学",
+      "planned_topics": [
+        "斯多葛思想的三个部分",
+        "古代哲学中的判断与行动"
+      ],
+      "source_url": "https://plato.stanford.edu/entries/stoicism/",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "source_status": "official_page_retrieved_not_factchecked",
+      "evidence_path": "voice-topics/philosophy.source.html",
+      "status": "选题及依据准备；尚非稿件或音频",
+      "body_path": "",
+      "audio_path": "",
+      "human_fact_review": "not_performed",
+      "tts": "deferred_supplier_not_selected",
+      "source_title": "Stoicism",
+      "topic_card_path": "voice-topics/philosophy.md"
+    },
+    {
+      "field": "art",
+      "field_zh": "艺术",
+      "planned_topics": [
+        "山水画中的观看方式",
+        "手卷怎样安排一段旅程"
+      ],
+      "source_url": "https://www.metmuseum.org/essays/landscape-painting-in-chinese-art",
+      "publisher": "The Metropolitan Museum of Art",
+      "source_status": "official_web_read_local_summary_not_page_snapshot",
+      "evidence_path": "voice-topics/art.source-card.md",
+      "status": "选题及依据准备；尚非稿件或音频",
+      "body_path": "",
+      "audio_path": "",
+      "human_fact_review": "not_performed",
+      "tts": "deferred_supplier_not_selected",
+      "retrieval_error": "429 Client Error: Too Many Requests for url: https://www.metmuseum.org/essays/landscape-painting-in-chinese-art",
+      "topic_card_path": "voice-topics/art.md"
+    },
+    {
+      "field": "culture",
+      "field_zh": "生活文化",
+      "planned_topics": [
+        "一片茶叶怎样进入日常生活",
+        "制茶技艺为什么也包括分享"
+      ],
+      "source_url": "https://ich.unesco.org/en/RL/traditional-tea-processing-techniques-and-associated-social-practices-in-china-01884",
+      "publisher": "UNESCO ICH",
+      "source_status": "official_search_excerpt_local_summary_not_page_snapshot",
+      "evidence_path": "voice-topics/culture.source-card.md",
+      "status": "选题及依据准备；尚非稿件或音频",
+      "body_path": "",
+      "audio_path": "",
+      "human_fact_review": "not_performed",
+      "tts": "deferred_supplier_not_selected",
+      "retrieval_error": "'NoneType' object has no attribute 'get_text'",
+      "topic_card_path": "voice-topics/culture.md"
+    }
+  ],
+  "planned_topic_count": 14,
+  "finished_script_count": 0,
+  "audio_count": 0
+}

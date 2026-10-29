@@ -1,0 +1,3 @@
+import type {CapacitorConfig} from '@capacitor/cli';
+const config:CapacitorConfig={appId:'com.sleepmvp.app',appName:'眠屿',webDir:'dist',android:{backgroundColor:'#13262f'}};
+export default config;

@@ -1,0 +1,604 @@
+{
+  "date": "2026-10-28 Australia/Sydney",
+  "method": "Independently read manifests, checked actual file bytes and SHA256, ran ffprobe on delivery audio; no hearing or legal approval implied",
+  "app_connected_audio": 8,
+  "app_connected_recipes": 3,
+  "inventory_count": 42,
+  "inventory_categories": {
+    "nature/rain": 2,
+    "nature/ocean": 2,
+    "nature/stream": 2,
+    "nature/forest": 2,
+    "nature/wind": 2,
+    "nature/fire": 2,
+    "asmr/tapping": 2,
+    "asmr/pages": 2,
+    "asmr/brushing": 2,
+    "asmr/writing": 2,
+    "noise/white": 2,
+    "noise/pink": 2,
+    "noise/brown": 2,
+    "knowledge/technology": 2,
+    "knowledge/economy": 2,
+    "knowledge/business": 2,
+    "knowledge/history": 2,
+    "knowledge/science": 2,
+    "fiction/daily": 2,
+    "fiction/suspense": 2,
+    "fiction/horror": 2
+  },
+  "audio_candidates": 26,
+  "audio_by_kind": {
+    "nature": 12,
+    "asmr": 8,
+    "noise": 6
+  },
+  "candidate_minutes": 39.55,
+  "audio_file_checks_passed": true,
+  "rights_rows": 42,
+  "rights_records_cover_all_candidates": true,
+  "rights_evidence_files_present": true,
+  "human_loop_verified_count": 0,
+  "integration_ready_candidate_count": 0,
+  "formal_catalog_count": 0,
+  "script_count": 16,
+  "scripts_by_kind": {
+    "knowledge": 10,
+    "fiction": 6
+  },
+  "script_file_checks_passed": true,
+  "narration_audio_count": 0,
+  "recipes": [
+    {
+      "id": "recipe-rain-reading",
+      "track_count": 2,
+      "valid_references": true,
+      "ready": false
+    },
+    {
+      "id": "recipe-ocean-rest",
+      "track_count": 2,
+      "valid_references": true,
+      "ready": false
+    },
+    {
+      "id": "recipe-forest-stream",
+      "track_count": 2,
+      "valid_references": true,
+      "ready": false
+    },
+    {
+      "id": "recipe-fire-writing",
+      "track_count": 2,
+      "valid_references": true,
+      "ready": false
+    },
+    {
+      "id": "recipe-soft-brushing",
+      "track_count": 2,
+      "valid_references": true,
+      "ready": false
+    },
+    {
+      "id": "recipe-tapping-wind",
+      "track_count": 2,
+      "valid_references": true,
+      "ready": false
+    }
+  ],
+  "supplements": [
+    {
+      "id": "interview-arts-01",
+      "kind": "interview",
+      "language": "en",
+      "ready": false,
+      "human_listening": "not_performed",
+      "path": "supplements/interview-arts-01/interview-arts-01.mp3",
+      "exists": true,
+      "bytes": 70558396,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 2939.872653,
+      "audio_stream": true,
+      "duration_matches": true
+    }
+  ],
+  "asmr_seconds": {
+    "asmr-tapping-01": 14.73,
+    "asmr-tapping-02": 7.62,
+    "asmr-pages-01": 12.72,
+    "asmr-pages-02": 26.15,
+    "asmr-brushing-01": 12.69,
+    "asmr-brushing-02": 13.46,
+    "asmr-writing-01": 32.56,
+    "asmr-writing-02": 10.4
+  },
+  "missing_recommendation_labels": {
+    "has_vocals": 20,
+    "brightness": 20,
+    "information_density": 26,
+    "emotional_stimulation": 26,
+    "night_intent_tags": 26
+  },
+  "audio_files": [
+    {
+      "id": "nature-rain-01",
+      "kind": "nature",
+      "path": "assets/distribution/nature-rain-01.mp3",
+      "exists": true,
+      "bytes": 3714668,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 154.724875,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "nature-rain-02",
+      "kind": "nature",
+      "path": "assets/distribution/nature-rain-02.mp3",
+      "exists": true,
+      "bytes": 703340,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 29.237521,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "nature-ocean-01",
+      "kind": "nature",
+      "path": "assets/distribution/nature-ocean-01.mp3",
+      "exists": true,
+      "bytes": 2295980,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 95.6,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "nature-ocean-02",
+      "kind": "nature",
+      "path": "assets/distribution/nature-ocean-02.mp3",
+      "exists": true,
+      "bytes": 5593580,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 232.994667,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "nature-stream-01",
+      "kind": "nature",
+      "path": "assets/distribution/nature-stream-01.mp3",
+      "exists": true,
+      "bytes": 2470508,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 102.871521,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "nature-stream-02",
+      "kind": "nature",
+      "path": "assets/distribution/nature-stream-02.mp3",
+      "exists": true,
+      "bytes": 3498668,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 145.709354,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "nature-forest-01",
+      "kind": "nature",
+      "path": "assets/distribution/nature-forest-01.mp3",
+      "exists": true,
+      "bytes": 3807980,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 158.600188,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "nature-forest-02",
+      "kind": "nature",
+      "path": "assets/distribution/nature-forest-02.mp3",
+      "exists": true,
+      "bytes": 5374124,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 223.871688,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "nature-wind-01",
+      "kind": "nature",
+      "path": "assets/distribution/nature-wind-01.mp3",
+      "exists": true,
+      "bytes": 1995884,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 83.106792,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "nature-wind-02",
+      "kind": "nature",
+      "path": "assets/distribution/nature-wind-02.mp3",
+      "exists": true,
+      "bytes": 5196140,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 216.441146,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "nature-fire-01",
+      "kind": "nature",
+      "path": "assets/distribution/nature-fire-01.mp3",
+      "exists": true,
+      "bytes": 874988,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 36.392188,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "nature-fire-02",
+      "kind": "nature",
+      "path": "assets/distribution/nature-fire-02.mp3",
+      "exists": true,
+      "bytes": 1040300,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 43.291083,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "asmr-tapping-01",
+      "kind": "asmr",
+      "path": "assets/distribution/asmr-tapping-01.mp3",
+      "exists": true,
+      "bytes": 354860,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 14.725438,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "asmr-tapping-02",
+      "kind": "asmr",
+      "path": "assets/distribution/asmr-tapping-02.mp3",
+      "exists": true,
+      "bytes": 184364,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 7.617438,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "asmr-pages-01",
+      "kind": "asmr",
+      "path": "assets/distribution/asmr-pages-01.mp3",
+      "exists": true,
+      "bytes": 307052,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 12.720979,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "asmr-pages-02",
+      "kind": "asmr",
+      "path": "assets/distribution/asmr-pages-02.mp3",
+      "exists": true,
+      "bytes": 629036,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 26.153146,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "asmr-brushing-01",
+      "kind": "asmr",
+      "path": "assets/distribution/asmr-brushing-01.mp3",
+      "exists": true,
+      "bytes": 305900,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 12.686813,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "asmr-brushing-02",
+      "kind": "asmr",
+      "path": "assets/distribution/asmr-brushing-02.mp3",
+      "exists": true,
+      "bytes": 324908,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 13.464979,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "asmr-writing-01",
+      "kind": "asmr",
+      "path": "assets/distribution/asmr-writing-01.mp3",
+      "exists": true,
+      "bytes": 782828,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 32.558271,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "asmr-writing-02",
+      "kind": "asmr",
+      "path": "assets/distribution/asmr-writing-02.mp3",
+      "exists": true,
+      "bytes": 251180,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 10.395521,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "noise-white-01",
+      "kind": "noise",
+      "path": "assets/distribution/noise-white-01.mp3",
+      "exists": true,
+      "bytes": 2881196,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 120.0,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "noise-white-02",
+      "kind": "noise",
+      "path": "assets/distribution/noise-white-02.mp3",
+      "exists": true,
+      "bytes": 2881196,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 120.0,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "noise-pink-01",
+      "kind": "noise",
+      "path": "assets/distribution/noise-pink-01.mp3",
+      "exists": true,
+      "bytes": 2881196,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 120.0,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "noise-pink-02",
+      "kind": "noise",
+      "path": "assets/distribution/noise-pink-02.mp3",
+      "exists": true,
+      "bytes": 2881196,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 120.0,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "noise-brown-01",
+      "kind": "noise",
+      "path": "assets/distribution/noise-brown-01.mp3",
+      "exists": true,
+      "bytes": 2881196,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 120.0,
+      "audio_stream": true,
+      "duration_matches": true
+    },
+    {
+      "id": "noise-brown-02",
+      "kind": "noise",
+      "path": "assets/distribution/noise-brown-02.mp3",
+      "exists": true,
+      "bytes": 2881196,
+      "size_matches": true,
+      "sha256_matches": true,
+      "duration_seconds": 120.0,
+      "audio_stream": true,
+      "duration_matches": true
+    }
+  ],
+  "scripts": [
+    {
+      "id": "knowledge-technology-01",
+      "kind": "knowledge",
+      "exists": true,
+      "codepoints": 1333,
+      "within_2000": true,
+      "sha256_matches": true,
+      "review_status": "待人工事实复核",
+      "has_audio": false
+    },
+    {
+      "id": "knowledge-technology-02",
+      "kind": "knowledge",
+      "exists": true,
+      "codepoints": 1379,
+      "within_2000": true,
+      "sha256_matches": true,
+      "review_status": "待人工事实复核",
+      "has_audio": false
+    },
+    {
+      "id": "knowledge-economy-01",
+      "kind": "knowledge",
+      "exists": true,
+      "codepoints": 1328,
+      "within_2000": true,
+      "sha256_matches": true,
+      "review_status": "待人工事实复核",
+      "has_audio": false
+    },
+    {
+      "id": "knowledge-economy-02",
+      "kind": "knowledge",
+      "exists": true,
+      "codepoints": 1363,
+      "within_2000": true,
+      "sha256_matches": true,
+      "review_status": "待人工事实复核",
+      "has_audio": false
+    },
+    {
+      "id": "knowledge-business-01",
+      "kind": "knowledge",
+      "exists": true,
+      "codepoints": 1323,
+      "within_2000": true,
+      "sha256_matches": true,
+      "review_status": "待人工事实复核",
+      "has_audio": false
+    },
+    {
+      "id": "knowledge-business-02",
+      "kind": "knowledge",
+      "exists": true,
+      "codepoints": 1330,
+      "within_2000": true,
+      "sha256_matches": true,
+      "review_status": "待人工事实复核",
+      "has_audio": false
+    },
+    {
+      "id": "knowledge-history-01",
+      "kind": "knowledge",
+      "exists": true,
+      "codepoints": 1292,
+      "within_2000": true,
+      "sha256_matches": true,
+      "review_status": "待人工事实复核",
+      "has_audio": false
+    },
+    {
+      "id": "knowledge-history-02",
+      "kind": "knowledge",
+      "exists": true,
+      "codepoints": 1281,
+      "within_2000": true,
+      "sha256_matches": true,
+      "review_status": "待人工事实复核",
+      "has_audio": false
+    },
+    {
+      "id": "knowledge-science-01",
+      "kind": "knowledge",
+      "exists": true,
+      "codepoints": 1293,
+      "within_2000": true,
+      "sha256_matches": true,
+      "review_status": "待人工事实复核",
+      "has_audio": false
+    },
+    {
+      "id": "knowledge-science-02",
+      "kind": "knowledge",
+      "exists": true,
+      "codepoints": 1280,
+      "within_2000": true,
+      "sha256_matches": true,
+      "review_status": "待人工事实复核",
+      "has_audio": false
+    },
+    {
+      "id": "fiction-daily-01",
+      "kind": "fiction",
+      "exists": true,
+      "codepoints": 1153,
+      "within_2000": true,
+      "sha256_matches": true,
+      "review_status": "待人工编辑审核",
+      "has_audio": false
+    },
+    {
+      "id": "fiction-daily-02",
+      "kind": "fiction",
+      "exists": true,
+      "codepoints": 1210,
+      "within_2000": true,
+      "sha256_matches": true,
+      "review_status": "待人工编辑审核",
+      "has_audio": false
+    },
+    {
+      "id": "fiction-suspense-01",
+      "kind": "fiction",
+      "exists": true,
+      "codepoints": 1245,
+      "within_2000": true,
+      "sha256_matches": true,
+      "review_status": "待人工编辑审核",
+      "has_audio": false
+    },
+    {
+      "id": "fiction-suspense-02",
+      "kind": "fiction",
+      "exists": true,
+      "codepoints": 1234,
+      "within_2000": true,
+      "sha256_matches": true,
+      "review_status": "待人工编辑审核",
+      "has_audio": false
+    },
+    {
+      "id": "fiction-horror-01",
+      "kind": "fiction",
+      "exists": true,
+      "codepoints": 1243,
+      "within_2000": true,
+      "sha256_matches": true,
+      "review_status": "待人工编辑审核",
+      "has_audio": false
+    },
+    {
+      "id": "fiction-horror-02",
+      "kind": "fiction",
+      "exists": true,
+      "codepoints": 1251,
+      "within_2000": true,
+      "sha256_matches": true,
+      "review_status": "待人工编辑审核",
+      "has_audio": false
+    }
+  ],
+  "notes": [
+    "No audio was listened to in this audit; previous numerical QA is not an audition.",
+    "No files promoted to formal catalog; application and delivery source files unchanged.",
+    "Additional English interview is outside the approved 42-item base scope; treat as supplemental audition only."
+  ]
+}

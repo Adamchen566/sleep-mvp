@@ -1,0 +1,35 @@
+{
+  "content_id": "asmr-brushing-01",
+  "date": "2026-10-28",
+  "human_listening": "not_performed",
+  "no_speech_check": "not_performed",
+  "transient_check": "tool_candidates_only_requires_listening",
+  "loop_audition": "not_performed",
+  "master": {
+    "integrated_lufs": -20.4,
+    "true_peak_dbfs": -11.8,
+    "log": "evidence/audio/asmr-brushing-01-master-loudness.log",
+    "sample_peak_dbfs": -12.000000253286988
+  },
+  "distribution": {
+    "integrated_lufs": -20.8,
+    "true_peak_dbfs": -11.8,
+    "log": "evidence/audio/asmr-brushing-01-distribution-loudness.log",
+    "sample_peak_dbfs": -12.082682104918492
+  },
+  "loop_tool_check": {
+    "boundary_step": 0.0,
+    "internal_step_p999": 0.19025176465511395,
+    "not_outlying": true,
+    "method": "boundary vs internal sample increments; three cycles algebraically concatenate identical wrap junctions; not a perceptual verdict",
+    "continuous_loops_to_audition": 3
+  },
+  "prominent_windows_seconds": [
+    6.9,
+    7.9,
+    4.0,
+    12.0,
+    10.0
+  ],
+  "tool_pass": true
+}

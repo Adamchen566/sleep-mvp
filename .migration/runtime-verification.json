@@ -1,0 +1,11 @@
+{
+  "api_healthy": true,
+  "tests_passed": 60,
+  "preview_http": 200,
+  "original_retained": true,
+  "test_files_passed": 4,
+  "project": "D:\\sleep",
+  "build": "passed",
+  "preview_url": "http://127.0.0.1:5173/",
+  "managed_dev_session": 10487
+}

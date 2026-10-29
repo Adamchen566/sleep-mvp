@@ -1,0 +1,174 @@
+package com.sleepmvp.app.audio
+
+import android.content.Context
+import android.media.AudioFocusRequest
+import android.media.AudioManager
+import android.os.Build
+import android.os.Handler
+import android.os.Looper
+import android.os.SystemClock
+import androidx.media3.common.AudioAttributes
+import androidx.media3.common.C
+import androidx.media3.common.MediaItem
+import androidx.media3.common.MediaMetadata
+import androidx.media3.common.PlaybackException
+import androidx.media3.common.Player
+import androidx.media3.common.util.UnstableApi
+import androidx.media3.exoplayer.ExoPlayer
+import com.getcapacitor.JSArray
+import com.getcapacitor.JSObject
+import kotlin.math.pow
+
+@UnstableApi
+class MixController(private val context: Context, private val changed: (JSObject) -> Unit) {
+    data class Sound(val id: String, val title: String, val uri: String, val loop: Boolean)
+    data class Layer(val contentId: String, var gain: Float, val loop: Boolean)
+    private val handler = Handler(Looper.getMainLooper())
+    private val audioManager = context.getSystemService(Context.AUDIO_SERVICE) as AudioManager
+    val timer = SleepTimer { SystemClock.elapsedRealtime() }
+    val catalog = mutableMapOf<String, Sound>()
+    private val players = linkedMapOf<String, ExoPlayer>()
+    private var layers = listOf<Layer>()
+    private var revision = 0
+    private var status = "idle"
+    private var error: String? = null
+    private var resetOnResume = true
+    private var previewPlayer: ExoPlayer? = null
+    private var previewing = false
+    private var resumeAfterFocus = false
+    private var cancelPending: (() -> Unit)? = null
+    private val headroom = (10.0.pow(-1.0 / 20.0) / 3).toFloat()
+    private val attributes = AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_MUSIC).build()
+    private val idlePlayer = player()
+    var onSessionPlayer: ((Player) -> Unit)? = null
+    fun initialPlayer(): Player = MixPlayer(idlePlayer, this)
+    private val focusListener = AudioManager.OnAudioFocusChangeListener { change ->
+        handler.post {
+            if (change == AudioManager.AUDIOFOCUS_GAIN) {
+                if (resumeAfterFocus && timer.remaining() > 0) { resumeAfterFocus = false; resume() }
+            } else if (status == "playing" || previewing) {
+                val shouldResume = change == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT || change == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT_CAN_DUCK
+                pause(false); resumeAfterFocus = shouldResume
+            }
+        }
+    }
+    private var focusRequest: AudioFocusRequest? = null
+    private fun requestFocus(): Boolean {
+        val result = if (Build.VERSION.SDK_INT >= 26) {
+            if (focusRequest == null) focusRequest = AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN)
+                .setAudioAttributes(android.media.AudioAttributes.Builder().setUsage(android.media.AudioAttributes.USAGE_MEDIA).setContentType(android.media.AudioAttributes.CONTENT_TYPE_MUSIC).build())
+                .setOnAudioFocusChangeListener(focusListener, handler).build()
+            audioManager.requestAudioFocus(focusRequest!!)
+        } else { @Suppress("DEPRECATION") audioManager.requestAudioFocus(focusListener, AudioManager.STREAM_MUSIC, AudioManager.AUDIOFOCUS_GAIN) }
+        return result == AudioManager.AUDIOFOCUS_REQUEST_GRANTED
+    }
+    private fun player(): ExoPlayer = ExoPlayer.Builder(context).build().apply {
+        setAudioAttributes(attributes, false)
+        setWakeMode(C.WAKE_MODE_LOCAL)
+        setHandleAudioBecomingNoisy(false)
+    }
+    private val ticker = object : Runnable {
+        override fun run() {
+            if (timer.deadlineMs != 0L && timer.remaining() == 0L && status != "ended") {
+                stop(false)
+            } else if (status == "playing") applyVolumes()
+            emit(); handler.postDelayed(this, 200)
+        }
+    }
+    init { handler.post(ticker) }
+    private fun emit() { changed(snapshot()) }
+    fun snapshot(): JSObject = JSObject().put("status", status).put("revision", revision)
+        .put("remainingMs", timer.remaining()).put("durationMs", timer.durationMs)
+        .put("previewing", previewing).put("error", error ?: org.json.JSONObject.NULL)
+        .put("layers", JSArray().apply { layers.forEach { put(JSObject().put("contentId", it.contentId).put("gain", it.gain).put("loop", it.loop)) } })
+    fun select(next: List<Layer>, trigger: String, success: (JSObject) -> Unit, failure: (String) -> Unit) {
+        if (next.size > 3 || next.map { it.contentId }.distinct().size != next.size || next.any { !it.gain.isFinite() || it.gain !in 0f..1f || !catalog.containsKey(it.contentId) }) {
+            failure("最多3种声音，请检查声音和音量。"); return
+        }
+        cancelPending?.invoke(); cancelPending = null
+        cancelPreview(); val id = ++revision
+        if (next.isEmpty()) { stop(); layers = emptyList(); success(snapshot()); return }
+        val wasPlaying = status == "playing"
+        val oldStatus = status
+        val prepared = linkedMapOf<String, ExoPlayer>()
+        val ready = mutableSetOf<String>()
+        var completed = false
+        status = "loading"; error = null; emit()
+        fun fail(message: String) {
+            if (completed) return
+            completed = true; prepared.values.forEach { it.release() }
+            if (id == revision) { status = if (wasPlaying) "playing" else if (oldStatus == "idle") "idle" else "paused"; error = message; applyVolumes(); emit() }
+            cancelPending = null; failure(message)
+        }
+        cancelPending = {
+            if (!completed) { completed = true; prepared.values.forEach { it.release() }; status = if (wasPlaying) "playing" else oldStatus; applyVolumes(); success(snapshot()) }
+        }
+        fun commit() {
+            if (completed || id != revision) return
+            completed = true; cancelPending = null
+            players.values.forEach { it.pause(); it.release() }; players.clear()
+            layers = next.map { it.copy() }; players.putAll(prepared)
+            onSessionPlayer?.invoke(MixPlayer(players.values.first(), this))
+            if (wasPlaying) {
+                if (trigger == "manual") timer.start()
+                resetOnResume = false
+                if (requestFocus()) { status = "playing"; applyVolumes(); players.values.forEach { it.play() } }
+                else { status = "paused"; error = "其他应用正在使用声音，稍后点播放。" }
+            } else { resetOnResume = trigger == "manual" || resetOnResume; status = "paused" }
+            emit(); success(snapshot())
+        }
+        for (layer in next) {
+            val sound = catalog.getValue(layer.contentId)
+            val p = player(); prepared[layer.contentId] = p; p.volume = 0f
+            p.repeatMode = if (layer.loop) Player.REPEAT_MODE_ONE else Player.REPEAT_MODE_OFF
+            p.addListener(object : Player.Listener {
+                override fun onPlaybackStateChanged(playbackState: Int) {
+                    if (playbackState == Player.STATE_READY && !completed) {
+                        ready.add(layer.contentId)
+                        if (ready.size == next.size) commit()
+                    }
+                }
+                override fun onPlayerError(error: PlaybackException) { if (!completed) fail("声音加载失败，原播放已保留。") else if (players[layer.contentId] === p) { this@MixController.error = "声音播放中断，请重试。"; pause() } }
+            })
+            p.setMediaItem(MediaItem.Builder().setUri(sound.uri).setMediaMetadata(MediaMetadata.Builder().setTitle(sound.title).setArtist("眠屿").build()).build())
+            p.prepare()
+        }
+        handler.postDelayed({ if (!completed && id == revision) fail("声音加载超时，原播放已保留。") }, 15_000)
+    }
+    private fun applyVolumes() { val fade = timer.gain(); for (layer in layers) players[layer.contentId]?.volume = (layer.gain * headroom * fade).coerceIn(0f, 1f) }
+    fun resume() {
+        cancelPreview(); resumeAfterFocus = false
+        if (layers.isEmpty()) { error = "先选择一种声音。"; emit(); return }
+        if (resetOnResume || timer.remaining() == 0L || status == "ended") { timer.start(); resetOnResume = false; if (status == "ended") players.values.forEach { it.seekTo(0) } }
+        if (!requestFocus()) { error = "其他应用正在使用声音，稍后点播放。"; status = "paused"; emit(); return }
+        status = "playing"; error = null; applyVolumes(); players.values.forEach { it.play() }; emit()
+    }
+    fun pause(manual: Boolean = true) {
+        cancelPending?.invoke(); cancelPending = null; revision++
+        cancelPreview(); if (manual) resumeAfterFocus = false
+        players.values.forEach { it.pause() }; status = if (timer.deadlineMs != 0L && timer.remaining() == 0L) "ended" else "paused"; emit()
+    }
+    fun stop(clearDeadline: Boolean = true) {
+        cancelPending?.invoke(); cancelPending = null; revision++
+        cancelPreview(); resumeAfterFocus = false; players.values.forEach { it.pause(); it.seekTo(0); it.volume = 0f }
+        if (clearDeadline) timer.clear()
+        resetOnResume = true; status = "ended"; emit()
+    }
+    fun setGain(id: String, gain: Float) { require(gain.isFinite() && gain in 0f..1f); layers.find { it.contentId == id }?.gain = gain; applyVolumes(); emit() }
+    fun setTimer(minutes: Int) { require(minutes in listOf(15, 30, 60)); timer.start(minutes * 60_000L); resetOnResume = false; applyVolumes(); emit() }
+    private fun cancelPreview() { previewPlayer?.release(); previewPlayer = null; previewing = false }
+    fun preview(id: String) {
+        val sound = catalog[id] ?: throw IllegalArgumentException("样音不可用。")
+        val restore = status == "playing"; pause(); previewing = true
+        if (!requestFocus()) { previewing = false; error = "暂时无法试听，请稍后重试。"; emit(); return }
+        val p = player(); previewPlayer = p
+        p.volume = headroom * 0.7f; p.setMediaItem(MediaItem.fromUri(sound.uri)); p.prepare(); p.play(); emit()
+        handler.postDelayed({ if (previewPlayer === p) { cancelPreview(); if (restore && timer.remaining() > 0) resume() else emit() } }, if (timer.deadlineMs == 0L) 5000 else minOf(5000, timer.remaining()))
+    }
+    fun release() {
+        cancelPending?.invoke(); cancelPending = null; handler.removeCallbacksAndMessages(null)
+        cancelPreview(); players.values.forEach { it.release() }; players.clear(); idlePlayer.release()
+        if (Build.VERSION.SDK_INT >= 26) focusRequest?.let { audioManager.abandonAudioFocusRequest(it) }
+        else { @Suppress("DEPRECATION") audioManager.abandonAudioFocus(focusListener) }
+    }
+}

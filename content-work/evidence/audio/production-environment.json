@@ -1,0 +1,8 @@
+{
+  "python": "3.11.9",
+  "numpy": "1.26.4",
+  "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "sample_peak_target_dbfs": -12,
+  "reason": "3 tracks at gain <=1 have triangle-inequality ceiling about -2.46 dBFS before codec overhead; final app mix must still be checked",
+  "distribution": "48kHz stereo MP3 192kbps, native-gapless playback depends on player; master PCM24 WAV"
+}

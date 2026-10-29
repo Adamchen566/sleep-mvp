@@ -1,0 +1,61 @@
+{
+  "recipe_id": "recipe-rain-reading",
+  "title": "雨夜读书",
+  "tracks": [
+    {
+      "content_id": "nature-rain-01",
+      "gain_linear": 0.8,
+      "gain_db": -1.938,
+      "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+      "target_rms_dbfs": -32,
+      "predicted_rms_dbfs": -33.55,
+      "file_path": "assets/distribution/nature-rain-01.mp3"
+    },
+    {
+      "content_id": "asmr-pages-01",
+      "gain_linear": 0.4458,
+      "gain_db": -7.017,
+      "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+      "target_rms_dbfs": -38,
+      "predicted_rms_dbfs": -38.0,
+      "file_path": "assets/distribution/asmr-pages-01.mp3"
+    }
+  ],
+  "max_tracks": 3,
+  "editable": true,
+  "ready_for_integration": false,
+  "status": "数值配平并生成真实预览；待人工试听调整",
+  "preview": {
+    "path": "assets/previews/recipe-rain-reading.mp3",
+    "bytes": 307052,
+    "sha256": "1ca5f0b95425c39abb789f7ea3ec5b30e6419f786714bcd55f08d8400bb2dae3",
+    "duration_seconds": 12.720979166666666,
+    "container_duration_seconds": 12.720979,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": 192000,
+    "bits_per_sample": 0,
+    "sample_peak_dbfs": -14.145638068000704,
+    "rms_dbfs": -30.603611366648714,
+    "clipped_samples": 0,
+    "boundary_step": 0.06573112308979034,
+    "internal_step_p999": 0.08820631653070518,
+    "prominent_windows_seconds": [
+      0.7000000000000001,
+      1.8,
+      0.2,
+      12.100000000000001,
+      0.6000000000000001
+    ],
+    "decode": "passed"
+  },
+  "preview_loudness": {
+    "integrated_lufs": -25.9,
+    "true_peak_dbfs": -14.1,
+    "log": "evidence/audio/recipe-rain-reading-loudness.log"
+  },
+  "preview_note": "取两条真实分发音频从起点开始的共同长度（最多60秒），不重复短ASMR凑时长；页面可分别播放/调音。预览混音不计独立内容。",
+  "listening_notes": "未实际试听。须核对主次、舒适度、近景瞬态、循环衔接。刷擦配方在听前不保证柔和。",
+  "third_track_test": "未在应用内验证；最终接入端完成"
+}

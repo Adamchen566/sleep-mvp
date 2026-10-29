@@ -1,0 +1,35 @@
+{
+  "content_id": "nature-wind-01",
+  "date": "2026-10-28",
+  "human_listening": "not_performed",
+  "no_speech_check": "not_performed",
+  "transient_check": "tool_candidates_only_requires_listening",
+  "loop_audition": "not_performed",
+  "master": {
+    "integrated_lufs": -22.9,
+    "true_peak_dbfs": -8.7,
+    "log": "evidence/audio/nature-wind-01-master-loudness.log",
+    "sample_peak_dbfs": -12.000000253286988
+  },
+  "distribution": {
+    "integrated_lufs": -25.6,
+    "true_peak_dbfs": -12.2,
+    "log": "evidence/audio/nature-wind-01-distribution-loudness.log",
+    "sample_peak_dbfs": -12.156409646242741
+  },
+  "loop_tool_check": {
+    "boundary_step": 0.013880252838134766,
+    "internal_step_p999": 0.17739400577545217,
+    "not_outlying": true,
+    "method": "boundary vs internal sample increments; three cycles algebraically concatenate identical wrap junctions; not a perceptual verdict",
+    "continuous_loops_to_audition": 3
+  },
+  "prominent_windows_seconds": [
+    6.5,
+    6.2,
+    6.300000000000001,
+    6.6000000000000005,
+    7.2
+  ],
+  "tool_pass": true
+}

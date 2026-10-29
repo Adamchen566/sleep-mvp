@@ -1,0 +1,13 @@
+import React from 'react';
+import {createRoot} from 'react-dom/client';
+import {Capacitor} from '@capacitor/core';
+import type {AudioEngine} from '@sleep/contracts';
+import {WebAudioEngine} from './audio/web';
+import {NativeAudioEngine} from './audio/native';
+import {catalog} from './data/catalog';
+import App from './App';
+import './bubbles.css';
+const engine:AudioEngine=Capacitor.isNativePlatform()?new NativeAudioEngine(catalog):new WebAudioEngine(catalog);
+if(import.meta.env.DEV&&engine instanceof WebAudioEngine)(window as any).__sleepTest={diagnostics:()=>engine.diagnostics(),setDuration:(ms:number)=>engine.debugDuration(ms),engine};
+if(import.meta.hot)import.meta.hot.dispose(()=>{void engine.stop();});
+createRoot(document.getElementById('root')!).render(<App engine={engine}/>);

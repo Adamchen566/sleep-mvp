@@ -1,0 +1,44 @@
+{
+  "content_id": "knowledge-history-01",
+  "title": "带上船的一只钟",
+  "kind": "knowledge",
+  "category": "history",
+  "intro": "从时间与经度的联系，讲到哈里森的航海计时器。",
+  "tags": [
+    "航海史",
+    "钟表",
+    "经度"
+  ],
+  "risk": "低；编辑判断，待人工确认",
+  "body_path": "scripts/knowledge/knowledge-history-01.txt",
+  "unicode_codepoints": 1292,
+  "language": "zh-CN",
+  "audio_path": null,
+  "tts_status": "deferred_supplier_not_selected",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "human_review_result": "待人工事实复核",
+  "status": "draft_awaiting_review",
+  "production_date": "2026-10-28",
+  "generation": "Codex 本会话新撰稿；未调用外部TTS或生成服务；未复制外部文章正文",
+  "usage_terms_reference": "evidence/research/openai-output.txt",
+  "duration_estimate_minutes": [
+    4.97,
+    6.8
+  ],
+  "duration_note": "仅用Unicode码点/190—260估算（含空白标点，非实际发声字数）；未选音色，未实测，低于5分钟者后续按正常语速修订；不以静音补时长",
+  "sha256": "d8a3d751d43cdfb8ea3426ad3379e865d0fac3e31f6d593ceaa5ab2a7b107fb4",
+  "suspense": false,
+  "horror": false,
+  "unknown_preference_recommendation": true,
+  "subjective_labels_status": "AI编辑初判，待真人确认",
+  "information_density": "中",
+  "emotional_stimulation": "低；编辑判断，待人工确认",
+  "source_ids": [
+    "rmg-h4",
+    "rmg-harrison",
+    "rmg-longitude"
+  ],
+  "review_path": "scripts/knowledge/knowledge-history-01.review.md",
+  "narration_audio_status": "not_created"
+}

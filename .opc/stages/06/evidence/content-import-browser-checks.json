@@ -1,0 +1,400 @@
+{
+  "date": "2026-10-28 Australia/Sydney",
+  "checks": [
+    {
+      "name": "All 27 imported playable entries are present",
+      "passed": true
+    },
+    {
+      "name": "All 16 manuscripts have real reading entries",
+      "passed": true
+    },
+    {
+      "name": "The six new recipes are exposed without duplicate legacy recipes",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: nature-rain-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: nature-rain-01",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: nature-rain-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: nature-rain-02",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: nature-ocean-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: nature-ocean-01",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: nature-ocean-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: nature-ocean-02",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: nature-stream-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: nature-stream-01",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: nature-stream-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: nature-stream-02",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: nature-forest-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: nature-forest-01",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: nature-forest-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: nature-forest-02",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: nature-wind-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: nature-wind-01",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: nature-wind-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: nature-wind-02",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: nature-fire-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: nature-fire-01",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: nature-fire-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: nature-fire-02",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: asmr-tapping-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: asmr-tapping-01",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: asmr-tapping-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: asmr-tapping-02",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: asmr-pages-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: asmr-pages-01",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: asmr-pages-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: asmr-pages-02",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: asmr-brushing-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: asmr-brushing-01",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: asmr-brushing-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: asmr-brushing-02",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: asmr-writing-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: asmr-writing-01",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: asmr-writing-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: asmr-writing-02",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: noise-white-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: noise-white-01",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: noise-white-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: noise-white-02",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: noise-pink-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: noise-pink-01",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: noise-pink-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: noise-pink-02",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: noise-brown-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: noise-brown-01",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: noise-brown-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: noise-brown-02",
+      "passed": true
+    },
+    {
+      "name": "Real audio source starts: interview-arts-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache retains only active tracks: interview-arts-01",
+      "passed": true
+    },
+    {
+      "name": "The 49-minute interview streams instead of being decoded",
+      "passed": true
+    },
+    {
+      "name": "Streaming pause keeps the timer running",
+      "passed": true
+    },
+    {
+      "name": "Streaming resume preserves position",
+      "passed": true
+    },
+    {
+      "name": "Finite continuation leaves the 60-minute deadline unchanged",
+      "passed": true
+    },
+    {
+      "name": "The interview credit and original license are available",
+      "passed": true
+    },
+    {
+      "name": "A streaming interview mixes with a buffered natural track",
+      "passed": true
+    },
+    {
+      "name": "Streaming layer volume is independently adjustable",
+      "passed": true
+    },
+    {
+      "name": "Timer stops streaming and buffered tracks together",
+      "passed": true
+    },
+    {
+      "name": "The knowledge filter contains ten manuscripts",
+      "passed": true
+    },
+    {
+      "name": "Manuscript is readable and honestly has no speech: knowledge-technology-01",
+      "passed": true
+    },
+    {
+      "name": "Manuscript is readable and honestly has no speech: knowledge-technology-02",
+      "passed": true
+    },
+    {
+      "name": "Manuscript is readable and honestly has no speech: knowledge-economy-01",
+      "passed": true
+    },
+    {
+      "name": "Manuscript is readable and honestly has no speech: knowledge-economy-02",
+      "passed": true
+    },
+    {
+      "name": "Manuscript is readable and honestly has no speech: knowledge-business-01",
+      "passed": true
+    },
+    {
+      "name": "Manuscript is readable and honestly has no speech: knowledge-business-02",
+      "passed": true
+    },
+    {
+      "name": "Manuscript is readable and honestly has no speech: knowledge-history-01",
+      "passed": true
+    },
+    {
+      "name": "Manuscript is readable and honestly has no speech: knowledge-history-02",
+      "passed": true
+    },
+    {
+      "name": "Manuscript is readable and honestly has no speech: knowledge-science-01",
+      "passed": true
+    },
+    {
+      "name": "Manuscript is readable and honestly has no speech: knowledge-science-02",
+      "passed": true
+    },
+    {
+      "name": "Manuscript is readable and honestly has no speech: fiction-daily-01",
+      "passed": true
+    },
+    {
+      "name": "Manuscript is readable and honestly has no speech: fiction-daily-02",
+      "passed": true
+    },
+    {
+      "name": "Manuscript is readable and honestly has no speech: fiction-suspense-01",
+      "passed": true
+    },
+    {
+      "name": "Manuscript is readable and honestly has no speech: fiction-suspense-02",
+      "passed": true
+    },
+    {
+      "name": "Manuscript is readable and honestly has no speech: fiction-horror-01",
+      "passed": true
+    },
+    {
+      "name": "Manuscript is readable and honestly has no speech: fiction-horror-02",
+      "passed": true
+    },
+    {
+      "name": "Recipe uses its actual independent tracks: recipe-rain-reading",
+      "passed": true
+    },
+    {
+      "name": "Recipe uses its actual independent tracks: recipe-ocean-rest",
+      "passed": true
+    },
+    {
+      "name": "Recipe uses its actual independent tracks: recipe-forest-stream",
+      "passed": true
+    },
+    {
+      "name": "Recipe uses its actual independent tracks: recipe-fire-writing",
+      "passed": true
+    },
+    {
+      "name": "Recipe uses its actual independent tracks: recipe-soft-brushing",
+      "passed": true
+    },
+    {
+      "name": "Recipe uses its actual independent tracks: recipe-tapping-wind",
+      "passed": true
+    },
+    {
+      "name": "A failed stream switch preserves the old mix and deadline",
+      "passed": true
+    },
+    {
+      "name": "The background follows a new content ID",
+      "passed": true
+    },
+    {
+      "name": "No runtime errors",
+      "passed": true
+    }
+  ],
+  "page_errors": [],
+  "new_audio_played": [
+    "nature-rain-01",
+    "nature-rain-02",
+    "nature-ocean-01",
+    "nature-ocean-02",
+    "nature-stream-01",
+    "nature-stream-02",
+    "nature-forest-01",
+    "nature-forest-02",
+    "nature-wind-01",
+    "nature-wind-02",
+    "nature-fire-01",
+    "nature-fire-02",
+    "asmr-tapping-01",
+    "asmr-tapping-02",
+    "asmr-pages-01",
+    "asmr-pages-02",
+    "asmr-brushing-01",
+    "asmr-brushing-02",
+    "asmr-writing-01",
+    "asmr-writing-02",
+    "noise-white-01",
+    "noise-white-02",
+    "noise-pink-01",
+    "noise-pink-02",
+    "noise-brown-01",
+    "noise-brown-02",
+    "interview-arts-01"
+  ],
+  "passed": true
+}

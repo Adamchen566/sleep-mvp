@@ -1,0 +1,113 @@
+{
+  "date": "2026-10-28 Australia/Sydney",
+  "version": "minimal-bubbles-v1",
+  "url": "http://localhost:5176/?preview=1",
+  "checks": [
+    {
+      "name": "Preview opens directly with no onboarding",
+      "passed": true
+    },
+    {
+      "name": "Home has only functional labels and content",
+      "passed": true
+    },
+    {
+      "name": "All three navigation destinations have accessible names",
+      "passed": true
+    },
+    {
+      "name": "390px has no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "390px primary play is visible above navigation",
+      "passed": true
+    },
+    {
+      "name": "320px has no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "320px primary play is visible above navigation",
+      "passed": true
+    },
+    {
+      "name": "Single tap starts a real audio context",
+      "passed": true
+    },
+    {
+      "name": "Timer takes two taps and closes automatically",
+      "passed": true
+    },
+    {
+      "name": "Mix controls are disclosed only when needed",
+      "passed": true
+    },
+    {
+      "name": "Composition still supports three real sources",
+      "passed": true
+    },
+    {
+      "name": "Fourth layer is rejected",
+      "passed": true
+    },
+    {
+      "name": "Independent volume works without restarting the timer",
+      "passed": true
+    },
+    {
+      "name": "Save combination requires one tap, no mandatory name form",
+      "passed": true
+    },
+    {
+      "name": "Escape closes a sheet",
+      "passed": true
+    },
+    {
+      "name": "Saved combination is listed",
+      "passed": true
+    },
+    {
+      "name": "Optional rename preserves the saved combination",
+      "passed": true
+    },
+    {
+      "name": "Saved and renamed combination persists after reload",
+      "passed": true
+    },
+    {
+      "name": "Pause still counts down",
+      "passed": true
+    },
+    {
+      "name": "Expiry stops all sources and reaches zero gain",
+      "passed": true
+    },
+    {
+      "name": "Tonight state changes an actual candidate selection",
+      "passed": true
+    },
+    {
+      "name": "Saved preference influences the next actual recommendation",
+      "passed": true
+    },
+    {
+      "name": "One-tap heart creates a real favorite",
+      "passed": true
+    },
+    {
+      "name": "Every visible button has an accessible name",
+      "passed": true
+    },
+    {
+      "name": "Visible targets are at least 48px",
+      "passed": true
+    },
+    {
+      "name": "No uncaught browser exceptions",
+      "passed": true
+    }
+  ],
+  "page_errors": [],
+  "home_text": "眠屿\n细雨\n30:00\n1\n状态\n⌄"
+}

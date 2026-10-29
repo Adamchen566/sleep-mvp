@@ -1,0 +1,41 @@
+{
+  "content_id": "fiction-suspense-01",
+  "title": "借书卡背面的日期",
+  "kind": "fiction",
+  "category": "suspense",
+  "intro": "虚构。图书馆员循着重复出现的日期，找到一份迟到的安排。",
+  "tags": [
+    "虚构",
+    "图书馆",
+    "旧信",
+    "温和悬疑"
+  ],
+  "risk": "中低；谜团与等待，结尾解释；无威胁或音效惊吓，仍仅手选/明确偏好推荐",
+  "body_path": "scripts/fiction/fiction-suspense-01.txt",
+  "unicode_codepoints": 1245,
+  "language": "zh-CN",
+  "audio_path": null,
+  "tts_status": "deferred_supplier_not_selected",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "human_review_result": "待人工编辑审核",
+  "status": "draft_awaiting_review",
+  "production_date": "2026-10-28",
+  "generation": "Codex 本会话新撰稿；未调用外部TTS或生成服务；未复制外部文章正文",
+  "usage_terms_reference": "evidence/research/openai-output.txt",
+  "duration_estimate_minutes": [
+    4.79,
+    6.55
+  ],
+  "duration_note": "仅用Unicode码点/190—260估算（含空白标点，非实际发声字数）；未选音色，未实测，低于5分钟者后续按正常语速修订；不以静音补时长",
+  "sha256": "ce9f035dc66f259a60fec6f41b0bebc69a9cb60b27353b3a26abb36dbf416cbc",
+  "suspense": true,
+  "horror": false,
+  "unknown_preference_recommendation": false,
+  "subjective_labels_status": "AI编辑初判，待真人确认",
+  "information_density": "低至中",
+  "emotional_stimulation": "中低；谜团与等待，结尾解释；无威胁或音效惊吓，仍仅手选/明确偏好推荐",
+  "source_ids": [],
+  "review_path": "scripts/fiction/fiction-suspense-01.review.md",
+  "narration_audio_status": "not_created"
+}

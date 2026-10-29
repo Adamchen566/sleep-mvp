@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-10-28",
+  "items": [],
+  "count": 0,
+  "reason": "未完成人工试听、知识人工事实复核及最终接入端验证；不把候选误标为可发布。候选音频见candidates.json，文本见scripts/index.json。"
+}

@@ -1,0 +1,71 @@
+{
+  "date": "2026-10-28 Australia/Sydney",
+  "assumption": "2000 Han characters; no punctuation; pay-as-you-go public list prices, no free credits or package discounts; text-model, retries, voice design/clone, hosting, storage and egress excluded",
+  "executed_paid_requests": 0,
+  "latency_and_audio_quality_measured": false,
+  "rows": [
+    {
+      "model": "tencent-general-llm",
+      "cny_per_10000_billed_chars": 1.2,
+      "billed_chars_per_han": 1,
+      "cny_per_2000_han": 0.24,
+      "cny_9_users_2_daily_30days": 129.6
+    },
+    {
+      "model": "tencent-general-supernatural-2",
+      "cny_per_10000_billed_chars": 2.5,
+      "billed_chars_per_han": 1,
+      "cny_per_2000_han": 0.5,
+      "cny_9_users_2_daily_30days": 270.0
+    },
+    {
+      "model": "qwen3-tts-flash-beijing",
+      "cny_per_10000_billed_chars": 0.8,
+      "billed_chars_per_han": 2,
+      "cny_per_2000_han": 0.32,
+      "cny_9_users_2_daily_30days": 172.8
+    },
+    {
+      "model": "cosyvoice-v3-flash-beijing",
+      "cny_per_10000_billed_chars": 1,
+      "billed_chars_per_han": 2,
+      "cny_per_2000_han": 0.4,
+      "cny_9_users_2_daily_30days": 216.0
+    },
+    {
+      "model": "qwen-audio-3.0-tts-flash-beijing",
+      "cny_per_10000_billed_chars": 1,
+      "billed_chars_per_han": 2,
+      "cny_per_2000_han": 0.4,
+      "cny_9_users_2_daily_30days": 216.0
+    },
+    {
+      "model": "qwen-audio-3.1-tts-plus-beijing",
+      "cny_per_10000_billed_chars": 1.4,
+      "billed_chars_per_han": 2,
+      "cny_per_2000_han": 0.56,
+      "cny_9_users_2_daily_30days": 302.4
+    },
+    {
+      "model": "minimax-speech-2.8-turbo-direct",
+      "cny_per_10000_billed_chars": 2,
+      "billed_chars_per_han": 2,
+      "cny_per_2000_han": 0.8,
+      "cny_9_users_2_daily_30days": 432.0
+    },
+    {
+      "model": "minimax-speech-2.8-hd-direct",
+      "cny_per_10000_billed_chars": 3.5,
+      "billed_chars_per_han": 2,
+      "cny_per_2000_han": 1.4,
+      "cny_9_users_2_daily_30days": 756.0
+    },
+    {
+      "model": "doubao-tts-2",
+      "cny_per_10000_billed_chars": 3,
+      "billed_chars_per_han": 1,
+      "cny_per_2000_han": 0.6,
+      "cny_9_users_2_daily_30days": 324.0
+    }
+  ]
+}

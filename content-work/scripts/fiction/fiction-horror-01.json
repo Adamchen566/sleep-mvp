@@ -1,0 +1,41 @@
+{
+  "content_id": "fiction-horror-01",
+  "title": "走廊多出的一步",
+  "kind": "fiction",
+  "category": "horror",
+  "intro": "虚构。管理员发现夜间巡楼的脚步，总比记录多出一步。",
+  "tags": [
+    "虚构",
+    "怪谈",
+    "走廊",
+    "轻度恐怖"
+  ],
+  "risk": "中；空走廊、无来源脚步、陌生笔迹、结尾超自然未解释；无尖叫、音量惊吓、伤害；禁用于未知偏好默认推荐",
+  "body_path": "scripts/fiction/fiction-horror-01.txt",
+  "unicode_codepoints": 1243,
+  "language": "zh-CN",
+  "audio_path": null,
+  "tts_status": "deferred_supplier_not_selected",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "human_review_result": "待人工编辑审核",
+  "status": "draft_awaiting_review",
+  "production_date": "2026-10-28",
+  "generation": "Codex 本会话新撰稿；未调用外部TTS或生成服务；未复制外部文章正文",
+  "usage_terms_reference": "evidence/research/openai-output.txt",
+  "duration_estimate_minutes": [
+    4.78,
+    6.54
+  ],
+  "duration_note": "仅用Unicode码点/190—260估算（含空白标点，非实际发声字数）；未选音色，未实测，低于5分钟者后续按正常语速修订；不以静音补时长",
+  "sha256": "4dfb1c0afd475d293b2b406c9fa9fa6eeb0b604694a6b31f7b80ff49c5129469",
+  "suspense": false,
+  "horror": true,
+  "unknown_preference_recommendation": false,
+  "subjective_labels_status": "AI编辑初判，待真人确认",
+  "information_density": "低至中",
+  "emotional_stimulation": "中；空走廊、无来源脚步、陌生笔迹、结尾超自然未解释；无尖叫、音量惊吓、伤害；禁用于未知偏好默认推荐",
+  "source_ids": [],
+  "review_path": "scripts/fiction/fiction-horror-01.review.md",
+  "narration_audio_status": "not_created"
+}

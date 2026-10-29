@@ -1,0 +1,15 @@
+{
+  "name":"sleep-mvp","version":"0.1.0","private":true,"type":"module",
+  "workspaces":["apps/*","packages/*"],
+  "scripts":{
+    "dev":"node tools/dev.mjs",
+    "build":"npm run typecheck --workspace @sleep/api && npm run build --workspace @sleep/client",
+    "dev:api":"npm run dev --workspace @sleep/api",
+    "test:api":"vitest run tests/integration/backend.test.ts",
+    "test":"vitest run",
+    "android:sync":"npm run build && npm exec --workspace @sleep/client -- cap sync android",
+    "android:debug":"node tools/android-build.mjs",
+    "audio:generate":"node tools/generate-audio.mjs"
+  },
+  "devDependencies":{"vitest":"5.0.5","typescript":"7.0.2"}
+}

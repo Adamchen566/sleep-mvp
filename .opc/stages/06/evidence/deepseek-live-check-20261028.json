@@ -1,0 +1,63 @@
+{
+ "date": "2026-10-28 22:19 Australia/Sydney",
+ "runner": "Claude Code session; isolated in-memory SQLite via createApplication, no running service touched",
+ "key_source": "user-level environment variable DEEPSEEK_API_KEY (value never printed or stored)",
+ "model": "deepseek-flash, thinking disabled, JSON mode",
+ "calls": [
+  {
+   "status": 200,
+   "ms": 349,
+   "source": "rule",
+   "reason": "auth_error",
+   "model": null,
+   "layers": [
+    "nature-rain-02@0.45",
+    "noise-pink-01@0.45",
+    "asmr-brushing-01@0.45"
+   ]
+  },
+  {
+   "status": 200,
+   "ms": 322,
+   "source": "rule",
+   "reason": "auth_error",
+   "model": null,
+   "layers": [
+    "nature-fire-01@0.45",
+    "asmr-writing-01@0.45",
+    "asmr-brushing-01@0.45"
+   ]
+  }
+ ],
+ "attempts": [
+  {
+   "model": "deepseek-flash",
+   "status": "failed",
+   "input_tokens": null,
+   "output_tokens": null,
+   "cache_hit_tokens": null,
+   "error_code": "auth_error"
+  },
+  {
+   "model": "deepseek-flash",
+   "status": "failed",
+   "input_tokens": null,
+   "output_tokens": null,
+   "cache_hit_tokens": null,
+   "error_code": "auth_error"
+  }
+ ],
+ "health": {
+  "configured": true,
+  "model": "deepseek-flash",
+  "availableCandidates": 26,
+  "dailyLimit": 2,
+  "monthlyLimit": 2
+ },
+ "balance_endpoint_check": {
+  "endpoint": "GET https://api.deepseek.com/user/balance",
+  "http_status": 401,
+  "provider_message": "Authentication Fails, api key ****ae3a is invalid"
+ },
+ "conclusion": "Live DeepSeek recommendation NOT verified: provider rejected the configured key (401). Rule fallback returned valid layers and was labelled source=rule reason=auth_error. No tokens billed."
+}

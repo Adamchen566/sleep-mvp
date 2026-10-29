@@ -1,0 +1,35 @@
+{
+  "content_id": "nature-fire-01",
+  "date": "2026-10-28",
+  "human_listening": "not_performed",
+  "no_speech_check": "not_performed",
+  "transient_check": "tool_candidates_only_requires_listening",
+  "loop_audition": "not_performed",
+  "master": {
+    "integrated_lufs": -28.3,
+    "true_peak_dbfs": -8.6,
+    "log": "evidence/audio/nature-fire-01-master-loudness.log",
+    "sample_peak_dbfs": -12.000000253286988
+  },
+  "distribution": {
+    "integrated_lufs": -31.5,
+    "true_peak_dbfs": -12.0,
+    "log": "evidence/audio/nature-fire-01-distribution-loudness.log",
+    "sample_peak_dbfs": -12.015626967516624
+  },
+  "loop_tool_check": {
+    "boundary_step": 0.01281118392944336,
+    "internal_step_p999": 0.18865196526050018,
+    "not_outlying": true,
+    "method": "boundary vs internal sample increments; three cycles algebraically concatenate identical wrap junctions; not a perceptual verdict",
+    "continuous_loops_to_audition": 3
+  },
+  "prominent_windows_seconds": [
+    0.8,
+    2.0,
+    1.5,
+    19.5,
+    35.7
+  ],
+  "tool_pass": true
+}

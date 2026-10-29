@@ -1,0 +1,15 @@
+{
+  "date": "2026-10-28",
+  "timezone": "Australia/Sydney",
+  "text_generator": "Codex 本会话；系统自述模型为GPT-6；具体服务部署版本不可见",
+  "method": "本会话从已读取的一手事实材料重新组织中文知识稿；虚构稿新写人物与场景；未复制外部故事正文、未借用真人声音",
+  "output_conditions_evidence": "evidence/research/openai-output.txt",
+  "output_conditions_url": "https://openai.com/policies/terms-of-use/",
+  "review_note": "保留输出条件不等于承诺版权成立、输出独占或替代人工事实核查；项目所用账户的适用协议需由项目确认",
+  "audio_generator": "Python 3.11.9 + NumPy 1.26.4 数值算法（无音频生成模型）",
+  "external_audio_inputs": "20条BigSoundBank原始录音；逐条许可与修改见rights.csv",
+  "tts": "供应商/音色未选择，未开通，未调用，未付费",
+  "voice_candidates": "8款声音候选目标保留为缺口，未筛选",
+  "human_listening": "not_performed",
+  "human_fact_review": "not_performed"
+}

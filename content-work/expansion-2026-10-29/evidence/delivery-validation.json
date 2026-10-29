@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-29",
+  "primary_groups": 3,
+  "total_content_entries": 63,
+  "audio_candidates": 47,
+  "script_only_entries": 16,
+  "new_audio_candidates": 20,
+  "new_by_group": {
+    "music": 10,
+    "sound": 10
+  },
+  "new_total_duration_minutes": 42.18526875,
+  "topic_cards": 7,
+  "planned_topics": 14,
+  "topic_audio_count": 0,
+  "official_source_cards_retrieved": 7,
+  "max_new_true_peak_dbfs": -11.2,
+  "publishable_count": 0,
+  "human_listening": "not_performed",
+  "human_fact_review": "not_performed",
+  "browser_media_playback": "not_tested",
+  "issues": [],
+  "passed": true,
+  "source_card_types": {
+    "official_html": 5,
+    "official_web_read_summary": 1,
+    "official_search_excerpt_summary": 1
+  }
+}

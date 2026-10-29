@@ -1,0 +1,844 @@
+PUBLIC QUESTIONNAIRE SNAPSHOT
+Date: 2026-10-28 Australia/Sydney
+URL: https://v.wjx.cn/vm/QC6Uhro.aspx
+Retrieval: public HTTP, HTML text extraction. Conditional visibility and interactive validation not executed.
+
+助眠app开发问卷
+手机扫描二维码答题
+ 00:00:00
+助眠app开发问卷
+录音中...
+你好！这里正在了解大家对助眠音频的使用习惯和期待，为一款包含白噪音、ASMR 和 AI 睡前故事的产品做准备!无论你经常听、偶尔听，还是不使用，都欢迎按实际情况回答。
+问卷面向 18 岁及以上人士，预计 3–5 分钟，以实际填写为准。参加完全自愿，可随时退出。最后的手机号为选填，有效提交问卷后可获得内测软件永久会员! 仅用于自愿参加后续产品体验或访谈的联系，不用于营销；不填写也可正常提交。请勿在其他开放题中填写个人联系方式。
+*
+1.
+你这次是从哪里看到并打开这份问卷的？
+微信朋友圈
+抖音
+小红书
+哔哩哔哩
+微信群\好友推荐
+其他
+记不清
+*
+2.
+你的年龄段是?
+18-22岁
+23-27岁
+28-35岁
+36-45岁
+46-60岁
+61岁及以上
+不愿透露
+*
+3.
+你平时实用哪类手机?
+Android(安卓)手机
+iPhone
+鸿蒙
+其他
+*
+4.
+过去 30 天，你有多少天使用过助眠音频？
+这里的助眠音频包括用于睡前或休息时放松的环境声、白噪音、ASMR、音乐、故事，以及以听为主的知识科普视频等。百分比表示使用天数占最近 30 天的比例，并非调查结果占比。
+0天,没有使用过(0%)
+1-3天(约3%-10%)
+4-10天(约13%-33%)
+11-20天(约37%-67%)
+21-31天(约70%-100%)
+记不清
+*
+5.
+过去 30 天，你使用过哪些类型的助眠内容？【多选】
+包括音频，以及以听为主的音乐、知识科普视频；不包括主要为了看画面而观看的视频。【多选题】
+雨声\海浪\森林等自然环境声
+白噪音\风扇等持续声音
+ASMR: 耳语\刷麦\敲击\纸张摩擦等
+轻音乐\纯音乐(钢琴,古典,Lo-fi等)
+华语歌曲
+英\日\韩等外语歌曲
+故事\有声书
+播客\聊天陪伴
+科技类科普视频(数码\互联网\AI)
+人文类科普视频(文化\社会\哲学等)
+历史类讲解音视频
+其他知识讲解音视频
+记不清
+游戏直播等
+*
+6.
+使用助眠音频时，你实际遇到过哪些问题？【多选，不限数量】【多选题】
+挑选内容费时间\找不到合适的内容
+声音或人声不符合喜好
+广告\突然变响或其他声音打断
+喜好的内容重复太多,缺少新内容
+不方便混合声音或分别调节音量
+定时结束,循环或减弱不好用
+想听的内容价格不合适
+其他
+记不清
+没有明显问题
+*
+7.
+你通常会让助眠音频播放多久？
+15分钟以内
+15-30分钟
+30-60分钟
+60+,但不整夜播放
+整夜播放
+记不清
+*
+8.
+过去 30 天没有使用助眠音频，主要是什么原因？【多选题】
+更喜欢安静,没有这类需求
+没试过,不知道是否适合
+以前试过,但没有达到预期
+声音会让我分心或更难放松
+没找到喜欢的声音\内容
+不想睡前继续操作手机
+担心影响同住的人
+不想付费
+其他
+*
+9.
+接下来请想象一款正在规划的产品：可以播放白噪音、ASMR，以及按主题和声音偏好生成并朗读的 AI 睡前故事，也能重复听已喜欢的内容。这只是产品方案，尚未上线。
+如果使用这类产品，你最希望优先做好哪些功能？【最多选 3 项】【最多选择3项】
+个性化推荐：根据我的喜好和今晚状态推荐内容
+声音混合：把雨声、白噪音等自由搭配，分别调音量
+AI 睡前故事：选择主题、声音和时长，生成故事
+收藏 / 一键重播：快速播放熟悉、喜欢的内容
+定时结束 / 音量渐弱
+稳定的锁屏\后台播放
+下载后离线收听
+更多优质的白噪音\ASMR内容
+其他
+暂时没有这个需求
+需要先体验再判断
+*
+10.
+对“个性化推荐”，你更希望怎样开始收听?
+直接播放上次喜欢的内容
+根据已有偏好,给我一个推荐
+给我少量候选,由我自己选
+先让我选择今晚状态,再推荐
+我更想自己浏览分类,不需要推荐
+没有偏好\需要先体验再判断
+*
+11.
+对 AI 生成并朗读的睡前故事，你最在意什么？【最多选 3 项】【最多选择3项】
+声音自然,听起来舒服
+内容符合自己喜欢的主题
+情节和节奏不会让我越听越精神
+可以控制声音和故事时长
+生成速度快,不用等太久
+输入内容和偏好如何保持\使用
+使用费用是否合适
+其他
+不打算用AI故事
+没体验过,无法判断
+*
+12.
+如果内容和价格相同，你更愿意通过哪个入口使用？
+Android APP
+IOS APP
+网页,无需安装
+微信小程序
+无明显偏好
+都不合适\不打算用
+*
+13.
+过去 12 个月，你是否为助眠音频或相关会员实际付过费？
+付费过,目前仍在使用
+付费过,目前不再使用
+没有付费过
+记不清\不愿透露
+*
+14.
+对下面这个假设套餐，你的付费意愿更接近哪一种？【单选】
+仅用于价格研究：无广告的白噪音和 ASMR 收听、每月 10 篇新生成的 AI 故事（每篇约 10 分钟）、已有故事可重复听；按月付费，可以取消。实际套餐尚未确定。
+愿意考虑付费
+取决于价格
+需要实际体验后才能判断
+只考虑免费试用
+这个套餐不合理!
+15.
+对上述套餐，你每月最多能接受多少费用？【填空，选填】
+请填写金额和币种；暂时无法判断可以留空，不代表承诺购买
+16.
+你还有什么特别想要的功能，或希望改善的收听体验？
+如果目前的方式已经很好，或你更喜欢安静，也可以直接告诉我们。
+17.
+如果愿意收到后续产品体验或访谈邀请，可以留下手机号。【填空，选填】
+仅用于本项目体验或访谈的联系，完整填写问卷后可获得内测会员1-3个月! 不用于营销。填写表示你愿意就上述事项被联系；留空也可正常提交。非中国大陆号码请加国家 / 地区区号。手机号不会放入公开统计或报告。
+
+提交
+开始作答
+问卷星提供技术支持
+举报
+字体大小
+
+助眠app开发问卷
+复制
+
+FORM FIELD METADATA (no hidden tokens or entered values):
+[
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q1_1",
+    "name": "q1"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q1_2",
+    "name": "q1"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q1_3",
+    "name": "q1"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q1_4",
+    "name": "q1"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q1_5",
+    "name": "q1"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q1_6",
+    "name": "q1"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q1_7",
+    "name": "q1"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q2_1",
+    "name": "q2"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q2_2",
+    "name": "q2"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q2_3",
+    "name": "q2"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q2_4",
+    "name": "q2"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q2_5",
+    "name": "q2"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q2_6",
+    "name": "q2"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q2_7",
+    "name": "q2"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q3_1",
+    "name": "q3"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q3_2",
+    "name": "q3"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q3_3",
+    "name": "q3"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q3_4",
+    "name": "q3"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q4_1",
+    "name": "q4"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q4_2",
+    "name": "q4"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q4_3",
+    "name": "q4"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q4_4",
+    "name": "q4"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q4_5",
+    "name": "q4"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q4_6",
+    "name": "q4"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q5_1",
+    "name": "q5"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q5_2",
+    "name": "q5"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q5_3",
+    "name": "q5"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q5_4",
+    "name": "q5"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q5_5",
+    "name": "q5"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q5_6",
+    "name": "q5"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q5_7",
+    "name": "q5"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q5_8",
+    "name": "q5"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q5_9",
+    "name": "q5"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q5_10",
+    "name": "q5"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q5_11",
+    "name": "q5"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q5_12",
+    "name": "q5"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q5_13",
+    "name": "q5"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q5_14",
+    "name": "q5"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q6_1",
+    "name": "q6"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q6_2",
+    "name": "q6"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q6_3",
+    "name": "q6"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q6_4",
+    "name": "q6"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q6_5",
+    "name": "q6"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q6_6",
+    "name": "q6"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q6_7",
+    "name": "q6"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q6_8",
+    "name": "q6"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q6_9",
+    "name": "q6"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q6_10",
+    "name": "q6"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q7_1",
+    "name": "q7"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q7_2",
+    "name": "q7"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q7_3",
+    "name": "q7"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q7_4",
+    "name": "q7"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q7_5",
+    "name": "q7"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q7_6",
+    "name": "q7"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q8_1",
+    "name": "q8"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q8_2",
+    "name": "q8"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q8_3",
+    "name": "q8"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q8_4",
+    "name": "q8"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q8_5",
+    "name": "q8"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q8_6",
+    "name": "q8"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q8_7",
+    "name": "q8"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q8_8",
+    "name": "q8"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q8_9",
+    "name": "q8"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q9_1",
+    "name": "q9"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q9_2",
+    "name": "q9"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q9_3",
+    "name": "q9"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q9_4",
+    "name": "q9"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q9_5",
+    "name": "q9"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q9_6",
+    "name": "q9"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q9_7",
+    "name": "q9"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q9_8",
+    "name": "q9"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q9_9",
+    "name": "q9"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q9_10",
+    "name": "q9"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q9_11",
+    "name": "q9"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q10_1",
+    "name": "q10"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q10_2",
+    "name": "q10"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q10_3",
+    "name": "q10"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q10_4",
+    "name": "q10"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q10_5",
+    "name": "q10"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q10_6",
+    "name": "q10"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q11_1",
+    "name": "q11"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q11_2",
+    "name": "q11"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q11_3",
+    "name": "q11"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q11_4",
+    "name": "q11"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q11_5",
+    "name": "q11"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q11_6",
+    "name": "q11"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q11_7",
+    "name": "q11"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q11_8",
+    "name": "q11"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q11_9",
+    "name": "q11"
+  },
+  {
+    "tag": "input",
+    "type": "checkbox",
+    "id": "q11_10",
+    "name": "q11"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q12_1",
+    "name": "q12"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q12_2",
+    "name": "q12"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q12_3",
+    "name": "q12"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q12_4",
+    "name": "q12"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q12_5",
+    "name": "q12"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q12_6",
+    "name": "q12"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q13_1",
+    "name": "q13"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q13_2",
+    "name": "q13"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q13_3",
+    "name": "q13"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q13_4",
+    "name": "q13"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q14_1",
+    "name": "q14"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q14_2",
+    "name": "q14"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q14_3",
+    "name": "q14"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q14_4",
+    "name": "q14"
+  },
+  {
+    "tag": "input",
+    "type": "radio",
+    "id": "q14_5",
+    "name": "q14"
+  },
+  {
+    "tag": "input",
+    "type": "text",
+    "id": "q15",
+    "name": "q15"
+  },
+  {
+    "tag": "input",
+    "type": "text",
+    "id": "q16",
+    "name": "q16"
+  },
+  {
+    "tag": "input",
+    "type": "tel",
+    "id": "q17",
+    "name": "q17"
+  },
+  {
+    "tag": "input",
+    "type": "text",
+    "placeholder": "请注明...",
+    "id": "matrixinput"
+  },
+  {
+    "tag": "input",
+    "type": "text",
+    "id": "clipVoteCode"
+  }
+]

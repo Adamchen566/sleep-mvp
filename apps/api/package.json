@@ -1,0 +1,1 @@
+{"name":"@sleep/api","version":"0.1.0","private":true,"type":"module","scripts":{"dev":"node --env-file-if-exists=../../.env src/server.ts","typecheck":"tsc --noEmit"},"dependencies":{"fastify":"5.12.7","better-sqlite3":"13.0.3"},"devDependencies":{"@types/better-sqlite3":"latest","@types/node":"latest"}}

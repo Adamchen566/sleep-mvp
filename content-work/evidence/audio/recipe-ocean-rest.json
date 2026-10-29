@@ -1,0 +1,61 @@
+{
+  "recipe_id": "recipe-ocean-rest",
+  "title": "海边放空",
+  "tracks": [
+    {
+      "content_id": "nature-ocean-01",
+      "gain_linear": 0.5682,
+      "gain_db": -4.91,
+      "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+      "target_rms_dbfs": -32,
+      "predicted_rms_dbfs": -32.0,
+      "file_path": "assets/distribution/nature-ocean-01.mp3"
+    },
+    {
+      "content_id": "noise-pink-01",
+      "gain_linear": 0.271,
+      "gain_db": -11.341,
+      "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+      "target_rms_dbfs": -38,
+      "predicted_rms_dbfs": -38.0,
+      "file_path": "assets/distribution/noise-pink-01.mp3"
+    }
+  ],
+  "max_tracks": 3,
+  "editable": true,
+  "ready_for_integration": false,
+  "status": "数值配平并生成真实预览；待人工试听调整",
+  "preview": {
+    "path": "assets/previews/recipe-ocean-rest.mp3",
+    "bytes": 1441196,
+    "sha256": "088ee3ee76806b9dd35f10eb7be8058207177ee8c00d7b2ba82395443e645fa4",
+    "duration_seconds": 60.0,
+    "container_duration_seconds": 60.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": 192000,
+    "bits_per_sample": 0,
+    "sample_peak_dbfs": -16.23089473819054,
+    "rms_dbfs": -31.123036242416696,
+    "clipped_samples": 0,
+    "boundary_step": 0.022679390385746956,
+    "internal_step_p999": 0.04124390269815875,
+    "prominent_windows_seconds": [
+      31.8,
+      34.800000000000004,
+      31.900000000000002,
+      14.200000000000001,
+      34.5
+    ],
+    "decode": "passed"
+  },
+  "preview_loudness": {
+    "integrated_lufs": -27.5,
+    "true_peak_dbfs": -16.2,
+    "log": "evidence/audio/recipe-ocean-rest-loudness.log"
+  },
+  "preview_note": "取两条真实分发音频从起点开始的共同长度（最多60秒），不重复短ASMR凑时长；页面可分别播放/调音。预览混音不计独立内容。",
+  "listening_notes": "未实际试听。须核对主次、舒适度、近景瞬态、循环衔接。刷擦配方在听前不保证柔和。",
+  "third_track_test": "未在应用内验证；最终接入端完成"
+}

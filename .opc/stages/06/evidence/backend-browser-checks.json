@@ -1,0 +1,64 @@
+{
+  "date": "2026-10-28 Australia/Sydney",
+  "checks": [
+    {
+      "name": "Registration displays a one-time recovery code",
+      "passed": true
+    },
+    {
+      "name": "Quota is loaded from the real service",
+      "passed": true
+    },
+    {
+      "name": "A second isolated browser receives the first device favorite",
+      "passed": true
+    },
+    {
+      "name": "The new category preference syncs to another device",
+      "passed": true
+    },
+    {
+      "name": "A remote deletion is pulled without recreating the favorite",
+      "passed": true
+    },
+    {
+      "name": "Signing in again does not reimport an already merged anonymous favorite",
+      "passed": true
+    },
+    {
+      "name": "Session restores across reloads",
+      "passed": true
+    },
+    {
+      "name": "Quota request has a real persisted pending status",
+      "passed": true
+    },
+    {
+      "name": "Feedback survives a full reload",
+      "passed": true
+    },
+    {
+      "name": "The user receives the actual admin reply and grant",
+      "passed": true
+    },
+    {
+      "name": "Approved grant changes the real balance to five",
+      "passed": true
+    },
+    {
+      "name": "Logout returns the device anonymous favorite",
+      "passed": true
+    },
+    {
+      "name": "Anonymous receipt recovers a feedback record after reload",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime errors",
+      "passed": true
+    }
+  ],
+  "page_errors": [],
+  "isolated_database": true,
+  "passed": true
+}

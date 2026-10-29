@@ -1,0 +1,84 @@
+{
+  "date": "2026-10-29 Australia/Sydney",
+  "provider": "mocked; isolated API explicitly disabled",
+  "checks": [
+    {
+      "name": "Browser test server cannot call the real provider",
+      "passed": true
+    },
+    {
+      "name": "Exactly one recommendation request is in flight",
+      "passed": true
+    },
+    {
+      "name": "Pending action is disabled and labelled busy",
+      "passed": true
+    },
+    {
+      "name": "Waiting preserves existing audio",
+      "passed": true
+    },
+    {
+      "name": "Validated recommendation plays three actual sources",
+      "passed": true
+    },
+    {
+      "name": "Provider success is labelled honestly",
+      "passed": true
+    },
+    {
+      "name": "Exactly one recommendation request is in flight",
+      "passed": true
+    },
+    {
+      "name": "Slow AI result preserves manual volume change",
+      "passed": true
+    },
+    {
+      "name": "Exactly one recommendation request is in flight",
+      "passed": true
+    },
+    {
+      "name": "Slow AI result preserves manual preference change",
+      "passed": true
+    },
+    {
+      "name": "Exactly one recommendation request is in flight",
+      "passed": true
+    },
+    {
+      "name": "Slow AI result preserves manual mix change",
+      "passed": true
+    },
+    {
+      "name": "Exactly one recommendation request is in flight",
+      "passed": true
+    },
+    {
+      "name": "Slow AI result preserves manual timer change",
+      "passed": true
+    },
+    {
+      "name": "Exactly one recommendation request is in flight",
+      "passed": true
+    },
+    {
+      "name": "network falls back to playable labelled local rules",
+      "passed": true
+    },
+    {
+      "name": "Exactly one recommendation request is in flight",
+      "passed": true
+    },
+    {
+      "name": "invalid-id falls back to playable labelled local rules",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime errors",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

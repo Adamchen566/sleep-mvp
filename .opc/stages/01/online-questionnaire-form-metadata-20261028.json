@@ -1,0 +1,177 @@
+{
+  "date": "2026-10-28 Australia/Sydney",
+  "url": "https://v.wjx.cn/vm/QC6Uhro.aspx",
+  "method": "Public HTML attribute inspection; no answers entered and no runtime branch tests",
+  "question_containers": [
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "1",
+      "qid": "2",
+      "id": "div1",
+      "req": "1",
+      "data-role": "fieldcontain",
+      "type": "3"
+    },
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "2",
+      "qid": "3",
+      "id": "div2",
+      "req": "1",
+      "data-role": "fieldcontain",
+      "type": "3"
+    },
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "3",
+      "qid": "4",
+      "id": "div3",
+      "req": "1",
+      "data-role": "fieldcontain",
+      "type": "3"
+    },
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "4",
+      "qid": "5",
+      "id": "div4",
+      "req": "1",
+      "data-role": "fieldcontain",
+      "type": "3"
+    },
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "5",
+      "qid": "6",
+      "id": "div5",
+      "req": "1",
+      "data-role": "fieldcontain",
+      "type": "4"
+    },
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "6",
+      "qid": "7",
+      "id": "div6",
+      "req": "1",
+      "data-role": "fieldcontain",
+      "type": "4"
+    },
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "7",
+      "qid": "8",
+      "id": "div7",
+      "req": "1",
+      "data-role": "fieldcontain",
+      "type": "3"
+    },
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "8",
+      "qid": "9",
+      "id": "div8",
+      "req": "1",
+      "data-role": "fieldcontain",
+      "type": "4"
+    },
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "9",
+      "qid": "10",
+      "id": "div9",
+      "req": "1",
+      "maxvalue": "3",
+      "data-role": "fieldcontain",
+      "type": "4"
+    },
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "10",
+      "qid": "11",
+      "id": "div10",
+      "req": "1",
+      "data-role": "fieldcontain",
+      "type": "3"
+    },
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "11",
+      "qid": "12",
+      "id": "div11",
+      "req": "1",
+      "maxvalue": "3",
+      "data-role": "fieldcontain",
+      "type": "4"
+    },
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "12",
+      "qid": "13",
+      "id": "div12",
+      "req": "1",
+      "data-role": "fieldcontain",
+      "type": "3"
+    },
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "13",
+      "qid": "14",
+      "id": "div13",
+      "req": "1",
+      "data-role": "fieldcontain",
+      "type": "3"
+    },
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "14",
+      "qid": "15",
+      "id": "div14",
+      "req": "1",
+      "data-role": "fieldcontain",
+      "type": "3"
+    },
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "15",
+      "qid": "16",
+      "id": "div15",
+      "data-role": "fieldcontain",
+      "type": "1"
+    },
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "16",
+      "qid": "17",
+      "id": "div16",
+      "data-role": "fieldcontain",
+      "type": "1"
+    },
+    {
+      "tag": "div",
+      "class": "field ui-field-contain",
+      "topic": "17",
+      "qid": "18",
+      "id": "div17",
+      "data-role": "fieldcontain",
+      "type": "1"
+    }
+  ],
+  "logic_declarations": []
+}

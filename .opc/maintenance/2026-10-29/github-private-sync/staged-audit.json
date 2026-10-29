@@ -1,0 +1,796 @@
+{
+  "target": "Adamchen566/sleep-mvp",
+  "visibility_required": "private",
+  "staged_files": 859,
+  "working_bytes": 2002417921,
+  "lfs_files": 156,
+  "lfs_unique_bytes": 1859524368,
+  "excluded_runtime_paths": [],
+  "unresolved_secret_findings": [],
+  "public_source_page_key_reviewed": true,
+  "approved_evidence_byte_checks": 48,
+  "apk_included": true,
+  "private_survey_included": true,
+  "lfs_manifest": [
+    {
+      "path": "apps/client/public/audio/brown.wav",
+      "sha256": "d1cf0f49f90c36c14ed0fc713812211c83371082a3d0035188e4f6acfe2cd53d",
+      "bytes": 1104044
+    },
+    {
+      "path": "apps/client/public/audio/fire.wav",
+      "sha256": "f826aa070503ea4138e7bf54979a2c75ba9be310e4b67c7cf8a9161f9b3a42ba",
+      "bytes": 1104044
+    },
+    {
+      "path": "apps/client/public/audio/forest.wav",
+      "sha256": "80e7c6e8b3903783550b67ac63894267b02e62a471df26eaea38c3c86413fb83",
+      "bytes": 1104044
+    },
+    {
+      "path": "apps/client/public/audio/pages.wav",
+      "sha256": "9640983f8c0914a8cc6f61cfdbbd03d1a130e3de4afe624cd6bfd5b88c870347",
+      "bytes": 1104044
+    },
+    {
+      "path": "apps/client/public/audio/pink.wav",
+      "sha256": "aa83a1c8b84c179e1a6a661dd11bd3080fa2fdd923c846b274f71fdb4815fe25",
+      "bytes": 1104044
+    },
+    {
+      "path": "apps/client/public/audio/rain.wav",
+      "sha256": "bd17693e29977e5560ce10d8dd6d17480eaa7e5b9e24f77329d4ad35348b1ca1",
+      "bytes": 1104044
+    },
+    {
+      "path": "apps/client/public/audio/waves.wav",
+      "sha256": "8b47a7fb80d865abec2d08a51f5f63da9b930e18eb4020e1c88e7a87c433cbbf",
+      "bytes": 1104044
+    },
+    {
+      "path": "apps/client/public/audio/white.wav",
+      "sha256": "a02d81d66980c51838469c229c7ca4a699db83d306eb6c727193bd475e48e134",
+      "bytes": 1104044
+    },
+    {
+      "path": "apps/client/public/content-test/audio/asmr-brushing-01.mp3",
+      "sha256": "0b91b442235fbf533e217a888e64ca8c051e4f6f9d386d7cc2bd6d8e033095bb",
+      "bytes": 305900
+    },
+    {
+      "path": "apps/client/public/content-test/audio/asmr-brushing-02.mp3",
+      "sha256": "4fbe9185ee12a201db871c1df0dc7c0ba7d42d812c53121a3fdb8167443ff511",
+      "bytes": 324908
+    },
+    {
+      "path": "apps/client/public/content-test/audio/asmr-pages-01.mp3",
+      "sha256": "608e11e5ff9fd25e01de460895f8129c9729e1aeff8abded657753d7694bf25b",
+      "bytes": 307052
+    },
+    {
+      "path": "apps/client/public/content-test/audio/asmr-pages-02.mp3",
+      "sha256": "bce1f828f64614b8e31eae42dc149408f12771c8b7ad43500066c09aa3851f20",
+      "bytes": 629036
+    },
+    {
+      "path": "apps/client/public/content-test/audio/asmr-tapping-01.mp3",
+      "sha256": "21fa6bbed518f0f8d62771e263993d69715d55d87588b87b938373660c0b9680",
+      "bytes": 354860
+    },
+    {
+      "path": "apps/client/public/content-test/audio/asmr-tapping-02.mp3",
+      "sha256": "ee9153aeefd1aa787d7caedba73b2de354de4a1cf259906bd5ea0cd1cfc517cb",
+      "bytes": 184364
+    },
+    {
+      "path": "apps/client/public/content-test/audio/asmr-writing-01.mp3",
+      "sha256": "9f21fdfacf4649ea53658c2d13acd7c6376aa17a2bd11e5b5904ac696f066b0a",
+      "bytes": 782828
+    },
+    {
+      "path": "apps/client/public/content-test/audio/asmr-writing-02.mp3",
+      "sha256": "6d79ff67c8444710e663c22849c44ae9fde3529480556f88fa547bd6550d2083",
+      "bytes": 251180
+    },
+    {
+      "path": "apps/client/public/content-test/audio/interview-arts-01.mp3",
+      "sha256": "3d4e6fe6621aebae4a4845564b5bfa8dd6f834a4396c71cca727de6a995c24c3",
+      "bytes": 70558396
+    },
+    {
+      "path": "apps/client/public/content-test/audio/nature-fire-01.mp3",
+      "sha256": "1c6e1c9f9176d58a512ee0c64650253ea4d4934cd8e97480edb515db7d30fc27",
+      "bytes": 874988
+    },
+    {
+      "path": "apps/client/public/content-test/audio/nature-fire-02.mp3",
+      "sha256": "fe0bf791da51144271d58033a1d66aefd3f4faf802ea1c66f007213449cc0b17",
+      "bytes": 1040300
+    },
+    {
+      "path": "apps/client/public/content-test/audio/nature-forest-01.mp3",
+      "sha256": "2ab1173f13fb3ac83a96e66f269405931e7da74a10664e71b929195a13d7dccc",
+      "bytes": 3807980
+    },
+    {
+      "path": "apps/client/public/content-test/audio/nature-forest-02.mp3",
+      "sha256": "dd41605e03b94f3730cd6f4594625b4178f2745c68d9a4891fb3bbe5f5d17433",
+      "bytes": 5374124
+    },
+    {
+      "path": "apps/client/public/content-test/audio/nature-ocean-01.mp3",
+      "sha256": "8d0e9c80ffa553cfd3f0fac0c1ae2ef372650cb3d0c18dbdf6351a2cc9d0bd75",
+      "bytes": 2295980
+    },
+    {
+      "path": "apps/client/public/content-test/audio/nature-ocean-02.mp3",
+      "sha256": "f16e4df593839bce996124eca0df894b1b2f2aeb06982b99495e4ec97d26b5eb",
+      "bytes": 5593580
+    },
+    {
+      "path": "apps/client/public/content-test/audio/nature-rain-01.mp3",
+      "sha256": "180d6f88565fcf7581f979882fbf33413f72f841cd49f57d82691f56d9be1fae",
+      "bytes": 3714668
+    },
+    {
+      "path": "apps/client/public/content-test/audio/nature-rain-02.mp3",
+      "sha256": "96e99fac6e3fa1a2badb6d03af7b035cd06386dabd477f23f1cc100955caccab",
+      "bytes": 703340
+    },
+    {
+      "path": "apps/client/public/content-test/audio/nature-stream-01.mp3",
+      "sha256": "a1f10d89f93c51579abed2cadeb26c5212ec7a81d8660f47f676b849c0018b02",
+      "bytes": 2470508
+    },
+    {
+      "path": "apps/client/public/content-test/audio/nature-stream-02.mp3",
+      "sha256": "cf5be4c8f9ec057edd6ca0ff594d4443f6c778692f3cd28658351e8bf78f8250",
+      "bytes": 3498668
+    },
+    {
+      "path": "apps/client/public/content-test/audio/nature-wind-01.mp3",
+      "sha256": "51a936ebd436696365899171eacdd627dbdae72a11d33dc95214558fb0f86459",
+      "bytes": 1995884
+    },
+    {
+      "path": "apps/client/public/content-test/audio/nature-wind-02.mp3",
+      "sha256": "fcb2f24d1d2a7ede6fda47c51a5bb2bde619ec9415d242340732bad22db6a6f6",
+      "bytes": 5196140
+    },
+    {
+      "path": "apps/client/public/content-test/audio/noise-brown-01.mp3",
+      "sha256": "0bb08d68cc18b3fdf29b825b854ada10d87b54150151721e096b812a589f5b86",
+      "bytes": 2881196
+    },
+    {
+      "path": "apps/client/public/content-test/audio/noise-brown-02.mp3",
+      "sha256": "8050fd348893eed05a7debb52916f24af4453d2ed52c0161386dfa651adab25e",
+      "bytes": 2881196
+    },
+    {
+      "path": "apps/client/public/content-test/audio/noise-pink-01.mp3",
+      "sha256": "4f2653cabb708402f8bdbd2806bc51e4cb1dcf47f38f79f70fe326d5a0a3fa96",
+      "bytes": 2881196
+    },
+    {
+      "path": "apps/client/public/content-test/audio/noise-pink-02.mp3",
+      "sha256": "8450e6831ce9c7772302e722dac7ac0f79a694efa09c48a602a884fc38ef08df",
+      "bytes": 2881196
+    },
+    {
+      "path": "apps/client/public/content-test/audio/noise-white-01.mp3",
+      "sha256": "a3257005cbb695d1206fa6ae4cb754f9a92b6a53aa429a9ba4ba18ea04e6920e",
+      "bytes": 2881196
+    },
+    {
+      "path": "apps/client/public/content-test/audio/noise-white-02.mp3",
+      "sha256": "71e3911255065d04b8eda4814be8c99ceb94d57f3dad8379acffcce18cc1f7b8",
+      "bytes": 2881196
+    },
+    {
+      "path": "content-work/assets/distribution/asmr-brushing-01.mp3",
+      "sha256": "0b91b442235fbf533e217a888e64ca8c051e4f6f9d386d7cc2bd6d8e033095bb",
+      "bytes": 305900
+    },
+    {
+      "path": "content-work/assets/distribution/asmr-brushing-02.mp3",
+      "sha256": "4fbe9185ee12a201db871c1df0dc7c0ba7d42d812c53121a3fdb8167443ff511",
+      "bytes": 324908
+    },
+    {
+      "path": "content-work/assets/distribution/asmr-pages-01.mp3",
+      "sha256": "608e11e5ff9fd25e01de460895f8129c9729e1aeff8abded657753d7694bf25b",
+      "bytes": 307052
+    },
+    {
+      "path": "content-work/assets/distribution/asmr-pages-02.mp3",
+      "sha256": "bce1f828f64614b8e31eae42dc149408f12771c8b7ad43500066c09aa3851f20",
+      "bytes": 629036
+    },
+    {
+      "path": "content-work/assets/distribution/asmr-tapping-01.mp3",
+      "sha256": "21fa6bbed518f0f8d62771e263993d69715d55d87588b87b938373660c0b9680",
+      "bytes": 354860
+    },
+    {
+      "path": "content-work/assets/distribution/asmr-tapping-02.mp3",
+      "sha256": "ee9153aeefd1aa787d7caedba73b2de354de4a1cf259906bd5ea0cd1cfc517cb",
+      "bytes": 184364
+    },
+    {
+      "path": "content-work/assets/distribution/asmr-writing-01.mp3",
+      "sha256": "9f21fdfacf4649ea53658c2d13acd7c6376aa17a2bd11e5b5904ac696f066b0a",
+      "bytes": 782828
+    },
+    {
+      "path": "content-work/assets/distribution/asmr-writing-02.mp3",
+      "sha256": "6d79ff67c8444710e663c22849c44ae9fde3529480556f88fa547bd6550d2083",
+      "bytes": 251180
+    },
+    {
+      "path": "content-work/assets/distribution/nature-fire-01.mp3",
+      "sha256": "1c6e1c9f9176d58a512ee0c64650253ea4d4934cd8e97480edb515db7d30fc27",
+      "bytes": 874988
+    },
+    {
+      "path": "content-work/assets/distribution/nature-fire-02.mp3",
+      "sha256": "fe0bf791da51144271d58033a1d66aefd3f4faf802ea1c66f007213449cc0b17",
+      "bytes": 1040300
+    },
+    {
+      "path": "content-work/assets/distribution/nature-forest-01.mp3",
+      "sha256": "2ab1173f13fb3ac83a96e66f269405931e7da74a10664e71b929195a13d7dccc",
+      "bytes": 3807980
+    },
+    {
+      "path": "content-work/assets/distribution/nature-forest-02.mp3",
+      "sha256": "dd41605e03b94f3730cd6f4594625b4178f2745c68d9a4891fb3bbe5f5d17433",
+      "bytes": 5374124
+    },
+    {
+      "path": "content-work/assets/distribution/nature-ocean-01.mp3",
+      "sha256": "8d0e9c80ffa553cfd3f0fac0c1ae2ef372650cb3d0c18dbdf6351a2cc9d0bd75",
+      "bytes": 2295980
+    },
+    {
+      "path": "content-work/assets/distribution/nature-ocean-02.mp3",
+      "sha256": "f16e4df593839bce996124eca0df894b1b2f2aeb06982b99495e4ec97d26b5eb",
+      "bytes": 5593580
+    },
+    {
+      "path": "content-work/assets/distribution/nature-rain-01.mp3",
+      "sha256": "180d6f88565fcf7581f979882fbf33413f72f841cd49f57d82691f56d9be1fae",
+      "bytes": 3714668
+    },
+    {
+      "path": "content-work/assets/distribution/nature-rain-02.mp3",
+      "sha256": "96e99fac6e3fa1a2badb6d03af7b035cd06386dabd477f23f1cc100955caccab",
+      "bytes": 703340
+    },
+    {
+      "path": "content-work/assets/distribution/nature-stream-01.mp3",
+      "sha256": "a1f10d89f93c51579abed2cadeb26c5212ec7a81d8660f47f676b849c0018b02",
+      "bytes": 2470508
+    },
+    {
+      "path": "content-work/assets/distribution/nature-stream-02.mp3",
+      "sha256": "cf5be4c8f9ec057edd6ca0ff594d4443f6c778692f3cd28658351e8bf78f8250",
+      "bytes": 3498668
+    },
+    {
+      "path": "content-work/assets/distribution/nature-wind-01.mp3",
+      "sha256": "51a936ebd436696365899171eacdd627dbdae72a11d33dc95214558fb0f86459",
+      "bytes": 1995884
+    },
+    {
+      "path": "content-work/assets/distribution/nature-wind-02.mp3",
+      "sha256": "fcb2f24d1d2a7ede6fda47c51a5bb2bde619ec9415d242340732bad22db6a6f6",
+      "bytes": 5196140
+    },
+    {
+      "path": "content-work/assets/distribution/noise-brown-01.mp3",
+      "sha256": "0bb08d68cc18b3fdf29b825b854ada10d87b54150151721e096b812a589f5b86",
+      "bytes": 2881196
+    },
+    {
+      "path": "content-work/assets/distribution/noise-brown-02.mp3",
+      "sha256": "8050fd348893eed05a7debb52916f24af4453d2ed52c0161386dfa651adab25e",
+      "bytes": 2881196
+    },
+    {
+      "path": "content-work/assets/distribution/noise-pink-01.mp3",
+      "sha256": "4f2653cabb708402f8bdbd2806bc51e4cb1dcf47f38f79f70fe326d5a0a3fa96",
+      "bytes": 2881196
+    },
+    {
+      "path": "content-work/assets/distribution/noise-pink-02.mp3",
+      "sha256": "8450e6831ce9c7772302e722dac7ac0f79a694efa09c48a602a884fc38ef08df",
+      "bytes": 2881196
+    },
+    {
+      "path": "content-work/assets/distribution/noise-white-01.mp3",
+      "sha256": "a3257005cbb695d1206fa6ae4cb754f9a92b6a53aa429a9ba4ba18ea04e6920e",
+      "bytes": 2881196
+    },
+    {
+      "path": "content-work/assets/distribution/noise-white-02.mp3",
+      "sha256": "71e3911255065d04b8eda4814be8c99ceb94d57f3dad8379acffcce18cc1f7b8",
+      "bytes": 2881196
+    },
+    {
+      "path": "content-work/assets/masters/asmr-brushing-01.wav",
+      "sha256": "f977bf59ad0bd7bce26443babddb44241bafa457bc4f49ee95d15a4b7e8f88f1",
+      "bytes": 3653904
+    },
+    {
+      "path": "content-work/assets/masters/asmr-brushing-02.wav",
+      "sha256": "7ef2c458be9926f798f7b180a15d6ecade181dd58fb0fab6795b72be74412d84",
+      "bytes": 3877830
+    },
+    {
+      "path": "content-work/assets/masters/asmr-pages-01.wav",
+      "sha256": "7c0a857e12187e417b12cc2fe6c0c0174366b6d00b44ad579786daa561ee825d",
+      "bytes": 3663558
+    },
+    {
+      "path": "content-work/assets/masters/asmr-pages-02.wav",
+      "sha256": "1ace59a2f605629a5028efa141cb91903846caaf366ef56a63e194a2628869f8",
+      "bytes": 7532208
+    },
+    {
+      "path": "content-work/assets/masters/asmr-tapping-01.wav",
+      "sha256": "88c2588c1704f87f7523d131cb4805e9a1f182c53e02f758024d075740d4dd70",
+      "bytes": 4241028
+    },
+    {
+      "path": "content-work/assets/masters/asmr-tapping-02.wav",
+      "sha256": "7eafb9973ba70cd9fab45f3ea65011912db33597119dd11d56a2dc145bbf3107",
+      "bytes": 2193924
+    },
+    {
+      "path": "content-work/assets/masters/asmr-writing-01.wav",
+      "sha256": "1f04d7181b4fc14e86670c84915f29b31b1187e42ffa9a07a105ee64a8326294",
+      "bytes": 9376884
+    },
+    {
+      "path": "content-work/assets/masters/asmr-writing-02.wav",
+      "sha256": "8b81a7a939045ca6f9f01c2689bab96592d6db11e22aeb6ab2c658d5bbafda55",
+      "bytes": 2994012
+    },
+    {
+      "path": "content-work/assets/masters/nature-fire-01.wav",
+      "sha256": "afc9cbfe6f9a45e46f8c50b75ebf37e105ece1df619c2bf9c63f6cfc8b9f726d",
+      "bytes": 10481052
+    },
+    {
+      "path": "content-work/assets/masters/nature-fire-02.wav",
+      "sha256": "c896de50d7548334db5a0c358225a03384e68d64b9856ea51cd72c721e32d733",
+      "bytes": 12467934
+    },
+    {
+      "path": "content-work/assets/masters/nature-forest-01.wav",
+      "sha256": "68cc43afaf13e9ca459c218720123f95a83ef7f06d2545516a8b37fd8c202651",
+      "bytes": 45676956
+    },
+    {
+      "path": "content-work/assets/masters/nature-forest-02.wav",
+      "sha256": "7a81e74fb16c3b0fad06a1528cc313ae63fb3c5166a6bf46efe37c5d99f73a57",
+      "bytes": 64475148
+    },
+    {
+      "path": "content-work/assets/masters/nature-ocean-01.wav",
+      "sha256": "186b5b189b5f322c16cdefab250ce2a2368a09013c591aa0fbc66866183afe1d",
+      "bytes": 27532902
+    },
+    {
+      "path": "content-work/assets/masters/nature-ocean-02.wav",
+      "sha256": "0f4180262335aaed696ced7bdd6c8542e4b9314dc6be36cf2c6b355fc5b7d265",
+      "bytes": 67102566
+    },
+    {
+      "path": "content-work/assets/masters/nature-rain-01.wav",
+      "sha256": "a5dd5a1c3724dcae698861dc10e282aa5e701b409b287937647ceb3573b887bd",
+      "bytes": 44560866
+    },
+    {
+      "path": "content-work/assets/masters/nature-rain-02.wav",
+      "sha256": "5dbb15829bc81468b27fa6afdb7c4e6d4f4fa1e2568e26ce2e56c713abc10888",
+      "bytes": 8420508
+    },
+    {
+      "path": "content-work/assets/masters/nature-stream-01.wav",
+      "sha256": "7a7417133ef8c0a770837b4c77509cfe7b74c48da287a16c29bbd645e5d8797f",
+      "bytes": 29627100
+    },
+    {
+      "path": "content-work/assets/masters/nature-stream-02.wav",
+      "sha256": "8a5bc97ff62b93558d2cb0c07c849c6e42bc70115ccd51b9518f90e122b23128",
+      "bytes": 41964396
+    },
+    {
+      "path": "content-work/assets/masters/nature-wind-01.wav",
+      "sha256": "062d0b6d87f4c1d2a90a9c790a770566906b120db1e063cf465546ba926cc9bb",
+      "bytes": 23934858
+    },
+    {
+      "path": "content-work/assets/masters/nature-wind-02.wav",
+      "sha256": "cc37d52173e4004d2d5143e2fa13b933e1f24f32a67f7b54f8719920fe4a422f",
+      "bytes": 62335152
+    },
+    {
+      "path": "content-work/assets/masters/noise-brown-01.wav",
+      "sha256": "6a8355911b5314e6932525dd4be92bab0e2efdd155af77a9d0e04b7726d263d1",
+      "bytes": 34560102
+    },
+    {
+      "path": "content-work/assets/masters/noise-brown-02.wav",
+      "sha256": "0830882ae6c536e4ed8fef994cc3abd2d1476a2431781b92d0a14889dc857a52",
+      "bytes": 34560102
+    },
+    {
+      "path": "content-work/assets/masters/noise-pink-01.wav",
+      "sha256": "6b13709aee203e25c4d5086d3364169bbce50ac0d2f8e371c964c05ed1614462",
+      "bytes": 34560102
+    },
+    {
+      "path": "content-work/assets/masters/noise-pink-02.wav",
+      "sha256": "49b603fcc11de264e2ccf9a943c7159d1a07e62e9b280d0282799539f8d878a0",
+      "bytes": 34560102
+    },
+    {
+      "path": "content-work/assets/masters/noise-white-01.wav",
+      "sha256": "f41866ff54365876096b942fa6976a4d15fb669e3e31e639600eb82fb30674f7",
+      "bytes": 34560102
+    },
+    {
+      "path": "content-work/assets/masters/noise-white-02.wav",
+      "sha256": "5947e3964d3cf38466e9384efad2da665007a16ddd2e50b81cf25e8b69f4bbc6",
+      "bytes": 34560102
+    },
+    {
+      "path": "content-work/assets/originals/bsb-0221.wav",
+      "sha256": "931a3ec5ecb844eb5000e5e0fef5237a009584a115ff7e7ba0cde865cbb4457f",
+      "bytes": 2872688
+    },
+    {
+      "path": "content-work/assets/originals/bsb-0493.wav",
+      "sha256": "c5d2fd808e9f356f4c75bdba26e946b66f2e298009b919a1f3985850862b67a4",
+      "bytes": 1222250
+    },
+    {
+      "path": "content-work/assets/originals/bsb-0904.wav",
+      "sha256": "0977950ade4efe3c1a975c4c7c983b1487bfeb4adb456895e4d0b637ba81373b",
+      "bytes": 41941854
+    },
+    {
+      "path": "content-work/assets/originals/bsb-0908.wav",
+      "sha256": "e45986e15436ea41af289fb929524df889c1f3204e263fd6b1231d4140b11da1",
+      "bytes": 16341632
+    },
+    {
+      "path": "content-work/assets/originals/bsb-0987.wav",
+      "sha256": "f8812d764b197775e10411adafa14b921d8d6af0697447b4494fd7d00654c80d",
+      "bytes": 3686782
+    },
+    {
+      "path": "content-work/assets/originals/bsb-1019.wav",
+      "sha256": "66ed2534bdde6c399426e568ce8f82c680d7644d19a7fcd4b73cd3fb3a4a07c8",
+      "bytes": 30092336
+    },
+    {
+      "path": "content-work/assets/originals/bsb-1106.wav",
+      "sha256": "2734224aa715336fabacd0e803feb4f79d7907ea2eef30088c7c5d24343826c0",
+      "bytes": 1219010
+    },
+    {
+      "path": "content-work/assets/originals/bsb-1250.wav",
+      "sha256": "441267fbc7ecb69db1b7e9d9368688c4057bc52dc4f0cdb3fd8b722c4437d662",
+      "bytes": 3767172
+    },
+    {
+      "path": "content-work/assets/originals/bsb-1354.wav",
+      "sha256": "6f1a83ee0d199dd70e8b06c4026a22433ca02e46307d5f514e68619933e40419",
+      "bytes": 30204182
+    },
+    {
+      "path": "content-work/assets/originals/bsb-1427.wav",
+      "sha256": "b50a1c451906ff82b075122cec8ba6b128bb3cb652c072a1fa80e7b8ccb4c219",
+      "bytes": 2121654
+    },
+    {
+      "path": "content-work/assets/originals/bsb-1429.wav",
+      "sha256": "24f5f6db9f120c4a3bf682db008302a69dd0848c426adfc7a8b08136f2512dc1",
+      "bytes": 1098112
+    },
+    {
+      "path": "content-work/assets/originals/bsb-1445.wav",
+      "sha256": "66c61ca14a1abb8c15241c9451f13b3cd69bc47d67645cab9afe454b7b89cb7c",
+      "bytes": 67679586
+    },
+    {
+      "path": "content-work/assets/originals/bsb-1447.wav",
+      "sha256": "301a34ea42d193498fcb5ce5346d27447fcd6618e43417a7c7cc3bef3020f7f3",
+      "bytes": 28109934
+    },
+    {
+      "path": "content-work/assets/originals/bsb-1961.wav",
+      "sha256": "0ed59df35ecd431cbf59be2388999fc3bb6823a71142ef220db68bf288851ffb",
+      "bytes": 1939930
+    },
+    {
+      "path": "content-work/assets/originals/bsb-2679.wav",
+      "sha256": "117386e62d251facb60a308a66fabd72f063439a3ab4911505c467adf3bf2f7b",
+      "bytes": 8999486
+    },
+    {
+      "path": "content-work/assets/originals/bsb-2715.wav",
+      "sha256": "79ca81aa11e27173ab83df44a53a0969a99f3c6a4d54a461f5a82e81cfd6317c",
+      "bytes": 46256014
+    },
+    {
+      "path": "content-work/assets/originals/bsb-2749.wav",
+      "sha256": "bd9b507bdc08ab2abbed65eec3efc596f104ce6bae7575ba6e42bcd21a48e721",
+      "bytes": 65054320
+    },
+    {
+      "path": "content-work/assets/originals/bsb-2857.wav",
+      "sha256": "df562c3e0674e4d606f257e79931bd1e21c0e9eac20dfef24208acc16b561240",
+      "bytes": 13047100
+    },
+    {
+      "path": "content-work/assets/originals/bsb-3222.wav",
+      "sha256": "32b7963963743b045535683776c55e8b3cdaa05c35cc89d7cabe695ed0dac049",
+      "bytes": 42541426
+    },
+    {
+      "path": "content-work/assets/originals/bsb-3235.wav",
+      "sha256": "e3925987946d56486fe6b0c4868bdf2a4bc3831f1283bc8c062c4b1ab16748ff",
+      "bytes": 1498042
+    },
+    {
+      "path": "content-work/assets/previews/recipe-fire-writing.mp3",
+      "sha256": "9cfcb43edea1275059a5438dcead14679370d2bf65851bb1461ad657bd05aca8",
+      "bytes": 782828
+    },
+    {
+      "path": "content-work/assets/previews/recipe-forest-stream.mp3",
+      "sha256": "52333d0149d68450878778996f0330a07fcf6266796d91431aa11ff0b382a485",
+      "bytes": 1441196
+    },
+    {
+      "path": "content-work/assets/previews/recipe-ocean-rest.mp3",
+      "sha256": "088ee3ee76806b9dd35f10eb7be8058207177ee8c00d7b2ba82395443e645fa4",
+      "bytes": 1441196
+    },
+    {
+      "path": "content-work/assets/previews/recipe-rain-reading.mp3",
+      "sha256": "1ca5f0b95425c39abb789f7ea3ec5b30e6419f786714bcd55f08d8400bb2dae3",
+      "bytes": 307052
+    },
+    {
+      "path": "content-work/assets/previews/recipe-soft-brushing.mp3",
+      "sha256": "9bea3ef650a13c876d0fd76d5c1a376866da1403c3f16342d6e66837dfe687c9",
+      "bytes": 305900
+    },
+    {
+      "path": "content-work/assets/previews/recipe-tapping-wind.mp3",
+      "sha256": "38041aca0813f265e57ed1010878bf179a64e6091c2b222f603d15ace6004f65",
+      "bytes": 354860
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/asmr-cloth-01.mp3",
+      "sha256": "3ade9ccb0875c94115b16872aec2df0e781427142fa6edb634fc789addb2f95b",
+      "bytes": 2965868
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/asmr-paper-01.mp3",
+      "sha256": "9ee5995e0005503a7b613c7e51f4d47780492f7ef206d04084aedaf53904bd34",
+      "bytes": 1271276
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/music-ambient-01.mp3",
+      "sha256": "284d1a85a7ad278d441b3e118cc500a455876233e54b0bb24a04ed999ce094c4",
+      "bytes": 6454124
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/music-ensemble-01.mp3",
+      "sha256": "1f5e5d85f008b26c951f1af721a4fa98134930b5748f36cac20d684c67f17175",
+      "bytes": 4315436
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/music-flute-01.mp3",
+      "sha256": "220d50df2b220358c187b6ef7f322395ff4705b71763f6d0be98ac6ae3bade41",
+      "bytes": 1820204
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/music-guitar-01.mp3",
+      "sha256": "563029d2c7ebbe9dba48076fdb227489b395c7195c68879050581107bfdee892",
+      "bytes": 2473964
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/music-guitar-02.mp3",
+      "sha256": "08f713708b9abd7bf09d04700581947753f74b878d370d0cf0fda6cfd7fc6125",
+      "bytes": 7913708
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/music-harp-01.mp3",
+      "sha256": "88ab493846d9ca27f19ef665bc208e8e0905c5ee8e9c6a34705ef568084c4465",
+      "bytes": 3595436
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/music-minimal-01.mp3",
+      "sha256": "b9c22e4f26a125e4ddefc355ea9696cf8bf09f252d6545cba1a4d0d833315c18",
+      "bytes": 2554028
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/music-musicbox-01.mp3",
+      "sha256": "8ebaff5a258a53473947221e556b6ba3c25bec0265d1c9874f51e2e88780f948",
+      "bytes": 2897900
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/music-piano-01.mp3",
+      "sha256": "06ccad381967034228bb69e9a08471bf20069d96ac658dc2f4893c178ec040f2",
+      "bytes": 3960620
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/music-rhythm-01.mp3",
+      "sha256": "fc86c333edf9e54b9d0372a18d47f56b19fd5be3555f0572fd3e63f51f57a8c1",
+      "bytes": 839276
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/sound-aircon-01.mp3",
+      "sha256": "816c674bcaf49fe9bda8ca9e2c1f9ab76c1870a29c0b8cc08143cd6ac5612535",
+      "bytes": 2130092
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/sound-cafe-01.mp3",
+      "sha256": "b866cd38008fd7a190a32f6244a04d2ba6bb2af67f587c9a6cb62cc5b7afb1e8",
+      "bytes": 5828012
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/sound-car-01.mp3",
+      "sha256": "525af136dc25a206d2cc79b4add29342450ae133259abcc12d8272f93ec7a638",
+      "bytes": 1441772
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/sound-fan-01.mp3",
+      "sha256": "8b1a76228a004c7a15e2612f7c705285e6eb1c638ad4e2059ae7bca9b53f6e3b",
+      "bytes": 225260
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/sound-insects-01.mp3",
+      "sha256": "4730e13d2b2a200b16c78394a222b3d3ffdefa182e72a90abdb0c2946292bc22",
+      "bytes": 3638636
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/sound-metro-01.mp3",
+      "sha256": "95a7fe261e6683026903013bc850fe98924962203babd4a39052978a26b7d27b",
+      "bytes": 3917420
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/sound-ventilation-01.mp3",
+      "sha256": "03b8b6ec02d8e1ae4377ba725f20ec78a895c0a6f19de4a37a659c55208336d7",
+      "bytes": 1847276
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/distribution/sound-waterfall-01.mp3",
+      "sha256": "1cde3f9426b48a6bc330e20e993bd52d24c8422db8f336825bfed5b9f8e249b2",
+      "bytes": 685484
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/bsb-0078.wav",
+      "sha256": "719a268f568863167537c9ea4cd97601a0a0679ae7dd5f84082009ae8da80c94",
+      "bytes": 823782
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/bsb-0505.wav",
+      "sha256": "f612fd0cd627089f51242317239e41c8a9d899652c2337fd06ec9101b1e35380",
+      "bytes": 11523740
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/bsb-0507.wav",
+      "sha256": "fad627fe2e8c943a5c57461350aabb95942b464bfbade7c81b27c5b06fc61b6d",
+      "bytes": 2736234
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/bsb-1251.wav",
+      "sha256": "03173ee8e0ed9665d4523030465b9c196271b2f9ea1073e81da730a3c1700d21",
+      "bytes": 7620340
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/bsb-1470.wav",
+      "sha256": "ca3c20ec2a8f7464d34765d19e837d0598e7631fddd3c5223094f789329e5a77",
+      "bytes": 43649544
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/bsb-1471.wav",
+      "sha256": "65b162558e263cb963515ff3eeafdabfd336f57e57e2f0041ca26661538bc943",
+      "bytes": 12772906
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/bsb-1632.wav",
+      "sha256": "9707ea6a6c8d689bba48683091d61eac557aa43d6e2ef2aba7fa3eee383f6687",
+      "bytes": 17787398
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/bsb-2561.wav",
+      "sha256": "0c50141979ccdbd4884e51b06bddefd1d6161959b8aa113cf21fe67b87b60105",
+      "bytes": 69923780
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/bsb-3040.wav",
+      "sha256": "f490788455f8ade5e8200792c063776d7bee7d459501b2a1637d2057f86332f8",
+      "bytes": 46995258
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/bsb-3598.wav",
+      "sha256": "ceda6eeca1becf1aead564ddda16676316df878a66f06cba3c72e0cfc1623149",
+      "bytes": 22147564
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/music-ambient-01.mp3",
+      "sha256": "50e3306a36eabead31dc702bb7654ff935351d19b9ef40421e89b4e037f92bb9",
+      "bytes": 10756137
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/music-ensemble-01.ogg",
+      "sha256": "b565567863659cd3e8f5a846206c73473a2a45cc5aebed36eca4cee3acfb0857",
+      "bytes": 1081572
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/music-flute-01.ogg",
+      "sha256": "4667ba8784c3aab11041a2032fdf5cc6eb00956b6f072cec923f6236c0b316d3",
+      "bytes": 1073091
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/music-guitar-01.mp3",
+      "sha256": "746079dea79033b587cd243739402338af02f2495c7f080a7cfad4c0d6cb453a",
+      "bytes": 2474571
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/music-guitar-02.wav",
+      "sha256": "f3750f8eda8bf42662b12f5726404675689b50f05ccaa968c5cb2e33d9172a62",
+      "bytes": 63298600
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/music-harp-01.ogg",
+      "sha256": "9c55cfadb5acca6ef9ca81bf89d343b13f2b09984d45ae520cf877f1f9ad4404",
+      "bytes": 2396007
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/music-minimal-01.mp3",
+      "sha256": "6fbae33d25b33bf0c26e064c4386c845bdb95cb7d2848d1ef525d2f9be4c9eb1",
+      "bytes": 2555292
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/music-musicbox-01.wav",
+      "sha256": "3854dd3f7743eeac6da19cd530311f163412d5b29a30f382508fcf9784426366",
+      "bytes": 46341720
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/music-piano-01.mp3",
+      "sha256": "1697fa1b7ed6f3fe1eca4daa4f9d1a2eb3db8fe40a0f3c283529ab47e57b5b38",
+      "bytes": 6604773
+    },
+    {
+      "path": "content-work/expansion-2026-10-29/assets/originals/music-rhythm-01.ogg",
+      "sha256": "a7796c847682f5fd00041ffc0b0d71b67d95a41b4d6d914cd8e11bc37fe29a88",
+      "bytes": 706853
+    },
+    {
+      "path": "content-work/supplements/interview-arts-01/interview-arts-01.mp3",
+      "sha256": "3d4e6fe6621aebae4a4845564b5bfa8dd6f834a4396c71cca727de6a995c24c3",
+      "bytes": 70558396
+    },
+    {
+      "path": "content-work/supplements/interview-arts-01/originals/Rob-Marsden-interview-original.mp3",
+      "sha256": "d414f1614f98c22f88dae48f25966aec30428b0088eb6d6abff23899e1626334",
+      "bytes": 47038238
+    },
+    {
+      "path": "releases/android/眠屿-debug.apk",
+      "sha256": "53c9f75bfc3e36760c8c2bf20c8a7a50b649ef0a95b088e2dc6a7623f16fb1a2",
+      "bytes": 144257024
+    }
+  ]
+}

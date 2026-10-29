@@ -1,0 +1,36 @@
+# GitHub 私有仓库同步
+
+仓库：https://github.com/Adamchen566/sleep-mvp 。归属已由用户确认为个人账号 Adamchen566；JiashaoC566 是学校账号，不作为本项目上传目标。仓库创建时已核对 PRIVATE 与管理员权限。
+
+这是代码与资料的私有同步，不是运行中的网页/API部署。当前主工程仍为 D:\sleep，OPC仍为06，部署继续跳过。
+
+## 同步范围
+
+纳入源码、依赖锁、说明、MVP阶段/审批/测试记录、原始调研报告、素材及许可证据、现有安卓调试APK。音频与APK使用Git LFS，避免普通Git记录大二进制；调研原件仅用于此私有仓库。
+
+排除.env/密钥、data中的真实账号与反馈数据库、数据库WAL/SHM、node_modules、.tools开发工具/缓存、构建中间产物及签名私钥。它不是家庭电脑所有数据的备份；这些本机配置和用户数据需独立保管。
+
+## 本机后续手动同步
+
+在 D:\sleep 打开终端，修改完成后依次执行：
+
+```powershell
+git -c safe.directory=D:/sleep status --short
+git -c safe.directory=D:/sleep add -A
+git -c safe.directory=D:/sleep commit -m "Update sleep MVP"
+git -c safe.directory=D:/sleep push
+```
+
+当前目录由迁移产生Git所有权提示，因此采用仅对当前命令生效的safe.directory例外；没有修改全局信任范围。没有变更时无需新建提交。
+
+首次推送会设置main的上游。Git凭据由本机GitHub CLI提供，不把token写入项目。若CLI切回学校账号，先执行gh auth switch --hostname github.com --user Adamchen566，再核对gh api user中的login。
+
+本次不设置无人值守自动上传任务。以上命令由你主动执行，推送前检查新增文件与仓库隐私状态。不要使用force push来覆盖未知远端修改；在其他设备改过仓库时先获取并处理差异。
+
+## 换电脑恢复
+
+安装Git、Git LFS及Node，登录个人GitHub后克隆私有仓库并执行git lfs pull，然后npm.cmd ci。网页可从项目根npm.cmd run dev启动。安卓构建工具需按本机路径重新准备；.env与真实运行数据库不会随克隆恢复。
+
+Git LFS有账号级用量限制；本次不购买额外配额、不修改账单设置。音频下载使用LFS流量，不把仓库当作面向用户的流媒体服务器。
+
+现有APK位于releases/android/眠屿-debug.apk，未通过真机联网/锁屏验证；DeepSeek此前密钥返回401，TTS暂缓，仍以当前实际证据为准。

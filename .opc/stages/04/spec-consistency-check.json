@@ -1,0 +1,11 @@
+{
+  "date": "2026-10-28 Australia/Sydney",
+  "requirements": 15,
+  "acceptance_cases": 37,
+  "all_requirements_mapped": true,
+  "acceptance_ids_unique": true,
+  "id_pairs_consistent": true,
+  "template_placeholders_absent": true,
+  "application_tests_executed": false,
+  "note": "Document consistency only; not product, audio, account, service or user validation."
+}

@@ -1,0 +1,40 @@
+{
+  "approved-hashes-before.json": {
+    "checked": 48,
+    "mismatches": []
+  },
+  "runtime-hashes-before.json": {
+    "checked": 105,
+    "mismatches": []
+  },
+  "guide_links": {
+    "checked_files": 8,
+    "broken": []
+  },
+  "survey_original_preserved": true,
+  "apk": {
+    "bytes": 144257024,
+    "sha256": "53c9f75bfc3e36760c8c2bf20c8a7a50b649ef0a95b088e2dc6a7623f16fb1a2"
+  },
+  "snapshot_tool_syntax": "passed; only documentation selection paths updated",
+  "unit_tests": {
+    "passed": 60,
+    "failed": 0,
+    "success": true
+  },
+  "build": {
+    "executed": true,
+    "exit_code": 0,
+    "scope": "API/client type checks and Vite production build; command output recorded in this chat"
+  },
+  "stage": {
+    "stage": "06",
+    "status": "running"
+  },
+  "native_build_cache": {
+    "before_files": 913,
+    "remaining_files": 913,
+    "remaining_MiB": 423.0,
+    "cleanup_error": "Windows unauthorized operation; remaining cache preserved"
+  }
+}

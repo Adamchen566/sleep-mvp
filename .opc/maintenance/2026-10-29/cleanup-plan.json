@@ -1,0 +1,37 @@
+{
+  "root": "D:\\sleep",
+  "reason": "rebuildable installation caches, completed isolated test databases, generated native build outputs; APK and native evidence preserved",
+  "directories": [
+    ".tools/npm-cache",
+    ".tools/pip-cache",
+    ".tools/downloads",
+    ".tools/test-dbs",
+    "apps/client/android/app/build",
+    "apps/client/android/.gradle",
+    "apps/client/android/build"
+  ],
+  "protected": [
+    "data",
+    ".opc/state.json",
+    ".opc/stages/00",
+    ".opc/stages/01",
+    ".opc/stages/02",
+    ".opc/stages/03",
+    ".opc/stages/04",
+    ".opc/stages/05",
+    "content-work",
+    "apps/client/src",
+    "apps/api/src",
+    "node_modules",
+    ".tools/jdk",
+    ".tools/python"
+  ],
+  "files": [
+    ".tools/api-err.log",
+    ".tools/api-out.log",
+    ".tools/preview-err.log",
+    ".tools/preview-out.log",
+    ".tools/browser-api.log",
+    ".tools/recommendation-browser-api.log"
+  ]
+}

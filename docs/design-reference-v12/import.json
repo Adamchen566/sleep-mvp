@@ -1,0 +1,13 @@
+{
+  "date": "2026-10-28",
+  "source": "C:\\Users\\20563\\Documents\\眠屿网页",
+  "design_version": "1.2",
+  "source_files": {
+    "index.html": "7076c2db437ead7146b0717b2df3807038c11a8ddb2126a2a3435af2c73e69b9",
+    "styles.css": "6844a26f183a76f26917dbcc17e6f2abb3d3c681a34537b65b1447e60753cfde",
+    "minimal.css": "3cfffdad2cfcfab6c1c245797eeafc4b76fcde694ce6db08af9ef47beaf2f59f",
+    "app.js": "a043d09f28bf50486e8aae07e272b50e1f546d17e745ea1bc038b84657ea2dc9",
+    "audio.js": "12e7530a5d97deb7b2c4e77c9d516f811fe1cecebd81b414bec2f5db4c1cec5d"
+  },
+  "adaptation": "React app reuses real audio/catalog/account/feedback; max3 tracks and30min timer retained; prototype offline account/export feedback and max5 not substituted."
+}

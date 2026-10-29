@@ -1,0 +1,35 @@
+{
+  "content_id": "nature-ocean-01",
+  "date": "2026-10-28",
+  "human_listening": "not_performed",
+  "no_speech_check": "not_performed",
+  "transient_check": "tool_candidates_only_requires_listening",
+  "loop_audition": "not_performed",
+  "master": {
+    "integrated_lufs": -23.1,
+    "true_peak_dbfs": -12.0,
+    "log": "evidence/audio/nature-ocean-01-master-loudness.log",
+    "sample_peak_dbfs": -12.000000253286988
+  },
+  "distribution": {
+    "integrated_lufs": -23.5,
+    "true_peak_dbfs": -12.2,
+    "log": "evidence/audio/nature-ocean-01-distribution-loudness.log",
+    "sample_peak_dbfs": -12.201097679267953
+  },
+  "loop_tool_check": {
+    "boundary_step": 0.009181737899780273,
+    "internal_step_p999": 0.06406188368797228,
+    "not_outlying": true,
+    "method": "boundary vs internal sample increments; three cycles algebraically concatenate identical wrap junctions; not a perceptual verdict",
+    "continuous_loops_to_audition": 3
+  },
+  "prominent_windows_seconds": [
+    31.8,
+    34.800000000000004,
+    31.900000000000002,
+    14.200000000000001,
+    34.5
+  ],
+  "tool_pass": true
+}

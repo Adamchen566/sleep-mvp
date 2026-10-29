@@ -1,0 +1,35 @@
+{
+  "content_id": "nature-forest-02",
+  "date": "2026-10-28",
+  "human_listening": "not_performed",
+  "no_speech_check": "not_performed",
+  "transient_check": "tool_candidates_only_requires_listening",
+  "loop_audition": "not_performed",
+  "master": {
+    "integrated_lufs": -21.5,
+    "true_peak_dbfs": -11.3,
+    "log": "evidence/audio/nature-forest-02-master-loudness.log",
+    "sample_peak_dbfs": -12.000000253286988
+  },
+  "distribution": {
+    "integrated_lufs": -22.8,
+    "true_peak_dbfs": -12.0,
+    "log": "evidence/audio/nature-forest-02-distribution-loudness.log",
+    "sample_peak_dbfs": -12.023080957511084
+  },
+  "loop_tool_check": {
+    "boundary_step": 0.008703827857971191,
+    "internal_step_p999": 0.17027955234050807,
+    "not_outlying": true,
+    "method": "boundary vs internal sample increments; three cycles algebraically concatenate identical wrap junctions; not a perceptual verdict",
+    "continuous_loops_to_audition": 3
+  },
+  "prominent_windows_seconds": [
+    6.9,
+    16.5,
+    17.2,
+    17.400000000000002,
+    47.6
+  ],
+  "tool_pass": true
+}

@@ -1,0 +1,9 @@
+{
+  "changes": [
+    ".tools/android-paths.json: JDK relocated to D:/sleep/.tools/jdk",
+    "docs/内容搜集与制作任务书.md: active project path updated"
+  ],
+  "external_android_sdk_retained": "E:\\sleep-mvp-tools-01a17c09\\sdk",
+  "external_gradle_cache_retained": "E:\\sleep-mvp-tools-01a17c09\\gradle-cache",
+  "original_backup": "C:\\Users\\20563\\.codex\\visualizations\\2026\\10\\27\\01a17c09-cc64-71c2-829b-830f971e977f\\sleep-mvp"
+}

@@ -1,0 +1,16 @@
+# 文档导航
+
+日常从主工程 D:\sleep/README.md 开始。下面按工作目的查找；历史阶段审批材料保留在 .opc/stages，未因目录整理改写。
+
+| 分类 | 文件 | 怎么用 |
+| --- | --- | --- |
+| 产品 | [个性化推荐方案](product/个性化推荐方案.md) | 理解推荐目标、假设及迭代思路；实际接入状态看开发说明 |
+| 内容制作 | [内容搜集与制作任务书](content/内容搜集与制作任务书.md) | 搜集/制作声音、准备来源和许可；加工工作区是 content-work |
+| GitHub 同步 | [个人私有仓库](development/GitHub私有仓库同步.md) | 上传范围、后续推送与换电脑恢复 |
+| 开发运行 | [DeepSeek 推荐接入](development/DeepSeek推荐接入.md) | 配置、调用限制、失败回退及真实验证状态 |
+| 部署准备 | [家庭 PC 内测部署步骤](deployment/家庭PC内测部署步骤.md) | 后续恢复部署时使用；当前已选择跳过，未执行公网部署 |
+| 调研 | [问卷报告说明](research/README.md) | 本地保存的原始问卷报告，保留隐私和原内容 |
+| 设计参考 | [设计 v1.2](design-reference-v12/frontend-design.md) | 当前界面的视觉依据；原型能力不能冒充真实后台能力 |
+| 实施历史 | [superpowers/plans](superpowers/plans) | 阶段内技术实施计划，不代替 OPC 审批和实际验证 |
+
+素材有三层：content-work 是制作/证据；apps/client/public/content-test 是 App 实际接入资源；apps/client/src/data 是界面目录索引。没有加入后两者的新增制作内容不计作当前已上线内容。

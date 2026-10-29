@@ -1,0 +1,368 @@
+{
+  "date": "2026-10-28 Australia/Sydney",
+  "checks": [
+    {
+      "name": "New content starts real playback: nature-rain-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: nature-rain-01",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: nature-rain-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: nature-rain-02",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: nature-ocean-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: nature-ocean-01",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: nature-ocean-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: nature-ocean-02",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: nature-stream-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: nature-stream-01",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: nature-stream-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: nature-stream-02",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: nature-forest-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: nature-forest-01",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: nature-forest-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: nature-forest-02",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: nature-wind-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: nature-wind-01",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: nature-wind-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: nature-wind-02",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: nature-fire-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: nature-fire-01",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: nature-fire-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: nature-fire-02",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: asmr-tapping-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: asmr-tapping-01",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: asmr-tapping-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: asmr-tapping-02",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: asmr-pages-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: asmr-pages-01",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: asmr-pages-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: asmr-pages-02",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: asmr-brushing-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: asmr-brushing-01",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: asmr-brushing-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: asmr-brushing-02",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: asmr-writing-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: asmr-writing-01",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: asmr-writing-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: asmr-writing-02",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: noise-white-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: noise-white-01",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: noise-white-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: noise-white-02",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: noise-pink-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: noise-pink-01",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: noise-pink-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: noise-pink-02",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: noise-brown-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: noise-brown-01",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: noise-brown-02",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: noise-brown-02",
+      "passed": true
+    },
+    {
+      "name": "New content starts real playback: interview-arts-01",
+      "passed": true
+    },
+    {
+      "name": "Decoded cache stays bounded: interview-arts-01",
+      "passed": true
+    },
+    {
+      "name": "49minute interview still streams with no full decode",
+      "passed": true
+    },
+    {
+      "name": "Engine pause retains deadline progression",
+      "passed": true
+    },
+    {
+      "name": "Streaming resumes actual playback position",
+      "passed": true
+    },
+    {
+      "name": "Original interview attribution is still available",
+      "passed": true
+    },
+    {
+      "name": "The new surface mixes real streaming and buffered audio",
+      "passed": true
+    },
+    {
+      "name": "Timer stops both playback types",
+      "passed": true
+    },
+    {
+      "name": "Manuscript remains complete and honest: knowledge-technology-01",
+      "passed": true
+    },
+    {
+      "name": "Manuscript remains complete and honest: knowledge-technology-02",
+      "passed": true
+    },
+    {
+      "name": "Manuscript remains complete and honest: knowledge-economy-01",
+      "passed": true
+    },
+    {
+      "name": "Manuscript remains complete and honest: knowledge-economy-02",
+      "passed": true
+    },
+    {
+      "name": "Manuscript remains complete and honest: knowledge-business-01",
+      "passed": true
+    },
+    {
+      "name": "Manuscript remains complete and honest: knowledge-business-02",
+      "passed": true
+    },
+    {
+      "name": "Manuscript remains complete and honest: knowledge-history-01",
+      "passed": true
+    },
+    {
+      "name": "Manuscript remains complete and honest: knowledge-history-02",
+      "passed": true
+    },
+    {
+      "name": "Manuscript remains complete and honest: knowledge-science-01",
+      "passed": true
+    },
+    {
+      "name": "Manuscript remains complete and honest: knowledge-science-02",
+      "passed": true
+    },
+    {
+      "name": "Manuscript remains complete and honest: fiction-daily-01",
+      "passed": true
+    },
+    {
+      "name": "Manuscript remains complete and honest: fiction-daily-02",
+      "passed": true
+    },
+    {
+      "name": "Manuscript remains complete and honest: fiction-suspense-01",
+      "passed": true
+    },
+    {
+      "name": "Manuscript remains complete and honest: fiction-suspense-02",
+      "passed": true
+    },
+    {
+      "name": "Manuscript remains complete and honest: fiction-horror-01",
+      "passed": true
+    },
+    {
+      "name": "Manuscript remains complete and honest: fiction-horror-02",
+      "passed": true
+    },
+    {
+      "name": "Recipe retains its independent audio IDs: recipe-rain-reading",
+      "passed": true
+    },
+    {
+      "name": "Recipe retains its independent audio IDs: recipe-ocean-rest",
+      "passed": true
+    },
+    {
+      "name": "Recipe retains its independent audio IDs: recipe-forest-stream",
+      "passed": true
+    },
+    {
+      "name": "Recipe retains its independent audio IDs: recipe-fire-writing",
+      "passed": true
+    },
+    {
+      "name": "Recipe retains its independent audio IDs: recipe-soft-brushing",
+      "passed": true
+    },
+    {
+      "name": "Recipe retains its independent audio IDs: recipe-tapping-wind",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime exceptions",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "played": [
+    "nature-rain-01",
+    "nature-rain-02",
+    "nature-ocean-01",
+    "nature-ocean-02",
+    "nature-stream-01",
+    "nature-stream-02",
+    "nature-forest-01",
+    "nature-forest-02",
+    "nature-wind-01",
+    "nature-wind-02",
+    "nature-fire-01",
+    "nature-fire-02",
+    "asmr-tapping-01",
+    "asmr-tapping-02",
+    "asmr-pages-01",
+    "asmr-pages-02",
+    "asmr-brushing-01",
+    "asmr-brushing-02",
+    "asmr-writing-01",
+    "asmr-writing-02",
+    "noise-white-01",
+    "noise-white-02",
+    "noise-pink-01",
+    "noise-pink-02",
+    "noise-brown-01",
+    "noise-brown-02",
+    "interview-arts-01"
+  ],
+  "passed": true
+}

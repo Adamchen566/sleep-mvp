@@ -1,0 +1,309 @@
+{
+  "date": "2026-10-28 Australia/Sydney",
+  "scope": "30-minute headless Windows Chrome audio rendering; no phone, screen-lock or physical listening evidence",
+  "samples": [
+    {
+      "wall_elapsed_seconds": 0.0,
+      "status": "playing",
+      "revision": 3,
+      "layers": [
+        {
+          "contentId": "rain",
+          "gain": 0.65,
+          "loop": true
+        },
+        {
+          "contentId": "waves",
+          "gain": 0.5,
+          "loop": true
+        },
+        {
+          "contentId": "brown",
+          "gain": 0.5,
+          "loop": true
+        }
+      ],
+      "remainingMs": 1799891,
+      "durationMs": 1800000,
+      "previewing": false,
+      "error": null,
+      "contextState": "running",
+      "soundingTracks": 3,
+      "contextTime": 0.192,
+      "masterGain": 1
+    },
+    {
+      "wall_elapsed_seconds": 30.0,
+      "status": "playing",
+      "revision": 3,
+      "layers": [
+        {
+          "contentId": "rain",
+          "gain": 0.65,
+          "loop": true
+        },
+        {
+          "contentId": "waves",
+          "gain": 0.5,
+          "loop": true
+        },
+        {
+          "contentId": "brown",
+          "gain": 0.5,
+          "loop": true
+        }
+      ],
+      "remainingMs": 1769881,
+      "durationMs": 1800000,
+      "previewing": false,
+      "error": null,
+      "contextState": "running",
+      "soundingTracks": 3,
+      "contextTime": 30.2,
+      "masterGain": 1
+    },
+    {
+      "wall_elapsed_seconds": 60.01600000006147,
+      "status": "playing",
+      "revision": 3,
+      "layers": [
+        {
+          "contentId": "rain",
+          "gain": 0.65,
+          "loop": true
+        },
+        {
+          "contentId": "waves",
+          "gain": 0.5,
+          "loop": true
+        },
+        {
+          "contentId": "brown",
+          "gain": 0.5,
+          "loop": true
+        }
+      ],
+      "remainingMs": 1739885,
+      "durationMs": 1800000,
+      "previewing": false,
+      "error": null,
+      "contextState": "running",
+      "soundingTracks": 3,
+      "contextTime": 60.21066666666667,
+      "masterGain": 1
+    },
+    {
+      "wall_elapsed_seconds": 90.03100000019185,
+      "status": "playing",
+      "revision": 3,
+      "layers": [
+        {
+          "contentId": "rain",
+          "gain": 0.65,
+          "loop": true
+        },
+        {
+          "contentId": "waves",
+          "gain": 0.5,
+          "loop": true
+        },
+        {
+          "contentId": "brown",
+          "gain": 0.5,
+          "loop": true
+        }
+      ],
+      "remainingMs": 1709886,
+      "durationMs": 1800000,
+      "previewing": false,
+      "error": null,
+      "contextState": "running",
+      "soundingTracks": 3,
+      "contextTime": 90.232,
+      "masterGain": 1
+    },
+    {
+      "wall_elapsed_seconds": 120.04700000002049,
+      "status": "playing",
+      "revision": 3,
+      "layers": [
+        {
+          "contentId": "rain",
+          "gain": 0.65,
+          "loop": true
+        },
+        {
+          "contentId": "waves",
+          "gain": 0.5,
+          "loop": true
+        },
+        {
+          "contentId": "brown",
+          "gain": 0.5,
+          "loop": true
+        }
+      ],
+      "remainingMs": 1679890,
+      "durationMs": 1800000,
+      "previewing": false,
+      "error": null,
+      "contextState": "running",
+      "soundingTracks": 3,
+      "contextTime": 120.24,
+      "masterGain": 1
+    },
+    {
+      "wall_elapsed_seconds": 150.0470000000205,
+      "status": "playing",
+      "revision": 3,
+      "layers": [
+        {
+          "contentId": "rain",
+          "gain": 0.65,
+          "loop": true
+        },
+        {
+          "contentId": "waves",
+          "gain": 0.5,
+          "loop": true
+        },
+        {
+          "contentId": "brown",
+          "gain": 0.5,
+          "loop": true
+        }
+      ],
+      "remainingMs": 1649893,
+      "durationMs": 1800000,
+      "previewing": false,
+      "error": null,
+      "contextState": "running",
+      "soundingTracks": 3,
+      "contextTime": 150.25066666666666,
+      "masterGain": 1
+    },
+    {
+      "wall_elapsed_seconds": 180.06300000008196,
+      "status": "playing",
+      "revision": 3,
+      "layers": [
+        {
+          "contentId": "rain",
+          "gain": 0.65,
+          "loop": true
+        },
+        {
+          "contentId": "waves",
+          "gain": 0.5,
+          "loop": true
+        },
+        {
+          "contentId": "brown",
+          "gain": 0.5,
+          "loop": true
+        }
+      ],
+      "remainingMs": 1619882,
+      "durationMs": 1800000,
+      "previewing": false,
+      "error": null,
+      "contextState": "running",
+      "soundingTracks": 3,
+      "contextTime": 180.26133333333334,
+      "masterGain": 1
+    },
+    {
+      "wall_elapsed_seconds": 210.0779999999795,
+      "status": "playing",
+      "revision": 3,
+      "layers": [
+        {
+          "contentId": "rain",
+          "gain": 0.65,
+          "loop": true
+        },
+        {
+          "contentId": "waves",
+          "gain": 0.5,
+          "loop": true
+        },
+        {
+          "contentId": "brown",
+          "gain": 0.5,
+          "loop": true
+        }
+      ],
+      "remainingMs": 1589887,
+      "durationMs": 1800000,
+      "previewing": false,
+      "error": null,
+      "contextState": "running",
+      "soundingTracks": 3,
+      "contextTime": 210.272,
+      "masterGain": 1
+    },
+    {
+      "wall_elapsed_seconds": 240.09400000004098,
+      "status": "playing",
+      "revision": 3,
+      "layers": [
+        {
+          "contentId": "rain",
+          "gain": 0.65,
+          "loop": true
+        },
+        {
+          "contentId": "waves",
+          "gain": 0.5,
+          "loop": true
+        },
+        {
+          "contentId": "brown",
+          "gain": 0.5,
+          "loop": true
+        }
+      ],
+      "remainingMs": 1559889,
+      "durationMs": 1800000,
+      "previewing": false,
+      "error": null,
+      "contextState": "running",
+      "soundingTracks": 3,
+      "contextTime": 240.28,
+      "masterGain": 1
+    },
+    {
+      "wall_elapsed_seconds": 270.10900000017136,
+      "status": "playing",
+      "revision": 3,
+      "layers": [
+        {
+          "contentId": "rain",
+          "gain": 0.65,
+          "loop": true
+        },
+        {
+          "contentId": "waves",
+          "gain": 0.5,
+          "loop": true
+        },
+        {
+          "contentId": "brown",
+          "gain": 0.5,
+          "loop": true
+        }
+      ],
+      "remainingMs": 1529692,
+      "durationMs": 1800000,
+      "previewing": false,
+      "error": null,
+      "contextState": "running",
+      "soundingTracks": 3,
+      "contextTime": 270.312,
+      "masterGain": 1
+    }
+  ],
+  "complete": false,
+  "passed": null,
+  "interrupted_for": "User prioritized frontend language and immediate browser preview; a partial run is not a 30-minute pass"
+}

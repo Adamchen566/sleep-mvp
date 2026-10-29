@@ -1,0 +1,35 @@
+{
+  "content_id": "noise-white-02",
+  "date": "2026-10-28",
+  "human_listening": "not_performed",
+  "no_speech_check": "not_performed",
+  "transient_check": "tool_candidates_only_requires_listening",
+  "loop_audition": "not_performed",
+  "master": {
+    "integrated_lufs": -20.9,
+    "true_peak_dbfs": -11.6,
+    "log": "evidence/audio/noise-white-02-master-loudness.log",
+    "sample_peak_dbfs": -11.999996131132004
+  },
+  "distribution": {
+    "integrated_lufs": -21.4,
+    "true_peak_dbfs": -12.4,
+    "log": "evidence/audio/noise-white-02-distribution-loudness.log",
+    "sample_peak_dbfs": -12.441883949914443
+  },
+  "loop_tool_check": {
+    "boundary_step": 0.10384845733642578,
+    "internal_step_p999": 0.1985808653831489,
+    "not_outlying": true,
+    "method": "boundary vs internal sample increments; three cycles algebraically concatenate identical wrap junctions; not a perceptual verdict",
+    "continuous_loops_to_audition": 3
+  },
+  "prominent_windows_seconds": [
+    81.7,
+    25.900000000000002,
+    21.8,
+    7.9,
+    111.9
+  ],
+  "tool_pass": true
+}

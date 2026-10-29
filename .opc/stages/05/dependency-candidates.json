@@ -1,0 +1,112 @@
+{
+  "date": "2026-10-28 Australia/Sydney",
+  "workspace_requested": "D:/sleep",
+  "working_project": "C:\\Users\\20563\\.codex\\visualizations\\2026\\10\\27\\01a17c09-cc64-71c2-829b-830f971e977f\\sleep-mvp",
+  "resolved_project": "E:\\Relocated\\.codex\\visualizations\\2026\\10\\27\\01a17c09-cc64-71c2-829b-830f971e977f\\sleep-mvp",
+  "registry": [
+    {
+      "package": "react",
+      "version": "19.3.1",
+      "engines": {
+        "node": ">=0.10.0"
+      },
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/react/latest"
+    },
+    {
+      "package": "react-dom",
+      "version": "19.3.1",
+      "engines": null,
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/react-dom/latest"
+    },
+    {
+      "package": "vite",
+      "version": "8.3.5",
+      "engines": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/vite/latest"
+    },
+    {
+      "package": "typescript",
+      "version": "7.0.2",
+      "engines": {
+        "node": ">=16.20.0"
+      },
+      "license": "Apache-2.0",
+      "source": "https://registry.npmjs.org/typescript/latest"
+    },
+    {
+      "package": "@capacitor/core",
+      "version": "8.5.3",
+      "engines": null,
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@capacitor%2Fcore/latest"
+    },
+    {
+      "package": "@capacitor/android",
+      "version": "8.5.3",
+      "engines": null,
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@capacitor%2Fandroid/latest"
+    },
+    {
+      "package": "@capacitor/cli",
+      "version": "8.5.3",
+      "engines": {
+        "node": ">=22.0.0"
+      },
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@capacitor%2Fcli/latest"
+    },
+    {
+      "package": "fastify",
+      "version": "5.12.7",
+      "engines": null,
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/fastify/latest"
+    },
+    {
+      "package": "better-sqlite3",
+      "version": "13.0.3",
+      "engines": {
+        "node": ">=22"
+      },
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/better-sqlite3/latest"
+    },
+    {
+      "package": "ws",
+      "version": "8.22.0",
+      "engines": {
+        "node": ">=10.0.0"
+      },
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/ws/latest"
+    },
+    {
+      "package": "vitest",
+      "version": "5.0.5",
+      "engines": {
+        "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+      },
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/vitest/latest"
+    }
+  ],
+  "maven": [
+    {
+      "source": "https://dl.google.com/dl/android/maven2/androidx/media3/media3-exoplayer/maven-metadata.xml",
+      "latest_stable": "1.11.1"
+    },
+    {
+      "source": "https://repo.maven.apache.org/maven2/com/squareup/okhttp3/okhttp/maven-metadata.xml",
+      "latest_stable": "5.5.1"
+    }
+  ],
+  "installed_packages": false,
+  "installed_android_sdk": false,
+  "note": "Read-only public version metadata; candidates, not a validated dependency lock."
+}

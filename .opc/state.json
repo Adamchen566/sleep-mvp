@@ -1,0 +1,527 @@
+{
+  "schema_version": 1,
+  "suite_version": "1.1.0",
+  "name": "睡眠 App（暂名：眠屿）",
+  "project_type": "consumer",
+  "stage": "06",
+  "status": "running",
+  "approval_mode": "each-stage",
+  "created_at": "2026-10-27T06:27:35.287390+00:00",
+  "records": {
+    "00": {
+      "submission_id": "2f9e618cfbe3b245",
+      "submitted_at": "2026-10-27T22:51:06.025495+00:00",
+      "snapshot": {
+        ".opc/changes/20261028-expanded-scope/00-before-change-approval.md": "078c86599757384d1822c39903ac4eff81be2a7df9704447dd108d5245526b88",
+        ".opc/changes/20261028-expanded-scope/00-before-change-idea.md": "ff0a1e1d99d02463b38abf7f24e5c2c90553663f6a792deaaf57f7e4940db6b5",
+        ".opc/changes/20261028-expanded-scope/change-request.md": "9474cdf587e5d3668f652be467ac6f308d4cadf2767a01481ae119fe68dec3d0",
+        ".opc/changes/20261028-expanded-scope/generation-cost-scenario.md": "b0e7443b364c42c2b6ec4fbd8563363f61713969336dd155d5c18539d4de07ae",
+        ".opc/changes/20261028-expanded-scope/resource-and-rights-review.md": "2271c9ba4a376712af409d2ddf18b218848deb06c27f69e6d7bf9bf41f364c09",
+        ".opc/stages/00/approval.md": "eae2a75682f3ec80d07db3808a630feca72e1f43cc116ce283ce7aefec4c0ed4",
+        ".opc/stages/00/idea.md": "802739d5316dc8ddcfaf1235e4a41e526f6d3681456e4a736407eec7ea05807a"
+      },
+      "decision": {
+        "actor": "用户",
+        "source": "本聊天：00-v0.3范围变更提交后的用户直接确认",
+        "quote": "确认",
+        "time": "2026-10-27T23:17:57.484546+00:00",
+        "value": "APPROVE"
+      }
+    },
+    "01": {
+      "submission_id": "8de9a9cbfd131e2a",
+      "submitted_at": "2026-10-27T23:22:09.691840+00:00",
+      "snapshot": {
+        ".opc/changes/20261028-expanded-scope/change-request.md": "9474cdf587e5d3668f652be467ac6f308d4cadf2767a01481ae119fe68dec3d0",
+        ".opc/changes/20261028-expanded-scope/generation-cost-scenario.md": "b0e7443b364c42c2b6ec4fbd8563363f61713969336dd155d5c18539d4de07ae",
+        ".opc/changes/20261028-expanded-scope/resource-and-rights-review.md": "2271c9ba4a376712af409d2ddf18b218848deb06c27f69e6d7bf9bf41f364c09",
+        ".opc/evidence/survey-9-20261028/binding-note.md": "be6a2589c919560046e6f5acea038c8116e8b90bbd4658824d862fbcd9bf102c",
+        ".opc/evidence/survey-9-20261028/survey-9-response-tables-20261028.json": "df4ccb584abdb2ba1649e9b37ad02de8f965f91ba9cd6cec307e14f9529787d3",
+        ".opc/evidence/survey-9-20261028/survey-review-20261028.md": "e9ca8610f1a537e9df2d17306c38b0563c570db300b135b2eb11c08abc55f383",
+        ".opc/stages/01/approval.md": "c91c21182f95ea53a3852a7f197688b4d421418adc61fc2b69124f00e171c53c",
+        ".opc/stages/01/competitor-review.md": "a69b8ddc6acc5de4b3b2f1040683e57c14fbacfc106aa6d0a2811a26701bf43a",
+        ".opc/stages/01/content-cost-feasibility.md": "b3c83717f9c67ce92a4836fc4c6040032da0acd0536b8298126ccd29a53d3c8e",
+        ".opc/stages/01/online-questionnaire-20261028.txt": "eaf9eec2f350391916105c80aa6ea8eb563b46bb248010bf10b857d5c5656aa7",
+        ".opc/stages/01/online-questionnaire-browser-observations-20261028.md": "d7cb3ee02d210d6c0165de1182c8b04ccbc0e70b8341781f97ca0c4cc439e278",
+        ".opc/stages/01/online-questionnaire-form-metadata-20261028.json": "1a4f3c8f776981296cb33b941d1046edafa8b5a65aced5d2fe1cd169a8e57877",
+        ".opc/stages/01/platform-analysis.md": "2238a2c1f09eb9d937038a6359e9e538a49d043b09d8a94186ebb3fbf9b70b6a",
+        ".opc/stages/01/platform-feasibility.md": "84fc37bd1ec9d6ca31b426c10910cf045a545d0edbd68d636fc62b53b47a26c6",
+        ".opc/stages/01/questionnaire-guide.md": "4c86ea2841d38a566a6dcc9e269b29dbf528980f5a5b6470e9fd6503917c5451",
+        ".opc/stages/01/questionnaire-review.md": "17dd4e9e6c1bfd12f95eca9ad58354b9ddfd3de1e91d16b1144ae5ee8ac09ca2",
+        ".opc/stages/01/questionnaire.md": "c652d4baf8c054a363a212876fb5dddef33a3d5ace080e0792dd43639c8e4517",
+        ".opc/stages/01/research.md": "f8cca09e6c3735b92b375d9a65aadd1aa5e3411eb3f2c0fbf8d1c5987220bfa1",
+        ".opc/stages/01/sources.md": "236e192f657d7a7060bb0881fe93a2811b98eadd76435938b743ed43ca1a50c6"
+      },
+      "decision": {
+        "actor": "用户",
+        "source": "本聊天对01-v1.4的明确确认；正文及结论哈希不变，证据改绑同字节独立副本，详见binding-note.md",
+        "quote": "确认01",
+        "time": "2026-10-27T23:22:12.965449+00:00",
+        "value": "APPROVE"
+      }
+    },
+    "02": {
+      "submission_id": "4f9f6323a4e0f568",
+      "submitted_at": "2026-10-27T23:24:26.701512+00:00",
+      "snapshot": {
+        ".opc/changes/20261028-expanded-scope/change-request.md": "9474cdf587e5d3668f652be467ac6f308d4cadf2767a01481ae119fe68dec3d0",
+        ".opc/changes/20261028-expanded-scope/generation-cost-scenario.md": "b0e7443b364c42c2b6ec4fbd8563363f61713969336dd155d5c18539d4de07ae",
+        ".opc/changes/20261028-expanded-scope/resource-and-rights-review.md": "2271c9ba4a376712af409d2ddf18b218848deb06c27f69e6d7bf9bf41f364c09",
+        ".opc/stages/02/approval.md": "0dcbdc18785f45557d6ee84a0cf3eed5d6aa41b612e20a6391d32af46094d9f1",
+        ".opc/stages/02/core-loop.md": "cc75ebd7cfaf8090309529fc5eb0cb82581f9a27374f9ad33bda9bc40b78299b",
+        ".opc/stages/02/discussion.md": "8784aa70a3fd64fd1a09935ceab035af58b5ec4406ebfc37880b6398e01c7b1e",
+        ".opc/stages/02/survey-9-response-tables-20261028.json": "df4ccb584abdb2ba1649e9b37ad02de8f965f91ba9cd6cec307e14f9529787d3",
+        ".opc/stages/02/survey-review-20261028.md": "e9ca8610f1a537e9df2d17306c38b0563c570db300b135b2eb11c08abc55f383"
+      },
+      "decision": {
+        "actor": "用户",
+        "source": "本聊天：02-v2差异复核方案提交后用户明确批准",
+        "quote": "确认02",
+        "time": "2026-10-27T23:39:59.851363+00:00",
+        "value": "APPROVE"
+      }
+    },
+    "03": {
+      "submission_id": "9d0800d3cc5ed940",
+      "submitted_at": "2026-10-27T23:47:43.578433+00:00",
+      "snapshot": {
+        ".opc/changes/20261028-expanded-scope/change-request.md": "9474cdf587e5d3668f652be467ac6f308d4cadf2767a01481ae119fe68dec3d0",
+        ".opc/changes/20261028-expanded-scope/generation-cost-scenario.md": "b0e7443b364c42c2b6ec4fbd8563363f61713969336dd155d5c18539d4de07ae",
+        ".opc/changes/20261028-expanded-scope/resource-and-rights-review.md": "2271c9ba4a376712af409d2ddf18b218848deb06c27f69e6d7bf9bf41f364c09",
+        ".opc/stages/03/approval.md": "9e4540be75a3e97f37d3db5ec358756b64b5a1b17ac18c0bda2723f57c132f80",
+        ".opc/stages/03/content-catalog-proposal.md": "44cea217a1495f90ea85d1bd5351cba57e04cdbe98cd8f7a2c883e5a9e0afd71",
+        ".opc/stages/03/discussion.md": "2056e0f4d1a40a9ca895550176853dfc7aff58f750eefb8156716cf338caa214",
+        ".opc/stages/03/mvp-scope.md": "f4b93b478641222756bfaa34dc3a35eda184555fdd6dd536dfa128532173c0cf"
+      },
+      "decision": {
+        "actor": "用户",
+        "source": "本聊天：03-v1首版范围完整汇总并提交后的用户明确批准",
+        "quote": "确认03",
+        "time": "2026-10-27T23:48:44.422788+00:00",
+        "value": "APPROVE"
+      }
+    },
+    "04": {
+      "submission_id": "0b4b32a581f64957",
+      "submitted_at": "2026-10-28T00:38:20.259658+00:00",
+      "snapshot": {
+        ".opc/changes/20261028-expanded-scope/generation-cost-scenario.md": "b0e7443b364c42c2b6ec4fbd8563363f61713969336dd155d5c18539d4de07ae",
+        ".opc/changes/20261028-expanded-scope/resource-and-rights-review.md": "2271c9ba4a376712af409d2ddf18b218848deb06c27f69e6d7bf9bf41f364c09",
+        ".opc/stages/04/approval.md": "83b4f34d5fd67e222e3a95b824739436d595b6bd45ee8b4ecaa648fbea8ee0bc",
+        ".opc/stages/04/defaults-and-sources.md": "2b6149181d8cf195babf9083d04382b6060a24f23927671ae254cc3f368a3e93",
+        ".opc/stages/04/discussion.md": "9bc99f24d91a8017bfdccc15040619d200e7889b6b6384e715afe0979f8e7771",
+        ".opc/stages/04/prd.md": "2e962c2433b867bc1809bcb04ea05aa4c477b4ad94595c6d93a7e42396bd52ac",
+        ".opc/stages/04/spec-consistency-check.json": "aa1a30d2baf4535eae288049532f034f967ec2f0ea5fd0e25e4b40f5d463091c",
+        ".opc/stages/04/spec.md": "1fcccb6b7811ab584d53eee8a7316e0cd468627eab2a67580a9eb27b50a6f629",
+        ".opc/stages/04/voice-options-20261028.md": "953f0ad3607f948bfb01b613823be77f321aa15afb5315585d5591b965335911"
+      },
+      "decision": {
+        "actor": "用户",
+        "source": "本聊天：04-v1需求规格和默认值完整汇总提交后的用户明确批准",
+        "quote": "确认04",
+        "time": "2026-10-28T00:41:57.253639+00:00",
+        "value": "APPROVE"
+      }
+    },
+    "05": {
+      "submission_id": "064184d350c7b5cc",
+      "submitted_at": "2026-10-28T02:34:50.146426+00:00",
+      "snapshot": {
+        ".opc/stages/05/approval.md": "d95c624975f4d92fe37ce612969aac5fe337e0243d0a29c6e5fa067c65f90d1e",
+        ".opc/stages/05/architecture.md": "def1b4d0a18c42324c33dcdae06c5decf8195d302f5e211e7ea7784e0815954d",
+        ".opc/stages/05/dependency-candidates.json": "6396d6a859191f3e0d0dcd540b64f61f003449216aef7d9add7cd6e903d6201b",
+        ".opc/stages/05/discussion.md": "068b67044006172b07896219e151c04c9dc99cf3624c8c208a68aab5b9aeefc5",
+        ".opc/stages/05/environment-audit.md": "62d6783a62c903fb6af744c7764783442ca0d0a7729015ef207303a760d9117d",
+        ".opc/stages/05/plan-coverage-check.json": "d8e2643e5ddf293d8d86aae39c8ab9432bcb597b3a9f60c3140119c3c7e6deb6",
+        ".opc/stages/05/tasks.md": "e33c213c01afac9d8d0ef9daaeb52b098e65c0e09793b174afb0550aa57b4987",
+        ".opc/stages/05/tts-comparison-20261028.md": "b7e6c977a576a2aa12b8d06e08306e50f1b5aa32ce19ffa3e09ffa1da5020b29",
+        ".opc/stages/05/tts-cost-comparison-20261028.json": "421541e29d18754ee3010a9231c2df08a2377574497a5f533d91fd51e888d3bb"
+      },
+      "decision": {
+        "actor": "用户",
+        "source": "本聊天：05-v1提交并展示可评审架构与任务后用户明确批准",
+        "quote": "确认05",
+        "time": "2026-10-28T02:36:16.935877+00:00",
+        "value": "APPROVE"
+      }
+    }
+  },
+  "history": [
+    {
+      "event": "decision",
+      "stage": "00",
+      "submission_id": "3db3ad4ed449177c",
+      "human": {
+        "actor": "用户",
+        "source": "本聊天：第00阶段提交后的直接回复",
+        "quote": "确认",
+        "time": "2026-10-27T06:31:00.904802+00:00",
+        "value": "APPROVE"
+      }
+    },
+    {
+      "event": "decision",
+      "stage": "01",
+      "submission_id": "10a5604adfe58f2b",
+      "human": {
+        "actor": "用户",
+        "source": "本聊天：第01阶段待审后的问卷补充要求",
+        "quote": "先做一份该软件的调查问卷",
+        "time": "2026-10-27T07:22:04.981562+00:00",
+        "value": "REVISE"
+      }
+    },
+    {
+      "event": "resubmit",
+      "stage": "01",
+      "previous": {
+        "submission_id": "10a5604adfe58f2b",
+        "submitted_at": "2026-10-27T06:41:09.422522+00:00",
+        "snapshot": {
+          ".opc/stages/01/approval.md": "76e4baf6deca2a5e049667e37c92d4b4304d201f9d0a53212a9ede210e00083f",
+          ".opc/stages/01/platform-analysis.md": "2238a2c1f09eb9d937038a6359e9e538a49d043b09d8a94186ebb3fbf9b70b6a",
+          ".opc/stages/01/research.md": "ebee48a75ec67b5cec82cdd1007b8b6c2847179f72dfa8b4286d0bed27a66073",
+          ".opc/stages/01/sources.md": "5fa29cd70b5dc70f6974c69abe03f5d138602237d597d28effd06586cd63945b"
+        },
+        "decision": {
+          "actor": "用户",
+          "source": "本聊天：第01阶段待审后的问卷补充要求",
+          "quote": "先做一份该软件的调查问卷",
+          "time": "2026-10-27T07:22:04.981562+00:00",
+          "value": "REVISE"
+        }
+      },
+      "time": "2026-10-27T07:25:31.456350+00:00"
+    },
+    {
+      "event": "decision",
+      "stage": "01",
+      "submission_id": "62379bf0cc24dde5",
+      "human": {
+        "actor": "用户",
+        "source": "本聊天：用户要求重设计问卷并指定渠道、年龄、频率、类型、功能、付费和选填手机号",
+        "quote": "重新设计调查问卷，问你从朋友圈/dy/xhs/blbl哪里来的，问年龄段，问助眠音使用频率，问助眠音频类型，问最想要什么功能，问付费意愿，你再补充。最后问手机号，选填",
+        "time": "2026-10-27T09:20:16.763487+00:00",
+        "value": "REVISE"
+      }
+    },
+    {
+      "event": "resubmit",
+      "stage": "01",
+      "previous": {
+        "submission_id": "62379bf0cc24dde5",
+        "submitted_at": "2026-10-27T07:25:31.456350+00:00",
+        "snapshot": {
+          ".opc/stages/01/approval.md": "08278bd5070e04157f481dcde2c7a1f5bc0ae2fbce52a6152533d43da28c285b",
+          ".opc/stages/01/platform-analysis.md": "2238a2c1f09eb9d937038a6359e9e538a49d043b09d8a94186ebb3fbf9b70b6a",
+          ".opc/stages/01/questionnaire-guide.md": "4b10054e99044bbe13d3ee447e9867cdf92292a5d44d009d4e4ebced40ca0042",
+          ".opc/stages/01/questionnaire.md": "699f2a2c24f1c9d91cddfc9c8f2fee79327353a5eb762d413ac4f4d9f7af04ba",
+          ".opc/stages/01/research.md": "4cb45388a60dad97d588e164dfdbac407e62c7386487ab30fc607a7c96776abf",
+          ".opc/stages/01/sources.md": "5fa29cd70b5dc70f6974c69abe03f5d138602237d597d28effd06586cd63945b"
+        },
+        "decision": {
+          "actor": "用户",
+          "source": "本聊天：用户要求重设计问卷并指定渠道、年龄、频率、类型、功能、付费和选填手机号",
+          "quote": "重新设计调查问卷，问你从朋友圈/dy/xhs/blbl哪里来的，问年龄段，问助眠音使用频率，问助眠音频类型，问最想要什么功能，问付费意愿，你再补充。最后问手机号，选填",
+          "time": "2026-10-27T09:20:16.763487+00:00",
+          "value": "REVISE"
+        }
+      },
+      "time": "2026-10-27T09:22:27.164341+00:00"
+    },
+    {
+      "event": "decision",
+      "stage": "01",
+      "submission_id": "df0eb6c8600b7548",
+      "human": {
+        "actor": "用户",
+        "source": "本聊天：问卷选项与题目修订要求",
+        "quote": "第四题选项可以加上百分比，第五题加上音乐类型，华语英语等分类，或者科普视频科技人文历史等，不要第六题，第七题不限制数量",
+        "time": "2026-10-27T09:28:57.118461+00:00",
+        "value": "REVISE"
+      }
+    },
+    {
+      "event": "resubmit",
+      "stage": "01",
+      "previous": {
+        "submission_id": "df0eb6c8600b7548",
+        "submitted_at": "2026-10-27T09:22:27.164341+00:00",
+        "snapshot": {
+          ".opc/stages/01/approval.md": "09784bc98d604e64f83a3fec1970bd6762ac56e18a85b3d54ae3c4cf48109e2e",
+          ".opc/stages/01/platform-analysis.md": "2238a2c1f09eb9d937038a6359e9e538a49d043b09d8a94186ebb3fbf9b70b6a",
+          ".opc/stages/01/questionnaire-guide.md": "862f4fcd5c8dd5e9efe119737a47c5f8ab569dd0af19e48f242c93fac059cc75",
+          ".opc/stages/01/questionnaire.md": "fe3cd33b3cca057956be63a4b76e291370986a8ce232bae96c71e5f9fa9d4329",
+          ".opc/stages/01/research.md": "760230de887109f63c848d4dd5cb5734130b4a175efee5389d43c508e9a6cff6",
+          ".opc/stages/01/sources.md": "5fa29cd70b5dc70f6974c69abe03f5d138602237d597d28effd06586cd63945b"
+        },
+        "decision": {
+          "actor": "用户",
+          "source": "本聊天：问卷选项与题目修订要求",
+          "quote": "第四题选项可以加上百分比，第五题加上音乐类型，华语英语等分类，或者科普视频科技人文历史等，不要第六题，第七题不限制数量",
+          "time": "2026-10-27T09:28:57.118461+00:00",
+          "value": "REVISE"
+        }
+      },
+      "time": "2026-10-27T09:29:52.321499+00:00"
+    },
+    {
+      "event": "reopen",
+      "stage": "00",
+      "reason": "用户明确要求回到00重新梳理idea，并逐个问题讨论",
+      "invalidated": {
+        "00": {
+          "submission_id": "3db3ad4ed449177c",
+          "submitted_at": "2026-10-27T06:29:31.965736+00:00",
+          "snapshot": {
+            ".opc/stages/00/approval.md": "7b66d851224c0981c5db6f4eaa86fdf010c76d4b80247cb73a0255e3004bc9f7",
+            ".opc/stages/00/idea.md": "32ddfae5d4c59949e2b888f02155c04630a59497820330378fb34d827c6303bc"
+          },
+          "decision": {
+            "actor": "用户",
+            "source": "本聊天：第00阶段提交后的直接回复",
+            "quote": "确认",
+            "time": "2026-10-27T06:31:00.904802+00:00",
+            "value": "APPROVE"
+          }
+        },
+        "01": {
+          "submission_id": "f895fdcef3288060",
+          "submitted_at": "2026-10-27T09:29:52.321499+00:00",
+          "snapshot": {
+            ".opc/stages/01/approval.md": "8ef3068f4066661017e00ee87969ef5432b1e0d2b09d72a4402cf1aba1346e37",
+            ".opc/stages/01/platform-analysis.md": "2238a2c1f09eb9d937038a6359e9e538a49d043b09d8a94186ebb3fbf9b70b6a",
+            ".opc/stages/01/questionnaire-guide.md": "4c86ea2841d38a566a6dcc9e269b29dbf528980f5a5b6470e9fd6503917c5451",
+            ".opc/stages/01/questionnaire.md": "cd8c899083a8ab6953ea6e2de711aa01c87de04e9b019115710f02be6330757b",
+            ".opc/stages/01/research.md": "3e636b7ba23cff3b84ddb012dae4927088d02bd5055d3f8b44aae34897ce23b6",
+            ".opc/stages/01/sources.md": "5fa29cd70b5dc70f6974c69abe03f5d138602237d597d28effd06586cd63945b"
+          }
+        }
+      },
+      "human": {
+        "actor": "用户",
+        "source": "本聊天：用户选择从00重新开始",
+        "quote": "00.跟我重新梳理这个idea",
+        "time": "2026-10-27T12:35:59.205113+00:00"
+      }
+    },
+    {
+      "event": "decision",
+      "stage": "00",
+      "submission_id": "ac5df968dc071b41",
+      "human": {
+        "actor": "用户",
+        "source": "本聊天：第00阶段汇总后用户直接确认并要求开启01",
+        "quote": "确认00,下一步分析https://v.wjx.cn/vm/QC6Uhro.aspx# 这个问卷是否合适,并开启01",
+        "time": "2026-10-27T13:06:53.180118+00:00",
+        "value": "APPROVE"
+      }
+    },
+    {
+      "event": "decision",
+      "stage": "01",
+      "submission_id": "60d179c6630a1d29",
+      "human": {
+        "actor": "用户",
+        "source": "本聊天：第01阶段研究汇总后的明确批准",
+        "quote": "确认01,开启02",
+        "time": "2026-10-27T13:47:22.631046+00:00",
+        "value": "APPROVE"
+      }
+    },
+    {
+      "event": "decision",
+      "stage": "02",
+      "submission_id": "2e3c64b4ac02a070",
+      "human": {
+        "actor": "用户",
+        "source": "本聊天：02方案提交展示后的用户明确批准",
+        "quote": "确认02",
+        "time": "2026-10-27T22:39:04.168933+00:00",
+        "value": "APPROVE"
+      }
+    },
+    {
+      "event": "reopen",
+      "stage": "00",
+      "reason": "用户将已批准的首发单端约束改为安卓APK与网页双端，并扩展混音及内容范围；保留既有文档，只审受影响差异",
+      "invalidated": {
+        "00": {
+          "submission_id": "ac5df968dc071b41",
+          "submitted_at": "2026-10-27T13:04:51.864931+00:00",
+          "snapshot": {
+            ".opc/stages/00/approval.md": "078c86599757384d1822c39903ac4eff81be2a7df9704447dd108d5245526b88",
+            ".opc/stages/00/idea.md": "ff0a1e1d99d02463b38abf7f24e5c2c90553663f6a792deaaf57f7e4940db6b5"
+          },
+          "decision": {
+            "actor": "用户",
+            "source": "本聊天：第00阶段汇总后用户直接确认并要求开启01",
+            "quote": "确认00,下一步分析https://v.wjx.cn/vm/QC6Uhro.aspx# 这个问卷是否合适,并开启01",
+            "time": "2026-10-27T13:06:53.180118+00:00",
+            "value": "APPROVE"
+          }
+        },
+        "01": {
+          "submission_id": "60d179c6630a1d29",
+          "submitted_at": "2026-10-27T13:45:05.025694+00:00",
+          "snapshot": {
+            ".opc/stages/01/approval.md": "a238287bb5e2fe874afb515898cd81dc8bdc4d7d4e9f58d6580b9fb533cdf104",
+            ".opc/stages/01/competitor-review.md": "a69b8ddc6acc5de4b3b2f1040683e57c14fbacfc106aa6d0a2811a26701bf43a",
+            ".opc/stages/01/content-cost-feasibility.md": "ea865e93fae32c6ce08dadc3b0744528b060ccade21f3ec87aef853eb716a287",
+            ".opc/stages/01/online-questionnaire-20261028.txt": "eaf9eec2f350391916105c80aa6ea8eb563b46bb248010bf10b857d5c5656aa7",
+            ".opc/stages/01/online-questionnaire-browser-observations-20261028.md": "d7cb3ee02d210d6c0165de1182c8b04ccbc0e70b8341781f97ca0c4cc439e278",
+            ".opc/stages/01/online-questionnaire-form-metadata-20261028.json": "1a4f3c8f776981296cb33b941d1046edafa8b5a65aced5d2fe1cd169a8e57877",
+            ".opc/stages/01/platform-analysis.md": "2238a2c1f09eb9d937038a6359e9e538a49d043b09d8a94186ebb3fbf9b70b6a",
+            ".opc/stages/01/platform-feasibility.md": "d4c6889eae5690f72db63e3043813351ccd97c3b44c7a71700e1e087ecebaf52",
+            ".opc/stages/01/questionnaire-guide.md": "4c86ea2841d38a566a6dcc9e269b29dbf528980f5a5b6470e9fd6503917c5451",
+            ".opc/stages/01/questionnaire-review.md": "17dd4e9e6c1bfd12f95eca9ad58354b9ddfd3de1e91d16b1144ae5ee8ac09ca2",
+            ".opc/stages/01/questionnaire.md": "c652d4baf8c054a363a212876fb5dddef33a3d5ace080e0792dd43639c8e4517",
+            ".opc/stages/01/research.md": "0f0374a7ec5bbdff960f537de31b4d4426349fdbf6b99046fb937cbb670cd95e",
+            ".opc/stages/01/sources.md": "236e192f657d7a7060bb0881fe93a2811b98eadd76435938b743ed43ca1a50c6"
+          },
+          "decision": {
+            "actor": "用户",
+            "source": "本聊天：第01阶段研究汇总后的明确批准",
+            "quote": "确认01,开启02",
+            "time": "2026-10-27T13:47:22.631046+00:00",
+            "value": "APPROVE"
+          }
+        },
+        "02": {
+          "submission_id": "2e3c64b4ac02a070",
+          "submitted_at": "2026-10-27T22:38:08.241041+00:00",
+          "snapshot": {
+            ".opc/stages/02/approval.md": "b2554f04bf93c6505c522457b32b8059a9816a76792fe02fdd2d394fea00798c",
+            ".opc/stages/02/core-loop.md": "6636ab0f711a29285e730b0dbaf0f32b5e684bc854003b63f3f5c1b5c1feb40c",
+            ".opc/stages/02/discussion.md": "1547826dbd45364377d2fa09e7fea1e9fb8c8f831d428d2444398aa803e18e80",
+            ".opc/stages/02/survey-9-response-tables-20261028.json": "df4ccb584abdb2ba1649e9b37ad02de8f965f91ba9cd6cec307e14f9529787d3",
+            ".opc/stages/02/survey-review-20261028.md": "e9ca8610f1a537e9df2d17306c38b0563c570db300b135b2eb11c08abc55f383"
+          },
+          "decision": {
+            "actor": "用户",
+            "source": "本聊天：02方案提交展示后的用户明确批准",
+            "quote": "确认02",
+            "time": "2026-10-27T22:39:04.168933+00:00",
+            "value": "APPROVE"
+          }
+        }
+      },
+      "human": {
+        "actor": "用户",
+        "source": "本聊天：03首轮范围问题的用户直接变更要求",
+        "quote": "先做安卓apk和网页吧,制作成本最低",
+        "time": "2026-10-27T22:45:11.472501+00:00"
+      }
+    },
+    {
+      "event": "decision",
+      "stage": "00",
+      "submission_id": "2f9e618cfbe3b245",
+      "human": {
+        "actor": "用户",
+        "source": "本聊天：00-v0.3范围变更提交后的用户直接确认",
+        "quote": "确认",
+        "time": "2026-10-27T23:17:57.484546+00:00",
+        "value": "APPROVE"
+      }
+    },
+    {
+      "event": "reopen",
+      "stage": "01",
+      "reason": "修复跨阶段证据目录关联；已核对原提交全部文件哈希不变，仅将问卷证据绑定至同字节独立副本，保留用户确认",
+      "invalidated": {
+        "01": {
+          "submission_id": "55c545406bbfc008",
+          "submitted_at": "2026-10-27T23:20:24.309007+00:00",
+          "snapshot": {
+            ".opc/changes/20261028-expanded-scope/change-request.md": "9474cdf587e5d3668f652be467ac6f308d4cadf2767a01481ae119fe68dec3d0",
+            ".opc/changes/20261028-expanded-scope/generation-cost-scenario.md": "b0e7443b364c42c2b6ec4fbd8563363f61713969336dd155d5c18539d4de07ae",
+            ".opc/changes/20261028-expanded-scope/resource-and-rights-review.md": "2271c9ba4a376712af409d2ddf18b218848deb06c27f69e6d7bf9bf41f364c09",
+            ".opc/stages/01/approval.md": "c91c21182f95ea53a3852a7f197688b4d421418adc61fc2b69124f00e171c53c",
+            ".opc/stages/01/competitor-review.md": "a69b8ddc6acc5de4b3b2f1040683e57c14fbacfc106aa6d0a2811a26701bf43a",
+            ".opc/stages/01/content-cost-feasibility.md": "b3c83717f9c67ce92a4836fc4c6040032da0acd0536b8298126ccd29a53d3c8e",
+            ".opc/stages/01/online-questionnaire-20261028.txt": "eaf9eec2f350391916105c80aa6ea8eb563b46bb248010bf10b857d5c5656aa7",
+            ".opc/stages/01/online-questionnaire-browser-observations-20261028.md": "d7cb3ee02d210d6c0165de1182c8b04ccbc0e70b8341781f97ca0c4cc439e278",
+            ".opc/stages/01/online-questionnaire-form-metadata-20261028.json": "1a4f3c8f776981296cb33b941d1046edafa8b5a65aced5d2fe1cd169a8e57877",
+            ".opc/stages/01/platform-analysis.md": "2238a2c1f09eb9d937038a6359e9e538a49d043b09d8a94186ebb3fbf9b70b6a",
+            ".opc/stages/01/platform-feasibility.md": "84fc37bd1ec9d6ca31b426c10910cf045a545d0edbd68d636fc62b53b47a26c6",
+            ".opc/stages/01/questionnaire-guide.md": "4c86ea2841d38a566a6dcc9e269b29dbf528980f5a5b6470e9fd6503917c5451",
+            ".opc/stages/01/questionnaire-review.md": "17dd4e9e6c1bfd12f95eca9ad58354b9ddfd3de1e91d16b1144ae5ee8ac09ca2",
+            ".opc/stages/01/questionnaire.md": "c652d4baf8c054a363a212876fb5dddef33a3d5ace080e0792dd43639c8e4517",
+            ".opc/stages/01/research.md": "f8cca09e6c3735b92b375d9a65aadd1aa5e3411eb3f2c0fbf8d1c5987220bfa1",
+            ".opc/stages/01/sources.md": "236e192f657d7a7060bb0881fe93a2811b98eadd76435938b743ed43ca1a50c6",
+            ".opc/stages/02/survey-9-response-tables-20261028.json": "df4ccb584abdb2ba1649e9b37ad02de8f965f91ba9cd6cec307e14f9529787d3",
+            ".opc/stages/02/survey-review-20261028.md": "e9ca8610f1a537e9df2d17306c38b0563c570db300b135b2eb11c08abc55f383"
+          }
+        }
+      },
+      "human": {
+        "actor": "用户",
+        "source": "本聊天确认01；技术性修复归档关联，不变更用户审核过的01-v1.4正文及结论",
+        "quote": "确认01",
+        "time": "2026-10-27T23:22:05.700208+00:00"
+      }
+    },
+    {
+      "event": "decision",
+      "stage": "01",
+      "submission_id": "8de9a9cbfd131e2a",
+      "human": {
+        "actor": "用户",
+        "source": "本聊天对01-v1.4的明确确认；正文及结论哈希不变，证据改绑同字节独立副本，详见binding-note.md",
+        "quote": "确认01",
+        "time": "2026-10-27T23:22:12.965449+00:00",
+        "value": "APPROVE"
+      }
+    },
+    {
+      "event": "decision",
+      "stage": "02",
+      "submission_id": "4f9f6323a4e0f568",
+      "human": {
+        "actor": "用户",
+        "source": "本聊天：02-v2差异复核方案提交后用户明确批准",
+        "quote": "确认02",
+        "time": "2026-10-27T23:39:59.851363+00:00",
+        "value": "APPROVE"
+      }
+    },
+    {
+      "event": "decision",
+      "stage": "03",
+      "submission_id": "9d0800d3cc5ed940",
+      "human": {
+        "actor": "用户",
+        "source": "本聊天：03-v1首版范围完整汇总并提交后的用户明确批准",
+        "quote": "确认03",
+        "time": "2026-10-27T23:48:44.422788+00:00",
+        "value": "APPROVE"
+      }
+    },
+    {
+      "event": "decision",
+      "stage": "04",
+      "submission_id": "0b4b32a581f64957",
+      "human": {
+        "actor": "用户",
+        "source": "本聊天：04-v1需求规格和默认值完整汇总提交后的用户明确批准",
+        "quote": "确认04",
+        "time": "2026-10-28T00:41:57.253639+00:00",
+        "value": "APPROVE"
+      }
+    },
+    {
+      "event": "decision",
+      "stage": "05",
+      "submission_id": "064184d350c7b5cc",
+      "human": {
+        "actor": "用户",
+        "source": "本聊天：05-v1提交并展示可评审架构与任务后用户明确批准",
+        "quote": "确认05",
+        "time": "2026-10-28T02:36:16.935877+00:00",
+        "value": "APPROVE"
+      }
+    }
+  ],
+  "updated_at": "2026-10-28T02:36:17.010579+00:00"
+}

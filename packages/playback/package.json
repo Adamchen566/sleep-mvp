@@ -1,0 +1,1 @@
+{"name":"@sleep/playback","version":"0.1.0","type":"module","exports":{".":"./src/controller.ts","./clock":"./src/clock.ts"},"dependencies":{"@sleep/contracts":"*"}}

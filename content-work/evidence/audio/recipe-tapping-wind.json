@@ -1,0 +1,61 @@
+{
+  "recipe_id": "recipe-tapping-wind",
+  "title": "轻敲与风",
+  "tracks": [
+    {
+      "content_id": "nature-wind-01",
+      "gain_linear": 0.8,
+      "gain_db": -1.938,
+      "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+      "target_rms_dbfs": -32,
+      "predicted_rms_dbfs": -32.66,
+      "file_path": "assets/distribution/nature-wind-01.mp3"
+    },
+    {
+      "content_id": "asmr-tapping-01",
+      "gain_linear": 0.3712,
+      "gain_db": -8.608,
+      "initial_volume_basis": "机器按RMS配平初稿，第一轨目标-32dBFS RMS，第二轨-38；单轨增益上限0.8；尚未试听调音",
+      "target_rms_dbfs": -38,
+      "predicted_rms_dbfs": -38.0,
+      "file_path": "assets/distribution/asmr-tapping-01.mp3"
+    }
+  ],
+  "max_tracks": 3,
+  "editable": true,
+  "ready_for_integration": false,
+  "status": "数值配平并生成真实预览；待人工试听调整",
+  "preview": {
+    "path": "assets/previews/recipe-tapping-wind.mp3",
+    "bytes": 354860,
+    "sha256": "38041aca0813f265e57ed1010878bf179a64e6091c2b222f603d15ace6004f65",
+    "duration_seconds": 14.7254375,
+    "container_duration_seconds": 14.725438,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": 192000,
+    "bits_per_sample": 0,
+    "sample_peak_dbfs": -13.146269649503115,
+    "rms_dbfs": -29.350712906832154,
+    "clipped_samples": 0,
+    "boundary_step": 0.004037174396216869,
+    "internal_step_p999": 0.11184603070467697,
+    "prominent_windows_seconds": [
+      6.2,
+      6.5,
+      6.300000000000001,
+      6.4,
+      7.2
+    ],
+    "decode": "passed"
+  },
+  "preview_loudness": {
+    "integrated_lufs": -24.2,
+    "true_peak_dbfs": -13.1,
+    "log": "evidence/audio/recipe-tapping-wind-loudness.log"
+  },
+  "preview_note": "取两条真实分发音频从起点开始的共同长度（最多60秒），不重复短ASMR凑时长；页面可分别播放/调音。预览混音不计独立内容。",
+  "listening_notes": "未实际试听。须核对主次、舒适度、近景瞬态、循环衔接。刷擦配方在听前不保证柔和。",
+  "third_track_test": "未在应用内验证；最终接入端完成"
+}

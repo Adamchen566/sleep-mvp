@@ -1,0 +1,28 @@
+node_modules/
+.tools/
+.env
+.env.*
+!.env.example
+dist/
+data/
+*.log
+*.keystore
+*.jks
+**/.gradle/
+**/build/
+**/local.properties
+test-results/
+.DS_Store
+
+# Local deliverables (the explicitly authorized APK is included below)
+releases/**/*.apk
+
+# Python and isolated runtime data
+__pycache__/
+*.py[cod]
+*.db
+*.db-wal
+*.db-shm
+
+# User-authorized private backup of the existing APK (stored through Git LFS)
+!releases/android/眠屿-debug.apk

@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "technicalFixtures": true,
+  "assets": [
+    {
+      "id": "rain",
+      "file": "rain.wav",
+      "durationMs": 23000,
+      "sha256": "bd17693e29977e5560ce10d8dd6d17480eaa7e5b9e24f77329d4ad35348b1ca1",
+      "origin": "Self-authored procedural playback fixture; not field recording or final catalog asset",
+      "peakDbfs": -2.158107946190392
+    },
+    {
+      "id": "waves",
+      "file": "waves.wav",
+      "durationMs": 23000,
+      "sha256": "8b47a7fb80d865abec2d08a51f5f63da9b930e18eb4020e1c88e7a87c433cbbf",
+      "origin": "Self-authored procedural playback fixture; not field recording or final catalog asset",
+      "peakDbfs": -2.158107946190392
+    },
+    {
+      "id": "forest",
+      "file": "forest.wav",
+      "durationMs": 23000,
+      "sha256": "80e7c6e8b3903783550b67ac63894267b02e62a471df26eaea38c3c86413fb83",
+      "origin": "Self-authored procedural playback fixture; not field recording or final catalog asset",
+      "peakDbfs": -2.158107946190392
+    },
+    {
+      "id": "fire",
+      "file": "fire.wav",
+      "durationMs": 23000,
+      "sha256": "f826aa070503ea4138e7bf54979a2c75ba9be310e4b67c7cf8a9161f9b3a42ba",
+      "origin": "Self-authored procedural playback fixture; not field recording or final catalog asset",
+      "peakDbfs": -2.158107946190392
+    },
+    {
+      "id": "white",
+      "file": "white.wav",
+      "durationMs": 23000,
+      "sha256": "a02d81d66980c51838469c229c7ca4a699db83d306eb6c727193bd475e48e134",
+      "origin": "Self-authored procedural playback fixture; not field recording or final catalog asset",
+      "peakDbfs": -2.158107946190392
+    },
+    {
+      "id": "pink",
+      "file": "pink.wav",
+      "durationMs": 23000,
+      "sha256": "aa83a1c8b84c179e1a6a661dd11bd3080fa2fdd923c846b274f71fdb4815fe25",
+      "origin": "Self-authored procedural playback fixture; not field recording or final catalog asset",
+      "peakDbfs": -2.158107946190392
+    },
+    {
+      "id": "brown",
+      "file": "brown.wav",
+      "durationMs": 23000,
+      "sha256": "d1cf0f49f90c36c14ed0fc713812211c83371082a3d0035188e4f6acfe2cd53d",
+      "origin": "Self-authored procedural playback fixture; not field recording or final catalog asset",
+      "peakDbfs": -2.158107946190392
+    },
+    {
+      "id": "pages",
+      "file": "pages.wav",
+      "durationMs": 23000,
+      "sha256": "9640983f8c0914a8cc6f61cfdbbd03d1a130e3de4afe624cd6bfd5b88c870347",
+      "origin": "Self-authored procedural playback fixture; not field recording or final catalog asset",
+      "peakDbfs": -2.158107946190392
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "date": "2026-10-28 Australia/Sydney",
+  "version": "anchored-glass-ambient-v1",
+  "checks": [
+    {
+      "name": "Ambient artwork covers the full viewport",
+      "passed": true
+    },
+    {
+      "name": "Ambient artwork is enlarged 20 percent and blurred",
+      "passed": true
+    },
+    {
+      "name": "Glass panel expands from a scaled trigger shape",
+      "passed": true
+    },
+    {
+      "name": "Glass has backdrop blur and translucent fill",
+      "passed": true
+    },
+    {
+      "name": "Phone panel is anchored above the low trigger, not a bottom sheet",
+      "passed": true
+    },
+    {
+      "name": "Background is inaccessible while the panel is open",
+      "passed": true
+    },
+    {
+      "name": "Close keeps the surface mounted for its reverse animation",
+      "passed": true
+    },
+    {
+      "name": "Reverse animation removes the panel and restores background focus",
+      "passed": true
+    },
+    {
+      "name": "Header panel unfolds beside its own trigger",
+      "passed": true
+    },
+    {
+      "name": "Bottom page navigation never opens glass",
+      "passed": true
+    },
+    {
+      "name": "Actual audio selects corresponding ambient scene: rain",
+      "passed": true
+    },
+    {
+      "name": "Actual audio selects corresponding ambient scene: waves",
+      "passed": true
+    },
+    {
+      "name": "Actual audio selects corresponding ambient scene: forest",
+      "passed": true
+    },
+    {
+      "name": "Actual audio selects corresponding ambient scene: fire",
+      "passed": true
+    },
+    {
+      "name": "Campfire scene contains actual stacked logs and flame elements",
+      "passed": true
+    },
+    {
+      "name": "Actual audio selects corresponding ambient scene: white",
+      "passed": true
+    },
+    {
+      "name": "Actual audio selects corresponding ambient scene: pink",
+      "passed": true
+    },
+    {
+      "name": "Actual audio selects corresponding ambient scene: brown",
+      "passed": true
+    },
+    {
+      "name": "Actual audio selects corresponding ambient scene: pages",
+      "passed": true
+    },
+    {
+      "name": "Mix background follows its first actual track",
+      "passed": true
+    },
+    {
+      "name": "Rain scene has distinct rain lines",
+      "passed": true
+    },
+    {
+      "name": "Completed background transitions retain only one rendering layer",
+      "passed": true
+    },
+    {
+      "name": "Delete confirmation uses the same anchored glass panel",
+      "passed": true
+    },
+    {
+      "name": "Glass confirmation performs real deletion",
+      "passed": true
+    },
+    {
+      "name": "Glass stays inside a narrow viewport",
+      "passed": true
+    },
+    {
+      "name": "Reduced-motion preference shortens the morph",
+      "passed": true
+    },
+    {
+      "name": "Ambient animations respect reduced motion",
+      "passed": true
+    },
+    {
+      "name": "No uncaught browser errors",
+      "passed": true
+    }
+  ],
+  "page_errors": []
+}
