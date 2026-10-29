@@ -1,13 +1,10 @@
-# 眠屿安卓调试包
+# 眠屿安卓内测包
 
-文件：[眠屿-debug.apk](眠屿-debug.apk)
+文件：`眠屿-release.apk`（不进 Git，用 `npm.cmd run android:release` 生成；签名密钥在 `D:\sleep-keys`）。
 
-- 包名：com.sleepmvp.app。
-- 来源：此前已完成编译的 app-debug.apk；本次整理复制并核对，未重新构建。
-- 大小：144257024 字节。
-- SHA256：53c9f75bfc3e36760c8c2bf20c8a7a50b649ef0a95b088e2dc6a7623f16fb1a2。
-- 限制：未通过安卓真机锁屏/中断/后台及联网验证；API 相对地址尚未完成手机到后台的正式连接。不是可直接对外宣称完整可用的发布包。
+- 包名：com.sleepmvp.app。打开 App 的“菜单”，最下面显示版本号，用来确认手机上装的是哪一版。
+- 旧的 `眠屿-debug.apk` 已删除：它是修复前的调试包，签名和正式包不同。
 
-手机连接后可手动安装，或用本机 Android SDK 的 adb install -r 指定此文件。后续重新编译入口是项目根 npm.cmd run android:debug，原输出 apps/client/android/app/build/outputs/apk/debug/app-debug.apk 会重新生成；验证后再更新本交付副本。
+## 第一次从调试包换成正式包
 
-原生构建日志和当时的定时测试结果保存在 .opc/stages/06/evidence/android-original-build，不以保留旧包代替真机验证。
+调试包和正式包签名不同，不能覆盖安装。手机上先卸载旧的“眠屿”，再安装 `眠屿-release.apk`。之后的正式包都用同一把密钥签名，可以直接覆盖安装。

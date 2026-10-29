@@ -23,3 +23,4 @@
 .bubble-app.minimal .toast{width:auto;height:auto;min-height:42px;padding:10px 18px;border-radius:999px;display:flex;align-items:center;gap:8px;font-size:14px;color:#e2ebea;opacity:.95;background:#26363cf0}
 .bubble-app.minimal .adjust-hint{font-size:12px;color:#93a6ab}
 .bubble-app.minimal .menu button>span{margin:0;font-size:15px;width:auto}
+.bubble-app.minimal .menu-version{margin:6px 0 0;padding:0 14px;font-size:12px;color:#7f8f8e}

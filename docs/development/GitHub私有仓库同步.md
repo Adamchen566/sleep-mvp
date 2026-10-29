@@ -33,4 +33,4 @@ git -c safe.directory=D:/sleep push
 
 Git LFS有账号级用量限制；本次不购买额外配额、不修改账单设置。音频下载使用LFS流量，不把仓库当作面向用户的流媒体服务器。
 
-现有APK位于releases/android/眠屿-debug.apk，未通过真机联网/锁屏验证；DeepSeek此前密钥返回401，TTS暂缓，仍以当前实际证据为准。
+正式签名APK用npm.cmd run android:release生成到releases/android/眠屿-release.apk（不进Git），未通过真机锁屏验证；DeepSeek此前密钥返回401，TTS暂缓，仍以当前实际证据为准。
