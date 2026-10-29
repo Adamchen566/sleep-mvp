@@ -1,0 +1,3794 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-29",
+  "reference_lufs": -30.0,
+  "true_peak_ceiling_dbtp": -1.0,
+  "scope": "声音60条试听前客观筛查；只是工具测量，不代替人工试听或判断助眠适配",
+  "items": [
+    {
+      "content_id": "nature-rain-01",
+      "title": "露台夏雨",
+      "subgroup": "environment",
+      "category": "rain",
+      "duration_seconds": 154.7,
+      "distribution_sha256": "180d6f88565fcf7581f979882fbf33413f72f841cd49f57d82691f56d9be1fae",
+      "publisher_description": "Big drops of summer storm on a terrace.",
+      "metrics": {
+        "integrated_lufs": -27.3,
+        "lra_lu": 8.5,
+        "true_peak_dbtp": -12.0,
+        "median_400ms_db": -33.2,
+        "p95_minus_median_db": 4.4,
+        "max400_minus_median_db": 5.7,
+        "max50_minus_median_db": 8.4,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1937,
+        "band_share": {
+          "low_20_250": 0.028,
+          "mid_250_2k": 0.679,
+          "high_2k_6k": 0.221,
+          "air_6k_12k": 0.072
+        },
+        "stereo_correlation": 0.683,
+        "loop_seam": {
+          "level_diff_db": -3.74,
+          "band_shape_diff_db": 0.95,
+          "sample_jump_rel_rms": 0.97
+        }
+      },
+      "suggested_playback_gain_db": -2.7,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "发布者描述含:storm"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "发布者写summer storm，重点听有无雷声"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "nature-rain-02",
+      "title": "伞下雨幕",
+      "subgroup": "environment",
+      "category": "rain",
+      "duration_seconds": 29.2,
+      "distribution_sha256": "96e99fac6e3fa1a2badb6d03af7b035cd06386dabd477f23f1cc100955caccab",
+      "publisher_description": "Sound of regular rain under my umbrella, in a street in Cauterets (65). Recorded in August 2019.",
+      "metrics": {
+        "integrated_lufs": -25.4,
+        "lra_lu": 4.1,
+        "true_peak_dbtp": -12.1,
+        "median_400ms_db": -30.8,
+        "p95_minus_median_db": 2.5,
+        "max400_minus_median_db": 3.0,
+        "max50_minus_median_db": 5.3,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1597,
+        "band_share": {
+          "low_20_250": 0.038,
+          "mid_250_2k": 0.717,
+          "high_2k_6k": 0.217,
+          "air_6k_12k": 0.028
+        },
+        "stereo_correlation": 0.651,
+        "loop_seam": {
+          "level_diff_db": -5.42,
+          "band_shape_diff_db": 0.64,
+          "sample_jump_rel_rms": 0.08
+        }
+      },
+      "suggested_playback_gain_db": -4.6,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "短原料<60s"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "C 短原料",
+        "note": "不足60秒，只能作混音点缀或等待长版替换"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "nature-ocean-01",
+      "title": "近岸细浪",
+      "subgroup": "environment",
+      "category": "ocean",
+      "duration_seconds": 95.6,
+      "distribution_sha256": "8d0e9c80ffa553cfd3f0fac0c1ae2ef372650cb3d0c18dbdf6351a2cc9d0bd75",
+      "publisher_description": "Noise of small waves arriving on the beach. Foam on the sand. Sound recording at 10 cm.",
+      "metrics": {
+        "integrated_lufs": -23.5,
+        "lra_lu": 3.8,
+        "true_peak_dbtp": -12.2,
+        "median_400ms_db": -31.2,
+        "p95_minus_median_db": 5.2,
+        "max400_minus_median_db": 6.6,
+        "max50_minus_median_db": 7.7,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1295,
+        "band_share": {
+          "low_20_250": 0.059,
+          "mid_250_2k": 0.808,
+          "high_2k_6k": 0.104,
+          "air_6k_12k": 0.029
+        },
+        "stereo_correlation": -0.018,
+        "loop_seam": {
+          "level_diff_db": -0.5,
+          "band_shape_diff_db": 1.0,
+          "sample_jump_rel_rms": 0.01
+        }
+      },
+      "suggested_playback_gain_db": -6.5,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "原件满幅样本31"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "原件31个满幅样本，听近距泡沫是否破音"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "nature-ocean-02",
+      "title": "岩边潮声",
+      "subgroup": "environment",
+      "category": "ocean",
+      "duration_seconds": 233.0,
+      "distribution_sha256": "f16e4df593839bce996124eca0df894b1b2f2aeb06982b99495e4ec97d26b5eb",
+      "publisher_description": "Noise of small waves crashing against small rocks.",
+      "metrics": {
+        "integrated_lufs": -23.1,
+        "lra_lu": 2.9,
+        "true_peak_dbtp": -12.1,
+        "median_400ms_db": -30.0,
+        "p95_minus_median_db": 2.6,
+        "max400_minus_median_db": 3.6,
+        "max50_minus_median_db": 4.6,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1267,
+        "band_share": {
+          "low_20_250": 0.077,
+          "mid_250_2k": 0.786,
+          "high_2k_6k": 0.11,
+          "air_6k_12k": 0.027
+        },
+        "stereo_correlation": -0.021,
+        "loop_seam": {
+          "level_diff_db": 1.52,
+          "band_shape_diff_db": 1.63,
+          "sample_jump_rel_rms": 0.22
+        }
+      },
+      "suggested_playback_gain_db": -6.9,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "原件满幅样本90"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "原件90个满幅样本，听浪击岩石处是否破音"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "nature-stream-01",
+      "title": "浅溪流动",
+      "subgroup": "environment",
+      "category": "stream",
+      "duration_seconds": 102.9,
+      "distribution_sha256": "a1f10d89f93c51579abed2cadeb26c5212ec7a81d8660f47f676b849c0018b02",
+      "publisher_description": "A small mountain stream.",
+      "metrics": {
+        "integrated_lufs": -26.1,
+        "lra_lu": 0.6,
+        "true_peak_dbtp": -12.2,
+        "median_400ms_db": -34.0,
+        "p95_minus_median_db": 0.9,
+        "max400_minus_median_db": 2.1,
+        "max50_minus_median_db": 4.6,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 2149,
+        "band_share": {
+          "low_20_250": 0.008,
+          "mid_250_2k": 0.669,
+          "high_2k_6k": 0.244,
+          "air_6k_12k": 0.078
+        },
+        "stereo_correlation": -0.167,
+        "loop_seam": {
+          "level_diff_db": -1.18,
+          "band_shape_diff_db": 1.42,
+          "sample_jump_rel_rms": 0.42
+        }
+      },
+      "suggested_playback_gain_db": -3.9,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "稳定流水，工具无风险项"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "nature-stream-02",
+      "title": "山间流水",
+      "subgroup": "environment",
+      "category": "stream",
+      "duration_seconds": 145.7,
+      "distribution_sha256": "cf5be4c8f9ec057edd6ca0ff594d4443f6c778692f3cd28658351e8bf78f8250",
+      "publisher_description": "Mountain torrent. Recorded in Auvergne, France.",
+      "metrics": {
+        "integrated_lufs": -24.5,
+        "lra_lu": 0.3,
+        "true_peak_dbtp": -12.4,
+        "median_400ms_db": -31.3,
+        "p95_minus_median_db": 0.6,
+        "max400_minus_median_db": 1.0,
+        "max50_minus_median_db": 5.0,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1885,
+        "band_share": {
+          "low_20_250": 0.044,
+          "mid_250_2k": 0.701,
+          "high_2k_6k": 0.188,
+          "air_6k_12k": 0.067
+        },
+        "stereo_correlation": 0.205,
+        "loop_seam": {
+          "level_diff_db": -1.15,
+          "band_shape_diff_db": 0.73,
+          "sample_jump_rel_rms": 0.15
+        }
+      },
+      "suggested_playback_gain_db": -5.5,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "稳定流水，工具无风险项；与stream-01差异待听"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "nature-forest-01",
+      "title": "林间鸟语",
+      "subgroup": "environment",
+      "category": "forest",
+      "duration_seconds": 158.6,
+      "distribution_sha256": "2ab1173f13fb3ac83a96e66f269405931e7da74a10664e71b929195a13d7dccc",
+      "publisher_description": "Forest. Birds.",
+      "metrics": {
+        "integrated_lufs": -25.2,
+        "lra_lu": 10.0,
+        "true_peak_dbtp": -12.1,
+        "median_400ms_db": -35.1,
+        "p95_minus_median_db": 5.4,
+        "max400_minus_median_db": 6.4,
+        "max50_minus_median_db": 11.4,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 5189,
+        "band_share": {
+          "low_20_250": 0.0,
+          "mid_250_2k": 0.002,
+          "high_2k_6k": 0.8,
+          "air_6k_12k": 0.197
+        },
+        "stereo_correlation": 0.297,
+        "loop_seam": {
+          "level_diff_db": 2.05,
+          "band_shape_diff_db": 3.18,
+          "sample_jump_rel_rms": 0.27
+        }
+      },
+      "suggested_playback_gain_db": -4.8,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "偏亮/高频多"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "鸟鸣为主、偏亮，更适合白天/放松而非入睡默认"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "nature-forest-02",
+      "title": "林风与鸟",
+      "subgroup": "environment",
+      "category": "forest",
+      "duration_seconds": 223.9,
+      "distribution_sha256": "dd41605e03b94f3730cd6f4594625b4178f2745c68d9a4891fb3bbe5f5d17433",
+      "publisher_description": "In the forest. Birds, wind.",
+      "metrics": {
+        "integrated_lufs": -22.8,
+        "lra_lu": 9.3,
+        "true_peak_dbtp": -12.0,
+        "median_400ms_db": -34.0,
+        "p95_minus_median_db": 6.6,
+        "max400_minus_median_db": 9.2,
+        "max50_minus_median_db": 10.5,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 4933,
+        "band_share": {
+          "low_20_250": 0.0,
+          "mid_250_2k": 0.007,
+          "high_2k_6k": 0.745,
+          "air_6k_12k": 0.247
+        },
+        "stereo_correlation": 0.015,
+        "loop_seam": {
+          "level_diff_db": -3.47,
+          "band_shape_diff_db": 3.02,
+          "sample_jump_rel_rms": 0.26
+        }
+      },
+      "suggested_playback_gain_db": -7.2,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "偏亮/高频多"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "鸟鸣+风，偏亮；与forest-01差异待听"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "nature-wind-01",
+      "title": "风过长草",
+      "subgroup": "environment",
+      "category": "wind",
+      "duration_seconds": 83.1,
+      "distribution_sha256": "51a936ebd436696365899171eacdd627dbdae72a11d33dc95214558fb0f86459",
+      "publisher_description": "Sound of wind in the tall grass of a field.",
+      "metrics": {
+        "integrated_lufs": -25.6,
+        "lra_lu": 10.5,
+        "true_peak_dbtp": -12.2,
+        "median_400ms_db": -34.5,
+        "p95_minus_median_db": 7.4,
+        "max400_minus_median_db": 10.2,
+        "max50_minus_median_db": 11.1,
+        "bursts_400ms_over_10db": 1,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 3322,
+        "band_share": {
+          "low_20_250": 0.1,
+          "mid_250_2k": 0.368,
+          "high_2k_6k": 0.29,
+          "air_6k_12k": 0.242
+        },
+        "stereo_correlation": 0.514,
+        "loop_seam": {
+          "level_diff_db": -0.07,
+          "band_shape_diff_db": 1.04,
+          "sample_jump_rel_rms": 0.31
+        }
+      },
+      "suggested_playback_gain_db": -4.4,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "响度范围大"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "阵风起伏属自然动态，听最大阵风是否惊扰"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "nature-wind-02",
+      "title": "树冠风声",
+      "subgroup": "environment",
+      "category": "wind",
+      "duration_seconds": 216.4,
+      "distribution_sha256": "fcb2f24d1d2a7ede6fda47c51a5bb2bde619ec9415d242340732bad22db6a6f6",
+      "publisher_description": "The microphones are directed to the sky, to the trees in the forest of Rambouiller (France).",
+      "metrics": {
+        "integrated_lufs": -28.1,
+        "lra_lu": 10.9,
+        "true_peak_dbtp": -12.3,
+        "median_400ms_db": -34.8,
+        "p95_minus_median_db": 7.5,
+        "max400_minus_median_db": 10.8,
+        "max50_minus_median_db": 15.5,
+        "bursts_400ms_over_10db": 1,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1595,
+        "band_share": {
+          "low_20_250": 0.087,
+          "mid_250_2k": 0.662,
+          "high_2k_6k": 0.215,
+          "air_6k_12k": 0.037
+        },
+        "stereo_correlation": 0.681,
+        "loop_seam": {
+          "level_diff_db": -3.59,
+          "band_shape_diff_db": 0.52,
+          "sample_jump_rel_rms": 0.44
+        }
+      },
+      "suggested_playback_gain_db": -1.9,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "响度范围大"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "树冠风声，阵风起伏待听"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "nature-fire-01",
+      "title": "枝火低鸣",
+      "subgroup": "environment",
+      "category": "fire",
+      "duration_seconds": 36.4,
+      "distribution_sha256": "1c6e1c9f9176d58a512ee0c64650253ea4d4934cd8e97480edb515db7d30fc27",
+      "publisher_description": "A big branching fire.",
+      "metrics": {
+        "integrated_lufs": -31.5,
+        "lra_lu": 3.2,
+        "true_peak_dbtp": -12.0,
+        "median_400ms_db": -37.8,
+        "p95_minus_median_db": 4.1,
+        "max400_minus_median_db": 6.0,
+        "max50_minus_median_db": 12.1,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 3915,
+        "band_share": {
+          "low_20_250": 0.191,
+          "mid_250_2k": 0.15,
+          "high_2k_6k": 0.382,
+          "air_6k_12k": 0.277
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -1.94,
+          "band_shape_diff_db": 2.46,
+          "sample_jump_rel_rms": 1.04
+        }
+      },
+      "suggested_playback_gain_db": 1.5,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "短原料<60s",
+        "偏亮/高频多"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "C 短原料",
+        "note": "不足60秒，只能作混音点缀或等待长版替换"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "nature-fire-02",
+      "title": "炉火余响",
+      "subgroup": "environment",
+      "category": "fire",
+      "duration_seconds": 43.3,
+      "distribution_sha256": "fe0bf791da51144271d58033a1d66aefd3f4faf802ea1c66f007213449cc0b17",
+      "publisher_description": "Fireplace. To learn how to make the sound effects of a fire https://www.libertivi.com/lelabodubruiteur_113",
+      "metrics": {
+        "integrated_lufs": -32.6,
+        "lra_lu": 8.1,
+        "true_peak_dbtp": -12.5,
+        "median_400ms_db": -44.0,
+        "p95_minus_median_db": 8.0,
+        "max400_minus_median_db": 12.2,
+        "max50_minus_median_db": 16.7,
+        "bursts_400ms_over_10db": 1,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 3822,
+        "band_share": {
+          "low_20_250": 0.166,
+          "mid_250_2k": 0.202,
+          "high_2k_6k": 0.363,
+          "air_6k_12k": 0.268
+        },
+        "stereo_correlation": 0.221,
+        "loop_seam": {
+          "level_diff_db": -1.5,
+          "band_shape_diff_db": 3.62,
+          "sample_jump_rel_rms": 0.12
+        }
+      },
+      "suggested_playback_gain_db": 2.6,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "短原料<60s",
+        "原件满幅样本41",
+        "突发响声/动态起伏大",
+        "偏亮/高频多"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "C 短原料",
+        "note": "不足60秒，只能作混音点缀或等待长版替换"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-tapping-01",
+      "title": "指尖轻叩",
+      "subgroup": "asmr",
+      "category": "tapping",
+      "duration_seconds": 14.7,
+      "distribution_sha256": "21fa6bbed518f0f8d62771e263993d69715d55d87588b87b938373660c0b9680",
+      "publisher_description": "Fingers typing impatiently on a wooden table.",
+      "metrics": {
+        "integrated_lufs": -26.6,
+        "lra_lu": 1.2,
+        "true_peak_dbtp": -12.1,
+        "median_400ms_db": -29.4,
+        "p95_minus_median_db": 2.8,
+        "max400_minus_median_db": 3.1,
+        "max50_minus_median_db": 6.6,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 368,
+        "band_share": {
+          "low_20_250": 0.786,
+          "mid_250_2k": 0.19,
+          "high_2k_6k": 0.01,
+          "air_6k_12k": 0.014
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 0.53,
+          "band_shape_diff_db": 1.26,
+          "sample_jump_rel_rms": 0.0
+        }
+      },
+      "suggested_playback_gain_db": -3.4,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "短原料<60s",
+        "低频主导"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "C 短原料",
+        "note": "不足60秒，只能作混音点缀或等待长版替换"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-tapping-02",
+      "title": "另一组指叩",
+      "subgroup": "asmr",
+      "category": "tapping",
+      "duration_seconds": 7.6,
+      "distribution_sha256": "ee9153aeefd1aa787d7caedba73b2de354de4a1cf259906bd5ea0cd1cfc517cb",
+      "publisher_description": "Fingers patting impatiently on a wooden board.",
+      "metrics": {
+        "integrated_lufs": -27.7,
+        "lra_lu": 1.0,
+        "true_peak_dbtp": -12.3,
+        "median_400ms_db": -29.1,
+        "p95_minus_median_db": 1.1,
+        "max400_minus_median_db": 1.2,
+        "max50_minus_median_db": 7.1,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 232,
+        "band_share": {
+          "low_20_250": 0.825,
+          "mid_250_2k": 0.169,
+          "high_2k_6k": 0.004,
+          "air_6k_12k": 0.002
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -1.27,
+          "band_shape_diff_db": 1.35,
+          "sample_jump_rel_rms": 0.0
+        }
+      },
+      "suggested_playback_gain_db": -2.3,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "短原料<60s",
+        "低频主导"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "C 短原料",
+        "note": "不足60秒，只能作混音点缀或等待长版替换"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-pages-01",
+      "title": "书页轻翻",
+      "subgroup": "asmr",
+      "category": "pages",
+      "duration_seconds": 12.7,
+      "distribution_sha256": "608e11e5ff9fd25e01de460895f8129c9729e1aeff8abded657753d7694bf25b",
+      "publisher_description": "Pages that you turn from a little paperback book. 5 times.",
+      "metrics": {
+        "integrated_lufs": -22.8,
+        "lra_lu": 5.9,
+        "true_peak_dbtp": -12.3,
+        "median_400ms_db": -35.6,
+        "p95_minus_median_db": 10.3,
+        "max400_minus_median_db": 12.0,
+        "max50_minus_median_db": 14.5,
+        "bursts_400ms_over_10db": 3,
+        "near_silent_ratio": 0.226,
+        "spectral_centroid_hz": 3970,
+        "band_share": {
+          "low_20_250": 0.006,
+          "mid_250_2k": 0.313,
+          "high_2k_6k": 0.434,
+          "air_6k_12k": 0.247
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -6.61,
+          "band_shape_diff_db": 2.09,
+          "sample_jump_rel_rms": 0.0
+        }
+      },
+      "suggested_playback_gain_db": -7.2,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "短原料<60s",
+        "含较多近静音段",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "C 短原料",
+        "note": "不足60秒，只能作混音点缀或等待长版替换"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-pages-02",
+      "title": "报纸翻页",
+      "subgroup": "asmr",
+      "category": "pages",
+      "duration_seconds": 26.2,
+      "distribution_sha256": "bce1f828f64614b8e31eae42dc149408f12771c8b7ad43500066c09aa3851f20",
+      "publisher_description": "Turned pages of a paper diary.",
+      "metrics": {
+        "integrated_lufs": -24.1,
+        "lra_lu": 16.9,
+        "true_peak_dbtp": -12.3,
+        "median_400ms_db": -44.9,
+        "p95_minus_median_db": 18.1,
+        "max400_minus_median_db": 20.5,
+        "max50_minus_median_db": 24.3,
+        "bursts_400ms_over_10db": 19,
+        "near_silent_ratio": 0.246,
+        "spectral_centroid_hz": 4074,
+        "band_share": {
+          "low_20_250": 0.006,
+          "mid_250_2k": 0.233,
+          "high_2k_6k": 0.534,
+          "air_6k_12k": 0.227
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -2.06,
+          "band_shape_diff_db": 1.79,
+          "sample_jump_rel_rms": 0.0
+        }
+      },
+      "suggested_playback_gain_db": -5.9,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "短原料<60s",
+        "突发响声/动态起伏大",
+        "尖锐瞬态",
+        "响度范围大",
+        "含较多近静音段",
+        "偏亮/高频多"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "C 短原料",
+        "note": "不足60秒，只能作混音点缀或等待长版替换"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-brushing-01",
+      "title": "木面刷擦",
+      "subgroup": "asmr",
+      "category": "brushing",
+      "duration_seconds": 12.7,
+      "distribution_sha256": "0b91b442235fbf533e217a888e64ca8c051e4f6f9d386d7cc2bd6d8e033095bb",
+      "publisher_description": "Noise of a brush rubbing on wood.",
+      "metrics": {
+        "integrated_lufs": -20.8,
+        "lra_lu": 0.7,
+        "true_peak_dbtp": -11.8,
+        "median_400ms_db": -28.5,
+        "p95_minus_median_db": 4.7,
+        "max400_minus_median_db": 4.9,
+        "max50_minus_median_db": 6.9,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 4796,
+        "band_share": {
+          "low_20_250": 0.068,
+          "mid_250_2k": 0.26,
+          "high_2k_6k": 0.271,
+          "air_6k_12k": 0.401
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 1.02,
+          "band_shape_diff_db": 2.54,
+          "sample_jump_rel_rms": 0.0
+        }
+      },
+      "suggested_playback_gain_db": -9.2,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "短原料<60s",
+        "偏亮/高频多"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "C 短原料",
+        "note": "不足60秒，只能作混音点缀或等待长版替换"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-brushing-02",
+      "title": "墙面刷擦",
+      "subgroup": "asmr",
+      "category": "brushing",
+      "duration_seconds": 13.5,
+      "distribution_sha256": "4fbe9185ee12a201db871c1df0dc7c0ba7d42d812c53121a3fdb8167443ff511",
+      "publisher_description": "Large brush that is rubbed on a concrete wall.",
+      "metrics": {
+        "integrated_lufs": -21.5,
+        "lra_lu": 2.8,
+        "true_peak_dbtp": -12.1,
+        "median_400ms_db": -30.1,
+        "p95_minus_median_db": 4.2,
+        "max400_minus_median_db": 5.2,
+        "max50_minus_median_db": 7.5,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.03,
+        "spectral_centroid_hz": 6194,
+        "band_share": {
+          "low_20_250": 0.002,
+          "mid_250_2k": 0.066,
+          "high_2k_6k": 0.371,
+          "air_6k_12k": 0.561
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 0.45,
+          "band_shape_diff_db": 3.04,
+          "sample_jump_rel_rms": 0.0
+        }
+      },
+      "suggested_playback_gain_db": -8.5,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "短原料<60s",
+        "偏亮/高频多",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "C 短原料",
+        "note": "不足60秒，只能作混音点缀或等待长版替换"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-writing-01",
+      "title": "铅笔素描",
+      "subgroup": "asmr",
+      "category": "writing",
+      "duration_seconds": 32.6,
+      "distribution_sha256": "9f21fdfacf4649ea53658c2d13acd7c6376aa17a2bd11e5b5904ac696f066b0a",
+      "publisher_description": "Pencil drawing and writing on a sheet of paper.",
+      "metrics": {
+        "integrated_lufs": -24.8,
+        "lra_lu": 6.9,
+        "true_peak_dbtp": -12.3,
+        "median_400ms_db": -29.8,
+        "p95_minus_median_db": 5.0,
+        "max400_minus_median_db": 7.2,
+        "max50_minus_median_db": 11.1,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1713,
+        "band_share": {
+          "low_20_250": 0.058,
+          "mid_250_2k": 0.76,
+          "high_2k_6k": 0.069,
+          "air_6k_12k": 0.113
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 2.98,
+          "band_shape_diff_db": 4.55,
+          "sample_jump_rel_rms": 0.0
+        }
+      },
+      "suggested_playback_gain_db": -5.2,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "短原料<60s",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "C 短原料",
+        "note": "不足60秒，只能作混音点缀或等待长版替换"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-writing-02",
+      "title": "铅笔短句",
+      "subgroup": "asmr",
+      "category": "writing",
+      "duration_seconds": 10.4,
+      "distribution_sha256": "6d79ff67c8444710e663c22849c44ae9fde3529480556f88fa547bd6550d2083",
+      "publisher_description": "I write with a pencil on a sheet of paper.",
+      "metrics": {
+        "integrated_lufs": -28.0,
+        "lra_lu": 2.0,
+        "true_peak_dbtp": -12.3,
+        "median_400ms_db": -29.1,
+        "p95_minus_median_db": 2.2,
+        "max400_minus_median_db": 3.2,
+        "max50_minus_median_db": 10.2,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 406,
+        "band_share": {
+          "low_20_250": 0.812,
+          "mid_250_2k": 0.159,
+          "high_2k_6k": 0.007,
+          "air_6k_12k": 0.022
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -0.07,
+          "band_shape_diff_db": 1.64,
+          "sample_jump_rel_rms": 0.0
+        }
+      },
+      "suggested_playback_gain_db": -2.0,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "短原料<60s",
+        "低频主导"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "C 短原料",
+        "note": "不足60秒，只能作混音点缀或等待长版替换"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "noise-white-01",
+      "title": "白噪音·集中声像",
+      "subgroup": "noise",
+      "category": "white",
+      "duration_seconds": 120.0,
+      "distribution_sha256": "a3257005cbb695d1206fa6ae4cb754f9a92b6a53aa429a9ba4ba18ea04e6920e",
+      "publisher_description": "",
+      "metrics": {
+        "integrated_lufs": -21.2,
+        "lra_lu": 0.1,
+        "true_peak_dbtp": -12.5,
+        "median_400ms_db": -29.5,
+        "p95_minus_median_db": 0.1,
+        "max400_minus_median_db": 0.2,
+        "max50_minus_median_db": 0.6,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 5654,
+        "band_share": {
+          "low_20_250": 0.02,
+          "mid_250_2k": 0.156,
+          "high_2k_6k": 0.356,
+          "air_6k_12k": 0.468
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 0.02,
+          "band_shape_diff_db": 0.34,
+          "sample_jump_rel_rms": 0.28
+        }
+      },
+      "suggested_playback_gain_db": -8.8,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "偏亮/高频多"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "周期合成，可无缝循环；偏亮属白噪音本性"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "noise-white-02",
+      "title": "白噪音·宽声像",
+      "subgroup": "noise",
+      "category": "white",
+      "duration_seconds": 120.0,
+      "distribution_sha256": "71e3911255065d04b8eda4814be8c99ceb94d57f3dad8379acffcce18cc1f7b8",
+      "publisher_description": "",
+      "metrics": {
+        "integrated_lufs": -21.4,
+        "lra_lu": 0.0,
+        "true_peak_dbtp": -12.4,
+        "median_400ms_db": -32.9,
+        "p95_minus_median_db": 0.1,
+        "max400_minus_median_db": 0.2,
+        "max50_minus_median_db": 0.6,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 5749,
+        "band_share": {
+          "low_20_250": 0.02,
+          "mid_250_2k": 0.15,
+          "high_2k_6k": 0.35,
+          "air_6k_12k": 0.481
+        },
+        "stereo_correlation": -0.001,
+        "loop_seam": {
+          "level_diff_db": -0.05,
+          "band_shape_diff_db": 0.6,
+          "sample_jump_rel_rms": 0.84
+        }
+      },
+      "suggested_playback_gain_db": -8.6,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "偏亮/高频多"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "同上；与01区别仅声像"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "noise-pink-01",
+      "title": "粉噪音·集中声像",
+      "subgroup": "noise",
+      "category": "pink",
+      "duration_seconds": 120.0,
+      "distribution_sha256": "4f2653cabb708402f8bdbd2806bc51e4cb1dcf47f38f79f70fe326d5a0a3fa96",
+      "publisher_description": "",
+      "metrics": {
+        "integrated_lufs": -22.9,
+        "lra_lu": 0.1,
+        "true_peak_dbtp": -12.2,
+        "median_400ms_db": -27.0,
+        "p95_minus_median_db": 0.4,
+        "max400_minus_median_db": 0.7,
+        "max50_minus_median_db": 2.4,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1780,
+        "band_share": {
+          "low_20_250": 0.392,
+          "mid_250_2k": 0.332,
+          "high_2k_6k": 0.176,
+          "air_6k_12k": 0.101
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 0.01,
+          "band_shape_diff_db": 0.48,
+          "sample_jump_rel_rms": 0.28
+        }
+      },
+      "suggested_playback_gain_db": -7.1,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "周期合成"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "noise-pink-02",
+      "title": "粉噪音·宽声像",
+      "subgroup": "noise",
+      "category": "pink",
+      "duration_seconds": 120.0,
+      "distribution_sha256": "8450e6831ce9c7772302e722dac7ac0f79a694efa09c48a602a884fc38ef08df",
+      "publisher_description": "",
+      "metrics": {
+        "integrated_lufs": -23.2,
+        "lra_lu": 0.1,
+        "true_peak_dbtp": -11.8,
+        "median_400ms_db": -30.4,
+        "p95_minus_median_db": 0.3,
+        "max400_minus_median_db": 1.0,
+        "max50_minus_median_db": 3.1,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1827,
+        "band_share": {
+          "low_20_250": 0.383,
+          "mid_250_2k": 0.333,
+          "high_2k_6k": 0.178,
+          "air_6k_12k": 0.105
+        },
+        "stereo_correlation": -0.003,
+        "loop_seam": {
+          "level_diff_db": -0.26,
+          "band_shape_diff_db": 0.56,
+          "sample_jump_rel_rms": 0.75
+        }
+      },
+      "suggested_playback_gain_db": -6.8,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "周期合成；与01区别仅声像"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "noise-brown-01",
+      "title": "棕噪音·集中声像",
+      "subgroup": "noise",
+      "category": "brown",
+      "duration_seconds": 120.0,
+      "distribution_sha256": "0bb08d68cc18b3fdf29b825b854ada10d87b54150151721e096b812a589f5b86",
+      "publisher_description": "",
+      "metrics": {
+        "integrated_lufs": -27.1,
+        "lra_lu": 0.5,
+        "true_peak_dbtp": -12.3,
+        "median_400ms_db": -25.6,
+        "p95_minus_median_db": 1.4,
+        "max400_minus_median_db": 2.9,
+        "max50_minus_median_db": 6.5,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 126,
+        "band_share": {
+          "low_20_250": 0.917,
+          "mid_250_2k": 0.075,
+          "high_2k_6k": 0.007,
+          "air_6k_12k": 0.002
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -0.65,
+          "band_shape_diff_db": 0.43,
+          "sample_jump_rel_rms": 0.24
+        }
+      },
+      "suggested_playback_gain_db": -2.9,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "低频主导"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "周期合成"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "noise-brown-02",
+      "title": "棕噪音·宽声像",
+      "subgroup": "noise",
+      "category": "brown",
+      "duration_seconds": 120.0,
+      "distribution_sha256": "8050fd348893eed05a7debb52916f24af4453d2ed52c0161386dfa651adab25e",
+      "publisher_description": "",
+      "metrics": {
+        "integrated_lufs": -27.7,
+        "lra_lu": 0.3,
+        "true_peak_dbtp": -12.2,
+        "median_400ms_db": -29.3,
+        "p95_minus_median_db": 1.5,
+        "max400_minus_median_db": 2.5,
+        "max50_minus_median_db": 6.1,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 129,
+        "band_share": {
+          "low_20_250": 0.915,
+          "mid_250_2k": 0.076,
+          "high_2k_6k": 0.007,
+          "air_6k_12k": 0.002
+        },
+        "stereo_correlation": -0.01,
+        "loop_seam": {
+          "level_diff_db": 1.31,
+          "band_shape_diff_db": 0.59,
+          "sample_jump_rel_rms": 0.12
+        }
+      },
+      "suggested_playback_gain_db": -2.3,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "低频主导"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "周期合成；与01区别仅声像"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-waterfall-01",
+      "title": "小瀑布",
+      "subgroup": "environment",
+      "category": "waterfall",
+      "duration_seconds": 28.5,
+      "distribution_sha256": "1cde3f9426b48a6bc330e20e993bd52d24c8422db8f336825bfed5b9f8e249b2",
+      "publisher_description": "Sound of a small waterfall from an old mill.",
+      "metrics": {
+        "integrated_lufs": -23.5,
+        "lra_lu": 0.3,
+        "true_peak_dbtp": -12.7,
+        "median_400ms_db": -28.4,
+        "p95_minus_median_db": 0.3,
+        "max400_minus_median_db": 0.5,
+        "max50_minus_median_db": 1.6,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 2666,
+        "band_share": {
+          "low_20_250": 0.033,
+          "mid_250_2k": 0.533,
+          "high_2k_6k": 0.307,
+          "air_6k_12k": 0.128
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -0.13,
+          "band_shape_diff_db": 0.47,
+          "sample_jump_rel_rms": 0.81
+        }
+      },
+      "suggested_playback_gain_db": -6.5,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "短原料<60s"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "C 短原料",
+        "note": "不足60秒，只能作混音点缀或等待长版替换"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-insects-01",
+      "title": "夜间虫鸣",
+      "subgroup": "environment",
+      "category": "insects",
+      "duration_seconds": 151.6,
+      "distribution_sha256": "4730e13d2b2a200b16c78394a222b3d3ffdefa182e72a90abdb0c2946292bc22",
+      "publisher_description": "Nocturnal insects. Wind in a hedge. Harvesters and roads in the distance. At 1 am on July 30, 2019 in France.",
+      "metrics": {
+        "integrated_lufs": -26.0,
+        "lra_lu": 1.1,
+        "true_peak_dbtp": -12.9,
+        "median_400ms_db": -35.2,
+        "p95_minus_median_db": 0.8,
+        "max400_minus_median_db": 1.6,
+        "max50_minus_median_db": 5.0,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.008,
+        "spectral_centroid_hz": 9875,
+        "band_share": {
+          "low_20_250": 0.0,
+          "mid_250_2k": 0.0,
+          "high_2k_6k": 0.0,
+          "air_6k_12k": 1.0
+        },
+        "stereo_correlation": 0.269,
+        "loop_seam": {
+          "level_diff_db": -0.45,
+          "band_shape_diff_db": 1.75,
+          "sample_jump_rel_rms": 0.02
+        }
+      },
+      "suggested_playback_gain_db": -4.0,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "偏亮/高频多",
+        "发布者描述含:harvesters"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "发布者描述远处有收割机和道路，听是否可辨"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-fan-01",
+      "title": "电风扇",
+      "subgroup": "environment",
+      "category": "fan",
+      "duration_seconds": 9.3,
+      "distribution_sha256": "8b1a76228a004c7a15e2612f7c705285e6eb1c638ad4e2059ae7bca9b53f6e3b",
+      "publisher_description": "Electric fan. Speed 2/2.",
+      "metrics": {
+        "integrated_lufs": -53.5,
+        "lra_lu": 0.6,
+        "true_peak_dbtp": -39.7,
+        "median_400ms_db": -53.0,
+        "p95_minus_median_db": 1.4,
+        "max400_minus_median_db": 1.5,
+        "max50_minus_median_db": 5.1,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 239,
+        "band_share": {
+          "low_20_250": 0.687,
+          "mid_250_2k": 0.296,
+          "high_2k_6k": 0.016,
+          "air_6k_12k": 0.001
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -0.35,
+          "band_shape_diff_db": 0.25,
+          "sample_jump_rel_rms": 0.47
+        }
+      },
+      "suggested_playback_gain_db": 23.5,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "短原料<60s",
+        "整体响度过低",
+        "低频主导"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "C 短原料",
+        "note": "不足60秒，只能作混音点缀或等待长版替换"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-aircon-01",
+      "title": "空调运转",
+      "subgroup": "environment",
+      "category": "aircon",
+      "duration_seconds": 88.7,
+      "distribution_sha256": "816c674bcaf49fe9bda8ca9e2c1f9ab76c1870a29c0b8cc08143cd6ac5612535",
+      "publisher_description": "Small mobile air conditioner.",
+      "metrics": {
+        "integrated_lufs": -24.2,
+        "lra_lu": 1.8,
+        "true_peak_dbtp": -12.7,
+        "median_400ms_db": -26.8,
+        "p95_minus_median_db": 0.8,
+        "max400_minus_median_db": 2.1,
+        "max50_minus_median_db": 5.1,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.145,
+        "spectral_centroid_hz": 468,
+        "band_share": {
+          "low_20_250": 0.439,
+          "mid_250_2k": 0.532,
+          "high_2k_6k": 0.026,
+          "air_6k_12k": 0.002
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -44.68,
+          "band_shape_diff_db": 6.5,
+          "sample_jump_rel_rms": 0.0
+        }
+      },
+      "suggested_playback_gain_db": -5.8,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "含较多近静音段",
+        "结尾明显变弱/停止",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "结尾停机并有约15%近静音段，需裁掉停机段后再判断循环"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-metro-01",
+      "title": "旧地铁车厢",
+      "subgroup": "environment",
+      "category": "metro",
+      "duration_seconds": 163.2,
+      "distribution_sha256": "95a7fe261e6683026903013bc850fe98924962203babd4a39052978a26b7d27b",
+      "publisher_description": "Old Parisian metropolitan wagon. Recording from inside.",
+      "metrics": {
+        "integrated_lufs": -36.8,
+        "lra_lu": 14.2,
+        "true_peak_dbtp": -12.7,
+        "median_400ms_db": -45.0,
+        "p95_minus_median_db": 8.1,
+        "max400_minus_median_db": 13.1,
+        "max50_minus_median_db": 19.0,
+        "bursts_400ms_over_10db": 6,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 446,
+        "band_share": {
+          "low_20_250": 0.381,
+          "mid_250_2k": 0.604,
+          "high_2k_6k": 0.014,
+          "air_6k_12k": 0.001
+        },
+        "stereo_correlation": 0.173,
+        "loop_seam": {
+          "level_diff_db": -8.79,
+          "band_shape_diff_db": 2.48,
+          "sample_jump_rel_rms": 1.22
+        }
+      },
+      "suggested_playback_gain_db": 6.8,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "原件满幅样本1",
+        "突发响声/动态起伏大",
+        "响度范围大",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "D 建议剔除或改类",
+        "note": "响度范围14LU、突发声多，疑有刹车/报站，不宜助眠"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-car-01",
+      "title": "车内行驶",
+      "subgroup": "environment",
+      "category": "car",
+      "duration_seconds": 60.0,
+      "distribution_sha256": "525af136dc25a206d2cc79b4add29342450ae133259abcc12d8272f93ec7a638",
+      "publisher_description": "Interior of a small car (Peugeot 106) at a speed of 80-90 km/h.",
+      "metrics": {
+        "integrated_lufs": -29.5,
+        "lra_lu": 2.6,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -31.7,
+        "p95_minus_median_db": 2.2,
+        "max400_minus_median_db": 3.2,
+        "max50_minus_median_db": 8.5,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 135,
+        "band_share": {
+          "low_20_250": 0.91,
+          "mid_250_2k": 0.089,
+          "high_2k_6k": 0.0,
+          "air_6k_12k": 0.0
+        },
+        "stereo_correlation": 0.723,
+        "loop_seam": {
+          "level_diff_db": 1.49,
+          "band_shape_diff_db": 0.61,
+          "sample_jump_rel_rms": 1.1
+        }
+      },
+      "suggested_playback_gain_db": -0.5,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "低频主导"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "低频稳定车噪；与列车/船舱同属交通底声"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-cafe-01",
+      "title": "咖啡馆背景",
+      "subgroup": "environment",
+      "category": "cafe",
+      "duration_seconds": 242.8,
+      "distribution_sha256": "b866cd38008fd7a190a32f6244a04d2ba6bb2af67f587c9a6cb62cc5b7afb1e8",
+      "publisher_description": "Atmosphere on the interior terrace of the café 'Brûlerie du Léon' at Capucins (Brest, in France). Easy to loop.",
+      "metrics": {
+        "integrated_lufs": -38.3,
+        "lra_lu": 5.7,
+        "true_peak_dbtp": -12.7,
+        "median_400ms_db": -43.6,
+        "p95_minus_median_db": 4.4,
+        "max400_minus_median_db": 10.4,
+        "max50_minus_median_db": 12.7,
+        "bursts_400ms_over_10db": 1,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 637,
+        "band_share": {
+          "low_20_250": 0.196,
+          "mid_250_2k": 0.769,
+          "high_2k_6k": 0.029,
+          "air_6k_12k": 0.006
+        },
+        "stereo_correlation": 0.406,
+        "loop_seam": {
+          "level_diff_db": 2.12,
+          "band_shape_diff_db": 1.53,
+          "sample_jump_rel_rms": 0.26
+        }
+      },
+      "suggested_playback_gain_db": 8.3,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "原件满幅样本1"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "需人工确认可辨人声/背景音乐及人格权"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-ventilation-01",
+      "title": "通风底声",
+      "subgroup": "environment",
+      "category": "ventilation",
+      "duration_seconds": 76.9,
+      "distribution_sha256": "03b8b6ec02d8e1ae4377ba725f20ec78a895c0a6f19de4a37a659c55208336d7",
+      "publisher_description": "Big ventilation.",
+      "metrics": {
+        "integrated_lufs": -25.9,
+        "lra_lu": 0.3,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -28.5,
+        "p95_minus_median_db": 0.5,
+        "max400_minus_median_db": 0.7,
+        "max50_minus_median_db": 2.7,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 410,
+        "band_share": {
+          "low_20_250": 0.453,
+          "mid_250_2k": 0.517,
+          "high_2k_6k": 0.028,
+          "air_6k_12k": 0.002
+        },
+        "stereo_correlation": 0.857,
+        "loop_seam": {
+          "level_diff_db": -0.01,
+          "band_shape_diff_db": 0.44,
+          "sample_jump_rel_rms": 0.16
+        }
+      },
+      "suggested_playback_gain_db": -4.1,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "稳定机械底声，工具无风险项"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-cloth-01",
+      "title": "布料翻动",
+      "subgroup": "asmr",
+      "category": "cloth",
+      "duration_seconds": 123.5,
+      "distribution_sha256": "3ade9ccb0875c94115b16872aec2df0e781427142fa6edb634fc789addb2f95b",
+      "publisher_description": "Sound of a flag flying in the wind. Noise in the hands, with a fabric.",
+      "metrics": {
+        "integrated_lufs": -48.8,
+        "lra_lu": 10.2,
+        "true_peak_dbtp": -12.7,
+        "median_400ms_db": -56.2,
+        "p95_minus_median_db": 10.5,
+        "max400_minus_median_db": 17.2,
+        "max50_minus_median_db": 23.1,
+        "bursts_400ms_over_10db": 24,
+        "near_silent_ratio": 0.195,
+        "spectral_centroid_hz": 665,
+        "band_share": {
+          "low_20_250": 0.289,
+          "mid_250_2k": 0.671,
+          "high_2k_6k": 0.03,
+          "air_6k_12k": 0.011
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -7.53,
+          "band_shape_diff_db": 2.63,
+          "sample_jump_rel_rms": 0.6
+        }
+      },
+      "suggested_playback_gain_db": 11.7,
+      "suggested_level_lufs": -37.1,
+      "risk_flags": [
+        "整体响度过低",
+        "峰值余量不足，最多只能到-37.1LUFS",
+        "突发响声/动态起伏大",
+        "尖锐瞬态",
+        "响度范围大",
+        "含较多近静音段",
+        "首尾差异大，直接循环可能有接缝",
+        "发布者描述含:flag"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "D 建议剔除或改类",
+        "note": "源页为旗帜在风中飘动，应改归环境/风；响度低且瞬态多"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-paper-01",
+      "title": "报纸整理",
+      "subgroup": "asmr",
+      "category": "paper",
+      "duration_seconds": 52.9,
+      "distribution_sha256": "9ee5995e0005503a7b613c7e51f4d47780492f7ef206d04084aedaf53904bd34",
+      "publisher_description": "Manipulations of a paper diary.",
+      "metrics": {
+        "integrated_lufs": -40.4,
+        "lra_lu": 12.3,
+        "true_peak_dbtp": -11.2,
+        "median_400ms_db": -52.2,
+        "p95_minus_median_db": 10.3,
+        "max400_minus_median_db": 12.3,
+        "max50_minus_median_db": 18.6,
+        "bursts_400ms_over_10db": 8,
+        "near_silent_ratio": 0.311,
+        "spectral_centroid_hz": 4954,
+        "band_share": {
+          "low_20_250": 0.003,
+          "mid_250_2k": 0.156,
+          "high_2k_6k": 0.489,
+          "air_6k_12k": 0.352
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -4.49,
+          "band_shape_diff_db": 1.36,
+          "sample_jump_rel_rms": 0.02
+        }
+      },
+      "suggested_playback_gain_db": 10.2,
+      "suggested_level_lufs": -30.2,
+      "risk_flags": [
+        "短原料<60s",
+        "整体响度过低",
+        "突发响声/动态起伏大",
+        "响度范围大",
+        "含较多近静音段",
+        "偏亮/高频多",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "C 短原料",
+        "note": "不足60秒，只能作混音点缀或等待长版替换"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-rain-puddle-01",
+      "title": "雨落水洼",
+      "subgroup": "environment",
+      "category": "rain",
+      "duration_seconds": 78.0,
+      "distribution_sha256": "f3752d72c8ea55d146d06c65985acdb2a42b582b5abdb5a0e0c7cbaf6fe71314",
+      "publisher_description": "Big drops of rain on small puddles of water.",
+      "metrics": {
+        "integrated_lufs": -41.9,
+        "lra_lu": 2.9,
+        "true_peak_dbtp": -11.7,
+        "median_400ms_db": -48.9,
+        "p95_minus_median_db": 2.5,
+        "max400_minus_median_db": 5.4,
+        "max50_minus_median_db": 11.6,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 5480,
+        "band_share": {
+          "low_20_250": 0.02,
+          "mid_250_2k": 0.159,
+          "high_2k_6k": 0.359,
+          "air_6k_12k": 0.462
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -3.28,
+          "band_shape_diff_db": 6.2,
+          "sample_jump_rel_rms": 0.29
+        }
+      },
+      "suggested_playback_gain_db": 10.7,
+      "suggested_level_lufs": -31.2,
+      "risk_flags": [
+        "整体响度过低",
+        "峰值余量不足，最多只能到-31.2LUFS",
+        "偏亮/高频多",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "雨滴峰值尖、响度低，需轻限幅才能到参考电平"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-rain-concrete-01",
+      "title": "雨落水泥",
+      "subgroup": "environment",
+      "category": "rain",
+      "duration_seconds": 80.8,
+      "distribution_sha256": "d32ffe7018b4c3bb089731e7cdc8535331f56929e2ac29121c382de5f1ec138e",
+      "publisher_description": "Big drops of rain on a small slab of concrete.",
+      "metrics": {
+        "integrated_lufs": -42.9,
+        "lra_lu": 7.3,
+        "true_peak_dbtp": -11.6,
+        "median_400ms_db": -50.2,
+        "p95_minus_median_db": 4.1,
+        "max400_minus_median_db": 5.7,
+        "max50_minus_median_db": 12.7,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 5920,
+        "band_share": {
+          "low_20_250": 0.017,
+          "mid_250_2k": 0.087,
+          "high_2k_6k": 0.401,
+          "air_6k_12k": 0.495
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -1.72,
+          "band_shape_diff_db": 3.18,
+          "sample_jump_rel_rms": 0.61
+        }
+      },
+      "suggested_playback_gain_db": 10.6,
+      "suggested_level_lufs": -32.3,
+      "risk_flags": [
+        "整体响度过低",
+        "峰值余量不足，最多只能到-32.3LUFS",
+        "偏亮/高频多",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "同上，首尾谱形差异较大"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-rain-glass-01",
+      "title": "雨落车窗",
+      "subgroup": "environment",
+      "category": "rain",
+      "duration_seconds": 73.0,
+      "distribution_sha256": "d8be9b1b0ebf2da1e232526aceb5806c41f0c56dd081bf4fbd4ce92d89437c59",
+      "publisher_description": "Big drops of rain on a car windshield. These may be immediately followed by sound # 1296 (Storm and rain on car windshield). Sound recording inside the vehicle.",
+      "metrics": {
+        "integrated_lufs": -32.8,
+        "lra_lu": 5.6,
+        "true_peak_dbtp": -16.9,
+        "median_400ms_db": -37.1,
+        "p95_minus_median_db": 4.1,
+        "max400_minus_median_db": 4.6,
+        "max50_minus_median_db": 6.8,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 917,
+        "band_share": {
+          "low_20_250": 0.144,
+          "mid_250_2k": 0.773,
+          "high_2k_6k": 0.078,
+          "air_6k_12k": 0.005
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -5.12,
+          "band_shape_diff_db": 1.86,
+          "sample_jump_rel_rms": 0.36
+        }
+      },
+      "suggested_playback_gain_db": 2.8,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "首尾差异大，直接循环可能有接缝",
+        "发布者描述含:storm"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "车内雨打风挡；后续#1296为暴雨续段，含storm风险"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-rain-roof-01",
+      "title": "雨落车顶",
+      "subgroup": "environment",
+      "category": "rain",
+      "duration_seconds": 109.1,
+      "distribution_sha256": "e4c3e483b2bcb5d9fc211111bf88c14931ed74af45bdad6b861554f63e4df813",
+      "publisher_description": "Rain then big drops of rain on a car roof. These may be immediately followed by sound # 1294 (Big rain on car roof). Sound recording inside the vehicle.",
+      "metrics": {
+        "integrated_lufs": -28.9,
+        "lra_lu": 1.8,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -31.8,
+        "p95_minus_median_db": 1.4,
+        "max400_minus_median_db": 4.1,
+        "max50_minus_median_db": 8.2,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 672,
+        "band_share": {
+          "low_20_250": 0.15,
+          "mid_250_2k": 0.808,
+          "high_2k_6k": 0.039,
+          "air_6k_12k": 0.003
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 3.16,
+          "band_shape_diff_db": 2.57,
+          "sample_jump_rel_rms": 1.37
+        }
+      },
+      "suggested_playback_gain_db": -1.1,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "车内雨打车顶；后续#1294为大雨续段，可作补充"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-rain-tarp-01",
+      "title": "雨落篷布",
+      "subgroup": "environment",
+      "category": "rain",
+      "duration_seconds": 85.3,
+      "distribution_sha256": "05c568a259dbda2bcdc65b78c5cff16d281d147e8689a7ff9951d5944b9f1057",
+      "publisher_description": "Big drops of rain on a wheelbarrow. It is filled with water.",
+      "metrics": {
+        "integrated_lufs": -34.5,
+        "lra_lu": 3.1,
+        "true_peak_dbtp": -12.1,
+        "median_400ms_db": -39.0,
+        "p95_minus_median_db": 2.3,
+        "max400_minus_median_db": 3.2,
+        "max50_minus_median_db": 7.5,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1734,
+        "band_share": {
+          "low_20_250": 0.023,
+          "mid_250_2k": 0.714,
+          "high_2k_6k": 0.226,
+          "air_6k_12k": 0.038
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -3.3,
+          "band_shape_diff_db": 0.67,
+          "sample_jump_rel_rms": 2.74
+        }
+      },
+      "suggested_playback_gain_db": 4.5,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "实为雨落装水的手推车，类别名需改"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-night-after-rain-01",
+      "title": "雨后夜晚",
+      "subgroup": "environment",
+      "category": "night",
+      "duration_seconds": 67.1,
+      "distribution_sha256": "97dc43508ad2ff5b2e90c1d661c039d7ccf06518362109fe33832b8c95a73e9f",
+      "publisher_description": "Soundscape. Night after the rain. In winter. Rumor and road.",
+      "metrics": {
+        "integrated_lufs": -31.8,
+        "lra_lu": 4.5,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -34.3,
+        "p95_minus_median_db": 3.0,
+        "max400_minus_median_db": 4.1,
+        "max50_minus_median_db": 5.8,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 299,
+        "band_share": {
+          "low_20_250": 0.773,
+          "mid_250_2k": 0.207,
+          "high_2k_6k": 0.018,
+          "air_6k_12k": 0.002
+        },
+        "stereo_correlation": 0.178,
+        "loop_seam": {
+          "level_diff_db": -0.18,
+          "band_shape_diff_db": 1.02,
+          "sample_jump_rel_rms": 1.73
+        }
+      },
+      "suggested_playback_gain_db": 1.8,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "低频主导",
+        "发布者描述含:road"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "发布者描述有远处道路声，听是否明显"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-ocean-facing-01",
+      "title": "面海细浪",
+      "subgroup": "environment",
+      "category": "ocean",
+      "duration_seconds": 137.6,
+      "distribution_sha256": "3370eeb6799c8eb72d54619638676f96d5f2008561c4ce9528e6d42926a76538",
+      "publisher_description": "Small waves in English Channel recorded facing the sea on the beach of Houlgate, Calvados, Normandy, France.",
+      "metrics": {
+        "integrated_lufs": -30.6,
+        "lra_lu": 5.7,
+        "true_peak_dbtp": -12.5,
+        "median_400ms_db": -37.9,
+        "p95_minus_median_db": 5.4,
+        "max400_minus_median_db": 9.6,
+        "max50_minus_median_db": 11.8,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 2635,
+        "band_share": {
+          "low_20_250": 0.014,
+          "mid_250_2k": 0.48,
+          "high_2k_6k": 0.415,
+          "air_6k_12k": 0.091
+        },
+        "stereo_correlation": 0.63,
+        "loop_seam": {
+          "level_diff_db": -2.11,
+          "band_shape_diff_db": 1.3,
+          "sample_jump_rel_rms": 0.52
+        }
+      },
+      "suggested_playback_gain_db": 0.6,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "工具无风险项"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-sea-waves-01",
+      "title": "海浪起伏",
+      "subgroup": "environment",
+      "category": "ocean",
+      "duration_seconds": 166.8,
+      "distribution_sha256": "71ede8015ec82664fade5f72815ffd130c19e752d9105070953b8455e728ede4",
+      "publisher_description": "Waves at the edge of the Atlantic Ocean. Between Soulac-sur-Mer and Lacanau. France.",
+      "metrics": {
+        "integrated_lufs": -27.7,
+        "lra_lu": 4.4,
+        "true_peak_dbtp": -12.7,
+        "median_400ms_db": -32.3,
+        "p95_minus_median_db": 2.5,
+        "max400_minus_median_db": 4.7,
+        "max50_minus_median_db": 5.9,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1348,
+        "band_share": {
+          "low_20_250": 0.096,
+          "mid_250_2k": 0.694,
+          "high_2k_6k": 0.193,
+          "air_6k_12k": 0.018
+        },
+        "stereo_correlation": 0.752,
+        "loop_seam": {
+          "level_diff_db": -1.77,
+          "band_shape_diff_db": 1.41,
+          "sample_jump_rel_rms": 2.67
+        }
+      },
+      "suggested_playback_gain_db": -2.3,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "工具无风险项"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-cave-01",
+      "title": "洞穴水声",
+      "subgroup": "environment",
+      "category": "cave",
+      "duration_seconds": 71.3,
+      "distribution_sha256": "34511fe5e08fc69366e2defd8c625f6d0a3b650fc327186402d725cced1dd071",
+      "publisher_description": "Sound atmosphere of a cave. Created on computer, with sounds from LaSonotheque: Rain, drops of water and reverberation. Easy to loop.",
+      "metrics": {
+        "integrated_lufs": -43.3,
+        "lra_lu": 3.6,
+        "true_peak_dbtp": -15.4,
+        "median_400ms_db": -52.6,
+        "p95_minus_median_db": 8.6,
+        "max400_minus_median_db": 9.4,
+        "max50_minus_median_db": 17.7,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 4005,
+        "band_share": {
+          "low_20_250": 0.004,
+          "mid_250_2k": 0.201,
+          "high_2k_6k": 0.583,
+          "air_6k_12k": 0.212
+        },
+        "stereo_correlation": 0.602,
+        "loop_seam": {
+          "level_diff_db": 3.99,
+          "band_shape_diff_db": 3.88,
+          "sample_jump_rel_rms": 0.7
+        }
+      },
+      "suggested_playback_gain_db": 13.3,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "整体响度过低",
+        "偏亮/高频多",
+        "首尾差异大，直接循环可能有接缝",
+        "发布者描述含:computer"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "发布者用自家素材电脑合成，响度低偏亮"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-countryside-01",
+      "title": "乡间背景",
+      "subgroup": "environment",
+      "category": "countryside",
+      "duration_seconds": 111.5,
+      "distribution_sha256": "13dcd8a85d42c44013f74370cb161b60a778587fe3a3a45dec1690574d8404fe",
+      "publisher_description": "Countryside ambience Wind in the trees, insects, birds. Some wind noise in mic.",
+      "metrics": {
+        "integrated_lufs": -41.7,
+        "lra_lu": 15.3,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -53.4,
+        "p95_minus_median_db": 15.7,
+        "max400_minus_median_db": 21.0,
+        "max50_minus_median_db": 27.2,
+        "bursts_400ms_over_10db": 40,
+        "near_silent_ratio": 0.022,
+        "spectral_centroid_hz": 134,
+        "band_share": {
+          "low_20_250": 0.962,
+          "mid_250_2k": 0.019,
+          "high_2k_6k": 0.018,
+          "air_6k_12k": 0.001
+        },
+        "stereo_correlation": 0.024,
+        "loop_seam": {
+          "level_diff_db": -3.09,
+          "band_shape_diff_db": 1.94,
+          "sample_jump_rel_rms": 0.02
+        }
+      },
+      "suggested_playback_gain_db": 11.7,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "整体响度过低",
+        "突发响声/动态起伏大",
+        "尖锐瞬态",
+        "响度范围大",
+        "低频主导",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "D 建议剔除或改类",
+        "note": "发布者注明话筒风噪，突发声与响度范围都大"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-evening-birds-01",
+      "title": "傍晚鸟声",
+      "subgroup": "environment",
+      "category": "birds",
+      "duration_seconds": 236.3,
+      "distribution_sha256": "079d2698d4012c0a59d57d6de5613a9f77166ecb7331f0919d90de2f7b850ab6",
+      "publisher_description": "The last birds to sing. A few minutes before night in the countryside. Recorded on May 2, 2020 around 9 p.m. Easy to loop.",
+      "metrics": {
+        "integrated_lufs": -35.2,
+        "lra_lu": 16.7,
+        "true_peak_dbtp": -12.7,
+        "median_400ms_db": -53.5,
+        "p95_minus_median_db": 14.4,
+        "max400_minus_median_db": 24.9,
+        "max50_minus_median_db": 28.8,
+        "bursts_400ms_over_10db": 89,
+        "near_silent_ratio": 0.175,
+        "spectral_centroid_hz": 2928,
+        "band_share": {
+          "low_20_250": 0.0,
+          "mid_250_2k": 0.155,
+          "high_2k_6k": 0.815,
+          "air_6k_12k": 0.03
+        },
+        "stereo_correlation": 0.104,
+        "loop_seam": {
+          "level_diff_db": -23.09,
+          "band_shape_diff_db": 10.5,
+          "sample_jump_rel_rms": 0.12
+        }
+      },
+      "suggested_playback_gain_db": 5.2,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "突发响声/动态起伏大",
+        "尖锐瞬态",
+        "响度范围大",
+        "含较多近静音段",
+        "结尾明显变弱/停止",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "结尾鸟声渐止至近静音，适合一次性播放而非循环"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-night-birds-01",
+      "title": "夜间鸟声",
+      "subgroup": "environment",
+      "category": "birds",
+      "duration_seconds": 126.5,
+      "distribution_sha256": "dcadafc2a008f10bc1c5ad46257c0f24e7fae042fb5f6ba82f2f18a4f8974c55",
+      "publisher_description": "Bird songs recorded at 1 am. It is essentially the 'Philomene Nightingale'. Thanks to Luc P., for the identification.",
+      "metrics": {
+        "integrated_lufs": -26.8,
+        "lra_lu": 17.2,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -40.1,
+        "p95_minus_median_db": 11.9,
+        "max400_minus_median_db": 15.1,
+        "max50_minus_median_db": 20.9,
+        "bursts_400ms_over_10db": 23,
+        "near_silent_ratio": 0.019,
+        "spectral_centroid_hz": 2853,
+        "band_share": {
+          "low_20_250": 0.004,
+          "mid_250_2k": 0.042,
+          "high_2k_6k": 0.949,
+          "air_6k_12k": 0.005
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -4.77,
+          "band_shape_diff_db": 2.0,
+          "sample_jump_rel_rms": 0.0
+        }
+      },
+      "suggested_playback_gain_db": -3.2,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "突发响声/动态起伏大",
+        "响度范围大",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "夜莺鸣唱，响度范围17LU，易吸引注意，不作入睡默认"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-forest-edge-01",
+      "title": "林缘背景",
+      "subgroup": "environment",
+      "category": "forest",
+      "duration_seconds": 360.1,
+      "distribution_sha256": "6f8e7ad15d6e4f297f75815f620f6bca3055f1106252e3ec27532c0dfa2a37e1",
+      "publisher_description": "Forest atmosphere recorded near woods. Birds, wind, noise, etc.",
+      "metrics": {
+        "integrated_lufs": -57.2,
+        "lra_lu": 5.6,
+        "true_peak_dbtp": -12.7,
+        "median_400ms_db": -63.1,
+        "p95_minus_median_db": 3.7,
+        "max400_minus_median_db": 19.4,
+        "max50_minus_median_db": 28.3,
+        "bursts_400ms_over_10db": 1,
+        "near_silent_ratio": 0.899,
+        "spectral_centroid_hz": 1423,
+        "band_share": {
+          "low_20_250": 0.079,
+          "mid_250_2k": 0.76,
+          "high_2k_6k": 0.124,
+          "air_6k_12k": 0.037
+        },
+        "stereo_correlation": 0.6,
+        "loop_seam": {
+          "level_diff_db": 0.37,
+          "band_shape_diff_db": 2.18,
+          "sample_jump_rel_rms": 0.12
+        }
+      },
+      "suggested_playback_gain_db": 11.7,
+      "suggested_level_lufs": -45.5,
+      "risk_flags": [
+        "原件满幅样本3",
+        "整体响度过低",
+        "峰值余量不足，最多只能到-45.5LUFS",
+        "突发响声/动态起伏大",
+        "尖锐瞬态",
+        "含较多近静音段"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "D 建议剔除或改类",
+        "note": "约90%时间近静音，即使加增益也只能到-45.5LUFS，不适合作底声"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-dryer-01",
+      "title": "烘干运转",
+      "subgroup": "environment",
+      "category": "machine",
+      "duration_seconds": 197.6,
+      "distribution_sha256": "190a3c8119bacc63536cbaeee6443acaee9d9860d3c824d5af1835ddfafaebb2",
+      "publisher_description": "Washing machine in drying mode: acceleration, tumbling, deceleration, then stop.",
+      "metrics": {
+        "integrated_lufs": -27.2,
+        "lra_lu": 9.9,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -27.3,
+        "p95_minus_median_db": 0.9,
+        "max400_minus_median_db": 1.7,
+        "max50_minus_median_db": 3.7,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 599,
+        "band_share": {
+          "low_20_250": 0.555,
+          "mid_250_2k": 0.358,
+          "high_2k_6k": 0.058,
+          "air_6k_12k": 0.029
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 1.05,
+          "band_shape_diff_db": 2.37,
+          "sample_jump_rel_rms": 0.38
+        }
+      },
+      "suggested_playback_gain_db": -2.8,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "发布者描述含:stop"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "含加速/减速/停机，需裁成稳定滚筒段"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-washer-01",
+      "title": "洗衣运转",
+      "subgroup": "environment",
+      "category": "machine",
+      "duration_seconds": 100.1,
+      "distribution_sha256": "458b69789eaab16cd0fd294d075d0d2d29cc4fa6ea2c585bd3bcca0ea9aad215",
+      "publisher_description": "A washing machine cleaning laundry while, in the background, someone is talking on the phone.",
+      "metrics": {
+        "integrated_lufs": -38.0,
+        "lra_lu": 5.0,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -39.3,
+        "p95_minus_median_db": 4.1,
+        "max400_minus_median_db": 8.8,
+        "max50_minus_median_db": 13.9,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 126,
+        "band_share": {
+          "low_20_250": 0.79,
+          "mid_250_2k": 0.207,
+          "high_2k_6k": 0.003,
+          "air_6k_12k": 0.001
+        },
+        "stereo_correlation": 0.598,
+        "loop_seam": {
+          "level_diff_db": -4.73,
+          "band_shape_diff_db": 4.7,
+          "sample_jump_rel_rms": 0.01
+        }
+      },
+      "suggested_playback_gain_db": 8.0,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "原件满幅样本1",
+        "低频主导",
+        "首尾差异大，直接循环可能有接缝",
+        "发布者描述含:phone/talking"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "D 建议剔除或改类",
+        "note": "发布者描述背景有人打电话，含可辨人声"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-boat-cabin-01",
+      "title": "船舱前部",
+      "subgroup": "environment",
+      "category": "boat",
+      "duration_seconds": 105.2,
+      "distribution_sha256": "fe11f17e76e1b74a89113f85a466a83de62abd825d269b48015efde8a37032c3",
+      "publisher_description": "Lower deck in front of a boat. This is the ferry between Royan and the Pointe de Grave. Near Bordeaux, France.",
+      "metrics": {
+        "integrated_lufs": -26.4,
+        "lra_lu": 1.5,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -27.9,
+        "p95_minus_median_db": 1.1,
+        "max400_minus_median_db": 3.0,
+        "max50_minus_median_db": 5.7,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 175,
+        "band_share": {
+          "low_20_250": 0.769,
+          "mid_250_2k": 0.229,
+          "high_2k_6k": 0.002,
+          "air_6k_12k": 0.0
+        },
+        "stereo_correlation": 0.827,
+        "loop_seam": {
+          "level_diff_db": 1.66,
+          "band_shape_diff_db": 1.03,
+          "sample_jump_rel_rms": 0.9
+        }
+      },
+      "suggested_playback_gain_db": -3.6,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "低频主导"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "低频稳定；听有无广播/人声"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-mast-wind-01",
+      "title": "风过桅杆",
+      "subgroup": "environment",
+      "category": "wind",
+      "duration_seconds": 77.3,
+      "distribution_sha256": "fa314f47bf65ea95d0985e13c3c09e475ef557adf28f06d8a3d77f14c2936645",
+      "publisher_description": "Whistling of the wind in the masts of boats.",
+      "metrics": {
+        "integrated_lufs": -29.2,
+        "lra_lu": 16.2,
+        "true_peak_dbtp": -12.3,
+        "median_400ms_db": -36.5,
+        "p95_minus_median_db": 6.2,
+        "max400_minus_median_db": 12.0,
+        "max50_minus_median_db": 15.6,
+        "bursts_400ms_over_10db": 3,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1826,
+        "band_share": {
+          "low_20_250": 0.008,
+          "mid_250_2k": 0.541,
+          "high_2k_6k": 0.45,
+          "air_6k_12k": 0.002
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 7.94,
+          "band_shape_diff_db": 3.31,
+          "sample_jump_rel_rms": 0.36
+        }
+      },
+      "suggested_playback_gain_db": -0.8,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "响度范围大",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "桅杆啸叫为音调性尖声，响度范围16LU，风险高"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-train-cabin-01",
+      "title": "列车车厢",
+      "subgroup": "environment",
+      "category": "train",
+      "duration_seconds": 76.5,
+      "distribution_sha256": "09bf15e485f56b4d9a706e1044983bb84918971d6af7d1473cf8fb73caa3bbf1",
+      "publisher_description": "Soundscape in a Eurostar car.",
+      "metrics": {
+        "integrated_lufs": -26.5,
+        "lra_lu": 1.7,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -27.1,
+        "p95_minus_median_db": 1.8,
+        "max400_minus_median_db": 2.6,
+        "max50_minus_median_db": 6.5,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 87,
+        "band_share": {
+          "low_20_250": 0.947,
+          "mid_250_2k": 0.052,
+          "high_2k_6k": 0.0,
+          "air_6k_12k": 0.0
+        },
+        "stereo_correlation": 0.717,
+        "loop_seam": {
+          "level_diff_db": -0.51,
+          "band_shape_diff_db": 1.05,
+          "sample_jump_rel_rms": 1.97
+        }
+      },
+      "suggested_playback_gain_db": -3.5,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "低频主导"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "低频稳定；听有无广播/人声"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-rowing-01",
+      "title": "缓慢划桨",
+      "subgroup": "environment",
+      "category": "rowing",
+      "duration_seconds": 66.3,
+      "distribution_sha256": "a9b2150ad43849ba8080537dd58fda3cea66541fd0d88605f22b413340f0b7c4",
+      "publisher_description": "Noise of water when rowing slowly. Sound effect with a wooden board, in a water tank.",
+      "metrics": {
+        "integrated_lufs": -33.8,
+        "lra_lu": 7.9,
+        "true_peak_dbtp": -11.3,
+        "median_400ms_db": -44.0,
+        "p95_minus_median_db": 10.5,
+        "max400_minus_median_db": 13.6,
+        "max50_minus_median_db": 17.7,
+        "bursts_400ms_over_10db": 10,
+        "near_silent_ratio": 0.152,
+        "spectral_centroid_hz": 1500,
+        "band_share": {
+          "low_20_250": 0.001,
+          "mid_250_2k": 0.829,
+          "high_2k_6k": 0.138,
+          "air_6k_12k": 0.032
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -3.06,
+          "band_shape_diff_db": 3.02,
+          "sample_jump_rel_rms": 0.01
+        }
+      },
+      "suggested_playback_gain_db": 3.8,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "突发响声/动态起伏大",
+        "含较多近静音段",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "拟音录音，划桨间有停顿，循环需重新剪辑"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-brook-01",
+      "title": "细流背景",
+      "subgroup": "environment",
+      "category": "stream",
+      "duration_seconds": 84.1,
+      "distribution_sha256": "f21d10dadede11bc5fd33ef680ae5434c5249b55a1b2f49794231cbcb340833a",
+      "publisher_description": "Small stream.",
+      "metrics": {
+        "integrated_lufs": -29.0,
+        "lra_lu": 0.4,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -33.8,
+        "p95_minus_median_db": 0.4,
+        "max400_minus_median_db": 0.8,
+        "max50_minus_median_db": 2.9,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 2060,
+        "band_share": {
+          "low_20_250": 0.005,
+          "mid_250_2k": 0.651,
+          "high_2k_6k": 0.305,
+          "air_6k_12k": 0.04
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -0.12,
+          "band_shape_diff_db": 0.96,
+          "sample_jump_rel_rms": 0.35
+        }
+      },
+      "suggested_playback_gain_db": -1.0,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "稳定细流，工具无风险项"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-typewriter-01",
+      "title": "机械打字",
+      "subgroup": "asmr",
+      "category": "typing",
+      "duration_seconds": 83.4,
+      "distribution_sha256": "a05307db71d65b2d6373dbf613924b0e009d3ecd3aff583412276cd51e9c5812",
+      "publisher_description": "I write slowly on the typewriter. A 'Hermes Precisa 305'.",
+      "metrics": {
+        "integrated_lufs": -39.4,
+        "lra_lu": 5.7,
+        "true_peak_dbtp": -11.7,
+        "median_400ms_db": -49.7,
+        "p95_minus_median_db": 3.9,
+        "max400_minus_median_db": 5.0,
+        "max50_minus_median_db": 12.3,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.245,
+        "spectral_centroid_hz": 5818,
+        "band_share": {
+          "low_20_250": 0.015,
+          "mid_250_2k": 0.028,
+          "high_2k_6k": 0.512,
+          "air_6k_12k": 0.445
+        },
+        "stereo_correlation": 0.201,
+        "loop_seam": {
+          "level_diff_db": 0.32,
+          "band_shape_diff_db": 2.48,
+          "sample_jump_rel_rms": 0.0
+        }
+      },
+      "suggested_playback_gain_db": 9.4,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "原件满幅样本67",
+        "含较多近静音段",
+        "偏亮/高频多"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "D 建议剔除或改类",
+        "note": "含打字机铃、原件67个满幅样本、约25%停顿"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-cloth-02",
+      "title": "另一段布料翻动",
+      "subgroup": "asmr",
+      "category": "cloth",
+      "duration_seconds": 63.4,
+      "distribution_sha256": "9815aa556ae54d8e5eb4581529b533a84a9a7ac15230b6a65495c72cce990144",
+      "publisher_description": "Sound of a flag flying in the wind. Noise in the hands, with a fabric.",
+      "metrics": {
+        "integrated_lufs": -39.8,
+        "lra_lu": 10.2,
+        "true_peak_dbtp": -12.5,
+        "median_400ms_db": -46.7,
+        "p95_minus_median_db": 11.0,
+        "max400_minus_median_db": 12.8,
+        "max50_minus_median_db": 19.1,
+        "bursts_400ms_over_10db": 12,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 519,
+        "band_share": {
+          "low_20_250": 0.404,
+          "mid_250_2k": 0.569,
+          "high_2k_6k": 0.019,
+          "air_6k_12k": 0.008
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 1.15,
+          "band_shape_diff_db": 0.91,
+          "sample_jump_rel_rms": 0.0
+        }
+      },
+      "suggested_playback_gain_db": 9.8,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "突发响声/动态起伏大",
+        "响度范围大",
+        "发布者描述含:flag"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "D 建议剔除或改类",
+        "note": "源页为旗帜在风中飘动，应改归环境/风再评估"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-leaves-01",
+      "title": "踏过落叶",
+      "subgroup": "asmr",
+      "category": "leaves",
+      "duration_seconds": 63.6,
+      "distribution_sha256": "5c819679a64731ea81277a4bfac65fd0826681d67d4ef1e5c9d1d53513b12959",
+      "publisher_description": "Footsteps in dry leaves.",
+      "metrics": {
+        "integrated_lufs": -52.2,
+        "lra_lu": 8.3,
+        "true_peak_dbtp": -12.5,
+        "median_400ms_db": -57.8,
+        "p95_minus_median_db": 5.7,
+        "max400_minus_median_db": 14.9,
+        "max50_minus_median_db": 23.4,
+        "bursts_400ms_over_10db": 1,
+        "near_silent_ratio": 0.316,
+        "spectral_centroid_hz": 1915,
+        "band_share": {
+          "low_20_250": 0.045,
+          "mid_250_2k": 0.24,
+          "high_2k_6k": 0.462,
+          "air_6k_12k": 0.253
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -6.27,
+          "band_shape_diff_db": 2.84,
+          "sample_jump_rel_rms": 0.09
+        }
+      },
+      "suggested_playback_gain_db": 11.5,
+      "suggested_level_lufs": -40.7,
+      "risk_flags": [
+        "整体响度过低",
+        "峰值余量不足，最多只能到-40.7LUFS",
+        "突发响声/动态起伏大",
+        "尖锐瞬态",
+        "含较多近静音段",
+        "偏亮/高频多",
+        "首尾差异大，直接循环可能有接缝",
+        "发布者描述含:footsteps"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "D 建议剔除或改类",
+        "note": "脚步踩叶，约32%近静音，瞬态尖，不是常规助眠ASMR"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-gravel-01",
+      "title": "踏过碎石",
+      "subgroup": "asmr",
+      "category": "gravel",
+      "duration_seconds": 73.4,
+      "distribution_sha256": "1271edfa0bba9c0f00e556b1758f388a869ae26f91404a54ac135e3234964fd9",
+      "publisher_description": "A lot of steps on fine gravel.",
+      "metrics": {
+        "integrated_lufs": -47.1,
+        "lra_lu": 5.7,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -53.6,
+        "p95_minus_median_db": 7.9,
+        "max400_minus_median_db": 11.1,
+        "max50_minus_median_db": 20.1,
+        "bursts_400ms_over_10db": 2,
+        "near_silent_ratio": 0.142,
+        "spectral_centroid_hz": 1316,
+        "band_share": {
+          "low_20_250": 0.019,
+          "mid_250_2k": 0.841,
+          "high_2k_6k": 0.126,
+          "air_6k_12k": 0.014
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 5.84,
+          "band_shape_diff_db": 2.59,
+          "sample_jump_rel_rms": 0.07
+        }
+      },
+      "suggested_playback_gain_db": 11.8,
+      "suggested_level_lufs": -35.3,
+      "risk_flags": [
+        "整体响度过低",
+        "峰值余量不足，最多只能到-35.3LUFS",
+        "含较多近静音段",
+        "首尾差异大，直接循环可能有接缝",
+        "发布者描述含:steps"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "D 建议剔除或改类",
+        "note": "脚步踩碎石，瞬态风险，不是常规助眠ASMR"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-fireplace-03",
+      "title": "壁炉燃烧三",
+      "subgroup": "environment",
+      "category": "fire",
+      "duration_seconds": 181.6,
+      "distribution_sha256": "2276777aabeb8847b831886abfbaa9d66c2b26e9da698210544c8836c58fbfb2",
+      "publisher_description": "Fireplace. To learn how to make the sound effects of a fire https://www.libertivi.com/lelabodubruiteur_113",
+      "metrics": {
+        "integrated_lufs": -47.5,
+        "lra_lu": 21.4,
+        "true_peak_dbtp": -12.2,
+        "median_400ms_db": -77.1,
+        "p95_minus_median_db": 20.1,
+        "max400_minus_median_db": 34.0,
+        "max50_minus_median_db": 40.7,
+        "bursts_400ms_over_10db": 80,
+        "near_silent_ratio": 0.919,
+        "spectral_centroid_hz": 4610,
+        "band_share": {
+          "low_20_250": 0.015,
+          "mid_250_2k": 0.263,
+          "high_2k_6k": 0.396,
+          "air_6k_12k": 0.326
+        },
+        "stereo_correlation": 0.352,
+        "loop_seam": {
+          "level_diff_db": -3.32,
+          "band_shape_diff_db": 2.8,
+          "sample_jump_rel_rms": 0.31
+        }
+      },
+      "suggested_playback_gain_db": 11.2,
+      "suggested_level_lufs": -36.3,
+      "risk_flags": [
+        "原件满幅样本8",
+        "整体响度过低",
+        "峰值余量不足，最多只能到-36.3LUFS",
+        "突发响声/动态起伏大",
+        "尖锐瞬态",
+        "响度范围大",
+        "含较多近静音段",
+        "偏亮/高频多",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "D 建议剔除或改类",
+        "note": "约92%时间近静音、响度范围21LU，只剩零星爆裂，不适合作连续火声"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-branch-fire-03",
+      "title": "枝火燃烧三",
+      "subgroup": "environment",
+      "category": "fire",
+      "duration_seconds": 128.0,
+      "distribution_sha256": "e8894df32a410303ff1b81c6acd7bbf7021babf3818591fa316bbad22abc6156",
+      "publisher_description": "A big branching fire.",
+      "metrics": {
+        "integrated_lufs": -54.7,
+        "lra_lu": 16.3,
+        "true_peak_dbtp": -11.5,
+        "median_400ms_db": -71.8,
+        "p95_minus_median_db": 9.5,
+        "max400_minus_median_db": 22.9,
+        "max50_minus_median_db": 31.9,
+        "bursts_400ms_over_10db": 14,
+        "near_silent_ratio": 0.969,
+        "spectral_centroid_hz": 2821,
+        "band_share": {
+          "low_20_250": 0.343,
+          "mid_250_2k": 0.151,
+          "high_2k_6k": 0.285,
+          "air_6k_12k": 0.221
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -15.07,
+          "band_shape_diff_db": 8.43,
+          "sample_jump_rel_rms": 0.31
+        }
+      },
+      "suggested_playback_gain_db": 10.5,
+      "suggested_level_lufs": -44.2,
+      "risk_flags": [
+        "整体响度过低",
+        "峰值余量不足，最多只能到-44.2LUFS",
+        "突发响声/动态起伏大",
+        "尖锐瞬态",
+        "响度范围大",
+        "含较多近静音段",
+        "结尾明显变弱/停止",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "D 建议剔除或改类",
+        "note": "约97%时间近静音，结尾渐止，不适合作连续火声"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-fireplace-04",
+      "title": "壁炉燃烧四",
+      "subgroup": "environment",
+      "category": "fire",
+      "duration_seconds": 79.1,
+      "distribution_sha256": "c5c08ed623d62291c4d6faa7e03233f608165eb9c72cc9f673dea2ad97d44deb",
+      "publisher_description": "Fireplace. To learn how to make the sound effects of a fire https://www.libertivi.com/lelabodubruiteur_113",
+      "metrics": {
+        "integrated_lufs": -50.9,
+        "lra_lu": 6.4,
+        "true_peak_dbtp": -12.5,
+        "median_400ms_db": -58.7,
+        "p95_minus_median_db": 3.9,
+        "max400_minus_median_db": 16.7,
+        "max50_minus_median_db": 25.6,
+        "bursts_400ms_over_10db": 1,
+        "near_silent_ratio": 0.152,
+        "spectral_centroid_hz": 1695,
+        "band_share": {
+          "low_20_250": 0.382,
+          "mid_250_2k": 0.378,
+          "high_2k_6k": 0.148,
+          "air_6k_12k": 0.092
+        },
+        "stereo_correlation": 0.543,
+        "loop_seam": {
+          "level_diff_db": -2.61,
+          "band_shape_diff_db": 2.4,
+          "sample_jump_rel_rms": 0.47
+        }
+      },
+      "suggested_playback_gain_db": 11.5,
+      "suggested_level_lufs": -39.4,
+      "risk_flags": [
+        "整体响度过低",
+        "峰值余量不足，最多只能到-39.4LUFS",
+        "突发响声/动态起伏大",
+        "尖锐瞬态",
+        "含较多近静音段"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "火声爆裂瞬态多，约15%近静音；需压缩后再判断，暂为唯一可救的长火声"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-rain-roof-02",
+      "title": "大雨落车顶",
+      "subgroup": "environment",
+      "category": "rain",
+      "duration_seconds": 82.1,
+      "distribution_sha256": "f61fb5149a77b9cdda6ccad3be5bf4a40c1e6fb0e294dc8fbd4d55bcaad8e9bc",
+      "publisher_description": "Big drops of rain on a car roof. These may be immediately preceded by sound # 1293 (Rain on car roof). Sound recording inside the vehicle.",
+      "metrics": {
+        "integrated_lufs": -24.6,
+        "lra_lu": 5.1,
+        "true_peak_dbtp": -12.5,
+        "median_400ms_db": -27.4,
+        "p95_minus_median_db": 2.3,
+        "max400_minus_median_db": 2.9,
+        "max50_minus_median_db": 5.7,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 678,
+        "band_share": {
+          "low_20_250": 0.144,
+          "mid_250_2k": 0.813,
+          "high_2k_6k": 0.039,
+          "air_6k_12k": 0.004
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 4.06,
+          "band_shape_diff_db": 1.03,
+          "sample_jump_rel_rms": 1.61
+        }
+      },
+      "suggested_playback_gain_db": -5.4,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "#1293车顶雨的续段，可与sound-rain-roof-01衔接"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-rain-barrow-01",
+      "title": "雨落水满推车",
+      "subgroup": "environment",
+      "category": "rain",
+      "duration_seconds": 125.0,
+      "distribution_sha256": "8d4576cff47c9393f52830aecd4b0f721286b94ecdb32177243e928e05a59753",
+      "publisher_description": "Big drops of rain on a wheelbarrow. It is filled with water.",
+      "metrics": {
+        "integrated_lufs": -40.4,
+        "lra_lu": 6.7,
+        "true_peak_dbtp": -11.7,
+        "median_400ms_db": -45.3,
+        "p95_minus_median_db": 4.2,
+        "max400_minus_median_db": 5.5,
+        "max50_minus_median_db": 10.6,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1981,
+        "band_share": {
+          "low_20_250": 0.224,
+          "mid_250_2k": 0.494,
+          "high_2k_6k": 0.165,
+          "air_6k_12k": 0.117
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -6.82,
+          "band_shape_diff_db": 3.0,
+          "sample_jump_rel_rms": 0.12
+        }
+      },
+      "suggested_playback_gain_db": 10.4,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "整体响度过低",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "响度低（-40 LUFS），需加增益；与篷布条目差异待听"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-waves-beach-02",
+      "title": "沙滩细浪远景",
+      "subgroup": "environment",
+      "category": "ocean",
+      "duration_seconds": 373.6,
+      "distribution_sha256": "5b4e941f10a5f349412ff886b6e0dd2f57ae1b409b5907db08ef53d6706d2bea",
+      "publisher_description": "Noise of small waves arriving on the beach. Sound taken at 10 meters.",
+      "metrics": {
+        "integrated_lufs": -29.1,
+        "lra_lu": 5.6,
+        "true_peak_dbtp": -12.1,
+        "median_400ms_db": -37.6,
+        "p95_minus_median_db": 6.7,
+        "max400_minus_median_db": 9.6,
+        "max50_minus_median_db": 11.9,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1327,
+        "band_share": {
+          "low_20_250": 0.04,
+          "mid_250_2k": 0.816,
+          "high_2k_6k": 0.117,
+          "air_6k_12k": 0.028
+        },
+        "stereo_correlation": -0.014,
+        "loop_seam": {
+          "level_diff_db": -1.42,
+          "band_shape_diff_db": 1.3,
+          "sample_jump_rel_rms": 0.5
+        }
+      },
+      "suggested_playback_gain_db": -0.9,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "原件满幅样本26"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "6分钟远景细浪；原件26个满幅样本需听"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-dellec-03",
+      "title": "礁石海滩卵石",
+      "subgroup": "environment",
+      "category": "ocean",
+      "duration_seconds": 335.1,
+      "distribution_sha256": "8adf478ab009078da7bf67633fe42d69bc3132ede37f8d001ae656d07c313a79",
+      "publisher_description": "Soundscape on the pebbles of Dellec beach, near Brest in France. Easy to loop.",
+      "metrics": {
+        "integrated_lufs": -43.9,
+        "lra_lu": 9.8,
+        "true_peak_dbtp": -12.7,
+        "median_400ms_db": -52.8,
+        "p95_minus_median_db": 7.4,
+        "max400_minus_median_db": 16.1,
+        "max50_minus_median_db": 20.0,
+        "bursts_400ms_over_10db": 21,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1155,
+        "band_share": {
+          "low_20_250": 0.078,
+          "mid_250_2k": 0.803,
+          "high_2k_6k": 0.103,
+          "air_6k_12k": 0.015
+        },
+        "stereo_correlation": 0.078,
+        "loop_seam": {
+          "level_diff_db": -1.25,
+          "band_shape_diff_db": 1.67,
+          "sample_jump_rel_rms": 0.01
+        }
+      },
+      "suggested_playback_gain_db": 11.7,
+      "suggested_level_lufs": -32.2,
+      "risk_flags": [
+        "原件满幅样本1",
+        "整体响度过低",
+        "峰值余量不足，最多只能到-32.2LUFS",
+        "突发响声/动态起伏大"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "卵石撞击瞬态，峰值限制下最高-32.2 LUFS"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-mountain-stream-01",
+      "title": "山坡溪流长版",
+      "subgroup": "environment",
+      "category": "stream",
+      "duration_seconds": 321.6,
+      "distribution_sha256": "3345980e846ca10c061fa104eb62461a084059447bb2cf7cbd4432491eb6eb8b",
+      "publisher_description": "Stream flowing down a wooded mountainside, far from any busy road; no birds in the area. Hautes Pyrénées, near the old spa resort of PAUZE, located not far from Cauterets (65110). Altitude of the sound recording: 1053 m. Date: 05-07-2022, afternoon. Weather: overcast, foggy, stormy, no wind.",
+      "metrics": {
+        "integrated_lufs": -28.9,
+        "lra_lu": 0.2,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -34.2,
+        "p95_minus_median_db": 0.4,
+        "max400_minus_median_db": 0.7,
+        "max50_minus_median_db": 3.1,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 2642,
+        "band_share": {
+          "low_20_250": 0.006,
+          "mid_250_2k": 0.541,
+          "high_2k_6k": 0.359,
+          "air_6k_12k": 0.095
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 0.12,
+          "band_shape_diff_db": 0.7,
+          "sample_jump_rel_rms": 0.81
+        }
+      },
+      "suggested_playback_gain_db": -1.1,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "发布者描述含:road"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "5分钟稳定溪流，响度范围0.2LU；源页写“远离道路”，road提示为误报"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-mountain-stream-02",
+      "title": "山坡溪流长版二",
+      "subgroup": "environment",
+      "category": "stream",
+      "duration_seconds": 289.1,
+      "distribution_sha256": "e3e9bf0a512582f5448a3dc2c87411fe49b986be95c2dc29047fb2fd385afe02",
+      "publisher_description": "Stream flowing down a wooded mountainside, far from any busy road; no birds in the area. Hautes Pyrénées, near the old spa resort of PAUZE, located not far from Cauterets (65110). Altitude of the sound recording: 1053 m. Date: 05-07-2022, afternoon. Weather: overcast, foggy, stormy, no wind.",
+      "metrics": {
+        "integrated_lufs": -26.7,
+        "lra_lu": 0.2,
+        "true_peak_dbtp": -12.7,
+        "median_400ms_db": -31.7,
+        "p95_minus_median_db": 0.4,
+        "max400_minus_median_db": 0.9,
+        "max50_minus_median_db": 4.7,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 2418,
+        "band_share": {
+          "low_20_250": 0.004,
+          "mid_250_2k": 0.591,
+          "high_2k_6k": 0.324,
+          "air_6k_12k": 0.08
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -0.24,
+          "band_shape_diff_db": 1.02,
+          "sample_jump_rel_rms": 2.19
+        }
+      },
+      "suggested_playback_gain_db": -3.3,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "发布者描述含:road"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "同地点第二段，同样平稳；与01差异待听"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-night-meadow-01",
+      "title": "夜间草地虫鸣",
+      "subgroup": "environment",
+      "category": "night",
+      "duration_seconds": 299.1,
+      "distribution_sha256": "23d6607c43dd5f4860f4ccb84699f938e74ba19be64e720bdcf0c6e0399bd428",
+      "publisher_description": "Country soundscape in the evening, in a meadow. Field crickets, rare frogs. Recorded on May 5, 2020 around 10 p.m., in France.",
+      "metrics": {
+        "integrated_lufs": -27.0,
+        "lra_lu": 2.9,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -35.6,
+        "p95_minus_median_db": 2.7,
+        "max400_minus_median_db": 4.0,
+        "max50_minus_median_db": 7.5,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 4227,
+        "band_share": {
+          "low_20_250": 0.0,
+          "mid_250_2k": 0.0,
+          "high_2k_6k": 0.987,
+          "air_6k_12k": 0.012
+        },
+        "stereo_correlation": 0.233,
+        "loop_seam": {
+          "level_diff_db": -0.4,
+          "band_shape_diff_db": 0.65,
+          "sample_jump_rel_rms": 0.02
+        }
+      },
+      "suggested_playback_gain_db": -3.0,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "偏亮/高频多"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "5分钟夜间蟋蟀，偶有蛙声；高频偏多，听是否刺耳"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-wind-shrub-01",
+      "title": "风过灌木",
+      "subgroup": "environment",
+      "category": "wind",
+      "duration_seconds": 180.1,
+      "distribution_sha256": "2ce69b8aa176fedb3f0da81c8014b78257182236383848c98be33029780ffd34",
+      "publisher_description": "Sound of wind in a shrub in the countryside.",
+      "metrics": {
+        "integrated_lufs": -37.4,
+        "lra_lu": 12.1,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -42.8,
+        "p95_minus_median_db": 6.6,
+        "max400_minus_median_db": 10.0,
+        "max50_minus_median_db": 10.9,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1110,
+        "band_share": {
+          "low_20_250": 0.104,
+          "mid_250_2k": 0.765,
+          "high_2k_6k": 0.117,
+          "air_6k_12k": 0.014
+        },
+        "stereo_correlation": 0.831,
+        "loop_seam": {
+          "level_diff_db": -11.45,
+          "band_shape_diff_db": 2.11,
+          "sample_jump_rel_rms": 0.27
+        }
+      },
+      "suggested_playback_gain_db": 7.4,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "响度范围大",
+        "结尾明显变弱/停止",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "结尾风势减弱11dB，响度范围12LU，需裁剪再循环"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-wind-indoor-01",
+      "title": "室内听风",
+      "subgroup": "environment",
+      "category": "wind",
+      "duration_seconds": 112.7,
+      "distribution_sha256": "406a31a35cfa0ec4c50433d23fb0700903a534103fa5c05c5b1e262de5eb176b",
+      "publisher_description": "Storm Ciara is raging outside. I take the sound from inside a house.",
+      "metrics": {
+        "integrated_lufs": -27.3,
+        "lra_lu": 4.9,
+        "true_peak_dbtp": -12.7,
+        "median_400ms_db": -31.5,
+        "p95_minus_median_db": 3.4,
+        "max400_minus_median_db": 4.4,
+        "max50_minus_median_db": 6.6,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 333,
+        "band_share": {
+          "low_20_250": 0.669,
+          "mid_250_2k": 0.317,
+          "high_2k_6k": 0.012,
+          "air_6k_12k": 0.003
+        },
+        "stereo_correlation": 0.452,
+        "loop_seam": {
+          "level_diff_db": 2.07,
+          "band_shape_diff_db": 1.04,
+          "sample_jump_rel_rms": 1.06
+        }
+      },
+      "suggested_playback_gain_db": -2.7,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "低频主导",
+        "发布者描述含:storm"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "室内隔窗听风暴，平稳；听有无撞击声"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-house-room-01",
+      "title": "安静室内底声",
+      "subgroup": "environment",
+      "category": "room",
+      "duration_seconds": 106.0,
+      "distribution_sha256": "fc7b12900e38adee8db1d7ac40f62cea6252111b03033798de64fdc2f30c4682",
+      "publisher_description": "Sound atmosphere in a house. This is an atmosphere to be put very low.",
+      "metrics": {
+        "integrated_lufs": -41.5,
+        "lra_lu": 1.4,
+        "true_peak_dbtp": -12.9,
+        "median_400ms_db": -46.0,
+        "p95_minus_median_db": 1.2,
+        "max400_minus_median_db": 6.1,
+        "max50_minus_median_db": 12.3,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 532,
+        "band_share": {
+          "low_20_250": 0.417,
+          "mid_250_2k": 0.54,
+          "high_2k_6k": 0.032,
+          "air_6k_12k": 0.011
+        },
+        "stereo_correlation": 0.405,
+        "loop_seam": {
+          "level_diff_db": -0.27,
+          "band_shape_diff_db": 0.84,
+          "sample_jump_rel_rms": 0.93
+        }
+      },
+      "suggested_playback_gain_db": 11.5,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "整体响度过低"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "源页说明应极低音量使用，适合作为混音底层"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-eurostar-tunnel-01",
+      "title": "隧道中的列车",
+      "subgroup": "environment",
+      "category": "train",
+      "duration_seconds": 215.3,
+      "distribution_sha256": "a3fd71439b26621350e40be9241cdc0f0f1940cea20def65e14f089212c43b1a",
+      "publisher_description": "Soundscape in a Eurostar car in the Channel Tunnel.",
+      "metrics": {
+        "integrated_lufs": -27.9,
+        "lra_lu": 2.6,
+        "true_peak_dbtp": -12.7,
+        "median_400ms_db": -30.1,
+        "p95_minus_median_db": 1.5,
+        "max400_minus_median_db": 2.9,
+        "max50_minus_median_db": 5.7,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 204,
+        "band_share": {
+          "low_20_250": 0.776,
+          "mid_250_2k": 0.219,
+          "high_2k_6k": 0.005,
+          "air_6k_12k": 0.0
+        },
+        "stereo_correlation": 0.515,
+        "loop_seam": {
+          "level_diff_db": -2.24,
+          "band_shape_diff_db": 2.37,
+          "sample_jump_rel_rms": 2.85
+        }
+      },
+      "suggested_playback_gain_db": -2.1,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "低频主导"
+      ],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "隧道内列车低频底声，平稳；听有无广播"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "sound-small-dam-01",
+      "title": "小水坝落水",
+      "subgroup": "environment",
+      "category": "waterfall",
+      "duration_seconds": 69.7,
+      "distribution_sha256": "0fc08a2879877e9dd67208defe983eb44849f8a8f0f3dc6de8b733ce8602ce9e",
+      "publisher_description": "Small mill dam on a river.",
+      "metrics": {
+        "integrated_lufs": -23.4,
+        "lra_lu": 0.5,
+        "true_peak_dbtp": -12.7,
+        "median_400ms_db": -27.0,
+        "p95_minus_median_db": 0.5,
+        "max400_minus_median_db": 0.6,
+        "max50_minus_median_db": 1.9,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 1109,
+        "band_share": {
+          "low_20_250": 0.073,
+          "mid_250_2k": 0.805,
+          "high_2k_6k": 0.106,
+          "air_6k_12k": 0.016
+        },
+        "stereo_correlation": 0.925,
+        "loop_seam": {
+          "level_diff_db": 0.14,
+          "band_shape_diff_db": 0.93,
+          "sample_jump_rel_rms": 0.34
+        }
+      },
+      "suggested_playback_gain_db": -6.6,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [],
+      "info_flags": [],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "稳定落水，可替换28秒小瀑布"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-purring-01",
+      "title": "猫咪呼噜",
+      "subgroup": "asmr",
+      "category": "purring",
+      "duration_seconds": 129.0,
+      "distribution_sha256": "a4f5be6b893c7df2f70f98677d27765d132490bc2771d3ac8abe9032dbef20ac",
+      "publisher_description": "Purring of a cat.",
+      "metrics": {
+        "integrated_lufs": -30.3,
+        "lra_lu": 3.4,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -25.0,
+        "p95_minus_median_db": 2.7,
+        "max400_minus_median_db": 4.2,
+        "max50_minus_median_db": 6.4,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 34,
+        "band_share": {
+          "low_20_250": 0.995,
+          "mid_250_2k": 0.005,
+          "high_2k_6k": 0.0,
+          "air_6k_12k": 0.0
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": -0.36,
+          "band_shape_diff_db": 1.95,
+          "sample_jump_rel_rms": 0.0
+        }
+      },
+      "suggested_playback_gain_db": 0.3,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "低频主导"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "猫呼噜，平稳低频"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-purring-02",
+      "title": "猫咪呼噜二",
+      "subgroup": "asmr",
+      "category": "purring",
+      "duration_seconds": 91.4,
+      "distribution_sha256": "6925f06921436f3f6dca7ca2c043b3a257ef76b1969c3e1884a5f64eb038b905",
+      "publisher_description": "Purring of a cat.",
+      "metrics": {
+        "integrated_lufs": -34.0,
+        "lra_lu": 4.0,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -31.7,
+        "p95_minus_median_db": 3.2,
+        "max400_minus_median_db": 4.6,
+        "max50_minus_median_db": 6.3,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 72,
+        "band_share": {
+          "low_20_250": 0.958,
+          "mid_250_2k": 0.04,
+          "high_2k_6k": 0.002,
+          "air_6k_12k": 0.0
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 4.61,
+          "band_shape_diff_db": 1.94,
+          "sample_jump_rel_rms": 0.51
+        }
+      },
+      "suggested_playback_gain_db": 4.0,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "低频主导",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "猫呼噜第二段；首尾电平差4.6dB，循环需衔接"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-clock-01",
+      "title": "机械钟滴答",
+      "subgroup": "asmr",
+      "category": "clock",
+      "duration_seconds": 65.9,
+      "distribution_sha256": "e930befd783b1b477a68137df0c39b1ba8a54163e3dd62e5565c48d66e8d0a95",
+      "publisher_description": "Tic tac sound of a little mechanical alarm clock. Easy to loop.",
+      "metrics": {
+        "integrated_lufs": -36.6,
+        "lra_lu": 1.2,
+        "true_peak_dbtp": -12.8,
+        "median_400ms_db": -42.8,
+        "p95_minus_median_db": 1.1,
+        "max400_minus_median_db": 1.6,
+        "max50_minus_median_db": 9.0,
+        "bursts_400ms_over_10db": 0,
+        "near_silent_ratio": 0.0,
+        "spectral_centroid_hz": 5133,
+        "band_share": {
+          "low_20_250": 0.0,
+          "mid_250_2k": 0.041,
+          "high_2k_6k": 0.615,
+          "air_6k_12k": 0.344
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 0.17,
+          "band_shape_diff_db": 1.44,
+          "sample_jump_rel_rms": 0.16
+        }
+      },
+      "suggested_playback_gain_db": 6.6,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "偏亮/高频多"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "A 优先试听",
+        "note": "机械钟滴答，极平稳；部分人对滴答敏感，不作默认"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-newspaper-01",
+      "title": "报纸翻页长段",
+      "subgroup": "asmr",
+      "category": "pages",
+      "duration_seconds": 99.3,
+      "distribution_sha256": "451ace0ae78b1382a28425e960661a83cfcc08f384bc08bee69971a528e40abe",
+      "publisher_description": "Sounds of newspaper pages.",
+      "metrics": {
+        "integrated_lufs": -46.0,
+        "lra_lu": 10.6,
+        "true_peak_dbtp": -12.7,
+        "median_400ms_db": -57.1,
+        "p95_minus_median_db": 10.0,
+        "max400_minus_median_db": 14.4,
+        "max50_minus_median_db": 21.0,
+        "bursts_400ms_over_10db": 12,
+        "near_silent_ratio": 0.363,
+        "spectral_centroid_hz": 3267,
+        "band_share": {
+          "low_20_250": 0.012,
+          "mid_250_2k": 0.341,
+          "high_2k_6k": 0.5,
+          "air_6k_12k": 0.147
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 6.79,
+          "band_shape_diff_db": 2.1,
+          "sample_jump_rel_rms": 0.44
+        }
+      },
+      "suggested_playback_gain_db": 11.7,
+      "suggested_level_lufs": -34.3,
+      "risk_flags": [
+        "整体响度过低",
+        "峰值余量不足，最多只能到-34.3LUFS",
+        "突发响声/动态起伏大",
+        "响度范围大",
+        "含较多近静音段",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "翻页之间约36%停顿属动作本身；响度低，需轻压缩"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    },
+    {
+      "content_id": "asmr-rainstick-01",
+      "title": "雨棍",
+      "subgroup": "asmr",
+      "category": "rainstick",
+      "duration_seconds": 111.9,
+      "distribution_sha256": "dbb7fd447bb4d3c144bb4067834924b049b14ba707494f08c797c7bd93ce2715",
+      "publisher_description": "Various sounds from a small homemade rain stick.",
+      "metrics": {
+        "integrated_lufs": -32.8,
+        "lra_lu": 15.1,
+        "true_peak_dbtp": -12.7,
+        "median_400ms_db": -47.5,
+        "p95_minus_median_db": 8.6,
+        "max400_minus_median_db": 10.2,
+        "max50_minus_median_db": 11.4,
+        "bursts_400ms_over_10db": 3,
+        "near_silent_ratio": 0.115,
+        "spectral_centroid_hz": 6029,
+        "band_share": {
+          "low_20_250": 0.001,
+          "mid_250_2k": 0.099,
+          "high_2k_6k": 0.448,
+          "air_6k_12k": 0.452
+        },
+        "stereo_correlation": 1.0,
+        "loop_seam": {
+          "level_diff_db": 13.17,
+          "band_shape_diff_db": 5.17,
+          "sample_jump_rel_rms": 0.09
+        }
+      },
+      "suggested_playback_gain_db": 2.8,
+      "suggested_level_lufs": -30.0,
+      "risk_flags": [
+        "响度范围大",
+        "含较多近静音段",
+        "偏亮/高频多",
+        "首尾差异大，直接循环可能有接缝"
+      ],
+      "info_flags": [
+        "近似单声道"
+      ],
+      "editorial_review": {
+        "tier": "B 处理后再听",
+        "note": "多种摇法，响度范围15LU，更适合过渡音而非循环"
+      },
+      "basis": "tool_measurement_only",
+      "human_listening": "not_performed"
+    }
+  ]
+}

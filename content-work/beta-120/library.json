@@ -9,7 +9,7 @@
     "music": 20
   },
   "counts": {
-    "sound": 60,
+    "sound": 80,
     "music": 20
   },
   "items": [
@@ -14320,6 +14320,3506 @@
         },
         "duration": {
           "value": 73.40233333333333,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "sound-fireplace-03",
+      "title": "壁炉燃烧三",
+      "intro": "补长火声：现有两条火声均不足60秒；听爆裂瞬态",
+      "primary_group": "sound",
+      "subgroup": "environment",
+      "kind": "environment",
+      "category": "fire",
+      "keywords": [
+        "fire",
+        "environment"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 181.62441666666666,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/sound-fireplace-03.mp3",
+        "bytes": 4360364,
+        "sha256": "2276777aabeb8847b831886abfbaa9d66c2b26e9da698210544c8836c58fbfb2",
+        "duration_seconds": 181.62441666666666,
+        "container_duration_seconds": 181.624417,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.750485477980721,
+        "rms_dbfs": -59.91982049883819,
+        "clipped_samples": 0,
+        "boundary_step": 0.0008336410392075777,
+        "internal_step_p999": 0.009648378938436508,
+        "prominent_windows_seconds": [
+          138.20000000000002,
+          21.5,
+          2.4000000000000004,
+          138.0,
+          103.4
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-2855.wav",
+        "bytes": 52311100,
+        "sha256": "7380e7dd9942acf261e5a28d66be8c95f4ad5641b6066a97772d8f9a3e65c51f",
+        "duration_seconds": 181.62441666666666,
+        "container_duration_seconds": 181.624417,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "bit_rate": 2304000,
+        "bits_per_sample": 24,
+        "sample_peak_dbfs": 0.0,
+        "rms_dbfs": -46.25826311261935,
+        "clipped_samples": 8,
+        "boundary_step": 0.005056142807006836,
+        "internal_step_p999": 0.045078396797180176,
+        "prominent_windows_seconds": [
+          138.20000000000002,
+          21.5,
+          2.4000000000000004,
+          138.0,
+          103.4
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/fireplace-3-s2855.html",
+        "source_id": "bsb-2855",
+        "declared_tags": [],
+        "description": "补长火声：现有两条火声均不足60秒；听爆裂瞬态",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-2855.html"
+        ],
+        "attribution": "Fireplace #3 — Joseph SARDIN. Source: https://bigsoundbank.com/fireplace-3-s2855.html. CC0 1.0. Playback copy modified: gain -13.327dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -13.326805947089289,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.2,
+        "integrated_lufs": -47.5,
+        "source_fullscale_samples": 8,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/sound-fireplace-03.json",
+        "peak_windows_seconds": [
+          138.20000000000002,
+          21.5,
+          2.4000000000000004,
+          138.0,
+          103.4
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "environment",
+            "fire"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 181.62441666666666,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "sound-branch-fire-03",
+      "title": "枝火燃烧三",
+      "intro": "补长火声第二版；露天枝火，听爆裂",
+      "primary_group": "sound",
+      "subgroup": "environment",
+      "kind": "environment",
+      "category": "fire",
+      "keywords": [
+        "fire",
+        "environment"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 128.02322916666665,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/sound-branch-fire-03.mp3",
+        "bytes": 3074156,
+        "sha256": "e8894df32a410303ff1b81c6acd7bbf7021babf3818591fa316bbad22abc6156",
+        "duration_seconds": 128.02322916666665,
+        "container_duration_seconds": 128.023229,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.792701567974351,
+        "rms_dbfs": -65.63077626536666,
+        "clipped_samples": 0,
+        "boundary_step": 0.00015766533033456653,
+        "internal_step_p999": 0.002461689757183194,
+        "prominent_windows_seconds": [
+          34.800000000000004,
+          108.0,
+          124.0,
+          1.1,
+          11.0
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-0989.wav",
+        "bytes": 12291362,
+        "sha256": "a4c0b318fba2547ec794b9798b7962a4d72fa40bcf94eac5e1f24cf853b68c44",
+        "duration_seconds": 128.02322916666665,
+        "container_duration_seconds": 128.023229,
+        "sample_rate": 48000,
+        "channels": 1,
+        "codec": "pcm_s16le",
+        "bit_rate": 768000,
+        "bits_per_sample": 16,
+        "sample_peak_dbfs": -3.010830209480137,
+        "rms_dbfs": -55.872304921861094,
+        "clipped_samples": 0,
+        "boundary_step": 0.0004531629092525691,
+        "internal_step_p999": 0.007552715949714184,
+        "prominent_windows_seconds": [
+          34.800000000000004,
+          108.0,
+          124.0,
+          1.1,
+          11.0
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/big-branching-fire-3-s0989.html",
+        "source_id": "bsb-0989",
+        "declared_tags": [],
+        "description": "补长火声第二版；露天枝火，听爆裂",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-0989.html"
+        ],
+        "attribution": "Big branching fire #3 — Joseph SARDIN. Source: https://bigsoundbank.com/big-branching-fire-3-s0989.html. CC0 1.0. Playback copy modified: gain -9.489dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -9.489169790519863,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -11.5,
+        "integrated_lufs": -54.7,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/sound-branch-fire-03.json",
+        "peak_windows_seconds": [
+          34.800000000000004,
+          108.0,
+          124.0,
+          1.1,
+          11.0
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "environment",
+            "fire"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 128.02322916666665,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "sound-fireplace-04",
+      "title": "壁炉燃烧四",
+      "intro": "火声备选",
+      "primary_group": "sound",
+      "subgroup": "environment",
+      "kind": "environment",
+      "category": "fire",
+      "keywords": [
+        "fire",
+        "environment"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 79.13872916666666,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/sound-fireplace-04.mp3",
+        "bytes": 1900844,
+        "sha256": "c5c08ed623d62291c4d6faa7e03233f608165eb9c72cc9f673dea2ad97d44deb",
+        "duration_seconds": 79.13872916666666,
+        "container_duration_seconds": 79.138729,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.713705156733596,
+        "rms_dbfs": -55.58314921699724,
+        "clipped_samples": 0,
+        "boundary_step": 0.0002568598429206759,
+        "internal_step_p999": 0.017405230551958084,
+        "prominent_windows_seconds": [
+          36.7,
+          36.800000000000004,
+          73.5,
+          42.900000000000006,
+          66.8
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-2856.wav",
+        "bytes": 22795222,
+        "sha256": "9ac70d55d2a5d135aea3cb055fb2857f6664110b4df4044ca494192697e0a4ee",
+        "duration_seconds": 79.13872916666666,
+        "container_duration_seconds": 79.138729,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "bit_rate": 2304000,
+        "bits_per_sample": 24,
+        "sample_peak_dbfs": -0.6341890816305642,
+        "rms_dbfs": -43.39208744911265,
+        "clipped_samples": 0,
+        "boundary_step": 0.0028799772262573242,
+        "internal_step_p999": 0.07548457384109497,
+        "prominent_windows_seconds": [
+          36.7,
+          36.800000000000004,
+          73.5,
+          42.900000000000006,
+          66.8
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/fireplace-4-s2856.html",
+        "source_id": "bsb-2856",
+        "declared_tags": [],
+        "description": "火声备选",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-2856.html"
+        ],
+        "attribution": "Fireplace #4 — Joseph SARDIN. Source: https://bigsoundbank.com/fireplace-4-s2856.html. CC0 1.0. Playback copy modified: gain -11.866dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -11.865810918369435,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.5,
+        "integrated_lufs": -50.9,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/sound-fireplace-04.json",
+        "peak_windows_seconds": [
+          36.7,
+          36.800000000000004,
+          73.5,
+          42.900000000000006,
+          66.8
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "environment",
+            "fire"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 79.13872916666666,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "sound-rain-roof-02",
+      "title": "大雨落车顶",
+      "intro": "发布者说明为#1293续段，可与现有车顶雨衔接成长段",
+      "primary_group": "sound",
+      "subgroup": "environment",
+      "kind": "environment",
+      "category": "rain",
+      "keywords": [
+        "rain",
+        "environment"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 82.13195833333333,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/sound-rain-roof-02.mp3",
+        "bytes": 1972844,
+        "sha256": "f61fb5149a77b9cdda6ccad3be5bf4a40c1e6fb0e294dc8fbd4d55bcaad8e9bc",
+        "duration_seconds": 82.13195833333333,
+        "container_duration_seconds": 82.131958,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.562029418533385,
+        "rms_dbfs": -27.370958043054365,
+        "clipped_samples": 0,
+        "boundary_step": 0.06376051157712936,
+        "internal_step_p999": 0.029774142429232597,
+        "prominent_windows_seconds": [
+          59.900000000000006,
+          45.300000000000004,
+          76.9,
+          72.8,
+          57.800000000000004
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-1294.wav",
+        "bytes": 11828182,
+        "sha256": "ff9e12b1e04a5f6dce2030bd659d2eda8fc8db91693fd72bf18b899d4177dca1",
+        "duration_seconds": 82.13195833333333,
+        "container_duration_seconds": 82.131958,
+        "sample_rate": 48000,
+        "channels": 1,
+        "codec": "pcm_s24le",
+        "bit_rate": 1152000,
+        "bits_per_sample": 24,
+        "sample_peak_dbfs": -3.0103001052924827,
+        "rms_dbfs": -17.61704726618975,
+        "clipped_samples": 0,
+        "boundary_step": 0.21468298137187958,
+        "internal_step_p999": 0.09171290695667267,
+        "prominent_windows_seconds": [
+          59.900000000000006,
+          45.300000000000004,
+          76.9,
+          72.8,
+          57.800000000000004
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/big-rain-on-car-roof-s1294.html",
+        "source_id": "bsb-1294",
+        "declared_tags": [],
+        "description": "发布者说明为#1293续段，可与现有车顶雨衔接成长段",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-1294.html"
+        ],
+        "attribution": "Big rain on car roof — Joseph SARDIN. Source: https://bigsoundbank.com/big-rain-on-car-roof-s1294.html. CC0 1.0. Playback copy modified: gain -9.490dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -9.489699894707519,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.5,
+        "integrated_lufs": -24.6,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/sound-rain-roof-02.json",
+        "peak_windows_seconds": [
+          59.900000000000006,
+          45.300000000000004,
+          76.9,
+          72.8,
+          57.800000000000004
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "environment",
+            "rain"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 82.13195833333333,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "sound-rain-barrow-01",
+      "title": "雨落水满推车",
+      "intro": "较长雨滴落水版本；与篷布条目听感差异待审",
+      "primary_group": "sound",
+      "subgroup": "environment",
+      "kind": "environment",
+      "category": "rain",
+      "keywords": [
+        "rain",
+        "environment"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 125.03204166666667,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/sound-rain-barrow-01.mp3",
+        "bytes": 3002156,
+        "sha256": "8d4576cff47c9393f52830aecd4b0f721286b94ecdb32177243e928e05a59753",
+        "duration_seconds": 125.03204166666667,
+        "container_duration_seconds": 125.032042,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.473952830260913,
+        "rms_dbfs": -44.45228993148581,
+        "clipped_samples": 0,
+        "boundary_step": 0.001917859073728323,
+        "internal_step_p999": 0.03138406574726105,
+        "prominent_windows_seconds": [
+          2.1,
+          42.6,
+          6.0,
+          10.700000000000001,
+          69.60000000000001
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-1291.wav",
+        "bytes": 18005762,
+        "sha256": "195c014d374c93cc5a06fbb4272334e356c7c72c9cf85954fff4f2dae96a2f78",
+        "duration_seconds": 125.03204166666667,
+        "container_duration_seconds": 125.032042,
+        "sample_rate": 48000,
+        "channels": 1,
+        "codec": "pcm_s24le",
+        "bit_rate": 1152000,
+        "bits_per_sample": 24,
+        "sample_peak_dbfs": -3.0103001052924827,
+        "rms_dbfs": -34.194788539899164,
+        "clipped_samples": 0,
+        "boundary_step": 0.007110089063644409,
+        "internal_step_p999": 0.10297802835702896,
+        "prominent_windows_seconds": [
+          2.1,
+          42.6,
+          6.0,
+          10.700000000000001,
+          69.60000000000001
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/rain-on-wheelbarrow-s1291.html",
+        "source_id": "bsb-1291",
+        "declared_tags": [],
+        "description": "较长雨滴落水版本；与篷布条目听感差异待审",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-1291.html"
+        ],
+        "attribution": "Rain on wheelbarrow — Joseph SARDIN. Source: https://bigsoundbank.com/rain-on-wheelbarrow-s1291.html. CC0 1.0. Playback copy modified: gain -9.994dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -9.994331709393002,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -11.7,
+        "integrated_lufs": -40.4,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/sound-rain-barrow-01.json",
+        "peak_windows_seconds": [
+          2.1,
+          42.6,
+          6.0,
+          10.700000000000001,
+          69.60000000000001
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "environment",
+            "rain"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 125.03204166666667,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "sound-waves-beach-02",
+      "title": "沙滩细浪远景",
+      "intro": "6分钟长海浪，10米距离，替换近距泡沫的破音风险",
+      "primary_group": "sound",
+      "subgroup": "environment",
+      "kind": "environment",
+      "category": "ocean",
+      "keywords": [
+        "ocean",
+        "environment"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 373.6347083333333,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/sound-waves-beach-02.mp3",
+        "bytes": 8968940,
+        "sha256": "5b4e941f10a5f349412ff886b6e0dd2f57ae1b409b5907db08ef53d6706d2bea",
+        "duration_seconds": 373.6347083333333,
+        "container_duration_seconds": 373.634708,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.211715795051168,
+        "rms_dbfs": -32.7713774277599,
+        "clipped_samples": 0,
+        "boundary_step": 0.010482853278517723,
+        "internal_step_p999": 0.03921734169125557,
+        "prominent_windows_seconds": [
+          143.6,
+          143.70000000000002,
+          202.20000000000002,
+          83.80000000000001,
+          53.6
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-1448.wav",
+        "bytes": 107607906,
+        "sha256": "ae2432cb02c10e1b27c377ad038cde0d6568b3bc6782b44b00b6320cef728472",
+        "duration_seconds": 373.6347083333333,
+        "container_duration_seconds": 373.634708,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "bit_rate": 2304000,
+        "bits_per_sample": 24,
+        "sample_peak_dbfs": 0.0,
+        "rms_dbfs": -20.019967621071913,
+        "clipped_samples": 26,
+        "boundary_step": 0.050162553787231445,
+        "internal_step_p999": 0.16978466510772705,
+        "prominent_windows_seconds": [
+          143.6,
+          143.70000000000002,
+          202.20000000000002,
+          83.80000000000001,
+          53.6
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/small-waves-and-beach-2-s1448.html",
+        "source_id": "bsb-1448",
+        "declared_tags": [],
+        "description": "6分钟长海浪，10米距离，替换近距泡沫的破音风险",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-1448.html"
+        ],
+        "attribution": "Small waves and beach #2 — Joseph SARDIN. Source: https://bigsoundbank.com/small-waves-and-beach-2-s1448.html. CC0 1.0. Playback copy modified: gain -12.500dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -12.5,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.1,
+        "integrated_lufs": -29.1,
+        "source_fullscale_samples": 26,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/sound-waves-beach-02.json",
+        "peak_windows_seconds": [
+          143.6,
+          143.70000000000002,
+          202.20000000000002,
+          83.80000000000001,
+          53.6
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "environment",
+            "ocean"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 373.6347083333333,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "sound-dellec-03",
+      "title": "礁石海滩卵石",
+      "intro": "发布者注明Easy to loop，5分半",
+      "primary_group": "sound",
+      "subgroup": "environment",
+      "kind": "environment",
+      "category": "ocean",
+      "keywords": [
+        "ocean",
+        "environment"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 335.07297916666664,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/sound-dellec-03.mp3",
+        "bytes": 8043308,
+        "sha256": "8adf478ab009078da7bf67633fe42d69bc3132ede37f8d001ae656d07c313a79",
+        "duration_seconds": 335.07297916666664,
+        "container_duration_seconds": 335.072979,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.727236862459883,
+        "rms_dbfs": -47.41822637348911,
+        "clipped_samples": 0,
+        "boundary_step": 0.002426421269774437,
+        "internal_step_p999": 0.008727168664336205,
+        "prominent_windows_seconds": [
+          35.6,
+          142.70000000000002,
+          289.7,
+          143.20000000000002,
+          143.1
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-2566.wav",
+        "bytes": 96504212,
+        "sha256": "b367e15b2181068696f30cee525312c0744ae76d1973e4c7181c24acf5d4777d",
+        "duration_seconds": 335.07297916666664,
+        "container_duration_seconds": 335.072979,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "bit_rate": 2304000,
+        "bits_per_sample": 24,
+        "sample_peak_dbfs": 0.0,
+        "rms_dbfs": -34.661322617327485,
+        "clipped_samples": 1,
+        "boundary_step": 0.012880921363830566,
+        "internal_step_p999": 0.038202881813049316,
+        "prominent_windows_seconds": [
+          35.6,
+          142.70000000000002,
+          289.7,
+          143.20000000000002,
+          143.1
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/sea-of-the-beach-of-dellec-3-s2566.html",
+        "source_id": "bsb-2566",
+        "declared_tags": [],
+        "description": "发布者注明Easy to loop，5分半",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-2566.html"
+        ],
+        "attribution": "Sea of the beach of Dellec #3 — Joseph SARDIN. Source: https://bigsoundbank.com/sea-of-the-beach-of-dellec-3-s2566.html. CC0 1.0. Playback copy modified: gain -12.500dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -12.5,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.7,
+        "integrated_lufs": -43.9,
+        "source_fullscale_samples": 1,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/sound-dellec-03.json",
+        "peak_windows_seconds": [
+          35.6,
+          142.70000000000002,
+          289.7,
+          143.20000000000002,
+          143.1
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "environment",
+            "ocean"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 335.07297916666664,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "sound-mountain-stream-01",
+      "title": "山坡溪流长版",
+      "intro": "发布者注明远离道路、无鸟声，5分钟以上",
+      "primary_group": "sound",
+      "subgroup": "environment",
+      "kind": "environment",
+      "category": "stream",
+      "keywords": [
+        "stream",
+        "environment"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 321.56266666666664,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/sound-mountain-stream-01.mp3",
+        "bytes": 7719020,
+        "sha256": "3345980e846ca10c061fa104eb62461a084059447bb2cf7cbd4432491eb6eb8b",
+        "duration_seconds": 321.56266666666664,
+        "container_duration_seconds": 321.562667,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.78986481798649,
+        "rms_dbfs": -33.916445319393176,
+        "clipped_samples": 0,
+        "boundary_step": 0.024380043148994446,
+        "internal_step_p999": 0.04520193487405777,
+        "prominent_windows_seconds": [
+          139.0,
+          118.80000000000001,
+          293.2,
+          69.8,
+          281.7
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-2754.wav",
+        "bytes": 92613330,
+        "sha256": "439aa87570e54e2d5e19e4f56a4da6c8fe57c1dac34066dbbc62c595b8d74224",
+        "duration_seconds": 321.56266666666664,
+        "container_duration_seconds": 321.562667,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "bit_rate": 2304000,
+        "bits_per_sample": 24,
+        "sample_peak_dbfs": -3.8663611450056163,
+        "rms_dbfs": -25.018864150902274,
+        "clipped_samples": 0,
+        "boundary_step": 0.0843881368637085,
+        "internal_step_p999": 0.12752962112426758,
+        "prominent_windows_seconds": [
+          139.0,
+          118.80000000000001,
+          293.2,
+          281.7,
+          69.8
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/mountain-stream-1-s2754.html",
+        "source_id": "bsb-2754",
+        "declared_tags": [],
+        "description": "发布者注明远离道路、无鸟声，5分钟以上",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-2754.html"
+        ],
+        "attribution": "Mountain stream #1 — Joseph SARDIN. Source: https://bigsoundbank.com/mountain-stream-1-s2754.html. CC0 1.0. Playback copy modified: gain -8.634dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -8.633638854994384,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.8,
+        "integrated_lufs": -28.9,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/sound-mountain-stream-01.json",
+        "peak_windows_seconds": [
+          139.0,
+          118.80000000000001,
+          293.2,
+          69.8,
+          281.7
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "environment",
+            "stream"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 321.56266666666664,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "sound-mountain-stream-02",
+      "title": "山坡溪流长版二",
+      "intro": "同地点第二段；差异待试听",
+      "primary_group": "sound",
+      "subgroup": "environment",
+      "kind": "environment",
+      "category": "stream",
+      "keywords": [
+        "stream",
+        "environment"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 289.10133333333334,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/sound-mountain-stream-02.mp3",
+        "bytes": 6939692,
+        "sha256": "e3e9bf0a512582f5448a3dc2c87411fe49b986be95c2dc29047fb2fd385afe02",
+        "duration_seconds": 289.10133333333334,
+        "container_duration_seconds": 289.101333,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.693403790943536,
+        "rms_dbfs": -31.490326722511366,
+        "clipped_samples": 0,
+        "boundary_step": 0.04513672739267349,
+        "internal_step_p999": 0.05295560881495476,
+        "prominent_windows_seconds": [
+          40.7,
+          54.400000000000006,
+          1.7000000000000002,
+          4.5,
+          79.0
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-2755.wav",
+        "bytes": 83264468,
+        "sha256": "1a68cdafff86aff5285c324d66cb186720a3224d47819635cd1f759696b656b6",
+        "duration_seconds": 289.10133333333334,
+        "container_duration_seconds": 289.101333,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "bit_rate": 2304000,
+        "bits_per_sample": 24,
+        "sample_peak_dbfs": -5.713844465907164,
+        "rms_dbfs": -24.441178168447063,
+        "clipped_samples": 0,
+        "boundary_step": 0.102713942527771,
+        "internal_step_p999": 0.12013697624206543,
+        "prominent_windows_seconds": [
+          40.7,
+          54.400000000000006,
+          1.7000000000000002,
+          4.5,
+          79.0
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/mountain-stream-2-s2755.html",
+        "source_id": "bsb-2755",
+        "declared_tags": [],
+        "description": "同地点第二段；差异待试听",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-2755.html"
+        ],
+        "attribution": "Mountain stream #2 — Joseph SARDIN. Source: https://bigsoundbank.com/mountain-stream-2-s2755.html. CC0 1.0. Playback copy modified: gain -6.786dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -6.786155534092836,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.7,
+        "integrated_lufs": -26.7,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/sound-mountain-stream-02.json",
+        "peak_windows_seconds": [
+          40.7,
+          54.400000000000006,
+          1.7000000000000002,
+          4.5,
+          79.0
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "environment",
+            "stream"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 289.10133333333334,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "sound-night-meadow-01",
+      "title": "夜间草地虫鸣",
+      "intro": "替换剔除的乡间背景/林缘：田蟋蟀、偶有蛙声，5分钟",
+      "primary_group": "sound",
+      "subgroup": "environment",
+      "kind": "environment",
+      "category": "night",
+      "keywords": [
+        "night",
+        "environment"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 299.1022291666667,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/sound-night-meadow-01.mp3",
+        "bytes": 7179884,
+        "sha256": "23d6607c43dd5f4860f4ccb84699f938e74ba19be64e720bdcf0c6e0399bd428",
+        "duration_seconds": 299.1022291666667,
+        "container_duration_seconds": 299.102229,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.846310822326085,
+        "rms_dbfs": -33.35326366439461,
+        "clipped_samples": 0,
+        "boundary_step": 0.0016098766354843974,
+        "internal_step_p999": 0.0752599686384201,
+        "prominent_windows_seconds": [
+          132.0,
+          223.10000000000002,
+          50.7,
+          238.4,
+          231.4
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-1880.wav",
+        "bytes": 86142608,
+        "sha256": "fadf592cbf454e854c708673d0abcb916413a020b08598cd1860a62985e5add1",
+        "duration_seconds": 299.1022291666667,
+        "container_duration_seconds": 299.102229,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "bit_rate": 2304000,
+        "bits_per_sample": 24,
+        "sample_peak_dbfs": -5.579633185070724,
+        "rms_dbfs": -26.171040459796686,
+        "clipped_samples": 0,
+        "boundary_step": 0.0022897720336914062,
+        "internal_step_p999": 0.17223131656646729,
+        "prominent_windows_seconds": [
+          132.0,
+          223.10000000000002,
+          50.7,
+          238.4,
+          231.4
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/campaign-at-night-4-s1880.html",
+        "source_id": "bsb-1880",
+        "declared_tags": [],
+        "description": "替换剔除的乡间背景/林缘：田蟋蟀、偶有蛙声，5分钟",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-1880.html"
+        ],
+        "attribution": "Campaign at Night #4 — Joseph SARDIN. Source: https://bigsoundbank.com/campaign-at-night-4-s1880.html. CC0 1.0. Playback copy modified: gain -6.920dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -6.920366814929276,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.8,
+        "integrated_lufs": -27.0,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/sound-night-meadow-01.json",
+        "peak_windows_seconds": [
+          132.0,
+          223.10000000000002,
+          50.7,
+          238.4,
+          231.4
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "environment",
+            "night"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 299.1022291666667,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "sound-wind-shrub-01",
+      "title": "风过灌木",
+      "intro": "替换风过桅杆的啸叫风险；3分钟",
+      "primary_group": "sound",
+      "subgroup": "environment",
+      "kind": "environment",
+      "category": "wind",
+      "keywords": [
+        "wind",
+        "environment"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 180.1093125,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/sound-wind-shrub-01.mp3",
+        "bytes": 4324076,
+        "sha256": "2ce69b8aa176fedb3f0da81c8014b78257182236383848c98be33029780ffd34",
+        "duration_seconds": 180.1093125,
+        "container_duration_seconds": 180.109313,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -13.047528321017431,
+        "rms_dbfs": -40.92167609833894,
+        "clipped_samples": 0,
+        "boundary_step": 0.004957077093422413,
+        "internal_step_p999": 0.012511497363448143,
+        "prominent_windows_seconds": [
+          20.400000000000002,
+          20.5,
+          20.6,
+          46.7,
+          20.700000000000003
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-0907.wav",
+        "bytes": 34582104,
+        "sha256": "b475ae35034865ecfdf1468886a0618adc960155c8a66924ed9b10025f3236c9",
+        "duration_seconds": 180.1093125,
+        "container_duration_seconds": 180.109313,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s16le",
+        "bit_rate": 1536000,
+        "bits_per_sample": 16,
+        "sample_peak_dbfs": -1.1326170602737582,
+        "rms_dbfs": -29.29041418554874,
+        "clipped_samples": 0,
+        "boundary_step": 0.012115478515625,
+        "internal_step_p999": 0.04888916015625,
+        "prominent_windows_seconds": [
+          20.400000000000002,
+          20.5,
+          20.6,
+          46.7,
+          20.700000000000003
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/wind-in-shrub-s0907.html",
+        "source_id": "bsb-0907",
+        "declared_tags": [],
+        "description": "替换风过桅杆的啸叫风险；3分钟",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-0907.html"
+        ],
+        "attribution": "Wind in shrub — Joseph SARDIN. Source: https://bigsoundbank.com/wind-in-shrub-s0907.html. CC0 1.0. Playback copy modified: gain -11.367dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -11.367382939726243,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.8,
+        "integrated_lufs": -37.4,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/sound-wind-shrub-01.json",
+        "peak_windows_seconds": [
+          20.400000000000002,
+          20.5,
+          20.6,
+          46.7,
+          20.700000000000003
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "environment",
+            "wind"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 180.1093125,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "sound-wind-indoor-01",
+      "title": "室内听风",
+      "intro": "室内隔窗风暴声，听是否有撞击/卷帘声",
+      "primary_group": "sound",
+      "subgroup": "environment",
+      "kind": "environment",
+      "category": "wind",
+      "keywords": [
+        "wind",
+        "environment"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 112.668,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/sound-wind-indoor-01.mp3",
+        "bytes": 2705516,
+        "sha256": "406a31a35cfa0ec4c50433d23fb0700903a534103fa5c05c5b1e262de5eb176b",
+        "duration_seconds": 112.668,
+        "container_duration_seconds": 112.668,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.736445834639603,
+        "rms_dbfs": -29.55269977895979,
+        "clipped_samples": 0,
+        "boundary_step": 0.02413056045770645,
+        "internal_step_p999": 0.013080213218927383,
+        "prominent_windows_seconds": [
+          56.400000000000006,
+          51.300000000000004,
+          110.2,
+          58.1,
+          102.60000000000001
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-1714.wav",
+        "bytes": 32451646,
+        "sha256": "d702f14bf95bcb1c3af15c9193d43712295e03208eabce9926e0d82f3e8b2172",
+        "duration_seconds": 112.668,
+        "container_duration_seconds": 112.668,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "bit_rate": 2304000,
+        "bits_per_sample": 24,
+        "sample_peak_dbfs": -5.704146650036883,
+        "rms_dbfs": -22.494113768591962,
+        "clipped_samples": 0,
+        "boundary_step": 0.05425858497619629,
+        "internal_step_p999": 0.02943575382232666,
+        "prominent_windows_seconds": [
+          56.400000000000006,
+          51.300000000000004,
+          110.2,
+          58.1,
+          102.60000000000001
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/wind-from-inside-1-s1714.html",
+        "source_id": "bsb-1714",
+        "declared_tags": [],
+        "description": "室内隔窗风暴声，听是否有撞击/卷帘声",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-1714.html"
+        ],
+        "attribution": "Wind from inside #1 — Joseph SARDIN. Source: https://bigsoundbank.com/wind-from-inside-1-s1714.html. CC0 1.0. Playback copy modified: gain -6.796dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -6.795853349963117,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.7,
+        "integrated_lufs": -27.3,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/sound-wind-indoor-01.json",
+        "peak_windows_seconds": [
+          56.400000000000006,
+          51.300000000000004,
+          110.2,
+          58.1,
+          102.60000000000001
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "environment",
+            "wind"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 112.668,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "sound-house-room-01",
+      "title": "安静室内底声",
+      "intro": "发布者说明应极低音量使用；替代洗衣机等含人声底声",
+      "primary_group": "sound",
+      "subgroup": "environment",
+      "kind": "environment",
+      "category": "room",
+      "keywords": [
+        "room",
+        "environment"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 106.03527083333333,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/sound-house-room-01.mp3",
+        "bytes": 2546540,
+        "sha256": "fc7b12900e38adee8db1d7ac40f62cea6252111b03033798de64fdc2f30c4682",
+        "duration_seconds": 106.03527083333333,
+        "container_duration_seconds": 106.035271,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.879916843527766,
+        "rms_dbfs": -44.24844135278214,
+        "clipped_samples": 0,
+        "boundary_step": 0.012469034641981125,
+        "internal_step_p999": 0.009128490462899208,
+        "prominent_windows_seconds": [
+          24.5,
+          24.6,
+          19.6,
+          97.60000000000001,
+          19.700000000000003
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-2458.wav",
+        "bytes": 30541420,
+        "sha256": "e3eee75adbc4c13bcd5cf6c7bc398f49c9a8a5a4b211d3f3fa6b4392b23e6843",
+        "duration_seconds": 106.03527083333333,
+        "container_duration_seconds": 106.035271,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "bit_rate": 2304000,
+        "bits_per_sample": 24,
+        "sample_peak_dbfs": -1.0354387945871882e-06,
+        "rms_dbfs": -31.475104605312826,
+        "clipped_samples": 0,
+        "boundary_step": 0.0638965368270874,
+        "internal_step_p999": 0.03998208045959473,
+        "prominent_windows_seconds": [
+          24.5,
+          24.6,
+          19.6,
+          97.60000000000001,
+          19.700000000000003
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/sound-atmosphere-in-a-house-s2458.html",
+        "source_id": "bsb-2458",
+        "declared_tags": [],
+        "description": "发布者说明应极低音量使用；替代洗衣机等含人声底声",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-2458.html"
+        ],
+        "attribution": "Sound Atmosphere in a House — Joseph SARDIN. Source: https://bigsoundbank.com/sound-atmosphere-in-a-house-s2458.html. CC0 1.0. Playback copy modified: gain -12.500dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -12.499998964561206,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.9,
+        "integrated_lufs": -41.5,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/sound-house-room-01.json",
+        "peak_windows_seconds": [
+          24.5,
+          24.6,
+          19.6,
+          97.60000000000001,
+          19.700000000000003
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "environment",
+            "room"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 106.03527083333333,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "sound-eurostar-tunnel-01",
+      "title": "隧道中的列车",
+      "intro": "3.5分钟长交通底声；听有无广播",
+      "primary_group": "sound",
+      "subgroup": "environment",
+      "kind": "environment",
+      "category": "train",
+      "keywords": [
+        "train",
+        "environment"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 215.33904166666667,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/sound-eurostar-tunnel-01.mp3",
+        "bytes": 5169644,
+        "sha256": "a3fd71439b26621350e40be9241cdc0f0f1940cea20def65e14f089212c43b1a",
+        "duration_seconds": 215.33904166666667,
+        "container_duration_seconds": 215.339042,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.721027944736496,
+        "rms_dbfs": -28.755540654939615,
+        "clipped_samples": 0,
+        "boundary_step": 0.11427374184131622,
+        "internal_step_p999": 0.006525157019495964,
+        "prominent_windows_seconds": [
+          16.400000000000002,
+          105.4,
+          153.1,
+          152.6,
+          2.0
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-0636.wav",
+        "bytes": 41346242,
+        "sha256": "507d110c800cfac0e673f7c0cd14df956e746cfaaef087ffc0893dc9b77a0561",
+        "duration_seconds": 215.33904166666667,
+        "container_duration_seconds": 215.339042,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s16le",
+        "bit_rate": 1536000,
+        "bits_per_sample": 16,
+        "sample_peak_dbfs": -0.00026507636037961915,
+        "rms_dbfs": -15.990988457107612,
+        "clipped_samples": 0,
+        "boundary_step": 0.568145751953125,
+        "internal_step_p999": 0.0283203125,
+        "prominent_windows_seconds": [
+          16.400000000000002,
+          105.4,
+          153.1,
+          152.6,
+          6.1000000000000005
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/eurostar-car-in-a-tunnel-s0636.html",
+        "source_id": "bsb-0636",
+        "declared_tags": [],
+        "description": "3.5分钟长交通底声；听有无广播",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-0636.html"
+        ],
+        "attribution": "Eurostar car in a tunnel — Joseph SARDIN. Source: https://bigsoundbank.com/eurostar-car-in-a-tunnel-s0636.html. CC0 1.0. Playback copy modified: gain -12.500dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -12.49973492363962,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.7,
+        "integrated_lufs": -27.9,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/sound-eurostar-tunnel-01.json",
+        "peak_windows_seconds": [
+          16.400000000000002,
+          105.4,
+          153.1,
+          152.6,
+          2.0
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "environment",
+            "train"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 215.33904166666667,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "sound-small-dam-01",
+      "title": "小水坝落水",
+      "intro": "替换不足30秒的小瀑布",
+      "primary_group": "sound",
+      "subgroup": "environment",
+      "kind": "environment",
+      "category": "waterfall",
+      "keywords": [
+        "waterfall",
+        "environment"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 69.73920833333334,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/sound-small-dam-01.mp3",
+        "bytes": 1675052,
+        "sha256": "0fc08a2879877e9dd67208defe983eb44849f8a8f0f3dc6de8b733ce8602ce9e",
+        "duration_seconds": 69.73920833333334,
+        "container_duration_seconds": 69.739208,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.742884683222666,
+        "rms_dbfs": -26.859514420893397,
+        "clipped_samples": 0,
+        "boundary_step": 0.022618278861045837,
+        "internal_step_p999": 0.03471969813108444,
+        "prominent_windows_seconds": [
+          34.300000000000004,
+          47.300000000000004,
+          43.2,
+          5.0,
+          61.800000000000004
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-0871.wav",
+        "bytes": 13391044,
+        "sha256": "9ede48c4477f7540317f3576ec6b380eeeb1ca44cae664c4179d00522a877e3c",
+        "duration_seconds": 69.73920833333334,
+        "container_duration_seconds": 69.739208,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s16le",
+        "bit_rate": 1536000,
+        "bits_per_sample": 16,
+        "sample_peak_dbfs": -1.2108825123351754,
+        "rms_dbfs": -15.311344496975277,
+        "clipped_samples": 0,
+        "boundary_step": 0.124786376953125,
+        "internal_step_p999": 0.13128662109375,
+        "prominent_windows_seconds": [
+          34.300000000000004,
+          47.300000000000004,
+          43.2,
+          5.0,
+          61.800000000000004
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/small-dam-s0871.html",
+        "source_id": "bsb-0871",
+        "declared_tags": [],
+        "description": "替换不足30秒的小瀑布",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-0871.html"
+        ],
+        "attribution": "Small dam — Joseph SARDIN. Source: https://bigsoundbank.com/small-dam-s0871.html. CC0 1.0. Playback copy modified: gain -11.289dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -11.289117487664825,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.7,
+        "integrated_lufs": -23.4,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/sound-small-dam-01.json",
+        "peak_windows_seconds": [
+          34.300000000000004,
+          47.300000000000004,
+          43.2,
+          5.0,
+          61.800000000000004
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "environment",
+            "waterfall"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 69.73920833333334,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "asmr-purring-01",
+      "title": "猫咪呼噜",
+      "intro": "呼噜声近似ASMR/白噪底；2分钟",
+      "primary_group": "sound",
+      "subgroup": "asmr",
+      "kind": "asmr",
+      "category": "purring",
+      "keywords": [
+        "purring",
+        "asmr"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 128.9935625,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/asmr-purring-01.mp3",
+        "bytes": 3097196,
+        "sha256": "a4f5be6b893c7df2f70f98677d27765d132490bc2771d3ac8abe9032dbef20ac",
+        "duration_seconds": 128.9935625,
+        "container_duration_seconds": 128.993563,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.765681163699735,
+        "rms_dbfs": -24.73267187280316,
+        "clipped_samples": 0,
+        "boundary_step": 2.4232758732978255e-05,
+        "internal_step_p999": 0.0025850851088762283,
+        "prominent_windows_seconds": [
+          68.9,
+          14.8,
+          59.2,
+          61.7,
+          14.100000000000001
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-0981.wav",
+        "bytes": 12384552,
+        "sha256": "a6b2db4905d68511dc9c6ccc11643a0612b6cdcf0cd0a79f9de2b0ef0ce4d322",
+        "duration_seconds": 128.9935625,
+        "container_duration_seconds": 128.993563,
+        "sample_rate": 48000,
+        "channels": 1,
+        "codec": "pcm_s16le",
+        "bit_rate": 768000,
+        "bits_per_sample": 16,
+        "sample_peak_dbfs": -3.2743080181689743,
+        "rms_dbfs": -15.242532566768359,
+        "clipped_samples": 0,
+        "boundary_step": 6.473755638580769e-05,
+        "internal_step_p999": 0.007833242416381836,
+        "prominent_windows_seconds": [
+          68.9,
+          14.8,
+          59.2,
+          61.7,
+          14.100000000000001
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/cat-purring-2-s0981.html",
+        "source_id": "bsb-0981",
+        "declared_tags": [],
+        "description": "呼噜声近似ASMR/白噪底；2分钟",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-0981.html"
+        ],
+        "attribution": "Cat purring #2 — Joseph SARDIN. Source: https://bigsoundbank.com/cat-purring-2-s0981.html. CC0 1.0. Playback copy modified: gain -9.226dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -9.225691981831027,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.8,
+        "integrated_lufs": -30.3,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/asmr-purring-01.json",
+        "peak_windows_seconds": [
+          68.9,
+          14.8,
+          59.2,
+          61.7,
+          14.100000000000001
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "asmr",
+            "purring"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 128.9935625,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "asmr-purring-02",
+      "title": "猫咪呼噜二",
+      "intro": "第二只/第二段呼噜；差异待试听",
+      "primary_group": "sound",
+      "subgroup": "asmr",
+      "kind": "asmr",
+      "category": "purring",
+      "keywords": [
+        "purring",
+        "asmr"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 91.35472916666667,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/asmr-purring-02.mp3",
+        "bytes": 2194028,
+        "sha256": "6925f06921436f3f6dca7ca2c043b3a257ef76b1969c3e1884a5f64eb038b905",
+        "duration_seconds": 91.35472916666667,
+        "container_duration_seconds": 91.354729,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.76304787486886,
+        "rms_dbfs": -31.307177841037323,
+        "clipped_samples": 0,
+        "boundary_step": 0.010251716710627079,
+        "internal_step_p999": 0.0049089230597019196,
+        "prominent_windows_seconds": [
+          55.300000000000004,
+          53.900000000000006,
+          14.8,
+          10.0,
+          53.6
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-1010.wav",
+        "bytes": 8771212,
+        "sha256": "3d26be9fa79028ef5649750d09f363412386b802168fe95b4315794901927f0b",
+        "duration_seconds": 91.35472916666667,
+        "container_duration_seconds": 91.354729,
+        "sample_rate": 48000,
+        "channels": 1,
+        "codec": "pcm_s16le",
+        "bit_rate": 768000,
+        "bits_per_sample": 16,
+        "sample_peak_dbfs": -5.577912018708211,
+        "rms_dbfs": -24.120573153917185,
+        "clipped_samples": 0,
+        "boundary_step": 0.02460027113556862,
+        "internal_step_p999": 0.011242758482694626,
+        "prominent_windows_seconds": [
+          55.300000000000004,
+          53.900000000000006,
+          14.8,
+          10.0,
+          53.6
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/cat-purring-3-s1010.html",
+        "source_id": "bsb-1010",
+        "declared_tags": [],
+        "description": "第二只/第二段呼噜；差异待试听",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-1010.html"
+        ],
+        "attribution": "Cat Purring #3 — Joseph SARDIN. Source: https://bigsoundbank.com/cat-purring-3-s1010.html. CC0 1.0. Playback copy modified: gain -6.922dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -6.922087981291789,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.8,
+        "integrated_lufs": -34.0,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/asmr-purring-02.json",
+        "peak_windows_seconds": [
+          55.300000000000004,
+          53.900000000000006,
+          14.8,
+          10.0,
+          53.6
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "asmr",
+            "purring"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 91.35472916666667,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "asmr-clock-01",
+      "title": "机械钟滴答",
+      "intro": "发布者注明Easy to loop；听有无闹铃",
+      "primary_group": "sound",
+      "subgroup": "asmr",
+      "kind": "asmr",
+      "category": "clock",
+      "keywords": [
+        "clock",
+        "asmr"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 65.90895833333333,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/asmr-clock-01.mp3",
+        "bytes": 1583468,
+        "sha256": "e930befd783b1b477a68137df0c39b1ba8a54163e3dd62e5565c48d66e8d0a95",
+        "duration_seconds": 65.90895833333333,
+        "container_duration_seconds": 65.908958,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.834548649870436,
+        "rms_dbfs": -42.83715350535139,
+        "clipped_samples": 0,
+        "boundary_step": 0.00018397261737845838,
+        "internal_step_p999": 0.0825771689414978,
+        "prominent_windows_seconds": [
+          15.9,
+          15.0,
+          41.900000000000006,
+          35.2,
+          49.5
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-2655.wav",
+        "bytes": 9493674,
+        "sha256": "289cbfda79b511b70713f9981bab4ff567dca06fccdfb96697cbd382239d583b",
+        "duration_seconds": 65.90895833333333,
+        "container_duration_seconds": 65.908958,
+        "sample_rate": 48000,
+        "channels": 1,
+        "codec": "pcm_s24le",
+        "bit_rate": 1152000,
+        "bits_per_sample": 24,
+        "sample_peak_dbfs": -5.535788429071616,
+        "rms_dbfs": -35.582852852248095,
+        "clipped_samples": 0,
+        "boundary_step": 0.0009176211897283792,
+        "internal_step_p999": 0.19376444816589355,
+        "prominent_windows_seconds": [
+          15.0,
+          15.9,
+          35.2,
+          41.900000000000006,
+          49.5
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/tic-tac-mechanical-alarm-clock-2-s2655.html",
+        "source_id": "bsb-2655",
+        "declared_tags": [],
+        "description": "发布者注明Easy to loop；听有无闹铃",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-2655.html"
+        ],
+        "attribution": "Tic Tac Mechanical Alarm Clock #2 — Joseph SARDIN. Source: https://bigsoundbank.com/tic-tac-mechanical-alarm-clock-2-s2655.html. CC0 1.0. Playback copy modified: gain -6.964dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -6.964211570928384,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.8,
+        "integrated_lufs": -36.6,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/asmr-clock-01.json",
+        "peak_windows_seconds": [
+          15.9,
+          15.0,
+          41.900000000000006,
+          35.2,
+          49.5
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "asmr",
+            "clock"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 65.90895833333333,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "asmr-newspaper-01",
+      "title": "报纸翻页长段",
+      "intro": "1分40秒，补长翻页；与现有翻页短原料不同录音",
+      "primary_group": "sound",
+      "subgroup": "asmr",
+      "kind": "asmr",
+      "category": "pages",
+      "keywords": [
+        "pages",
+        "asmr"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 99.25510416666667,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/asmr-newspaper-01.mp3",
+        "bytes": 2383532,
+        "sha256": "451ace0ae78b1382a28425e960661a83cfcc08f384bc08bee69971a528e40abe",
+        "duration_seconds": 99.25510416666667,
+        "container_duration_seconds": 99.255104,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.72123901762039,
+        "rms_dbfs": -53.01652829408436,
+        "clipped_samples": 0,
+        "boundary_step": 0.0008320873603224754,
+        "internal_step_p999": 0.012880654074251652,
+        "prominent_windows_seconds": [
+          24.5,
+          36.0,
+          87.0,
+          22.5,
+          7.9
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-0669.wav",
+        "bytes": 9529572,
+        "sha256": "f74c6875d24a66da53582166c6436d9eff1d0ce4f6b23f576cd40b2181c553ab",
+        "duration_seconds": 99.25510416666667,
+        "container_duration_seconds": 99.255104,
+        "sample_rate": 48000,
+        "channels": 1,
+        "codec": "pcm_s16le",
+        "bit_rate": 768000,
+        "bits_per_sample": 16,
+        "sample_peak_dbfs": -3.3104524208074544,
+        "rms_dbfs": -43.56492007532934,
+        "clipped_samples": 0,
+        "boundary_step": 0.0028916108421981335,
+        "internal_step_p999": 0.03830305486917496,
+        "prominent_windows_seconds": [
+          24.5,
+          36.0,
+          87.0,
+          22.5,
+          7.9
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/newspaper-page-s0669.html",
+        "source_id": "bsb-0669",
+        "declared_tags": [],
+        "description": "1分40秒，补长翻页；与现有翻页短原料不同录音",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-0669.html"
+        ],
+        "attribution": "Newspaper page — Joseph SARDIN. Source: https://bigsoundbank.com/newspaper-page-s0669.html. CC0 1.0. Playback copy modified: gain -9.190dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -9.189547579192546,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.7,
+        "integrated_lufs": -46.0,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/asmr-newspaper-01.json",
+        "peak_windows_seconds": [
+          24.5,
+          36.0,
+          87.0,
+          22.5,
+          7.9
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "asmr",
+            "pages"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 99.25510416666667,
+          "unit": "seconds",
+          "basis": "decoded_audio_measurement"
+        },
+        "channels": {
+          "value": 2,
+          "basis": "decoded_audio_measurement"
+        },
+        "has_vocals": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "language": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "loop": {
+          "value": null,
+          "basis": "human_audition_required",
+          "tool_candidate": false
+        },
+        "brightness": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "rhythm": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "texture": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "volume_variation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "information_density": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "emotional_stimulation": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "scene": {
+          "value": null,
+          "basis": "unknown"
+        },
+        "use_cases": {
+          "value": [],
+          "basis": "human_audition_required"
+        },
+        "mix_partners": {
+          "value": [],
+          "basis": "not_validated"
+        }
+      },
+      "review_status": "not_reviewed",
+      "publishable": false,
+      "ready_for_integration": false
+    },
+    {
+      "content_id": "asmr-rainstick-01",
+      "title": "雨棍",
+      "intro": "自制雨棍多种摇法，可作ASMR/过渡声",
+      "primary_group": "sound",
+      "subgroup": "asmr",
+      "kind": "asmr",
+      "category": "rainstick",
+      "keywords": [
+        "rainstick",
+        "asmr"
+      ],
+      "material_status": "full_recording_candidate",
+      "duration_seconds": 111.88391666666666,
+      "distribution": {
+        "path": "sound-supplement-2026-10-29/assets/distribution/asmr-rainstick-01.mp3",
+        "bytes": 2686508,
+        "sha256": "dbb7fd447bb4d3c144bb4067834924b049b14ba707494f08c797c7bd93ce2715",
+        "duration_seconds": 111.88391666666666,
+        "container_duration_seconds": 111.883917,
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "bit_rate": 192000,
+        "bits_per_sample": 0,
+        "sample_peak_dbfs": -12.666309501955531,
+        "rms_dbfs": -40.672347618715705,
+        "clipped_samples": 0,
+        "boundary_step": 0.0006055185222066939,
+        "internal_step_p999": 0.08789236098527908,
+        "prominent_windows_seconds": [
+          80.0,
+          80.4,
+          80.2,
+          94.10000000000001,
+          80.30000000000001
+        ],
+        "decode": "passed"
+      },
+      "original": {
+        "path": "sound-supplement-2026-10-29/assets/originals/bsb-0464.wav",
+        "bytes": 10741892,
+        "sha256": "d5eae7b30898e2bb3839a949cc4bcfc88f73b0546f5bbe66c191730ebdcb8d38",
+        "duration_seconds": 111.88391666666666,
+        "container_duration_seconds": 111.883917,
+        "sample_rate": 48000,
+        "channels": 1,
+        "codec": "pcm_s16le",
+        "bit_rate": 768000,
+        "bits_per_sample": 16,
+        "sample_peak_dbfs": -6.0204031821483275,
+        "rms_dbfs": -33.9251834628289,
+        "clipped_samples": 0,
+        "boundary_step": 0.0014458054210990667,
+        "internal_step_p999": 0.19186054170131683,
+        "prominent_windows_seconds": [
+          80.0,
+          80.4,
+          80.2,
+          94.10000000000001,
+          80.30000000000001
+        ],
+        "decode": "passed"
+      },
+      "source": {
+        "author": "Joseph SARDIN",
+        "url": "https://bigsoundbank.com/rain-stick-s0464.html",
+        "source_id": "bsb-0464",
+        "declared_tags": [],
+        "description": "自制雨棍多种摇法，可作ASMR/过渡声",
+        "license": "CC0 1.0 Universal",
+        "evidence_paths": [
+          "sound-supplement-2026-10-29/evidence/licenses/bsb-0464.html"
+        ],
+        "attribution": "Rain stick — Joseph SARDIN. Source: https://bigsoundbank.com/rain-stick-s0464.html. CC0 1.0. Playback copy modified: gain -6.480dB; MP3 192kbps encoding. No endorsement implied.",
+        "license_scope": "单作品CC0页面；允许复制、分发、改编、混音和商业用途，在许可人有权授权范围内；第三方内容待审",
+        "model_origin": "unknown_not_independently_verified"
+      },
+      "production": {
+        "method": "完整保留，不剪辑/拼接/变速/混音；仅衰减音量并转码以统一试听",
+        "gain_db": -6.479596817851673,
+        "encoder": "FFmpeg libmp3lame 192kbps",
+        "sample_rate": 48000,
+        "channels": 2,
+        "master_policy": "原件为WAV/FLAC时即为原始无损母版；原件为MP3/OGG时保留原编码，不伪造高质量母版",
+        "source_model_use": "未调用任何生成模型。作者是否使用生成工具：未独立核验，不宣称全部人工创作"
+      },
+      "qa": {
+        "decode": "passed",
+        "true_peak_dbfs": -12.7,
+        "integrated_lufs": -32.8,
+        "source_fullscale_samples": 0,
+        "evidence_path": "sound-supplement-2026-10-29/evidence/audio/asmr-rainstick-01.json",
+        "peak_windows_seconds": [
+          80.0,
+          80.4,
+          80.2,
+          94.10000000000001,
+          80.30000000000001
+        ],
+        "human_listening": "not_performed"
+      },
+      "tags": {
+        "classification": {
+          "value": [
+            "sound",
+            "asmr",
+            "rainstick"
+          ],
+          "basis": "publisher_description_plus_editorial_mapping",
+          "human_verified": false
+        },
+        "duration": {
+          "value": 111.88391666666666,
           "unit": "seconds",
           "basis": "decoded_audio_measurement"
         },

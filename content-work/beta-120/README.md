@@ -2,7 +2,7 @@
 
 2026-10-29。总目标120：声音60、人声40、音乐20。用户最新要求：暂缓TTS，先做声音与音乐。
 
-当前真实候选：声音60、音乐20，合计80。均保留原件、试听版、逐项许可证据、SHA256、实际时长和工具检测。人工通过0条，可接入0条。声音内部实际为{'environment': 40, 'asmr': 14, 'noise': 6}；这是候选池分布，不修改旧计划6噪音/30环境/24 ASMR的覆盖要求。长敲击、书写、刷擦等ASMR仍不足，额外环境候选不能替代该缺口。
+当前真实候选：声音80、音乐20，合计100。均保留原件、试听版、逐项许可证据、SHA256、实际时长和工具检测。人工通过0条，可接入0条。声音内部实际为{'environment': 55, 'asmr': 19, 'noise': 6}；这是候选池分布，不修改旧计划6噪音/30环境/24 ASMR的覆盖要求。长敲击、书写、刷擦等ASMR仍不足，额外环境候选不能替代该缺口。
 
 声音中14条不足60秒，明确列为短原料。60秒只是本包筛选长听候选的工作标记，不是新批准的产品片长标准。短原料不能由导出器直接放入长听清单。其它候选时长达标也不代表试听、循环或助眠适配合格。
 
@@ -18,7 +18,7 @@
 
 把导出的审核记录保存到本目录，运行：
 
-`python D:/sleep/content-work/tools/export_reviewed_audio.py --reviews D:/sleep/content-work/beta-120/审核记录.json --out D:/sleep/content-work/beta-120/审核后导出`
+在content-work目录运行：`python tools/export_reviewed_audio.py --reviews beta-120/审核记录.json --out beta-120/审核后导出`
 
 导出器复验文件、哈希、许可证据、工具检测及人工字段，生成app-import-ready.json、blocked.json和署名文本；不会自动写入App。正式content-work/catalog.json保持原状态。现有应用尚需主开发适配music/environment等分类，并进行实际播放器循环和三轨混音验证。
 

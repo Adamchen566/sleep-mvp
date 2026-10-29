@@ -15,7 +15,7 @@ def build():
  OUT.mkdir(exist_ok=True);items=[]
  rights={r['content_id']:r for r in csv.DictReader((ROOT/'rights.csv').open(encoding='utf-8-sig'))}
  batches=[('',read(ROOT/'candidates.json')['items'])]
- for batch in ['expansion-2026-10-29','beta-audio-2026-10-29']:
+ for batch in ['expansion-2026-10-29','beta-audio-2026-10-29','sound-supplement-2026-10-29']:
   p=ROOT/batch/'candidates.json'
   if p.exists():batches.append((batch,read(p)['items']))
  for prefix,rows in batches:
@@ -76,7 +76,7 @@ def build():
 
 把导出的审核记录保存到本目录，运行：
 
-`python D:/sleep/content-work/tools/export_reviewed_audio.py --reviews D:/sleep/content-work/beta-120/审核记录.json --out D:/sleep/content-work/beta-120/审核后导出`
+在content-work目录运行：`python tools/export_reviewed_audio.py --reviews beta-120/审核记录.json --out beta-120/审核后导出`
 
 导出器复验文件、哈希、许可证据、工具检测及人工字段，生成app-import-ready.json、blocked.json和署名文本；不会自动写入App。正式content-work/catalog.json保持原状态。现有应用尚需主开发适配music/environment等分类，并进行实际播放器循环和三轨混音验证。
 
