@@ -1,6 +1,7 @@
 import React,{useRef} from 'react';
 import {catalog} from '../data/catalog';
 import {clamp,defaultPoint,openSpot,visual,type BubbleItem,type Point} from '../data/bubble-design';
+import {Icon} from './Visuals';
 type Props={items:BubbleItem[];width:number;height:number;volume:(id:string,value:number)=>void;position:(id:string,point:Point)=>void;detail:(item:BubbleItem,element:HTMLElement)=>void};
 // One finger moves a bubble, two fingers pinch it to change its size (= volume); a mouse uses the corner handle or the wheel.
 export function BubbleStage({items,width,height,volume,position,detail}:Props){
@@ -28,5 +29,5 @@ export function BubbleStage({items,width,height,volume,position,detail}:Props){
       onPointerMove={event=>{const g=gesture.current;if(!g||g.id!==item.id||g.pointer!==event.pointerId)return;const dx=event.clientX-g.x,dy=event.clientY-g.y;if(Math.hypot(dx,dy)<8&&!g.moved)return;g.moved=true;event.currentTarget.parentElement?.classList.add('manipulating');if(g.resize)volume(item.id,g.volume+(Math.hypot(event.clientX-g.cx,event.clientY-g.cy)-g.r)*2/coefficient);else position(item.id,{x:clamp(g.point.x+dx/width,margin/width,Math.max(margin/width,1-margin/width)),y:clamp(g.point.y+dy/height,margin/height,Math.max(margin/height,1-margin/height))});}}
       onPointerUp={event=>{const g=gesture.current;if(!g||g.pointer!==event.pointerId)return;gesture.current=null;event.currentTarget.parentElement?.classList.remove('manipulating');if(!g.moved)detail(item,event.currentTarget);}}
       onPointerCancel={event=>{gesture.current=null;event.currentTarget.parentElement?.classList.remove('manipulating');}}
-      onKeyDown={event=>{if(['ArrowUp','ArrowRight','ArrowDown','ArrowLeft','Home','End'].includes(event.key)){event.preventDefault();volume(item.id,event.key==='Home'?0:event.key==='End'?100:item.volume+(['ArrowUp','ArrowRight'].includes(event.key)?5:-5));}else if(event.key==='Enter'||event.key===' '){event.preventDefault();detail(item,event.currentTarget);}}}><div className="bubble-art"/><div className="bubble-content"><img src={'/design-v12/assets/'+v.icon+'.svg'} alt=""/><h2>{v.label}</h2><span className="bubble-volume">{item.volume}%</span></div><span className="resize-handle" aria-hidden="true"><img src="/design-v12/assets/arrows-out-simple.svg" alt=""/></span></div></div>;})}</div>;
+      onKeyDown={event=>{if(['ArrowUp','ArrowRight','ArrowDown','ArrowLeft','Home','End'].includes(event.key)){event.preventDefault();volume(item.id,event.key==='Home'?0:event.key==='End'?100:item.volume+(['ArrowUp','ArrowRight'].includes(event.key)?5:-5));}else if(event.key==='Enter'||event.key===' '){event.preventDefault();detail(item,event.currentTarget);}}}><div className="bubble-content"><h2>{v.label}</h2><span className="bubble-volume">{item.volume}</span></div><span className="resize-handle" aria-hidden="true"><Icon name="resize" size={14}/></span></div></div>;})}</div>;
 }
