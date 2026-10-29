@@ -23,13 +23,13 @@ git -c safe.directory=D:/sleep push
 
 当前目录由迁移产生Git所有权提示，因此采用仅对当前命令生效的safe.directory例外；没有修改全局信任范围。没有变更时无需新建提交。
 
-首次推送会设置main的上游。Git凭据由本机GitHub CLI提供，不把token写入项目。若CLI切回学校账号，先执行gh auth switch --hostname github.com --user Adamchen566，再核对gh api user中的login。
+首次完整推送已成功，main已关联origin/main。验证记录见.opc/maintenance/2026-10-29/github-private-sync/first-sync-verification.json。Git凭据由本机GitHub CLI提供，不把token写入项目。若CLI切回学校账号，先执行gh auth switch --hostname github.com --user Adamchen566，再核对gh api user中的login。
 
 本次不设置无人值守自动上传任务。以上命令由你主动执行，推送前检查新增文件与仓库隐私状态。不要使用force push来覆盖未知远端修改；在其他设备改过仓库时先获取并处理差异。
 
 ## 换电脑恢复
 
-安装Git、Git LFS及Node，登录个人GitHub后克隆私有仓库并执行git lfs pull，然后npm.cmd ci。网页可从项目根npm.cmd run dev启动。安卓构建工具需按本机路径重新准备；.env与真实运行数据库不会随克隆恢复。
+安装Git、Git LFS及Node，登录个人GitHub后克隆私有仓库并执行git lfs pull，然后npm.cmd ci。网页可从项目根npm.cmd run dev启动。网页直接下载ZIP可能只获得LFS指针；恢复完整音频/APK应安装Git LFS并执行git lfs pull。安卓构建工具需按本机路径重新准备；.env与真实运行数据库不会随克隆恢复。
 
 Git LFS有账号级用量限制；本次不购买额外配额、不修改账单设置。音频下载使用LFS流量，不把仓库当作面向用户的流媒体服务器。
 

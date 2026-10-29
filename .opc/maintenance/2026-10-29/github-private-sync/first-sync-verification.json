@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-29 Australia/Sydney",
+  "repository": "https://github.com/Adamchen566/sleep-mvp",
+  "owner": "Adamchen566",
+  "private": true,
+  "default_branch": "main",
+  "first_full_sync_commit": "af9529b8099c3fd7c0341b92db7d5ba3be356a4f",
+  "remote_commit": "af9529b8099c3fd7c0341b92db7d5ba3be356a4f",
+  "git_files": 860,
+  "local_and_remote_path_sets_match": true,
+  "local_worktree_clean": true,
+  "git_lfs_objects_uploaded": 129,
+  "git_lfs_storage_bytes": 1859524368,
+  "git_lfs_local_fsck": "passed",
+  "large_objects_upload": "Git LFS reported 100%; initial hook error followed by successful retry without reupload",
+  "runtime_secrets_and_account_database_excluded": true,
+  "site_or_api_deployed": false,
+  "opc_stage": "06 running"
+}

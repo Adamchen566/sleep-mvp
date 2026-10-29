@@ -27,3 +27,5 @@
 ## 2026-10-29 个人私有 GitHub
 
 用户明确确认个人账号Adamchen566（不是学校号JiashaoC566）。已创建Adamchen566/sleep-mvp私有仓库，准备首次完整同步。纳入源码/文档/调研/OPC/素材/现有APK；密钥、真实数据库、工具依赖缓存排除。音频/APK用Git LFS；当前同步证据保存于maintenance/2026-10-29/github-private-sync或本机.tools，不据准备状态认定首次推送已成功。日常方法见docs/development/GitHub私有仓库同步.md；部署仍跳过、06未批准。
+
+个人私有仓库首次完整推送已成功并验证：https://github.com/Adamchen566/sleep-mvp ，main，首个完整同步提交 af9529b8099c3fd7c0341b92db7d5ba3be356a4f；远端仍private，860份Git文件路径与本地一致，129个LFS对象约1.9GB上传成功，本地LFS完整性检查通过。上传最终出现一次本地pre-push钩子错误；保留标准LFS钩子、复核后重试成功，没有禁用钩子或重复上传素材。验证记录maintenance/2026-10-29/github-private-sync/first-sync-verification.json；随后文档提交也需核对远端HEAD一致。
