@@ -12,6 +12,7 @@ import {syncService} from './sync.ts';
 import {ApiError,record} from './errors.ts';
 import {recommendationService,type RecommendationOptions,type RecommendationContent} from './recommendations.ts';
 import {aiKeyService} from './aikeys.ts';
+import {ratingService} from './ratings.ts';
 
 const project=fileURLToPath(new URL('../../../',import.meta.url));
 export type AppOptions={databasePath?:string;audioRoot?:string;now?:()=>number;origins?:string[];production?:boolean;recommendation?:RecommendationOptions;aiKeySecret?:string;trustProxy?:string|false};
@@ -30,6 +31,7 @@ export function createApplication(options:AppOptions={}){
   const importedPath=resolve(project,'apps/client/public/content-test/catalog.json');
   const imported=existsSync(importedPath)?JSON.parse(readFileSync(importedPath,'utf8')) as {assets:(RecommendationContent&{durationMs:number;sha256:string;source:string})[];recipes:unknown[];drafts:unknown[]}: {assets:[],recipes:[],drafts:[]};
   const sync=syncService(db,new Set([...fixture.assets,...imported.assets].map(asset=>asset.id)));
+  const ratings=ratingService(db,now,new Set([...fixture.assets,...imported.assets].map(asset=>asset.id)));
   const recommendation=recommendationService(db,now,imported.assets,resolve(project,'apps/client/public'),options.recommendation);
   const audioRoot=options.audioRoot??resolve(project,process.env.AUDIO_ROOT??'data/audio');
   // Behind a tunnel client on this PC every request arrives from 127.0.0.1; TRUST_PROXY=loopback reads the forwarded client address instead.
@@ -76,6 +78,8 @@ export function createApplication(options:AppOptions={}){
   app.post('/v1/feedback',request=>{rate(`feedback:${contexts.get(request)?.user.id??request.ip}`,30,3600000);const body=record(request.body);return feedback.submit(contexts.get(request)?.user??null,{kind:body.kind,message:body.message,idempotencyKey:body.idempotencyKey,receipt:body.receipt});});
   app.get('/v1/feedback',request=>({items:feedback.list(contexts.get(request)?.user??null)}));
   app.get('/v1/feedback/:id',request=>feedback.get(contexts.get(request)?.user??null,(request.params as {id:string}).id,typeof request.headers['x-feedback-receipt']==='string'?request.headers['x-feedback-receipt']:undefined));
+  app.post('/v1/ratings',request=>{rate(`rating:${contexts.get(request)?.user.id??request.ip}`,30,3600000);const body=record(request.body);return ratings.submit(contexts.get(request)?.user??null,{sessionKey:body.sessionKey,rating:body.rating,contentIds:body.contentIds,mood:body.mood,playedMs:body.playedMs});});
+  app.get('/v1/admin/ratings',request=>ratings.summary(requireSession(request).user));
   app.get('/v1/admin/feedback',request=>({items:feedback.adminList(requireSession(request).user)}));
   app.post('/v1/admin/feedback/:id/resolve',request=>{const body=record(request.body);return feedback.resolve(requireSession(request).user,(request.params as {id:string}).id,{reply:body.reply,grantCount:body.grantCount,expiresAt:body.expiresAt});});
   app.post('/v1/jobs',request=>{requireSession(request);throw new ApiError(503,'GENERATION_UNAVAILABLE','语音服务尚未配置');});
@@ -92,5 +96,5 @@ export function createApplication(options:AppOptions={}){
     reply.code(206).header('Content-Range',`bytes ${start}-${end}/${size}`).header('Content-Length',end-start+1);return reply.send(createReadStream(file,{start,end}));
   });
   app.addHook('onClose',async()=>{db.close();});
-  return {app,db,auth,quota,feedback,sync,recommendation,aiKeys};
+  return {app,db,auth,quota,feedback,sync,recommendation,aiKeys,ratings};
 }

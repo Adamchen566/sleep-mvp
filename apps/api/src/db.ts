@@ -25,6 +25,8 @@ export function openDatabase(path:string){
     CREATE TABLE IF NOT EXISTS recommendation_attempts(id TEXT PRIMARY KEY,owner_hash TEXT NOT NULL,created_at INTEGER NOT NULL,model TEXT NOT NULL,status TEXT NOT NULL,input_tokens INTEGER,output_tokens INTEGER,cache_hit_tokens INTEGER,error_code TEXT);
     CREATE INDEX IF NOT EXISTS recommendation_attempt_time ON recommendation_attempts(created_at);
     CREATE INDEX IF NOT EXISTS recommendation_attempt_owner ON recommendation_attempts(owner_hash,created_at);
+    CREATE TABLE IF NOT EXISTS listening_ratings(session_key TEXT PRIMARY KEY,owner_id TEXT REFERENCES users(id) ON DELETE CASCADE,rating TEXT NOT NULL CHECK(rating IN ('fast','ok','none')),mood TEXT,content_json TEXT NOT NULL,played_ms INTEGER NOT NULL CHECK(played_ms>=0),created_at INTEGER NOT NULL,updated_at INTEGER NOT NULL);
+    CREATE INDEX IF NOT EXISTS listening_rating_time ON listening_ratings(updated_at);
     CREATE TABLE IF NOT EXISTS user_ai_keys(owner_id TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,ciphertext TEXT NOT NULL,last4 TEXT NOT NULL,daily_limit INTEGER NOT NULL CHECK(daily_limit>=0),enabled INTEGER NOT NULL DEFAULT 1,updated_at INTEGER NOT NULL);
   `);
   return db;
