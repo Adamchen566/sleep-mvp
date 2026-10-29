@@ -14,7 +14,7 @@ async function key(password:string,salt:string):Promise<Buffer>{
   if(activeHashes>=2)throw new ApiError(429,'AUTH_BUSY','请稍后再试',true);
   activeHashes++;try{return await new Promise<Buffer>((resolve,reject)=>scrypt(password,salt,64,{N:131072,r:8,p:1,maxmem:256*1024*1024},(error,value)=>error?reject(error):resolve(value)));}finally{activeHashes--;}
 }
-export async function passwordHash(password:unknown){const value=text(password,15,128,'密码'),salt=randomBytes(16).toString('hex');return `scrypt$131072$8$1$${salt}$${(await key(value,salt)).toString('hex')}`;}
+export async function passwordHash(password:unknown){const value=text(password,1,128,'密码'),salt=randomBytes(16).toString('hex');return `scrypt$131072$8$1$${salt}$${(await key(value,salt)).toString('hex')}`;}
 async function passwordMatches(password:string,encoded:string){const pieces=encoded.split('$');const salt=pieces[4]??'00000000000000000000000000000000',expected=Buffer.from(pieces[5]??'00'.repeat(64),'hex');const actual=await key(password,salt);return expected.length===actual.length&&timingSafeEqual(expected,actual);}
 export function authService(db:SleepDatabase,now:()=>number){
   const mint=(user:User)=>{const token=secret(),csrf=secret();db.prepare('INSERT INTO sessions VALUES(?,?,?,?)').run(digest(token),user.id,csrf,now()+30*86400000);return {token,csrf,user:userView(user)};};
@@ -28,7 +28,7 @@ export function authService(db:SleepDatabase,now:()=>number){
         db.prepare('INSERT INTO recovery_codes VALUES(?,?,NULL)').run(user.id,digest(recoveryCode));return {...mint(user),recoveryCode};});
     },
     async login(username:unknown,password:unknown){
-      const canonical=canonicalName(username),value=text(password,15,128,'密码');const user=db.prepare('SELECT * FROM users WHERE canonical=?').get(canonical) as UserRow|undefined;
+      const canonical=canonicalName(username),value=text(password,1,128,'密码');const user=db.prepare('SELECT * FROM users WHERE canonical=?').get(canonical) as UserRow|undefined;
       const valid=await passwordMatches(value,user?.password_hash??'scrypt$131072$8$1$00000000000000000000000000000000$'+'00'.repeat(64));
       if(!user||!valid)throw new ApiError(401,'AUTH_FAILED','用户名或密码不正确');return mint(user);
     },

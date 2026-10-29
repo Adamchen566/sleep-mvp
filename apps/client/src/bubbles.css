@@ -7,3 +7,19 @@
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 .bubble-app .new-library .sound-library{max-height:min(27dvh,260px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}.bubble-app .new-library .sound-library:empty{display:none}.bubble-app .new-library .recipe-icons{margin-top:0}
 .bubble-app .text-button.is-thinking img{animation:recommend-turn 1.6s linear infinite}.bubble-app .text-button:disabled{cursor:wait;opacity:.55}@keyframes recommend-turn{to{transform:rotate(360deg)}}
+/* Visible text on every control (testers found icon-only controls unclear). */
+.bubble-app.minimal .more{width:auto;min-width:0;padding:0 6px 0 12px;display:flex;align-items:center;gap:4px;border-radius:999px}.bubble-app.minimal .more-text{font-size:14px;color:#b9c8c7}
+.bubble-app.minimal .menu{width:auto;min-width:164px;padding:8px;border-radius:20px}.bubble-app.minimal .menu button{width:100%;height:auto;min-height:46px;padding:0 14px;display:flex;align-items:center;justify-content:flex-start;gap:12px;border-radius:14px;color:#d9e3e2;font-size:15px;white-space:nowrap}
+.bubble-app.minimal .icon-button.has-text,.bubble-app.minimal .library-filters .icon-button.has-text{width:auto;min-width:0;height:38px;min-height:38px;padding:0 12px;display:inline-flex;align-items:center;gap:6px;border-radius:999px;color:#b9c8c7}.bubble-app .tool-text{font-size:13px;white-space:nowrap}
+.bubble-app.minimal .library-filters{gap:6px}
+.bubble-app.minimal .library-item>.item-title{display:block;max-width:86px;font-size:12px;line-height:1.3;color:#c3d0cf;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bubble-app.minimal .text-button,.bubble-app.minimal .done-button{width:auto;min-width:0;height:44px;padding:0 18px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;font-size:14px}.bubble-app.minimal .text-button{color:#cfdcdb}.bubble-app.minimal .done-button{color:#20323a}
+.bubble-app.minimal .recipe-icons button{flex-wrap:wrap;padding:6px 10px;font-size:12px;color:#c3d0cf}
+.bubble-app.minimal .bubble-button.has-text{width:auto;min-width:0;height:44px;padding:0 16px;border-radius:999px;gap:8px;font-size:14px;color:#cfdcdb}
+.bubble-app.minimal .slider-row{gap:12px;flex-wrap:wrap}.bubble-app .row-label{min-width:92px;font-size:14px;color:#c3d0cf}.bubble-app.minimal .slider-row input{flex:1;min-width:150px}
+.bubble-app .credit-line{margin-top:14px;font-size:11px;line-height:1.5;color:#8fa1a6}
+.bubble-app.minimal .empty-state p{margin-top:14px;font-size:15px;color:#9fb0b4}
+.bubble-app.minimal .bubble-content .bubble-volume{display:block;font-size:12px;opacity:.7;margin-top:2px}
+.bubble-app.minimal .toast{width:auto;height:auto;min-height:42px;padding:10px 18px;border-radius:999px;display:flex;align-items:center;gap:8px;font-size:14px;color:#e2ebea;opacity:.95;background:#26363cf0}
+.bubble-app.minimal .adjust-hint{font-size:12px;color:#93a6ab}
+.bubble-app.minimal .menu button>span{margin:0;font-size:15px;width:auto}
