@@ -29,3 +29,7 @@
 用户明确确认个人账号Adamchen566（不是学校号JiashaoC566）。已创建Adamchen566/sleep-mvp私有仓库，准备首次完整同步。纳入源码/文档/调研/OPC/素材/现有APK；密钥、真实数据库、工具依赖缓存排除。音频/APK用Git LFS；当前同步证据保存于maintenance/2026-10-29/github-private-sync或本机.tools，不据准备状态认定首次推送已成功。日常方法见docs/development/GitHub私有仓库同步.md；部署仍跳过、06未批准。
 
 个人私有仓库首次完整推送已成功并验证：https://github.com/Adamchen566/sleep-mvp ，main，首个完整同步提交 af9529b8099c3fd7c0341b92db7d5ba3be356a4f；远端仍private，860份Git文件路径与本地一致，129个LFS对象约1.9GB上传成功，本地LFS完整性检查通过。上传最终出现一次本地pre-push钩子错误；保留标准LFS钩子、复核后重试成功，没有禁用钩子或重复上传素材。验证记录maintenance/2026-10-29/github-private-sync/first-sync-verification.json；随后文档提交也需核对远端HEAD一致。
+
+## 2026-10-29 推荐内容就绪复核
+
+实际App35条登记（新27/旧8），DS池26条13类，每类2条，6配方，16可读稿但0中文人声音频。新增工作区20音频（音乐10/environment8/ASMR2）未导入，另14选题无音频；当前推荐过滤拒绝environment/music，不能按复制文件就可推荐。独立47文件大小/SHA/ffprobe检查通过，13类实际服务离线偏好检查通过、一次重复对照0重合，供应商明确关闭、内存DB、0外部AI调用。不据此认定DeepSeek真实成功或助眠有效。结论：可继续声音组合内测，音乐/中文讲解完整推荐仍不足；优先接入已有资源及补有依据的特征标签。报告docs/product/推荐内容检查-20261029.md，工具tools/audit-recommendation-pool.mjs与audit-recommendation-content.py，证据stages/06/evidence/recommendation-content-*-20261029.json。TTS暂缓、部署跳过、06未批准。

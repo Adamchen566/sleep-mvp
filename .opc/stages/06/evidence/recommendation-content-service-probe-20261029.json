@@ -1,0 +1,207 @@
+{
+  "provider_calls": 0,
+  "provider_explicitly_disabled": true,
+  "database": ":memory:",
+  "service_status": {
+    "configured": false,
+    "model": null,
+    "availableCandidates": 26,
+    "dailyLimit": 200,
+    "monthlyLimit": 3000
+  },
+  "cold_start": {
+    "source": "rule",
+    "reason": "not_configured",
+    "cached": false,
+    "model": null,
+    "layers": [
+      {
+        "contentId": "nature-fire-01",
+        "gain": 0.45,
+        "loop": true
+      },
+      {
+        "contentId": "noise-brown-01",
+        "gain": 0.45,
+        "loop": true
+      },
+      {
+        "contentId": "asmr-brushing-01",
+        "gain": 0.45,
+        "loop": true
+      }
+    ],
+    "candidateVersion": "003b077e93cc1d862170fe5a4791473b57d636a1a3c77f061dc979fab111d4c5"
+  },
+  "preference_cases": [
+    {
+      "category": "nature/rain",
+      "source": "rule",
+      "layers": [
+        "nature-rain-01",
+        "noise-brown-01",
+        "asmr-brushing-01"
+      ],
+      "highest_preference_included": true,
+      "all_ids_playable": true,
+      "unique_categories": true
+    },
+    {
+      "category": "nature/ocean",
+      "source": "rule",
+      "layers": [
+        "nature-ocean-01",
+        "noise-brown-01",
+        "asmr-brushing-01"
+      ],
+      "highest_preference_included": true,
+      "all_ids_playable": true,
+      "unique_categories": true
+    },
+    {
+      "category": "nature/stream",
+      "source": "rule",
+      "layers": [
+        "nature-stream-01",
+        "noise-brown-01",
+        "asmr-brushing-01"
+      ],
+      "highest_preference_included": true,
+      "all_ids_playable": true,
+      "unique_categories": true
+    },
+    {
+      "category": "nature/forest",
+      "source": "rule",
+      "layers": [
+        "nature-forest-01",
+        "noise-brown-01",
+        "asmr-brushing-01"
+      ],
+      "highest_preference_included": true,
+      "all_ids_playable": true,
+      "unique_categories": true
+    },
+    {
+      "category": "nature/wind",
+      "source": "rule",
+      "layers": [
+        "nature-wind-01",
+        "noise-brown-01",
+        "asmr-brushing-01"
+      ],
+      "highest_preference_included": true,
+      "all_ids_playable": true,
+      "unique_categories": true
+    },
+    {
+      "category": "nature/fire",
+      "source": "rule",
+      "layers": [
+        "nature-fire-01",
+        "noise-brown-01",
+        "asmr-brushing-01"
+      ],
+      "highest_preference_included": true,
+      "all_ids_playable": true,
+      "unique_categories": true
+    },
+    {
+      "category": "asmr/tapping",
+      "source": "rule",
+      "layers": [
+        "asmr-tapping-01",
+        "nature-fire-01",
+        "noise-brown-01"
+      ],
+      "highest_preference_included": true,
+      "all_ids_playable": true,
+      "unique_categories": true
+    },
+    {
+      "category": "asmr/pages",
+      "source": "rule",
+      "layers": [
+        "asmr-pages-01",
+        "nature-fire-01",
+        "noise-brown-01"
+      ],
+      "highest_preference_included": true,
+      "all_ids_playable": true,
+      "unique_categories": true
+    },
+    {
+      "category": "asmr/brushing",
+      "source": "rule",
+      "layers": [
+        "asmr-brushing-01",
+        "nature-fire-01",
+        "noise-brown-01"
+      ],
+      "highest_preference_included": true,
+      "all_ids_playable": true,
+      "unique_categories": true
+    },
+    {
+      "category": "asmr/writing",
+      "source": "rule",
+      "layers": [
+        "asmr-writing-01",
+        "nature-fire-01",
+        "noise-brown-01"
+      ],
+      "highest_preference_included": true,
+      "all_ids_playable": true,
+      "unique_categories": true
+    },
+    {
+      "category": "noise/white",
+      "source": "rule",
+      "layers": [
+        "noise-white-01",
+        "nature-fire-01",
+        "asmr-brushing-01"
+      ],
+      "highest_preference_included": true,
+      "all_ids_playable": true,
+      "unique_categories": true
+    },
+    {
+      "category": "noise/pink",
+      "source": "rule",
+      "layers": [
+        "noise-pink-01",
+        "nature-fire-01",
+        "asmr-brushing-01"
+      ],
+      "highest_preference_included": true,
+      "all_ids_playable": true,
+      "unique_categories": true
+    },
+    {
+      "category": "noise/brown",
+      "source": "rule",
+      "layers": [
+        "noise-brown-01",
+        "nature-fire-01",
+        "asmr-brushing-01"
+      ],
+      "highest_preference_included": true,
+      "all_ids_playable": true,
+      "unique_categories": true
+    }
+  ],
+  "repeat_avoidance": {
+    "previous": [
+      "nature-fire-01",
+      "noise-brown-01",
+      "asmr-brushing-01"
+    ],
+    "next": [
+      "nature-fire-02",
+      "noise-brown-02",
+      "asmr-brushing-02"
+    ],
+    "overlap": 0
+  }
+}
