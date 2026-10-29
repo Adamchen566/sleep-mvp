@@ -26,3 +26,7 @@ __pycache__/
 
 # User-authorized private backup of the existing APK (stored through Git LFS)
 !releases/android/眠屿-debug.apk
+
+# Android build settings (not secrets, but local to each machine)
+!.env.*.example
+keystore.properties

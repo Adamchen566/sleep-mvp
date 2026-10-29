@@ -1,6 +1,6 @@
 import type {Layer} from '@sleep/contracts';
 import {getLocal,setLocal} from '../storage/local';
-import {api,RequestError,setCsrf} from './api';
+import {api,RequestError,setCsrf,setSessionToken} from './api';
 export type AccountUser={id:string;username:string;role:'user'|'admin'};
 export type SavedCombo={id:string;name:string;layers:Layer[]};
 export type LocalData={favorites:string[];combos:SavedCombo[];preferences:string[]};
@@ -22,9 +22,10 @@ export class AccountController{
   private async write(data:LocalData,prefix=this.prefix){await Promise.all([setLocal(prefix+'/favorites',data.favorites),setLocal(prefix+'/combos',data.combos),setLocal(prefix+'/preferences',data.preferences)]);}
   private async adopt(snapshot:CloudSnapshot){this.cloud=snapshot;const data=live(snapshot);await this.write(data);await setLocal(this.prefix+'/cloud',snapshot);await setLocal(this.prefix+'/dirty',false);this.dataListener?.(data);}
   async refresh(){if(!this.user)return;this.state.quota=await api<QuotaState>('/quota');this.emit();}
-  async restore(){const session=await api<{user:AccountUser|null;csrfToken?:string}>('/me');if(!session.user)return;this.state.user=session.user;setCsrf(session.csrfToken??'');this.emit();this.dataListener?.(await this.read());const dirty=await getLocal(this.prefix+'/dirty',false);this.cloud=await getLocal<CloudSnapshot|null>(this.prefix+'/cloud',null);if(dirty)await this.sync();else await this.adopt(await api<CloudSnapshot>('/sync'));await this.refresh();}
+  async restore(){const session=await api<{user:AccountUser|null;csrfToken?:string}>('/me');if(!session.user){await setSessionToken('');return;}this.state.user=session.user;setCsrf(session.csrfToken??'');this.emit();this.dataListener?.(await this.read());const dirty=await getLocal(this.prefix+'/dirty',false);this.cloud=await getLocal<CloudSnapshot|null>(this.prefix+'/cloud',null);if(dirty)await this.sync();else await this.adopt(await api<CloudSnapshot>('/sync'));await this.refresh();}
   async authenticate(mode:'login'|'register',username:string,password:string){
-    const result=await api<{user:AccountUser;csrfToken:string;recoveryCode?:string}>('/auth/'+mode,'POST',{username,password});
+    const result=await api<{user:AccountUser;csrfToken:string;sessionToken?:string;recoveryCode?:string}>('/auth/'+mode,'POST',{username,password});
+    if(result.sessionToken)await setSessionToken(result.sessionToken);
     this.state.user=result.user;setCsrf(result.csrfToken);this.emit();
     const alreadyImported=await getLocal(this.prefix+'/anonymous-imported',false),dirty=await getLocal(this.prefix+'/dirty',false);
     const anonymous=alreadyImported?{favorites:[],combos:[],preferences:[]}:await this.read('anonymous'),cached=dirty?await this.read():{favorites:[],combos:[],preferences:[]};
@@ -36,7 +37,7 @@ export class AccountController{
     await this.refresh().catch(()=>{this.state.error='额度暂时无法加载';this.emit();});return result;
   }
   async recover(username:string,recoveryCode:string,password:string){return api('/auth/recover','POST',{username,recoveryCode,password});}
-  async logout(){await this.queue.catch(()=>{});await api('/auth/logout','POST',{});setCsrf('');this.state={user:null,quota:null,syncing:false,error:null};this.cloud=null;this.emit();this.dataListener?.(await this.read('anonymous'));}
+  async logout(){await this.queue.catch(()=>{});try{await api('/auth/logout','POST',{});}finally{await setSessionToken('');}setCsrf('');this.state={user:null,quota:null,syncing:false,error:null};this.cloud=null;this.emit();this.dataListener?.(await this.read('anonymous'));}
   async persist(field:keyof LocalData,value:LocalData[keyof LocalData]){const prefix=this.prefix;this.localVersion++;await setLocal(prefix+'/'+field,value);if(this.user&&this.prefix===prefix){await setLocal(prefix+'/dirty',true);await this.sync();}}
   async sync(){if(!this.user)return;const owner=this.user.id;const next=this.queue.catch(()=>{}).then(async()=>{if(this.user?.id!==owner)return;this.state.syncing=true;this.emit();const version=this.localVersion;
       try{const data=await this.read();if(!this.cloud){const snapshot=await api<CloudSnapshot>('/sync','POST',{mode:'merge',favorites:data.favorites.map(contentId=>({contentId})),combos:data.combos,preferences:data.preferences});this.cloud=snapshot;await setLocal(this.prefix+'/cloud',snapshot);if(this.localVersion===version)await this.adopt(snapshot);return;}const old=this.cloud;

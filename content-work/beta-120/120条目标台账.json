@@ -1,0 +1,846 @@
+{
+  "items": [
+    {
+      "slot_id": "sound-001",
+      "primary_group": "sound",
+      "content_id": "nature-rain-01",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/nature-rain-01.mp3"
+    },
+    {
+      "slot_id": "sound-002",
+      "primary_group": "sound",
+      "content_id": "nature-rain-02",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/nature-rain-02.mp3"
+    },
+    {
+      "slot_id": "sound-003",
+      "primary_group": "sound",
+      "content_id": "nature-ocean-01",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/nature-ocean-01.mp3"
+    },
+    {
+      "slot_id": "sound-004",
+      "primary_group": "sound",
+      "content_id": "nature-ocean-02",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/nature-ocean-02.mp3"
+    },
+    {
+      "slot_id": "sound-005",
+      "primary_group": "sound",
+      "content_id": "nature-stream-01",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/nature-stream-01.mp3"
+    },
+    {
+      "slot_id": "sound-006",
+      "primary_group": "sound",
+      "content_id": "nature-stream-02",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/nature-stream-02.mp3"
+    },
+    {
+      "slot_id": "sound-007",
+      "primary_group": "sound",
+      "content_id": "nature-forest-01",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/nature-forest-01.mp3"
+    },
+    {
+      "slot_id": "sound-008",
+      "primary_group": "sound",
+      "content_id": "nature-forest-02",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/nature-forest-02.mp3"
+    },
+    {
+      "slot_id": "sound-009",
+      "primary_group": "sound",
+      "content_id": "nature-wind-01",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/nature-wind-01.mp3"
+    },
+    {
+      "slot_id": "sound-010",
+      "primary_group": "sound",
+      "content_id": "nature-wind-02",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/nature-wind-02.mp3"
+    },
+    {
+      "slot_id": "sound-011",
+      "primary_group": "sound",
+      "content_id": "nature-fire-01",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/nature-fire-01.mp3"
+    },
+    {
+      "slot_id": "sound-012",
+      "primary_group": "sound",
+      "content_id": "nature-fire-02",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/nature-fire-02.mp3"
+    },
+    {
+      "slot_id": "sound-013",
+      "primary_group": "sound",
+      "content_id": "asmr-tapping-01",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/asmr-tapping-01.mp3"
+    },
+    {
+      "slot_id": "sound-014",
+      "primary_group": "sound",
+      "content_id": "asmr-tapping-02",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/asmr-tapping-02.mp3"
+    },
+    {
+      "slot_id": "sound-015",
+      "primary_group": "sound",
+      "content_id": "asmr-pages-01",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/asmr-pages-01.mp3"
+    },
+    {
+      "slot_id": "sound-016",
+      "primary_group": "sound",
+      "content_id": "asmr-pages-02",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/asmr-pages-02.mp3"
+    },
+    {
+      "slot_id": "sound-017",
+      "primary_group": "sound",
+      "content_id": "asmr-brushing-01",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/asmr-brushing-01.mp3"
+    },
+    {
+      "slot_id": "sound-018",
+      "primary_group": "sound",
+      "content_id": "asmr-brushing-02",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/asmr-brushing-02.mp3"
+    },
+    {
+      "slot_id": "sound-019",
+      "primary_group": "sound",
+      "content_id": "asmr-writing-01",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/asmr-writing-01.mp3"
+    },
+    {
+      "slot_id": "sound-020",
+      "primary_group": "sound",
+      "content_id": "asmr-writing-02",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/asmr-writing-02.mp3"
+    },
+    {
+      "slot_id": "sound-021",
+      "primary_group": "sound",
+      "content_id": "noise-white-01",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/noise-white-01.mp3"
+    },
+    {
+      "slot_id": "sound-022",
+      "primary_group": "sound",
+      "content_id": "noise-white-02",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/noise-white-02.mp3"
+    },
+    {
+      "slot_id": "sound-023",
+      "primary_group": "sound",
+      "content_id": "noise-pink-01",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/noise-pink-01.mp3"
+    },
+    {
+      "slot_id": "sound-024",
+      "primary_group": "sound",
+      "content_id": "noise-pink-02",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/noise-pink-02.mp3"
+    },
+    {
+      "slot_id": "sound-025",
+      "primary_group": "sound",
+      "content_id": "noise-brown-01",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/noise-brown-01.mp3"
+    },
+    {
+      "slot_id": "sound-026",
+      "primary_group": "sound",
+      "content_id": "noise-brown-02",
+      "status": "候选，未验收",
+      "file_path": "assets/distribution/noise-brown-02.mp3"
+    },
+    {
+      "slot_id": "sound-027",
+      "primary_group": "sound",
+      "content_id": "sound-waterfall-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/sound-waterfall-01.mp3"
+    },
+    {
+      "slot_id": "sound-028",
+      "primary_group": "sound",
+      "content_id": "sound-insects-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/sound-insects-01.mp3"
+    },
+    {
+      "slot_id": "sound-029",
+      "primary_group": "sound",
+      "content_id": "sound-fan-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/sound-fan-01.mp3"
+    },
+    {
+      "slot_id": "sound-030",
+      "primary_group": "sound",
+      "content_id": "sound-aircon-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/sound-aircon-01.mp3"
+    },
+    {
+      "slot_id": "sound-031",
+      "primary_group": "sound",
+      "content_id": "sound-metro-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/sound-metro-01.mp3"
+    },
+    {
+      "slot_id": "sound-032",
+      "primary_group": "sound",
+      "content_id": "sound-car-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/sound-car-01.mp3"
+    },
+    {
+      "slot_id": "sound-033",
+      "primary_group": "sound",
+      "content_id": "sound-cafe-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/sound-cafe-01.mp3"
+    },
+    {
+      "slot_id": "sound-034",
+      "primary_group": "sound",
+      "content_id": "sound-ventilation-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/sound-ventilation-01.mp3"
+    },
+    {
+      "slot_id": "sound-035",
+      "primary_group": "sound",
+      "content_id": "asmr-cloth-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/asmr-cloth-01.mp3"
+    },
+    {
+      "slot_id": "sound-036",
+      "primary_group": "sound",
+      "content_id": "asmr-paper-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/asmr-paper-01.mp3"
+    },
+    {
+      "slot_id": "sound-037",
+      "primary_group": "sound",
+      "content_id": "sound-rain-puddle-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-rain-puddle-01.mp3"
+    },
+    {
+      "slot_id": "sound-038",
+      "primary_group": "sound",
+      "content_id": "sound-rain-concrete-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-rain-concrete-01.mp3"
+    },
+    {
+      "slot_id": "sound-039",
+      "primary_group": "sound",
+      "content_id": "sound-rain-glass-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-rain-glass-01.mp3"
+    },
+    {
+      "slot_id": "sound-040",
+      "primary_group": "sound",
+      "content_id": "sound-rain-roof-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-rain-roof-01.mp3"
+    },
+    {
+      "slot_id": "sound-041",
+      "primary_group": "sound",
+      "content_id": "sound-rain-tarp-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-rain-tarp-01.mp3"
+    },
+    {
+      "slot_id": "sound-042",
+      "primary_group": "sound",
+      "content_id": "sound-night-after-rain-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-night-after-rain-01.mp3"
+    },
+    {
+      "slot_id": "sound-043",
+      "primary_group": "sound",
+      "content_id": "sound-ocean-facing-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-ocean-facing-01.mp3"
+    },
+    {
+      "slot_id": "sound-044",
+      "primary_group": "sound",
+      "content_id": "sound-sea-waves-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-sea-waves-01.mp3"
+    },
+    {
+      "slot_id": "sound-045",
+      "primary_group": "sound",
+      "content_id": "sound-cave-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-cave-01.mp3"
+    },
+    {
+      "slot_id": "sound-046",
+      "primary_group": "sound",
+      "content_id": "sound-countryside-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-countryside-01.mp3"
+    },
+    {
+      "slot_id": "sound-047",
+      "primary_group": "sound",
+      "content_id": "sound-evening-birds-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-evening-birds-01.mp3"
+    },
+    {
+      "slot_id": "sound-048",
+      "primary_group": "sound",
+      "content_id": "sound-night-birds-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-night-birds-01.mp3"
+    },
+    {
+      "slot_id": "sound-049",
+      "primary_group": "sound",
+      "content_id": "sound-forest-edge-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-forest-edge-01.mp3"
+    },
+    {
+      "slot_id": "sound-050",
+      "primary_group": "sound",
+      "content_id": "sound-dryer-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-dryer-01.mp3"
+    },
+    {
+      "slot_id": "sound-051",
+      "primary_group": "sound",
+      "content_id": "sound-washer-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-washer-01.mp3"
+    },
+    {
+      "slot_id": "sound-052",
+      "primary_group": "sound",
+      "content_id": "sound-boat-cabin-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-boat-cabin-01.mp3"
+    },
+    {
+      "slot_id": "sound-053",
+      "primary_group": "sound",
+      "content_id": "sound-mast-wind-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-mast-wind-01.mp3"
+    },
+    {
+      "slot_id": "sound-054",
+      "primary_group": "sound",
+      "content_id": "sound-train-cabin-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-train-cabin-01.mp3"
+    },
+    {
+      "slot_id": "sound-055",
+      "primary_group": "sound",
+      "content_id": "sound-rowing-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-rowing-01.mp3"
+    },
+    {
+      "slot_id": "sound-056",
+      "primary_group": "sound",
+      "content_id": "sound-brook-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/sound-brook-01.mp3"
+    },
+    {
+      "slot_id": "sound-057",
+      "primary_group": "sound",
+      "content_id": "asmr-typewriter-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/asmr-typewriter-01.mp3"
+    },
+    {
+      "slot_id": "sound-058",
+      "primary_group": "sound",
+      "content_id": "asmr-cloth-02",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/asmr-cloth-02.mp3"
+    },
+    {
+      "slot_id": "sound-059",
+      "primary_group": "sound",
+      "content_id": "asmr-leaves-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/asmr-leaves-01.mp3"
+    },
+    {
+      "slot_id": "sound-060",
+      "primary_group": "sound",
+      "content_id": "asmr-gravel-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/asmr-gravel-01.mp3"
+    },
+    {
+      "slot_id": "voice-001",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-002",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-003",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-004",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-005",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-006",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-007",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-008",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-009",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-010",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-011",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-012",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-013",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-014",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-015",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-016",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-017",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-018",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-019",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-020",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-021",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-022",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-023",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-024",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-025",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-026",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-027",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-028",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-029",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-030",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-031",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-032",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-033",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-034",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-035",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-036",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-037",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-038",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-039",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "voice-040",
+      "primary_group": "voice",
+      "content_id": null,
+      "status": "暂缓TTS与制作",
+      "file_path": null
+    },
+    {
+      "slot_id": "music-001",
+      "primary_group": "music",
+      "content_id": "music-piano-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/music-piano-01.mp3"
+    },
+    {
+      "slot_id": "music-002",
+      "primary_group": "music",
+      "content_id": "music-harp-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/music-harp-01.mp3"
+    },
+    {
+      "slot_id": "music-003",
+      "primary_group": "music",
+      "content_id": "music-guitar-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/music-guitar-01.mp3"
+    },
+    {
+      "slot_id": "music-004",
+      "primary_group": "music",
+      "content_id": "music-flute-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/music-flute-01.mp3"
+    },
+    {
+      "slot_id": "music-005",
+      "primary_group": "music",
+      "content_id": "music-musicbox-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/music-musicbox-01.mp3"
+    },
+    {
+      "slot_id": "music-006",
+      "primary_group": "music",
+      "content_id": "music-guitar-02",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/music-guitar-02.mp3"
+    },
+    {
+      "slot_id": "music-007",
+      "primary_group": "music",
+      "content_id": "music-ambient-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/music-ambient-01.mp3"
+    },
+    {
+      "slot_id": "music-008",
+      "primary_group": "music",
+      "content_id": "music-minimal-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/music-minimal-01.mp3"
+    },
+    {
+      "slot_id": "music-009",
+      "primary_group": "music",
+      "content_id": "music-ensemble-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/music-ensemble-01.mp3"
+    },
+    {
+      "slot_id": "music-010",
+      "primary_group": "music",
+      "content_id": "music-rhythm-01",
+      "status": "候选，未验收",
+      "file_path": "expansion-2026-10-29/assets/distribution/music-rhythm-01.mp3"
+    },
+    {
+      "slot_id": "music-011",
+      "primary_group": "music",
+      "content_id": "music-piano-02",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/music-piano-02.mp3"
+    },
+    {
+      "slot_id": "music-012",
+      "primary_group": "music",
+      "content_id": "music-ambient-02",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/music-ambient-02.mp3"
+    },
+    {
+      "slot_id": "music-013",
+      "primary_group": "music",
+      "content_id": "music-ambient-03",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/music-ambient-03.mp3"
+    },
+    {
+      "slot_id": "music-014",
+      "primary_group": "music",
+      "content_id": "music-ambient-04",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/music-ambient-04.mp3"
+    },
+    {
+      "slot_id": "music-015",
+      "primary_group": "music",
+      "content_id": "music-ambient-05",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/music-ambient-05.mp3"
+    },
+    {
+      "slot_id": "music-016",
+      "primary_group": "music",
+      "content_id": "music-chill-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/music-chill-01.mp3"
+    },
+    {
+      "slot_id": "music-017",
+      "primary_group": "music",
+      "content_id": "music-classicalpop-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/music-classicalpop-01.mp3"
+    },
+    {
+      "slot_id": "music-018",
+      "primary_group": "music",
+      "content_id": "music-bells-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/music-bells-01.mp3"
+    },
+    {
+      "slot_id": "music-019",
+      "primary_group": "music",
+      "content_id": "music-jazzguitar-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/music-jazzguitar-01.mp3"
+    },
+    {
+      "slot_id": "music-020",
+      "primary_group": "music",
+      "content_id": "music-bossa-01",
+      "status": "候选，未验收",
+      "file_path": "beta-audio-2026-10-29/assets/distribution/music-bossa-01.mp3"
+    }
+  ],
+  "existing_voice_reference": "../supplements/interview-arts-01/README.md",
+  "note": "既有英语访谈与16篇中文稿件保留在原位置；不自动填为本轮40条中文人声音频。"
+}
