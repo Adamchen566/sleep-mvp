@@ -7,8 +7,8 @@ type Props={items:BubbleItem[];width:number;height:number;volume:(id:string,valu
 export function BubbleStage({items,width,height,volume,position,detail}:Props){
   const gesture=useRef<{id:string;pointer:number;x:number;y:number;cx:number;cy:number;r:number;volume:number;point:Point;resize:boolean;moved:boolean}|null>(null);
   const pointers=useRef(new Map<number,{x:number;y:number}>()),pinch=useRef<{id:string;distance:number;diameter:number}|null>(null);
-  // Bubbles shrink as more sounds are added so a dozen still fit on a phone.
-  const mobile=width<650,shrink=Math.max(.5,Math.sqrt(3/Math.max(3,items.length))),coefficient=(mobile?1.02:1.65)*shrink,base=(mobile?100:150)*shrink;
+  // Bubbles shrink as more sounds are added, and on a short screen, so a dozen still fit on a phone.
+  const mobile=width<650,shrink=Math.max(.38,Math.max(.5,Math.sqrt(3/Math.max(3,items.length)))*Math.min(1,height/420)),coefficient=(mobile?1.02:1.65)*shrink,base=(mobile?100:150)*shrink;
   const placed=items.flatMap(item=>item.position?[item.position]:[]);
   const points=items.map((item,index)=>{if(item.position)return item.position;const p=items.length<=3?defaultPoint(index,mobile):openSpot(placed,mobile,width,height);placed.push(p);return p;});
   const spread=()=>{const [a,b]=[...pointers.current.values()];return Math.max(1,Math.hypot(a.x-b.x,a.y-b.y));};

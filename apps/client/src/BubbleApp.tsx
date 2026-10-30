@@ -11,15 +11,12 @@ import {ReadingPane} from './components/ReadingPane';
 import {Icon,Sparks,TimerWave} from './components/Visuals';
 import {MAX_LAYERS} from '@sleep/playback';
 import {requestRecommendation,moods,type Mood} from './services/recommendations';
-import {INTEREST_WEIGHT,SESSION_GAP,interests,loadMood,loadOnboarded,loadSession,nightOf,ratingShift,ratings,saveMood,saveOnboarded,saveSession,shouldAsk,submitRating,suggestReading,type ListeningSession,type Rating} from './services/night';
+import {INTEREST_WEIGHT,SESSION_GAP,interests,loadMood,loadOnboarded,loadSession,ratingShift,ratings,saveMood,saveOnboarded,saveSession,shouldAsk,submitRating,type ListeningSession,type Rating} from './services/night';
 
 const account=new AccountController(),sceneKey='bubble-scene:v12';
 const idle:PlaybackSnapshot={status:'idle',revision:0,layers:[],remainingMs:0,durationMs:1800000,previewing:false,error:null};
 const moodTint:Record<Mood,string>={racing:'167 229 211',tired:'168 200 232',story:'200 184 224',quiet:'125 190 172'};
 type Panel='interests'|'rating'|'menu'|'library'|'detail'|'preferences'|'account'|'feedback'|'admin'|'timer'|'saved'|'reading'|'rename'|'delete'|'vip'|null;
-// Where the sounds on screen came from; shown as the badge on the "now" card.
-type Source='restored'|'deepseek'|'rule'|'combo'|'manual';
-const sourceLabel:Record<Source,string>={restored:'上次的声音',deepseek:'AI 推荐组合',rule:'按你的偏好组合',combo:'我的组合',manual:'我的声音'};
 const kindName:Record<string,string>={nature:'自然',noise:'噪音',asmr:'ASMR',knowledge:'知识',fiction:'故事',interview:'访谈'};
 const filters:[string,string][]=[['all','全部'],['nature','自然'],['noise','噪音'],['asmr','ASMR'],['knowledge','知识'],['fiction','故事'],['interview','访谈'],['mixes','组合']];
 // Draft membership benefits shown on the VIP page; nothing here is enforced yet.
@@ -31,13 +28,13 @@ const greeting=()=>{const h=new Date().getHours();return h<5?'夜深了':h<11?'�
 function Row({label,icon,note,onClick}:{label:string;icon:string;note?:React.ReactNode;onClick:()=>void}){return <button className="list-row" onClick={onClick}><Icon name={icon} size={20}/><span className="row-label">{label}</span>{note&&<span className="row-note">{note}</span>}<Icon name="chevron" size={16}/></button>;}
 export default function BubbleApp({engine}:{engine:AudioEngine}){
   const [scene,setScene]=useState<BubbleScene>(structuredClone(defaults)),sceneRef=useRef(scene),sequence=useRef(0),ready=useRef(false),needsUnlock=useRef(true);
-  const [audio,setAudio]=useState(idle),[panel,setPanel]=useState<Panel>(null),[detailId,setDetailId]=useState(''),[readingId,setReadingId]=useState(''),[source,setSource]=useState<Source>('restored');
+  const [audio,setAudio]=useState(idle),[panel,setPanel]=useState<Panel>(null),[detailId,setDetailId]=useState(''),[readingId,setReadingId]=useState('');
   const stage=useRef<HTMLElement>(null),[size,setSize]=useState({width:390,height:360});
   const [tokens,setTokens]=useState<string[]>([]),tokensRef=useRef<string[]>([]),preferenceDirty=useRef(false),[favorites,setFavorites]=useState<string[]>([]),[combos,setCombos]=useState<SavedCombo[]>([]);
   const [accountState,setAccountState]=useState<AccountState>({user:null,quota:null,syncing:false,error:null}),[feedbackKind,setFeedbackKind]=useState<string|undefined>();
   const [toast,setToast]=useState(''),[filter,setFilter]=useState('all'),[savedTab,setSavedTab]=useState('combos');
   const [editId,setEditId]=useState(''),[editName,setEditName]=useState('');
-  const [recommending,setRecommending]=useState(false),recommendEpoch=useRef(0),editRevision=useRef(0),recentRecommendations=useRef<string[]>([]),[why,setWhy]=useState('');
+  const [recommending,setRecommending]=useState(false),recommendEpoch=useRef(0),editRevision=useRef(0),recentRecommendations=useRef<string[]>([]);
   const [mood,setMood]=useState<Mood|null>(null),moodRef=useRef<Mood|null>(null),[picked,setPicked]=useState<string[]>([]);
   // The night being listened to now, and a finished one waiting for its morning rating.
   const session=useRef<ListeningSession|null>(null),lastTick=useRef(0),lastSave=useRef(0),[ratingFor,setRatingFor]=useState<ListeningSession|null>(null);
@@ -47,15 +44,15 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
   const commitScene=(next:BubbleScene)=>{editRevision.current++;sceneRef.current=next;setScene(next);};
   const close=()=>setPanel(null);
   const open=(next:Exclude<Panel,null>)=>setPanel(next);
-  const apply=async(active:BubbleItem[],from:Source='manual')=>{const version=++sequence.current,before=sceneRef.current;const next={version:1 as const,active};commitScene(next);try{await engine.switchTo(active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop})),'manual');if(version!==sequence.current)return false;if(active.length){await engine.resume();needsUnlock.current=false;}else needsUnlock.current=false;setSource(from);if(from!=='deepseek'&&from!=='rule')setWhy('');return true;}catch(error){if(version===sequence.current){commitScene(before);notify(error);}return false;}};
+  const apply=async(active:BubbleItem[])=>{const version=++sequence.current,before=sceneRef.current;const next={version:1 as const,active};commitScene(next);try{await engine.switchTo(active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop})),'manual');if(version!==sequence.current)return false;if(active.length){await engine.resume();needsUnlock.current=false;}else needsUnlock.current=false;return true;}catch(error){if(version===sequence.current){commitScene(before);notify(error);}return false;}};
   const setVolume=(id:string,value:number)=>{const volume=Math.round(clamp(value,0,100));commitScene({...sceneRef.current,active:sceneRef.current.active.map(item=>item.id===id?{...item,volume}:item)});void run(()=>engine.setGain(id,volume/100));};
   const setPosition=(id:string,position:Point)=>commitScene({...sceneRef.current,active:sceneRef.current.active.map(item=>item.id===id?{...item,position}:item)});
   const setPreference=(c:Content,value:number)=>{editRevision.current++;const next=encodeWeight(tokensRef.current,categoryKey(c),value);preferenceDirty.current=true;tokensRef.current=next;setTokens(next);};
   const toggle=(id:string)=>{const active=sceneRef.current.active;if(active.some(item=>item.id===id)){void apply(active.filter(item=>item.id!==id));return;}if(active.length>=MAX_LAYERS){notify('最多同时播放'+MAX_LAYERS+'种声音，先移出一种');return;}void apply([...active,{id,volume:45,position:null}]);};
-  const recommend=async()=>{const epoch=++recommendEpoch.current,mixRevision=sequence.current,userRevision=editRevision.current,prefVersion=JSON.stringify(tokensRef.current),current=sceneRef.current.active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop}));setRecommending(true);try{const result=await requestRecommendation(catalog,{weights:decodeWeights(tokensRef.current),favorites,current,recentIds:recentRecommendations.current,mood:moodRef.current});if(epoch!==recommendEpoch.current||mixRevision!==sequence.current||userRevision!==editRevision.current||prefVersion!==JSON.stringify(tokensRef.current)){setToast('已保留刚刚的调整');return;}recentRecommendations.current=[...new Set([...result.layers.map(l=>l.contentId),...recentRecommendations.current])].slice(0,12);const applied=await apply(result.layers.map(layer=>({id:layer.contentId,volume:Math.round(layer.gain*100),position:null})),result.source);if(applied){setWhy(result.why??'');setToast(result.source==='deepseek'?'已用DeepSeek按偏好组合':'AI暂不可用，已按本地偏好组合');}}finally{if(epoch===recommendEpoch.current)setRecommending(false);}};
+  const recommend=async()=>{const epoch=++recommendEpoch.current,mixRevision=sequence.current,userRevision=editRevision.current,prefVersion=JSON.stringify(tokensRef.current),current=sceneRef.current.active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop}));setRecommending(true);try{const result=await requestRecommendation(catalog,{weights:decodeWeights(tokensRef.current),favorites,current,recentIds:recentRecommendations.current,mood:moodRef.current});if(epoch!==recommendEpoch.current||mixRevision!==sequence.current||userRevision!==editRevision.current||prefVersion!==JSON.stringify(tokensRef.current)){setToast('已保留刚刚的调整');return;}recentRecommendations.current=[...new Set([...result.layers.map(l=>l.contentId),...recentRecommendations.current])].slice(0,12);const applied=await apply(result.layers.map(layer=>({id:layer.contentId,volume:Math.round(layer.gain*100),position:null})));if(applied){setToast(result.source==='deepseek'?'已用DeepSeek按偏好组合':'AI暂不可用，已按本地偏好组合');}}finally{if(epoch===recommendEpoch.current)setRecommending(false);}};
   const favorite=(id:string)=>{editRevision.current++;const next=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];setFavorites(next);void run(()=>account.persist('favorites',next));};
   const saveCombo=()=>{if(!scene.active.length)return;const name=scene.active.map(item=>visual(catalog.find(c=>c.id===item.id)!).label).join(' · ');const next=[...combos,{id:crypto.randomUUID(),name,layers:scene.active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop}))}];setCombos(next);void run(()=>account.persist('combos',next));setToast('组合已保存');};
-  const useLayers=(layers:Layer[])=>{void apply(layers.map(l=>({id:l.contentId,volume:Math.round(l.gain*100),position:null})),'combo');close();};
+  const useLayers=(layers:Layer[])=>{void apply(layers.map(l=>({id:l.contentId,volume:Math.round(l.gain*100),position:null})));close();};
   const playing=audio.status==='playing'||audio.status==='loading';
   const togglePlay=()=>void run(async()=>{if(playing){await engine.pause();return;}if(!sceneRef.current.active.length){open('library');return;}await engine.resume();needsUnlock.current=false;});
   // Picking tonight's state asks for a fresh mix right away; tapping it again just clears it.
@@ -91,7 +88,7 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
   const status=audio.error??(!scene.active.length?'从声音库挑几种喜欢的，或让眠屿按偏好推荐一组':audio.status==='playing'?(scene.active.some(x=>x.volume>0)?'声音正在轻轻流动':'此刻，留一片安静'):audio.status==='paused'?'已暂停':audio.status==='ended'?'定时已结束':audio.status==='loading'?'正在准备声音…':'轻触画面，让声音流动');
   const quotaText=accountState.quota?`今天还能生成 ${accountState.quota.baseAvailable+accountState.quota.extraAvailable} 次`:'已登录';
   const title=panel==='interests'?'什么能让你放空？':panel==='rating'?'早上好':panel==='menu'?'更多':panel==='library'?'声音库':panel==='detail'?(detailContent?.title??'声音设置'):panel==='preferences'?'声音偏好':panel==='account'?'账号':panel==='feedback'?'使用反馈':panel==='admin'?'处理反馈':panel==='timer'?'睡眠定时':panel==='saved'?'收藏与组合':panel==='rename'?'组合名称':panel==='delete'?'删除组合':panel==='vip'?'眠屿会员':manuscripts.find(c=>c.id===readingId)?.title??'文稿';
-  const reading=suggestReading(manuscripts,weights,mood,nightOf(Date.now())),ratingTitles=ratingFor?ratingFor.contentIds.flatMap(id=>catalog.filter(c=>c.id===id)).slice(0,3).map(c=>c.title).join(' · '):'';
+  const ratingTitles=ratingFor?ratingFor.contentIds.flatMap(id=>catalog.filter(c=>c.id===id)).slice(0,3).map(c=>c.title).join(' · '):'';
   const dots=(layers:Layer[])=><span className="orb-stack" aria-hidden="true">{layers.slice(0,4).flatMap(l=>catalog.filter(c=>c.id===l.contentId)).map(c=><i key={c.id} style={tint(c)}/>)}</span>;
   return <>
     <Sparks/>
@@ -110,11 +107,8 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
         </section>
         <p className="adjust-hint" aria-hidden="true">拖动换位置 · 双指捏合调音量 · 轻点打开设置</p>
         <section className="now-card glass" aria-label="正在听">
-          {scene.active.length>0&&<span className="badge"><i aria-hidden="true"/>{sourceLabel[source]}</span>}
-          <h2 className="now-title">{activeContent.length?activeContent.map(c=>c.title).join(' · '):'还没有声音'}</h2>
-          {why&&<p className="now-why">{why}</p>}
-          {reading&&<button className="read-link" aria-label={'阅读'+reading.title} onClick={()=>{setReadingId(reading.id);open('reading');}}><Icon name="pages" size={15}/><span aria-hidden="true">今晚可以读：《{reading.title}》</span></button>}
-          <p className="now-meta" role="status">{status}{timed&&audio.status==='playing'?` · ${Math.ceil(audio.remainingMs/60000)} 分钟后渐弱`:''}</p>
+          {activeContent.length>0&&<h2 className="now-title">{activeContent.map(c=>c.title).join(' · ')}</h2>}
+          <p className={audio.error?'now-meta':'sr-only'} role="status">{status}</p>
           <div className="now-actions">
             <button className="btn mint grow" aria-label={playing?'暂停':scene.active.length?'播放':'添加声音'} onClick={togglePlay}><Icon name={playing?'pause':scene.active.length?'play':'plus'} size={20}/><span aria-hidden="true">{playing?'暂停':scene.active.length?'播放':'添加声音'}</span></button>
             <button className={'circle-button'+(recommending?' is-thinking':'')} aria-label="换一组：按我的偏好推荐" aria-busy={recommending} disabled={recommending} onClick={()=>void recommend()}><Icon name="shuffle" size={20}/></button>
