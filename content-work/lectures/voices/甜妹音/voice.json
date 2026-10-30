@@ -1,0 +1,50 @@
+{
+ "name": "甜妹音",
+ "variant": "主版本：邻家甜妹",
+ "profile": "../甜妹音.md",
+ "language": "Chinese",
+ "design": {
+  "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "instruct": "二十岁出头的年轻女性，声音甜美、清亮又柔软，像温柔的邻家女孩。音调比普通女声略高，但圆润饱满，不尖细，完全没有童声感。说话时嘴角带着淡淡的笑意，咬字清楚，尾音柔和，带一点自然的气息感。整体音量很轻，语速缓慢，句与句之间停顿从容，语调起伏平缓，句尾轻轻落下，不上扬。情绪温暖、安静、让人安心，像睡前坐在床边轻声讲故事。不要撒娇，不要发嗲，不要刻意卖萌，不要耳语，不要激动。",
+  "ref_text": "林小满醒来的时候，舱室里的灯正一点一点亮起来。那不是太阳光，而是模仿地球清晨的灯光，先是很淡的蓝色，再慢慢变成温暖的米黄色。",
+  "candidates": 6,
+  "seed": 20261029
+ },
+ "identity": {
+  "audio": "identity.wav",
+  "text": "identity.txt",
+  "chosen_from": {
+   "candidate": 5,
+   "seed": 20261034,
+   "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "picked_at": "2026-10-29T23:46:15+11:00",
+   "sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+   "note": "用户试听后确认使用 05 号（2026-10-29）",
+   "confirmed_by_user_at": "2026-10-29T23:57:39+11:00"
+  }
+ },
+ "clone": {
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "seed": 1029,
+  "generate_kwargs": {}
+ },
+ "pace": {
+  "accepted_by_user": "2026-10-30",
+  "measured_on": "story-scifi-moonspring-01",
+  "effective_chars_per_min": 238,
+  "overall_chars_per_min_with_pauses": 186,
+  "note": "用户试听后认可当前语速，不做变速。估算时长按整体每分钟约186字；15分钟约需2800字"
+ },
+ "targets": {
+  "f0_median_hz": [
+   240,
+   270
+  ],
+  "f0_p5_min_hz": 170,
+  "f0_p95_max_hz": 380,
+  "f0_range_st": [
+   6,
+   9
+  ]
+ }
+}

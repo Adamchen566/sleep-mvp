@@ -1,0 +1,128 @@
+{
+ "generated_at": "2026-10-30T13:12:42+11:00",
+ "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "instruct": "二十五岁左右的年轻男性，声音清澈明亮、温和干净，音调中等，不低沉，听起来年轻、亲切、让人安心。说话很轻，像深夜电台的男主播在轻声聊天，语气温柔平和，带一点淡淡的笑意。语速缓慢，语调平稳，起伏很小，每句话的结尾都轻轻收住，保持在原来的音高上，不要往下压。不要低音炮，不要刻意压低嗓子，不要气泡音，不要嘎吱声，不要播音腔，不要油腻，不要激动。",
+ "ref_text": "夜车开出站台的时候，窗外的灯一盏一盏往后退。车厢里很安静，只有铁轨轻轻地响着，像是有人在很远的地方，慢慢地敲着节拍。",
+ "candidates": [
+  {
+   "candidate": 1,
+   "file": "cand-01.wav",
+   "seed": 20261231,
+   "seconds": 14.5,
+   "measure": {
+    "f0_median_hz": 103,
+    "f0_p5_hz": 81,
+    "f0_p95_hz": 167,
+    "f0_range_st": 12.4,
+    "chars_per_min": 216,
+    "checks": {
+     "median": false,
+     "low": false,
+     "high": true,
+     "range": false
+    },
+    "score": 1
+   }
+  },
+  {
+   "candidate": 2,
+   "file": "cand-02.wav",
+   "seed": 20261232,
+   "seconds": 13.9,
+   "measure": {
+    "f0_median_hz": 114,
+    "f0_p5_hz": 85,
+    "f0_p95_hz": 186,
+    "f0_range_st": 13.5,
+    "chars_per_min": 226,
+    "checks": {
+     "median": true,
+     "low": true,
+     "high": true,
+     "range": false
+    },
+    "score": 3
+   }
+  },
+  {
+   "candidate": 3,
+   "file": "cand-03.wav",
+   "seed": 20261233,
+   "seconds": 15.6,
+   "measure": {
+    "f0_median_hz": 107,
+    "f0_p5_hz": 81,
+    "f0_p95_hz": 147,
+    "f0_range_st": 10.4,
+    "chars_per_min": 203,
+    "checks": {
+     "median": false,
+     "low": false,
+     "high": true,
+     "range": false
+    },
+    "score": 1
+   }
+  },
+  {
+   "candidate": 4,
+   "file": "cand-04.wav",
+   "seed": 20261234,
+   "seconds": 12.6,
+   "measure": {
+    "f0_median_hz": 131,
+    "f0_p5_hz": 89,
+    "f0_p95_hz": 171,
+    "f0_range_st": 11.3,
+    "chars_per_min": 250,
+    "checks": {
+     "median": true,
+     "low": true,
+     "high": true,
+     "range": false
+    },
+    "score": 3
+   }
+  },
+  {
+   "candidate": 5,
+   "file": "cand-05.wav",
+   "seed": 20261235,
+   "seconds": 16.2,
+   "measure": {
+    "f0_median_hz": 96,
+    "f0_p5_hz": 51,
+    "f0_p95_hz": 146,
+    "f0_range_st": 18.2,
+    "chars_per_min": 196,
+    "checks": {
+     "median": false,
+     "low": false,
+     "high": true,
+     "range": false
+    },
+    "score": 1
+   }
+  },
+  {
+   "candidate": 6,
+   "file": "cand-06.wav",
+   "seed": 20261236,
+   "seconds": 14.6,
+   "measure": {
+    "f0_median_hz": 97,
+    "f0_p5_hz": 73,
+    "f0_p95_hz": 120,
+    "f0_range_st": 8.6,
+    "chars_per_min": 214,
+    "checks": {
+     "median": false,
+     "low": false,
+     "high": true,
+     "range": true
+    },
+    "score": 2
+   }
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "name": "老教授音",
+ "variant": "变体B：慈祥爷爷（用户选定）",
+ "profile": "../老教授音.md",
+ "language": "Chinese",
+ "design": {
+  "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "instruct": "六十五岁左右的男性，声音温暖柔和，带一点轻微的沙哑和岁月感，音调中等，不低沉，像慈祥的爷爷在睡前给孙辈讲故事。说话不紧不慢，语气温柔，带着笑意，语调平稳，每句话的结尾都轻轻收住。不要发抖，不要气喘，不要含糊，不要气泡音，不要激动。",
+  "ref_text": "那是很多年以前的事了。那时候，城外还有一条小河，河边种着柳树。每到傍晚，就有人坐在树下，慢慢地喝茶，慢慢地说话。",
+  "candidates": 6,
+  "seed": 20261131,
+  "history": [
+   {
+    "round": 1,
+    "variant": "主版本：书房讲史",
+    "instruct": "六十多岁的男性学者，声音温润平和，略带一点沙哑和岁月感，音调中等，不低沉，吐字清楚从容。说话不紧不慢，像在安静的书房里，给学生慢慢讲一段很久以前的往事，语气慈祥、博学，带一点淡淡的笑意。语调平稳，起伏很小，每句话的结尾都轻轻收住。不要声音发抖，不要气喘，不要含糊，不要讲课腔，不要抑扬顿挫，不要气泡音，不要激动。",
+    "result": "04号4/4（122 Hz）；03号3/4（94 Hz，最慢）；其余偏低"
+   },
+   {
+    "round": 2,
+    "variant": "变体B：慈祥爷爷",
+    "instruct": "六十五岁左右的男性，声音温暖柔和，带一点轻微的沙哑和岁月感，音调中等，不低沉，像慈祥的爷爷在睡前给孙辈讲故事。说话不紧不慢，语气温柔，带着笑意，语调平稳，每句话的结尾都轻轻收住。不要发抖，不要气喘，不要含糊，不要气泡音，不要激动。",
+    "result": "音高普遍更低（74–90 Hz），但语速明显变慢（119–190字/分）：人设对语速的影响比\"语速慢\"的描述大"
+   }
+  ]
+ },
+ "identity": {
+  "audio": "identity.wav",
+  "text": "identity.txt",
+  "chosen_from": {
+   "candidate": 1,
+   "seed": 20261132,
+   "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "picked_at": "2026-10-30T14:42:08+11:00",
+   "sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+   "round": 2,
+   "shortlist_label": "C",
+   "variant": "变体B：慈祥爷爷",
+   "note": "用户试听后选定 C（慈祥爷爷01号）",
+   "confirmed_by_user_at": "2026-10-30T14:42:09+11:00",
+   "measure": {
+    "f0_median_hz": 90,
+    "f0_p5_hz": 72,
+    "f0_p95_hz": 121,
+    "f0_range_st": 9.0,
+    "chars_per_min": 171
+   }
+  }
+ },
+ "clone": {
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "seed": 1031,
+  "generate_kwargs": {}
+ },
+ "targets": {
+  "f0_median_hz": [
+   95,
+   130
+  ],
+  "f0_p5_min_hz": 70,
+  "f0_p95_max_hz": 190,
+  "f0_range_st": [
+   6,
+   13
+  ]
+ },
+ "shortlist": {
+  "A": "candidates-r1/cand-04.wav",
+  "B": "candidates-r1/cand-03.wav",
+  "C": "candidates/cand-01.wav",
+  "D": "candidates/cand-02.wav"
+ }
+}
