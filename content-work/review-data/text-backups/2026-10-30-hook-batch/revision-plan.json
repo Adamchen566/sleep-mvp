@@ -1,0 +1,348 @@
+{
+  "date": "2026-10-30",
+  "changes": {
+    "lectures/scripts/I-文学/科幻/story-scifi-moonspring-01.txt": {
+      "old_sha256": "f1633b35dc87a252c6d163cb85e0ce5ebb5afc3d5a3b418e38c0d52080a4724a",
+      "new_sha256": "7ac8a717f774d30c37ef83edd2a4efab278a72e6e61c9c0a8a0cc6edbcf6c663"
+    },
+    "lectures/scripts/I-文学/科幻/story-scifi-moonspring-01.review.md": {
+      "old_sha256": "e0dfa1c71d79f2883963ceeda4d163e4cbd735b241edcf92ef79bfc353dd3bb9",
+      "new_sha256": "a94adfc7350a248bdb86aea258e62beec8d66d189f17283d709a1c811310826f"
+    },
+    "lectures/scripts/I-文学/悬疑/story-mystery-bookshop-letter-01.txt": {
+      "old_sha256": "b27ff962ed3a722fdb4b74e573fa903c74316bf8fd9061b817eb9cfaf98d4ca8",
+      "new_sha256": "dcb65ccfae95e777482eb89c584f218ceec8c4977699316e0afb5f40ce153571"
+    },
+    "lectures/scripts/I-文学/悬疑/story-mystery-bookshop-letter-01.review.md": {
+      "old_sha256": "bf332c4d76f1300442581c7dc4e9a1776395f17add5b860771e8abf113dd7ffb",
+      "new_sha256": "1aece0a4b76d9725d8bce4fb3212d770c7256aa04de2dad64e57ce6969e2811b"
+    },
+    "lectures/scripts/I-文学/悬疑/story-mystery-snow-watch-01.txt": {
+      "old_sha256": "075e2d5bf5134e3353f60f0436cd86ce578f24ba62f1f54f5e03265d8c07bac2",
+      "new_sha256": "c1cbc5c41f56a6019b0d7715bdb8cd308952b59dd07f835b2a012d31f8b2ae38"
+    },
+    "lectures/scripts/I-文学/悬疑/story-mystery-snow-watch-01.review.md": {
+      "old_sha256": "48341c12a0115c01db50ebf96dbeb61deeef05ea3d026f24655cd480a110e9ce",
+      "new_sha256": "a81285d53b1ac85ac60f1b8e0bc1c25ba397891806ce1158b6ca6cd193f28448"
+    },
+    "lectures/scripts/I-文学/科幻/story-scifi-cargo-night-01.txt": {
+      "old_sha256": "5e862e67d4b5da514a53e732bd2f1c0ce34d00d25c149ee3395634926f7f3586",
+      "new_sha256": "47760209297b7812c4b6e6a3a1481c4d04d86b3ec641e0549a26f66b1a3f3220"
+    },
+    "lectures/scripts/I-文学/科幻/story-scifi-cargo-night-01.review.md": {
+      "old_sha256": "6b7c4bc105f12c5f6d9048fd2f03fcb8a99eb6166194cfecacb86c57e18e2c72",
+      "new_sha256": "859c605a644f816b201d4a4e1af91370058001d34c1a839739a10433c65ce208"
+    },
+    "lectures/scripts/I-文学/治愈/story-healing-snow-bakery-01.txt": {
+      "old_sha256": "d61778603d303f095dfd9a033aac3cec431d29f9a430bb6f52b77cbabd76ce2a",
+      "new_sha256": "ea909ad0263fb17661700e7ba74cd38633e9c4648dfc62069846bb5fb4750a7d"
+    },
+    "lectures/scripts/I-文学/治愈/story-healing-snow-bakery-01.review.md": {
+      "old_sha256": "ffee1b0eaf474c105a4bbbd976ac43abd40d19d8a0cc830ba9427df33a6aae3f",
+      "new_sha256": "0035b5113a79873becaf700d7b8f992d3c7c03e7b032c128a1986d1c36252fac"
+    },
+    "lectures/scripts/Z-特色/慢旅行/journey-snowfield-train-01.txt": {
+      "old_sha256": "2e32ebc6ba8b01a0e7cd3a9d2802fd631545da2fd1034498ead04fe3f642b80e",
+      "new_sha256": "18d32b5258b105b86a341459404653d0050440811b1ad1d9a89e0d6a9d4e6ccc"
+    },
+    "lectures/scripts/Z-特色/慢旅行/journey-snowfield-train-01.review.md": {
+      "old_sha256": "405b12389d340cb2885f17b98928d64abbbf29043b117eb2c53783a8464f4918",
+      "new_sha256": "2faf254d5a5cf838c5d46b7d8639167124ed2e22879075bfb3828d2c28ce61c1"
+    },
+    "lectures/scripts/I-文学/怪谈/story-folklore-oldhouse-piano-01.txt": {
+      "old_sha256": "c7d75fb3353bae02ff38867090b9b8709115f3c48c8bc5860e2847637072f624",
+      "new_sha256": "fee1a9374cdd5fbfc46ee1a6b394b4f8100254d7d43af7186730c48aa5896323"
+    },
+    "lectures/scripts/I-文学/怪谈/story-folklore-oldhouse-piano-01.review.md": {
+      "old_sha256": "0043256ca8ade3164ccd24ce2310547855a2e21312c2bc46bc44bb5baee43a46",
+      "new_sha256": "692f58b64c5d8f5c62698a0f5b112f326cc3b3444e5f107de25948e8bf808ddc"
+    },
+    "lectures/scripts/U-交通/dialogue-interview-lighthouse-01.txt": {
+      "old_sha256": "3728729ab39a9b8f6150e0675665af8395c1700d744bedadc9f7ba3d39339b30",
+      "new_sha256": "287bb4548753c7c6a26766ed6ce0180694d65fa888b6b90b9c14b7e8e23a5da0"
+    },
+    "lectures\\scripts\\U-交通\\dialogue-interview-lighthouse-01.review.md": {
+      "old_sha256": null,
+      "new_sha256": "400f112c8e676b9aeb8bb5640d8b1d58931197db948c121cddc00a64c07635c5"
+    },
+    "lectures/scripts/G-文化教育/dialogue-debate-books-01.txt": {
+      "old_sha256": "25d5ba2e1c019ff8f717b19fdfe9aa0093cc63c48a9d7f1f324e839a61fd86a9",
+      "new_sha256": "1b9c94331a56c90a2a10a43ab254b219135405a459854f9b9c8138619339df38"
+    },
+    "lectures\\scripts\\G-文化教育\\dialogue-debate-books-01.review.md": {
+      "old_sha256": null,
+      "new_sha256": "85f970986d3ec013b12a8f69cf7ecf0b02d99a736962ee5ffce65af0967b8023"
+    },
+    "lectures/scripts/I-文学/悬疑/story-mystery-lighthouse-log-01.txt": {
+      "old_sha256": "a71c60d48184af35018e5b80c5b176e7f791096c8bef6603623f987df6e4a5ce",
+      "new_sha256": "458bbfe646c248d476b76b5b22783bd508ca720ca1e89cc8fd0a337de0323bb7"
+    },
+    "lectures/scripts/I-文学/悬疑/story-mystery-lighthouse-log-01.review.md": {
+      "old_sha256": "6c84e6df8c39ff085c905c68f98a486ae571cd290f22d2bfca2a63d1f86842d5",
+      "new_sha256": "2cfa543a242c5f57a9f61b2873bd359f870e249b679116f9df69466ee0e0a500"
+    },
+    "lectures/scripts/I-文学/怪谈/story-folklore-inn-room13-01.txt": {
+      "old_sha256": "7a61896f9735602684c7ae48d5d6f9dcab1afcd8ecb4a0fa5ebbf0dcfb5aa172",
+      "new_sha256": "ff7ee7e2f328f8813f6ce7e25b0e4e92dd765a0e8cb3976d6699b7cf1c239f05"
+    },
+    "lectures/scripts/I-文学/怪谈/story-folklore-inn-room13-01.review.md": {
+      "old_sha256": "0dc3e6302d87e1cdc6fdef5658ef29c9859f6af516a9892619bf15fa9056241a",
+      "new_sha256": "9b60ff2ad02b2dc7f094dc7f8ea62b8690a0110dc7da723ff13e1e8edfc94f59"
+    },
+    "lectures/scripts/G-文化教育/dialogue-life-librarian-canal-01.txt": {
+      "old_sha256": "8410bf56f77533e05920c0b42d0ba6b037a7bfe233a477c9b71e7a0eae89c665",
+      "new_sha256": "346f8df7d39f60b841056071a7a71e1658c543443737f7d600d1c7d8636cd294"
+    },
+    "lectures\\scripts\\G-文化教育\\dialogue-life-librarian-canal-01.review.md": {
+      "old_sha256": null,
+      "new_sha256": "4930cdf2ecafd24bb2e6ff69352102615584180b0228f070e60a65dacaf6fd5e"
+    },
+    "scripts/fiction/fiction-daily-01.txt": {
+      "old_sha256": "1ba7a6b9227c146d1ce2feb8fec8ba628ad483077401c7e1b4c1ac1f24c8880f",
+      "new_sha256": "ae36dfce9a2c617daaf85a1d77ba3a86547e69b24423c7b2c259c86dbd9b13dc"
+    },
+    "scripts/fiction/fiction-daily-01.review.md": {
+      "old_sha256": "587085220a833fbd7277014ca7992287999df074ad80597f2cb8a352554faa43",
+      "new_sha256": "0c9c20a583783cfe0fe489a5d3412ac535e2c11656b3abaff4de8749a79b6a13"
+    },
+    "scripts/fiction/fiction-daily-02.txt": {
+      "old_sha256": "211e39c81f90f8b84cdf15766079435476244cc2977ff286596e815f2621f852",
+      "new_sha256": "f17a88817ffe7d4998702d0c6ca74fba6a4ed880156e9029d1b93d72fd712d8c"
+    },
+    "scripts/fiction/fiction-daily-02.review.md": {
+      "old_sha256": "441111ae1647e8cf4f38657adb0c8f0228ad96a8123c502383514bdf893d76d0",
+      "new_sha256": "a9d76473db4353e9414d7e7a1ef0b38481272b0ae4e7dfbc139d9d2d72293f6a"
+    },
+    "scripts/fiction/fiction-suspense-01.txt": {
+      "old_sha256": "ce9f035dc66f259a60fec6f41b0bebc69a9cb60b27353b3a26abb36dbf416cbc",
+      "new_sha256": "4745b4b5d9d6b9c2f836035d7ee66bad07433cc7dd1946be890f7b483bed09b7"
+    },
+    "scripts/fiction/fiction-suspense-01.review.md": {
+      "old_sha256": "b27a946d6c1a2709f4232dc95d63adf495db76baa4c4eb986ade0f35fe8e8c80",
+      "new_sha256": "c6014e8143f9b9826d1230186158dfacbab57cb103b6505dfb8ebf10ab15b17f"
+    },
+    "scripts/fiction/fiction-suspense-02.txt": {
+      "old_sha256": "39e3b2420d9344e9a68da79d1a17a3fc79363b39c01880c7e73f53352a6a68b7",
+      "new_sha256": "66d7177c08114c6ddfea9e11973c791f83bdfe1997858c4dde2f8cb8968f2112"
+    },
+    "scripts/fiction/fiction-suspense-02.review.md": {
+      "old_sha256": "22a14c13ca8d2c2c28882dfeadc8e42f963e36290fd61092d84e7018f192ad42",
+      "new_sha256": "09cf952ba06e497801cae978620ccc3abd8a2762681d9ba190dc94838fc9afb8"
+    },
+    "scripts/fiction/fiction-horror-01.txt": {
+      "old_sha256": "4dfb1c0afd475d293b2b406c9fa9fa6eeb0b604694a6b31f7b80ff49c5129469",
+      "new_sha256": "4df08d64818adf510fe69e722db90cdaf984be3cc7da4a2a0db99f78aad0a9b0"
+    },
+    "scripts/fiction/fiction-horror-01.review.md": {
+      "old_sha256": "3e9d730dda21a2f3cf64a6d4a454b62b711cf664461571c1c6a60f69fa79fa5a",
+      "new_sha256": "22bc34d2dfe83440ef2a61ff7ee5f0b431891c481187402e3915e388d88bb8a2"
+    },
+    "scripts/fiction/fiction-horror-02.txt": {
+      "old_sha256": "6535aa67ec96b17d838643c5566e4de80b977726af3e0f5b6260c6dd653cf37b",
+      "new_sha256": "26b2992d6b721acaafaa08f016f83092295c77b5c81aa8efb9e82f1c348cfba0"
+    },
+    "scripts/fiction/fiction-horror-02.review.md": {
+      "old_sha256": "e7aa46bf1df9f338103ea7e4dc0849cd7586f977bb6c8b519ea3e3a83e2965b1",
+      "new_sha256": "28e2e412a55c5b7875891d5dba9214e74bea680a4c5695ae853db535b0d8f64f"
+    },
+    "lectures/index.json": {
+      "old_sha256": "df31e0de78976773e2273c12b5727f9c2065167e8507206463d16db03c4b549c",
+      "new_sha256": "73452e679b3467e27a8d5c3669469ae7f735c6d27e6bd906d4a247bb7b6589ee"
+    },
+    "scripts/index.json": {
+      "old_sha256": "5062420f53187d255549eb502a14048fb8924e1b974f0b3186ea0fe5c80bb1d6",
+      "new_sha256": "574279b7a35370418ef19dd2ccb10549b3d6b53af01e95e010f5f168591f5999"
+    },
+    "AGENTS.md": {
+      "old_sha256": null,
+      "new_sha256": "f27e1c29f2800ee0f9fa0082e7c3cd5558fec1ac44cfc8ca0ac4cb374305ae31"
+    },
+    "lectures/助眠内容设计.md": {
+      "old_sha256": "0ebe4e3b334e5fd2bf09f60407fa0d62abf9a2894f25849090e393bd23934958",
+      "new_sha256": "a88aa4e4e15392b02d4b67fbeefc28d2561811316876307bc266038843a7e87d"
+    },
+    "lectures/对谈节目设计.md": {
+      "old_sha256": "4800dd48f614cbe9e1d45d6734e90daf72c0c48c9442107daeb4e9f27e9e8b6b",
+      "new_sha256": "1638d71212219a1d5f1afd6544887dd6872f8948954e66e59b1ee1c0505e9763"
+    },
+    "lectures/README.md": {
+      "old_sha256": "5c04be84edb9c09b402e997599956d6bee0dcdc44184966e4c9b7c4f38e5631f",
+      "new_sha256": "6082d88ac0c72762026e3c179fd854fc92cd3aabfec10ab778ad400524fa3e68"
+    }
+  },
+  "records": [
+    {
+      "id": "story-scifi-moonspring-01",
+      "title": "月球基地的第一个春天",
+      "script_path": "lectures/scripts/I-文学/科幻/story-scifi-moonspring-01.txt",
+      "hook": "月球上的第一个春天，是林小满伸出手，拨亮了一格灯光。",
+      "han_chars": 2241,
+      "stale_audio_versions": [
+        "甜妹音"
+      ],
+      "review_path": "lectures/scripts/I-文学/科幻/story-scifi-moonspring-01.review.md"
+    },
+    {
+      "id": "story-mystery-bookshop-letter-01",
+      "title": "旧书店里夹着的一封信",
+      "script_path": "lectures/scripts/I-文学/悬疑/story-mystery-bookshop-letter-01.txt",
+      "hook": "那封夹在旧书里的信，没有写收信人的名字，只写着：给坐在窗边的人。",
+      "han_chars": 2217,
+      "stale_audio_versions": [],
+      "review_path": "lectures/scripts/I-文学/悬疑/story-mystery-bookshop-letter-01.review.md"
+    },
+    {
+      "id": "story-mystery-snow-watch-01",
+      "title": "雪夜山庄里消失的怀表",
+      "script_path": "lectures/scripts/I-文学/悬疑/story-mystery-snow-watch-01.txt",
+      "hook": "怀表不见了，周先生却说，它大概只是找了个地方歇着。",
+      "han_chars": 2231,
+      "stale_audio_versions": [],
+      "review_path": "lectures/scripts/I-文学/悬疑/story-mystery-snow-watch-01.review.md"
+    },
+    {
+      "id": "story-scifi-cargo-night-01",
+      "title": "星际货船上的夜班",
+      "script_path": "lectures/scripts/I-文学/科幻/story-scifi-cargo-night-01.txt",
+      "hook": "星际货船的货单背面，贴着一张照片，照片里的空位，正等着货舱里的一副木架。",
+      "han_chars": 2256,
+      "stale_audio_versions": [],
+      "review_path": "lectures/scripts/I-文学/科幻/story-scifi-cargo-night-01.review.md"
+    },
+    {
+      "id": "story-healing-snow-bakery-01",
+      "title": "雪天里的面包房",
+      "script_path": "lectures/scripts/I-文学/治愈/story-healing-snow-bakery-01.txt",
+      "hook": "雪天里，一个来取面包的小女孩，给这家面包房送回了一只面包。",
+      "han_chars": 2241,
+      "stale_audio_versions": [],
+      "review_path": "lectures/scripts/I-文学/治愈/story-healing-snow-bakery-01.review.md"
+    },
+    {
+      "id": "journey-snowfield-train-01",
+      "title": "穿过雪原的夜车",
+      "script_path": "lectures/scripts/Z-特色/慢旅行/journey-snowfield-train-01.txt",
+      "hook": "这趟穿过雪原的夜车，给你留的是一张铺好的床，整夜都不用换乘。",
+      "han_chars": 2179,
+      "stale_audio_versions": [],
+      "review_path": "lectures/scripts/Z-特色/慢旅行/journey-snowfield-train-01.review.md"
+    },
+    {
+      "id": "story-folklore-oldhouse-piano-01",
+      "title": "老宅里每晚准时响起的钢琴声",
+      "script_path": "lectures/scripts/I-文学/怪谈/story-folklore-oldhouse-piano-01.txt",
+      "hook": "钢琴已经搬走了，老宅里却仍在傍晚响起同一段曲子，连中间那一下停顿都一样。",
+      "han_chars": 2222,
+      "stale_audio_versions": [],
+      "review_path": "lectures/scripts/I-文学/怪谈/story-folklore-oldhouse-piano-01.review.md"
+    },
+    {
+      "id": "dialogue-interview-lighthouse-01",
+      "title": "守塔人老林",
+      "script_path": "lectures/scripts/U-交通/dialogue-interview-lighthouse-01.txt",
+      "hook": "老林守了很多年灯塔，后来回到岸上，反而嫌夜里少了一种声音。",
+      "han_chars": 1683,
+      "stale_audio_versions": [
+        "甜妹音+青年音",
+        "甜妹音+老教授音"
+      ],
+      "review_path": "lectures\\scripts\\U-交通\\dialogue-interview-lighthouse-01.review.md"
+    },
+    {
+      "id": "dialogue-debate-books-01",
+      "title": "睡前读书：纸质书还是电子书",
+      "script_path": "lectures/scripts/G-文化教育/dialogue-debate-books-01.txt",
+      "hook": "我把旧车票夹进书里当书签，对面这位朋友，却把几百本书装进了一只手就能拿住的阅读器。",
+      "han_chars": 1634,
+      "stale_audio_versions": [
+        "甜妹音+青年音"
+      ],
+      "review_path": "lectures\\scripts\\G-文化教育\\dialogue-debate-books-01.review.md"
+    },
+    {
+      "id": "story-mystery-lighthouse-log-01",
+      "title": "灯塔守护人的航海日志",
+      "script_path": "lectures/scripts/I-文学/悬疑/story-mystery-lighthouse-log-01.txt",
+      "hook": "守塔人的旧日志里，几乎每天都画着三个点、一个圈，旁边却写着：周，咳嗽。",
+      "han_chars": 5178,
+      "stale_audio_versions": [
+        "甜妹音"
+      ],
+      "review_path": "lectures/scripts/I-文学/悬疑/story-mystery-lighthouse-log-01.review.md"
+    },
+    {
+      "id": "story-folklore-inn-room13-01",
+      "title": "山村客栈的第十三间房",
+      "script_path": "lectures/scripts/I-文学/怪谈/story-folklore-inn-room13-01.txt",
+      "hook": "客栈的第十三间房从不租给客人，可一到雨夜，里面就亮着灯，还传出翻书声。",
+      "han_chars": 4872,
+      "stale_audio_versions": [
+        "甜妹音"
+      ],
+      "review_path": "lectures/scripts/I-文学/怪谈/story-folklore-inn-room13-01.review.md"
+    },
+    {
+      "id": "dialogue-life-librarian-canal-01",
+      "title": "周岚：在图书馆待了三十年，然后去走一条河",
+      "script_path": "lectures/scripts/G-文化教育/dialogue-life-librarian-canal-01.txt",
+      "hook": "周岚每次沿运河出门，都带两本书，一本自己读，另一本却不知道会交到谁手里。",
+      "han_chars": 6211,
+      "stale_audio_versions": [],
+      "review_path": "lectures\\scripts\\G-文化教育\\dialogue-life-librarian-canal-01.review.md"
+    },
+    {
+      "id": "fiction-daily-01",
+      "title": "修书铺的最后一盏灯",
+      "script_path": "scripts/fiction/fiction-daily-01.txt",
+      "hook": "老人送来的旧食谱散了线，页角那句“糖少一点”，却还留得好好的。",
+      "han_chars": 1029,
+      "stale_audio_versions": [],
+      "review_path": "scripts/fiction/fiction-daily-01.review.md"
+    },
+    {
+      "id": "fiction-daily-02",
+      "title": "终点站的花盆",
+      "script_path": "scripts/fiction/fiction-daily-02.txt",
+      "hook": "乘客把薄荷落在了末班车上，来取的时候，却又给终点站留下一盆。",
+      "han_chars": 1081,
+      "stale_audio_versions": [],
+      "review_path": "scripts/fiction/fiction-daily-02.review.md"
+    },
+    {
+      "id": "fiction-suspense-01",
+      "title": "借书卡背面的日期",
+      "script_path": "scripts/fiction/fiction-suspense-01.txt",
+      "hook": "三张不同年份、不同姓名的借书卡，背面却写着同一个日期：十月十七日。",
+      "han_chars": 1111,
+      "stale_audio_versions": [],
+      "review_path": "scripts/fiction/fiction-suspense-01.review.md"
+    },
+    {
+      "id": "fiction-suspense-02",
+      "title": "储物柜里的第二把钥匙",
+      "script_path": "scripts/fiction/fiction-suspense-02.txt",
+      "hook": "旧车站留下两把同号的钥匙，一把磨得发亮，另一把包在写着“等她回程”的纸里。",
+      "han_chars": 1136,
+      "stale_audio_versions": [],
+      "review_path": "scripts/fiction/fiction-suspense-02.review.md"
+    },
+    {
+      "id": "fiction-horror-01",
+      "title": "走廊多出的一步",
+      "script_path": "scripts/fiction/fiction-horror-01.txt",
+      "hook": "沈舟走惯了三十步的走廊，那个雨夜，却怎么也对不上窗前最后的一步。",
+      "han_chars": 1115,
+      "stale_audio_versions": [],
+      "review_path": "scripts/fiction/fiction-horror-01.review.md"
+    },
+    {
+      "id": "fiction-horror-02",
+      "title": "没有住客的七号房",
+      "script_path": "scripts/fiction/fiction-horror-02.txt",
+      "hook": "七号房整夜没人进去，天亮后，桌上的干杯子旁边，却又多了一圈湿印。",
+      "han_chars": 1129,
+      "stale_audio_versions": [],
+      "review_path": "scripts/fiction/fiction-horror-02.review.md"
+    }
+  ]
+}

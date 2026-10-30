@@ -445,7 +445,7 @@
     ],
     "risk": "低；编辑判断，待人工确认",
     "body_path": "scripts/fiction/fiction-daily-01.txt",
-    "unicode_codepoints": 1153,
+    "unicode_codepoints": 1188,
     "language": "zh-CN",
     "audio_path": null,
     "tts_status": "deferred_supplier_not_selected",
@@ -457,11 +457,11 @@
     "generation": "Codex 本会话新撰稿；未调用外部TTS或生成服务；未复制外部文章正文",
     "usage_terms_reference": "evidence/research/openai-output.txt",
     "duration_estimate_minutes": [
-      4.43,
-      6.07
+      4.57,
+      6.25
     ],
-    "duration_note": "仅用Unicode码点/190—260估算（含空白标点，非实际发声字数）；未选音色，未实测，低于5分钟者后续按正常语速修订；不以静音补时长",
-    "sha256": "1ba7a6b9227c146d1ce2feb8fec8ba628ad483077401c7e1b4c1ac1f24c8880f",
+    "duration_note": "保留早期Unicode码点/190—260的粗估口径（含空白标点，非音频实测）；本次新稿尚未配音",
+    "sha256": "ae36dfce9a2c617daaf85a1d77ba3a86547e69b24423c7b2c259c86dbd9b13dc",
     "suspense": false,
     "horror": false,
     "unknown_preference_recommendation": true,
@@ -470,7 +470,17 @@
     "emotional_stimulation": "低；编辑判断，待人工确认",
     "source_ids": [],
     "review_path": "scripts/fiction/fiction-daily-01.review.md",
-    "narration_audio_status": "not_created"
+    "narration_audio_status": "not_created",
+    "hook_first_sentence": "老人送来的旧食谱散了线，页角那句“糖少一点”，却还留得好好的。",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "editorial_revision": {
+      "date": "2026-10-30",
+      "editor": "Codex",
+      "skill": "op7418/Humanizer-zh",
+      "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+      "previous_script_sha256": "1ba7a6b9227c146d1ce2feb8fec8ba628ad483077401c7e1b4c1ac1f24c8880f",
+      "human_review": "pending"
+    }
   },
   {
     "content_id": "fiction-daily-02",
@@ -486,7 +496,7 @@
     ],
     "risk": "低；编辑判断，待人工确认",
     "body_path": "scripts/fiction/fiction-daily-02.txt",
-    "unicode_codepoints": 1210,
+    "unicode_codepoints": 1246,
     "language": "zh-CN",
     "audio_path": null,
     "tts_status": "deferred_supplier_not_selected",
@@ -498,11 +508,11 @@
     "generation": "Codex 本会话新撰稿；未调用外部TTS或生成服务；未复制外部文章正文",
     "usage_terms_reference": "evidence/research/openai-output.txt",
     "duration_estimate_minutes": [
-      4.65,
-      6.37
+      4.79,
+      6.56
     ],
-    "duration_note": "仅用Unicode码点/190—260估算（含空白标点，非实际发声字数）；未选音色，未实测，低于5分钟者后续按正常语速修订；不以静音补时长",
-    "sha256": "211e39c81f90f8b84cdf15766079435476244cc2977ff286596e815f2621f852",
+    "duration_note": "保留早期Unicode码点/190—260的粗估口径（含空白标点，非音频实测）；本次新稿尚未配音",
+    "sha256": "f17a88817ffe7d4998702d0c6ca74fba6a4ed880156e9029d1b93d72fd712d8c",
     "suspense": false,
     "horror": false,
     "unknown_preference_recommendation": true,
@@ -511,7 +521,17 @@
     "emotional_stimulation": "低；编辑判断，待人工确认",
     "source_ids": [],
     "review_path": "scripts/fiction/fiction-daily-02.review.md",
-    "narration_audio_status": "not_created"
+    "narration_audio_status": "not_created",
+    "hook_first_sentence": "乘客把薄荷落在了末班车上，来取的时候，却又给终点站留下一盆。",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "editorial_revision": {
+      "date": "2026-10-30",
+      "editor": "Codex",
+      "skill": "op7418/Humanizer-zh",
+      "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+      "previous_script_sha256": "211e39c81f90f8b84cdf15766079435476244cc2977ff286596e815f2621f852",
+      "human_review": "pending"
+    }
   },
   {
     "content_id": "fiction-suspense-01",
@@ -527,7 +547,7 @@
     ],
     "risk": "中低；谜团与等待，结尾解释；无威胁或音效惊吓，仍仅手选/明确偏好推荐",
     "body_path": "scripts/fiction/fiction-suspense-01.txt",
-    "unicode_codepoints": 1245,
+    "unicode_codepoints": 1275,
     "language": "zh-CN",
     "audio_path": null,
     "tts_status": "deferred_supplier_not_selected",
@@ -539,11 +559,11 @@
     "generation": "Codex 本会话新撰稿；未调用外部TTS或生成服务；未复制外部文章正文",
     "usage_terms_reference": "evidence/research/openai-output.txt",
     "duration_estimate_minutes": [
-      4.79,
-      6.55
+      4.9,
+      6.71
     ],
-    "duration_note": "仅用Unicode码点/190—260估算（含空白标点，非实际发声字数）；未选音色，未实测，低于5分钟者后续按正常语速修订；不以静音补时长",
-    "sha256": "ce9f035dc66f259a60fec6f41b0bebc69a9cb60b27353b3a26abb36dbf416cbc",
+    "duration_note": "保留早期Unicode码点/190—260的粗估口径（含空白标点，非音频实测）；本次新稿尚未配音",
+    "sha256": "4745b4b5d9d6b9c2f836035d7ee66bad07433cc7dd1946be890f7b483bed09b7",
     "suspense": true,
     "horror": false,
     "unknown_preference_recommendation": false,
@@ -552,7 +572,17 @@
     "emotional_stimulation": "中低；谜团与等待，结尾解释；无威胁或音效惊吓，仍仅手选/明确偏好推荐",
     "source_ids": [],
     "review_path": "scripts/fiction/fiction-suspense-01.review.md",
-    "narration_audio_status": "not_created"
+    "narration_audio_status": "not_created",
+    "hook_first_sentence": "三张不同年份、不同姓名的借书卡，背面却写着同一个日期：十月十七日。",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "editorial_revision": {
+      "date": "2026-10-30",
+      "editor": "Codex",
+      "skill": "op7418/Humanizer-zh",
+      "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+      "previous_script_sha256": "ce9f035dc66f259a60fec6f41b0bebc69a9cb60b27353b3a26abb36dbf416cbc",
+      "human_review": "pending"
+    }
   },
   {
     "content_id": "fiction-suspense-02",
@@ -568,7 +598,7 @@
     ],
     "risk": "中低；失约与去向不明，无暴力与迫近威胁；手选/明确偏好推荐",
     "body_path": "scripts/fiction/fiction-suspense-02.txt",
-    "unicode_codepoints": 1234,
+    "unicode_codepoints": 1297,
     "language": "zh-CN",
     "audio_path": null,
     "tts_status": "deferred_supplier_not_selected",
@@ -580,11 +610,11 @@
     "generation": "Codex 本会话新撰稿；未调用外部TTS或生成服务；未复制外部文章正文",
     "usage_terms_reference": "evidence/research/openai-output.txt",
     "duration_estimate_minutes": [
-      4.75,
-      6.49
+      4.99,
+      6.83
     ],
-    "duration_note": "仅用Unicode码点/190—260估算（含空白标点，非实际发声字数）；未选音色，未实测，低于5分钟者后续按正常语速修订；不以静音补时长",
-    "sha256": "39e3b2420d9344e9a68da79d1a17a3fc79363b39c01880c7e73f53352a6a68b7",
+    "duration_note": "保留早期Unicode码点/190—260的粗估口径（含空白标点，非音频实测）；本次新稿尚未配音",
+    "sha256": "66d7177c08114c6ddfea9e11973c791f83bdfe1997858c4dde2f8cb8968f2112",
     "suspense": true,
     "horror": false,
     "unknown_preference_recommendation": false,
@@ -593,7 +623,17 @@
     "emotional_stimulation": "中低；失约与去向不明，无暴力与迫近威胁；手选/明确偏好推荐",
     "source_ids": [],
     "review_path": "scripts/fiction/fiction-suspense-02.review.md",
-    "narration_audio_status": "not_created"
+    "narration_audio_status": "not_created",
+    "hook_first_sentence": "旧车站留下两把同号的钥匙，一把磨得发亮，另一把包在写着“等她回程”的纸里。",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "editorial_revision": {
+      "date": "2026-10-30",
+      "editor": "Codex",
+      "skill": "op7418/Humanizer-zh",
+      "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+      "previous_script_sha256": "39e3b2420d9344e9a68da79d1a17a3fc79363b39c01880c7e73f53352a6a68b7",
+      "human_review": "pending"
+    }
   },
   {
     "content_id": "fiction-horror-01",
@@ -609,7 +649,7 @@
     ],
     "risk": "中；空走廊、无来源脚步、陌生笔迹、结尾超自然未解释；无尖叫、音量惊吓、伤害；禁用于未知偏好默认推荐",
     "body_path": "scripts/fiction/fiction-horror-01.txt",
-    "unicode_codepoints": 1243,
+    "unicode_codepoints": 1284,
     "language": "zh-CN",
     "audio_path": null,
     "tts_status": "deferred_supplier_not_selected",
@@ -621,11 +661,11 @@
     "generation": "Codex 本会话新撰稿；未调用外部TTS或生成服务；未复制外部文章正文",
     "usage_terms_reference": "evidence/research/openai-output.txt",
     "duration_estimate_minutes": [
-      4.78,
-      6.54
+      4.94,
+      6.76
     ],
-    "duration_note": "仅用Unicode码点/190—260估算（含空白标点，非实际发声字数）；未选音色，未实测，低于5分钟者后续按正常语速修订；不以静音补时长",
-    "sha256": "4dfb1c0afd475d293b2b406c9fa9fa6eeb0b604694a6b31f7b80ff49c5129469",
+    "duration_note": "保留早期Unicode码点/190—260的粗估口径（含空白标点，非音频实测）；本次新稿尚未配音",
+    "sha256": "4df08d64818adf510fe69e722db90cdaf984be3cc7da4a2a0db99f78aad0a9b0",
     "suspense": false,
     "horror": true,
     "unknown_preference_recommendation": false,
@@ -634,7 +674,17 @@
     "emotional_stimulation": "中；空走廊、无来源脚步、陌生笔迹、结尾超自然未解释；无尖叫、音量惊吓、伤害；禁用于未知偏好默认推荐",
     "source_ids": [],
     "review_path": "scripts/fiction/fiction-horror-01.review.md",
-    "narration_audio_status": "not_created"
+    "narration_audio_status": "not_created",
+    "hook_first_sentence": "沈舟走惯了三十步的走廊，那个雨夜，却怎么也对不上窗前最后的一步。",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "editorial_revision": {
+      "date": "2026-10-30",
+      "editor": "Codex",
+      "skill": "op7418/Humanizer-zh",
+      "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+      "previous_script_sha256": "4dfb1c0afd475d293b2b406c9fa9fa6eeb0b604694a6b31f7b80ff49c5129469",
+      "human_review": "pending"
+    }
   },
   {
     "content_id": "fiction-horror-02",
@@ -650,7 +700,7 @@
     ],
     "risk": "中；空房、异常水印、椅子移动、未解释的超自然；无血腥、死亡描写、尖叫或音量惊吓；禁用于未知偏好默认推荐",
     "body_path": "scripts/fiction/fiction-horror-02.txt",
-    "unicode_codepoints": 1251,
+    "unicode_codepoints": 1293,
     "language": "zh-CN",
     "audio_path": null,
     "tts_status": "deferred_supplier_not_selected",
@@ -662,11 +712,11 @@
     "generation": "Codex 本会话新撰稿；未调用外部TTS或生成服务；未复制外部文章正文",
     "usage_terms_reference": "evidence/research/openai-output.txt",
     "duration_estimate_minutes": [
-      4.81,
-      6.58
+      4.97,
+      6.81
     ],
-    "duration_note": "仅用Unicode码点/190—260估算（含空白标点，非实际发声字数）；未选音色，未实测，低于5分钟者后续按正常语速修订；不以静音补时长",
-    "sha256": "6535aa67ec96b17d838643c5566e4de80b977726af3e0f5b6260c6dd653cf37b",
+    "duration_note": "保留早期Unicode码点/190—260的粗估口径（含空白标点，非音频实测）；本次新稿尚未配音",
+    "sha256": "26b2992d6b721acaafaa08f016f83092295c77b5c81aa8efb9e82f1c348cfba0",
     "suspense": false,
     "horror": true,
     "unknown_preference_recommendation": false,
@@ -675,6 +725,16 @@
     "emotional_stimulation": "中；空房、异常水印、椅子移动、未解释的超自然；无血腥、死亡描写、尖叫或音量惊吓；禁用于未知偏好默认推荐",
     "source_ids": [],
     "review_path": "scripts/fiction/fiction-horror-02.review.md",
-    "narration_audio_status": "not_created"
+    "narration_audio_status": "not_created",
+    "hook_first_sentence": "七号房整夜没人进去，天亮后，桌上的干杯子旁边，却又多了一圈湿印。",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "editorial_revision": {
+      "date": "2026-10-30",
+      "editor": "Codex",
+      "skill": "op7418/Humanizer-zh",
+      "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+      "previous_script_sha256": "6535aa67ec96b17d838643c5566e4de80b977726af3e0f5b6260c6dd653cf37b",
+      "human_review": "pending"
+    }
   }
 ]
