@@ -1,0 +1,1337 @@
+{
+ "content_id": "story-folklore-inn-room13-01",
+ "voice": "甜妹音",
+ "script_sha256": "7a61896f9735602684c7ae48d5d6f9dcab1afcd8ecb4a0fa5ebbf0dcfb5aa172",
+ "segments_total": 177,
+ "segments_missing": [],
+ "duration_seconds": 1838.3,
+ "duration_minutes": 30.64,
+ "speech_seconds": 1316.1,
+ "median_chars_per_min": 226,
+ "part_median_chars_per_min": {
+  "fade": 233,
+  "intro": 239,
+  "body": 232
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -7.7,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 7.3,
+  "true_peak_dbtp": -9.7
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/story-folklore-inn-room13-01/甜妹音/master/story-folklore-inn-room13-01-甜妹音.wav",
+  "sha256": "64cf05b0a7d89539dad12a9b48bf58235b0edabefe447529850969086439a4ac"
+ },
+ "distribution": {
+  "path": "lectures/audio/story-folklore-inn-room13-01/甜妹音/master/story-folklore-inn-room13-01-甜妹音.mp3",
+  "sha256": "470add8e8b93f85b291456365f28dca190f49dc8186bd579d9b1106d7a9ab631",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [
+  {
+   "id": "066",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/066.wav",
+   "source_sha256": "9efdbfa07b5a75f69747376675dc899106539e17bdc546f532eaea46eb20c40c",
+   "speech_seconds": 6.04,
+   "chars_per_min": 169,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 232
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/092.wav",
+   "source_sha256": "797286cb0200cbcc381009e34b8284ff12fd0ecfc097e836c10edaedce297bd5",
+   "speech_seconds": 4.66,
+   "chars_per_min": 155,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 232
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/113.wav",
+   "source_sha256": "90166f255c21da87adfbc4bc03971fe0e7f781150b1cfdabc5bd245b0c6ca99f",
+   "speech_seconds": 6.24,
+   "chars_per_min": 135,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 233
+  },
+  {
+   "id": "164",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/164.wav",
+   "source_sha256": "0b172d3bf69ec0027a6fe2b5db7390b175f3ae87e0502bea739cc51c34b2531a",
+   "speech_seconds": 4.76,
+   "chars_per_min": 164,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 233
+  }
+ ],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/001.wav",
+   "source_sha256": "49bca0645ea7918bc0f9f0a1ba97caf664b4ef944354c3f8971d3457ccd630f8",
+   "speech_seconds": 6.86,
+   "chars_per_min": 245
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/002.wav",
+   "source_sha256": "d987db5165dff09d24a2047db08ec455c03bea737e943b93d4ea4aeafc48876a",
+   "speech_seconds": 7.18,
+   "chars_per_min": 242
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/003.wav",
+   "source_sha256": "f9090f5c2eef7f69d094d0b55f83287c33a9d504377909a5a953a5bbab2c9067",
+   "speech_seconds": 17.24,
+   "chars_per_min": 261
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/004.wav",
+   "source_sha256": "137d5cd0f765f0e96d9a777983d61d9184fc1599aeebcbf04d4a5e5519a3511e",
+   "speech_seconds": 13.82,
+   "chars_per_min": 213
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/005.wav",
+   "source_sha256": "9b09266f7f39e059eebe665006173bc342a1c94ebae32842579bee5e681e3c14",
+   "speech_seconds": 9.42,
+   "chars_per_min": 236
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/006.wav",
+   "source_sha256": "2e3b49cb8042176010575fd65164dcbd55f6987d5e7ea266c647d77e79313a65",
+   "speech_seconds": 14.22,
+   "chars_per_min": 236
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/007.wav",
+   "source_sha256": "0440888a68f973abbd6918b0c37df27c0164961ee5fe4241a7acc5d84cdc0123",
+   "speech_seconds": 3.76,
+   "chars_per_min": 271
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/008.wav",
+   "source_sha256": "d74fc4d308b60b0fe60ad24e940ff7273fe36d7be59bab7d7110d8ffc39803a1",
+   "speech_seconds": 9.16,
+   "chars_per_min": 242
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/009.wav",
+   "source_sha256": "d1a1768015d16bab3273d97966520bf90f3a0a91420b846f9b327cde93933575",
+   "speech_seconds": 25.8,
+   "chars_per_min": 240
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/010.wav",
+   "source_sha256": "2ba450c73633dfc1123306e537d67db316344fb07d89d264e195225e7083b52a",
+   "speech_seconds": 26.16,
+   "chars_per_min": 234
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/011.wav",
+   "source_sha256": "420307b2a2f7851cc1cc128bc0a2f2fd389c8117ba7b76d53f3f09818db830b8",
+   "speech_seconds": 6.52,
+   "chars_per_min": 212
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/012.wav",
+   "source_sha256": "c8b8df4b5d39f17091cc64749f77974afa379c2dbf2062fc6f3f089706948323",
+   "speech_seconds": 7.84,
+   "chars_per_min": 214
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/013.wav",
+   "source_sha256": "56e809c07056338a681148d71fc26556de3dcb2b79c6310c8e6875125a0363e3",
+   "speech_seconds": 18.64,
+   "chars_per_min": 241
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/014.wav",
+   "source_sha256": "a3a67e385e931a6f0859c95125e7f119c68779b130da4a3a6cf1883c60edca14",
+   "speech_seconds": 8.68,
+   "chars_per_min": 214
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/015.wav",
+   "source_sha256": "d4e2be1079cdf96efa9a8d034c1dd887c7c7bf9cadf536d5881325ab862d99ff",
+   "speech_seconds": 10.06,
+   "chars_per_min": 233
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/016.wav",
+   "source_sha256": "110efb0887a316af47758d827efe7dd23ce1815c5bcc5227c66f39dd8c4af8e5",
+   "speech_seconds": 13.9,
+   "chars_per_min": 250
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/017.wav",
+   "source_sha256": "c2d03fa4690e8c74fd3dd52790168162ece375af44a50cbb624016c9570cd8d5",
+   "speech_seconds": 4.06,
+   "chars_per_min": 251
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/018.wav",
+   "source_sha256": "b6f938fbb180a4e3e03aa516a59a13b4f6fd79343868fc202c1f2c1b61beda16",
+   "speech_seconds": 13.7,
+   "chars_per_min": 236
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/019.wav",
+   "source_sha256": "4bee4be1179a9d797a9c62937cc85c7a6d74308f0417542ac627fb8b11007a09",
+   "speech_seconds": 3.02,
+   "chars_per_min": 238
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/020.wav",
+   "source_sha256": "8b6c30b99983809848cac1fbb7b5b538347e2c0bb275b30be6133a79889ff8c3",
+   "speech_seconds": 15.8,
+   "chars_per_min": 201
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/021.wav",
+   "source_sha256": "ed635b50992bb4247d64e7191bd1790f82ec99f569075550ae5b5953802ca26b",
+   "speech_seconds": 4.74,
+   "chars_per_min": 241
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/022.wav",
+   "source_sha256": "1ac2868dd9a65823a6388461cab5e47b363a75f288dc41400781e2f592e41831",
+   "speech_seconds": 13.62,
+   "chars_per_min": 242
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/023.wav",
+   "source_sha256": "31eefcb4c2f21f2a0c5913491d7a8af7f1227bf75fef9702069cad12c1bc42a1",
+   "speech_seconds": 3.72,
+   "chars_per_min": 274
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/024.wav",
+   "source_sha256": "f4e4739d18be1040647ee3531fa26baf7036e248533796b34ade4c21e3a78419",
+   "speech_seconds": 15.78,
+   "chars_per_min": 209
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/025.wav",
+   "source_sha256": "5a2a844f55239258af072739767e1bc71c1b674713ffa1fd5910eca5358c87dd",
+   "speech_seconds": 20.88,
+   "chars_per_min": 241
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/026.wav",
+   "source_sha256": "46e13c113d5e4307b8e3a05b217f0488c08efc67716b919c0539354cf8db7ff7",
+   "speech_seconds": 5.86,
+   "chars_per_min": 215
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/027.wav",
+   "source_sha256": "e89559feb589cf39e996e4a85542b589ca97008fa24adcf330feef314bee912f",
+   "speech_seconds": 0.9,
+   "chars_per_min": 200
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/028.wav",
+   "source_sha256": "51331c10bf9dbd7aa11aa69454f289c98ba20f0e27f8dac9ec3a698e283d5c82",
+   "speech_seconds": 4.88,
+   "chars_per_min": 221
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/029.wav",
+   "source_sha256": "703fbd3f0a9440f600db1488b5d7a90374ae1eb655f1f96e8e435ecf803e4b02",
+   "speech_seconds": 3.04,
+   "chars_per_min": 237
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/030.wav",
+   "source_sha256": "b34c25dde001a8ccb859cb9a9d1b2793efb42622942802b258d52e5d979f4dba",
+   "speech_seconds": 12.58,
+   "chars_per_min": 215
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/031.wav",
+   "source_sha256": "30447e89c956a96ff03b94bae54bb878c11ecdf5be09004eb7957c139ce3b4a4",
+   "speech_seconds": 5.06,
+   "chars_per_min": 237
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/032.wav",
+   "source_sha256": "b8596d168b2f5e6cf1017b28d590ea6a1188fca3628b38b5910a31741a22403b",
+   "speech_seconds": 11.0,
+   "chars_per_min": 213
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/033.wav",
+   "source_sha256": "1ef97e5f6e1cf7d39cd3159b661595bdce6659182694b338780337c8cc909c67",
+   "speech_seconds": 4.4,
+   "chars_per_min": 205
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/034.wav",
+   "source_sha256": "0a18af0d261dc15722426be660610ab152b166fa047211e571df15976201900b",
+   "speech_seconds": 22.88,
+   "chars_per_min": 249
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/035.wav",
+   "source_sha256": "2561923a78e0e3505b9eb2b1fe9ab993827e69a56fd613cde119a1a179787020",
+   "speech_seconds": 8.08,
+   "chars_per_min": 223
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/036.wav",
+   "source_sha256": "74ea7a846f7b10285ef9c730cfcc340f90aa2a6727a45ef8e9a55ae936ee8fe3",
+   "speech_seconds": 10.76,
+   "chars_per_min": 223
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/037.wav",
+   "source_sha256": "cdf2b9ccfa9d57a73b42d593294a07af2ca5a4d075971444abbbe45f4b8db390",
+   "speech_seconds": 12.34,
+   "chars_per_min": 233
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/038.wav",
+   "source_sha256": "b559748330a266ce6071ad14a087873dd264710d18e8fe44bbb1225bc79ab667",
+   "speech_seconds": 0.86,
+   "chars_per_min": 209
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/039.wav",
+   "source_sha256": "7824773ae54161bc874c1dd8a6994802f8e22a02bf3390998ea7f15fa808a15f",
+   "speech_seconds": 6.92,
+   "chars_per_min": 243
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/040.wav",
+   "source_sha256": "d2e714eb8eac3d58dd2006db70551c7ae436c2140747db1f83da67e68803c46b",
+   "speech_seconds": 3.56,
+   "chars_per_min": 287
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/041.wav",
+   "source_sha256": "c482fc99cf9c69e0ad322ea1fc71f9f9d627cda1d8bb8318d0d74c14bd55070f",
+   "speech_seconds": 0.92,
+   "chars_per_min": 130
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/042.wav",
+   "source_sha256": "865fe107679f71d0516c5c188aa37ef3af240d6ff9091054c3aa1b7ccb48ef97",
+   "speech_seconds": 4.98,
+   "chars_per_min": 193
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/043.wav",
+   "source_sha256": "ae2f4095d329b5807179ff4dde893860afe3ef7e4213c3476bf3f6ef6b6237d9",
+   "speech_seconds": 9.16,
+   "chars_per_min": 203
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/044.wav",
+   "source_sha256": "caef4a6e2f9a5cd74bf59e1fbb1117dca7fac57862d3dc7ea24f42c5608e2176",
+   "speech_seconds": 2.44,
+   "chars_per_min": 270
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/045.wav",
+   "source_sha256": "3e9c86849e93dc5528c6b8e9c76447ad3415993953055e854fd8242c72146eb5",
+   "speech_seconds": 0.7,
+   "chars_per_min": 171
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/046.wav",
+   "source_sha256": "f1ffdaf006867df85c010c077e3dfbf78aebcbdc12a607ce2f382013fd6a013b",
+   "speech_seconds": 11.32,
+   "chars_per_min": 212
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/047.wav",
+   "source_sha256": "31d4d1b2d1e7882f9cfa463cc4ff54dba3e17c0a25aba6645f9412dba35bd438",
+   "speech_seconds": 3.78,
+   "chars_per_min": 254
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/048.wav",
+   "source_sha256": "f4a4cace3b049e2ffe906a7cb7ff5e71653f65ce6a671f31431a729d7d270403",
+   "speech_seconds": 2.74,
+   "chars_per_min": 263
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/049.wav",
+   "source_sha256": "83d7b660db49a47bea64ad087f34c3c1ba1239b2573367a9f9efdbddae3018e2",
+   "speech_seconds": 15.14,
+   "chars_per_min": 234
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/050.wav",
+   "source_sha256": "621b4285e97ed7b9d2dec4c7fc1294cb6267c575c8c8fb73bfd761239d3a186d",
+   "speech_seconds": 11.38,
+   "chars_per_min": 227
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/051.wav",
+   "source_sha256": "3dbb73520f2a81072ae21ebe33d22d38634c5e88af68933ebd83f717b27b3301",
+   "speech_seconds": 4.14,
+   "chars_per_min": 232
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/052.wav",
+   "source_sha256": "977dc5d4acdfa28b046d76f51c9c7a826970941d6a3506eb9ceb42ea3056f684",
+   "speech_seconds": 13.12,
+   "chars_per_min": 233
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/053.wav",
+   "source_sha256": "b7ad9062d84c126483df56469f713eeb76248255cd328a5b5fc44173cfc7700a",
+   "speech_seconds": 4.66,
+   "chars_per_min": 232
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/054.wav",
+   "source_sha256": "ba3fd2f1d8661a2774156081d0b9563991701a650d6b94e7fe5406d1132a411f",
+   "speech_seconds": 0.62,
+   "chars_per_min": 194
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/055.wav",
+   "source_sha256": "8b4155e2b176eb82ce2d54166585b1d7f5f73d7847a3957ed343da98c85086aa",
+   "speech_seconds": 1.08,
+   "chars_per_min": 278
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/056.wav",
+   "source_sha256": "afae7d7e681ecdceb99439cd601c065bf897f6e116793a510d5c3812def9bb4e",
+   "speech_seconds": 9.26,
+   "chars_per_min": 188
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/057.wav",
+   "source_sha256": "56557693d3949e4534be4759b9c91415c3867c078c27715fdd9cc43fdd74554a",
+   "speech_seconds": 1.9,
+   "chars_per_min": 284
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/058.wav",
+   "source_sha256": "c66c7bf6b7c876a9e9ab127f0ec0a015af5268eb07ac3237f2de45e6d3efe8e6",
+   "speech_seconds": 18.76,
+   "chars_per_min": 237
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/059.wav",
+   "source_sha256": "f8017fa00369bf8886e34c8749461052eb67b65712aca52568f0dc334291624f",
+   "speech_seconds": 6.16,
+   "chars_per_min": 224
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/060.wav",
+   "source_sha256": "6c55251c10f17c31b572324fce834105698c068c839393c8e6ef659a5b0c6651",
+   "speech_seconds": 3.3,
+   "chars_per_min": 200
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/061.wav",
+   "source_sha256": "83165a78bd7c08b0c62a96a7cbfd2fd545d0eb5b911e051acd1383a73e440248",
+   "speech_seconds": 14.78,
+   "chars_per_min": 179
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/062.wav",
+   "source_sha256": "5ea441d705957a8013a19d7d040d8e0ace56b3870bd79faf10885bad0aa3ef9a",
+   "speech_seconds": 2.36,
+   "chars_per_min": 203
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/063.wav",
+   "source_sha256": "e488d598f9795596e33ff143f444b3911e2326e74cac2d95c4a2417f84b341e0",
+   "speech_seconds": 14.36,
+   "chars_per_min": 234
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/064.wav",
+   "source_sha256": "265de136a8516231f3433de1568fe6cd4f0e03ee68707deea443459a1620cb84",
+   "speech_seconds": 19.56,
+   "chars_per_min": 239
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/065.wav",
+   "source_sha256": "93e73abdf9b3ade9e01aef92785d37cea1d378724dcd163e73002f0949d6921e",
+   "speech_seconds": 19.72,
+   "chars_per_min": 219
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/066.wav",
+   "source_sha256": "9efdbfa07b5a75f69747376675dc899106539e17bdc546f532eaea46eb20c40c",
+   "speech_seconds": 6.04,
+   "chars_per_min": 169,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 232
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/067.wav",
+   "source_sha256": "98490b005d665b79230b37ab624fadf3df4d3827f0dc7834bae268701c8be8d6",
+   "speech_seconds": 7.6,
+   "chars_per_min": 205
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/068.wav",
+   "source_sha256": "1b546900352b18cace6ab37fecda8f164297718dab7fc8e524c69b9b4cd82ea3",
+   "speech_seconds": 1.3,
+   "chars_per_min": 231
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/069.wav",
+   "source_sha256": "25519ce0bc2a70bdfa485ebea96c047189545b4b2701468a2f2de33e0565b289",
+   "speech_seconds": 7.68,
+   "chars_per_min": 234
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/070.wav",
+   "source_sha256": "17d4e47e316548bf40e295b690ccc2a01132545f307265a917f002dcec12f293",
+   "speech_seconds": 6.68,
+   "chars_per_min": 243
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/071.wav",
+   "source_sha256": "ede44af802acfab0850e90c608a98efa66ae35fabecf520105e1895d1bf748ae",
+   "speech_seconds": 13.36,
+   "chars_per_min": 234
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/072.wav",
+   "source_sha256": "d6c0660c6f8e54ac1b781f53478fb19ca975b2bfb928a340ab1668948663d8d5",
+   "speech_seconds": 9.08,
+   "chars_per_min": 218
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/073.wav",
+   "source_sha256": "9f49f33488f8629c8de4cf82e181c38a605e804c6ce435fbaad1f76d3f02354c",
+   "speech_seconds": 18.0,
+   "chars_per_min": 230
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/074.wav",
+   "source_sha256": "814a3df71706796435680e95af4bfd94d771914d695afb16a004f6051bdc0ccf",
+   "speech_seconds": 0.78,
+   "chars_per_min": 154
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/075.wav",
+   "source_sha256": "e6d7566fe9e43c11d15c2af60b31fb22886b816a0d614bac4774733432dcfc2b",
+   "speech_seconds": 5.06,
+   "chars_per_min": 202
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/076.wav",
+   "source_sha256": "f3a4805f03a9823162c6d5a23d874159462278baf5073586cf287eee7637e46e",
+   "speech_seconds": 2.24,
+   "chars_per_min": 187
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/077.wav",
+   "source_sha256": "da7ce173104fdd8465e362adc7320994f38e73cd6eb1e46f516c517840bc1af3",
+   "speech_seconds": 16.32,
+   "chars_per_min": 228
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/078.wav",
+   "source_sha256": "2db6d2929fd7f9abfa6dae26f31a43b9073ba2a82d803770c5914759c70594f0",
+   "speech_seconds": 22.18,
+   "chars_per_min": 219
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/079.wav",
+   "source_sha256": "e6bb96776ae2d96657e608d10c21e0b9cbb4a8c24d53750e18a9b707c5d3ce73",
+   "speech_seconds": 17.52,
+   "chars_per_min": 202
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/080.wav",
+   "source_sha256": "2d10e3d3c73a40c24f89a1165013c6f3f3d4a7e3577524c6ea92facd78ed6e58",
+   "speech_seconds": 4.58,
+   "chars_per_min": 210
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/081.wav",
+   "source_sha256": "0bd65006b000ad59e85b0d6e09e1f800f84697e5bedeebe84a84de4e63639bf0",
+   "speech_seconds": 5.46,
+   "chars_per_min": 242
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/082.wav",
+   "source_sha256": "dd305b0af003f5d0714046a8dbbf76ce7cb45b156d6fcd94d8ca77632976b5f5",
+   "speech_seconds": 13.16,
+   "chars_per_min": 255
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/083.wav",
+   "source_sha256": "820203089e37f201570a8a983a9b3f80c74720874fbda308947ef4d5e6173861",
+   "speech_seconds": 14.32,
+   "chars_per_min": 247
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/084.wav",
+   "source_sha256": "ca94d71c689bc7ac06c21758c88ea9078b22f6781a548ebcf5968317fb14deb9",
+   "speech_seconds": 19.42,
+   "chars_per_min": 222
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/085.wav",
+   "source_sha256": "a1a1b0137a3d43084ad00b19e8d4b4d4be180766946718b964f277b811b8a9d2",
+   "speech_seconds": 21.34,
+   "chars_per_min": 225
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/086.wav",
+   "source_sha256": "44190adab814581ff2bc0ac90b6fc7b008ddb1b6c527179dc25e006b4b6face9",
+   "speech_seconds": 13.9,
+   "chars_per_min": 212
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/087.wav",
+   "source_sha256": "cd75a3a106efbcb890b5256465e56964aa557099231ba0f8e2077cf4789a672d",
+   "speech_seconds": 10.28,
+   "chars_per_min": 245
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/088.wav",
+   "source_sha256": "726f6467225d624616bf4b42d69571aced890a84aacb7b0e5181d0f76c34df40",
+   "speech_seconds": 3.74,
+   "chars_per_min": 257
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/089.wav",
+   "source_sha256": "854fe4f37c5145e0d0a40d08e2147579b8737ba33db06bc9697430f262ec2799",
+   "speech_seconds": 17.94,
+   "chars_per_min": 221
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/090.wav",
+   "source_sha256": "ada717b1606e08aa078ef7df22b8b53d6bd70a43d7df9bdf28d1d10a3366ea6f",
+   "speech_seconds": 4.0,
+   "chars_per_min": 255
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/091.wav",
+   "source_sha256": "cb612f4097a8b9f2ebef0cf3cfac441330f8a97c7ab016ef4c662aa46a6df11e",
+   "speech_seconds": 10.96,
+   "chars_per_min": 192
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/092.wav",
+   "source_sha256": "797286cb0200cbcc381009e34b8284ff12fd0ecfc097e836c10edaedce297bd5",
+   "speech_seconds": 4.66,
+   "chars_per_min": 155,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 232
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/093.wav",
+   "source_sha256": "0626426f14e42a4890536275da1985a2bd3d563089d0a8132d30363d0345f8fd",
+   "speech_seconds": 5.18,
+   "chars_per_min": 208
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/094.wav",
+   "source_sha256": "9d2f19a93674f200faf94f0d1151af8adcf120446cf9b440c8b6c664eeb853b0",
+   "speech_seconds": 5.46,
+   "chars_per_min": 220
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/095.wav",
+   "source_sha256": "74cedfade5d0f4fadf29b35708f4a69c217fff52c07aeb39462f610837c60c87",
+   "speech_seconds": 3.5,
+   "chars_per_min": 171
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/096.wav",
+   "source_sha256": "029e1ba752034cee89435adbcf5fbc5f5f899baac2d531ac5ae00ce357b0d522",
+   "speech_seconds": 5.76,
+   "chars_per_min": 229
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/097.wav",
+   "source_sha256": "af78538316c4a94b154e4c961464bc54438142777aa4058195df0f942d207335",
+   "speech_seconds": 5.86,
+   "chars_per_min": 225
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/098.wav",
+   "source_sha256": "07bb2752e9a965688ba933a3715717a0936a839e79159b06b6e9d8aa2b006769",
+   "speech_seconds": 2.38,
+   "chars_per_min": 227
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/099.wav",
+   "source_sha256": "f15eb703e4d36d87d4a522929b886fb5ebc67b8d72b013de62a88f8aab9ad699",
+   "speech_seconds": 10.9,
+   "chars_per_min": 253
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/100.wav",
+   "source_sha256": "33b9d8ae4aa2b1063f27cd549b2b8dd31dfd43968b12e2007306d3b760f3b439",
+   "speech_seconds": 3.12,
+   "chars_per_min": 212
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/101.wav",
+   "source_sha256": "cba6055d1e3673d322311d38bda600f84974426847398cdb4e07877ccf5c807d",
+   "speech_seconds": 3.54,
+   "chars_per_min": 271
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/102.wav",
+   "source_sha256": "2113b6dec7e3307d726529cf3d4ffcf93d6c407ba5075b7e328fd6f87ff85eff",
+   "speech_seconds": 1.26,
+   "chars_per_min": 333
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/103.wav",
+   "source_sha256": "1e887acd2ecfba358b2037b4824e1cd54ab5e26b0b442a4e993caa607c52b494",
+   "speech_seconds": 4.66,
+   "chars_per_min": 245
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/104.wav",
+   "source_sha256": "bc60536e1abfba70709a0de6ed36661d552ba51c75652883ec08164e1c29ee5d",
+   "speech_seconds": 21.46,
+   "chars_per_min": 243
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/105.wav",
+   "source_sha256": "4cb266925832d10f545624701c31ba1d4080b0cdf0516797637930a55796e90b",
+   "speech_seconds": 3.34,
+   "chars_per_min": 251
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/106.wav",
+   "source_sha256": "d036b3ee9ba2715f8504bae43b322ae4dc2abd2594dacca601e71d3befe3abeb",
+   "speech_seconds": 1.96,
+   "chars_per_min": 184
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/107.wav",
+   "source_sha256": "e510d9ba949cc819e0fab959b1040bd380fbf11e0d3c7ee17e9e063205eca9ec",
+   "speech_seconds": 5.26,
+   "chars_per_min": 228
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/108.wav",
+   "source_sha256": "7822911568b79d5feb8a3cc7aaa7163e26216817dedbd0510d01d556f347db15",
+   "speech_seconds": 22.58,
+   "chars_per_min": 231
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/109.wav",
+   "source_sha256": "dd529fe58d7da5471ee6ae3d42b239a95f8249c2eca0eac49819e96a283ee2b9",
+   "speech_seconds": 13.94,
+   "chars_per_min": 237
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/110.wav",
+   "source_sha256": "1a0fefa515e112bd7a5b9d86f4d4848f66b2559a0a9615f5f3bfe3058122f501",
+   "speech_seconds": 21.76,
+   "chars_per_min": 229
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/111.wav",
+   "source_sha256": "0cfaa1502726368ecd106f54c90db5fdae42eeb1afd49dd797de31618447459a",
+   "speech_seconds": 2.96,
+   "chars_per_min": 264
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/112.wav",
+   "source_sha256": "c789d83403a9590074db3e4826d9240c0b761d645b88291cefc72d328a2cd517",
+   "speech_seconds": 2.82,
+   "chars_per_min": 234
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/113.wav",
+   "source_sha256": "90166f255c21da87adfbc4bc03971fe0e7f781150b1cfdabc5bd245b0c6ca99f",
+   "speech_seconds": 6.24,
+   "chars_per_min": 135,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 233
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/114.wav",
+   "source_sha256": "61f92fa9182c3c00e92282daab3c6ba83035f2d216dea211e6816c06fa4e144e",
+   "speech_seconds": 11.08,
+   "chars_per_min": 238
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/115.wav",
+   "source_sha256": "477b2bed1ed5d706267c8161b4a625fc3c5702da278f5844a59b27d93cc2b60b",
+   "speech_seconds": 1.38,
+   "chars_per_min": 261
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/116.wav",
+   "source_sha256": "5459bc86d0fd0903754b328f07b4a9ff0c7588ce30be9ed432118686716be35f",
+   "speech_seconds": 3.84,
+   "chars_per_min": 188
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/117.wav",
+   "source_sha256": "96582ef67b7aa8115d8f7dcebac5bfe48bf6db713c86f3dc929725eaf4e3348f",
+   "speech_seconds": 8.32,
+   "chars_per_min": 231
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/118.wav",
+   "source_sha256": "ebe2bc7417d650b9bb656c746df42475db91a9e3ec903c0ed4683ef64f07f64f",
+   "speech_seconds": 1.1,
+   "chars_per_min": 273
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/119.wav",
+   "source_sha256": "d838fbc7ed31a2970044aa1aece4550b9c64672adc53496328d22a7ff74425ed",
+   "speech_seconds": 8.24,
+   "chars_per_min": 218
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/120.wav",
+   "source_sha256": "a5743d2b8bbabe14b687332d9f7529ba023fdba001e0122b476e77a17e63e836",
+   "speech_seconds": 0.68,
+   "chars_per_min": 88
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/121.wav",
+   "source_sha256": "eb2cbfd7a15a73c2a44207d4376af2a9832b7ae797ba942e96a1d488869f5b7c",
+   "speech_seconds": 0.44,
+   "chars_per_min": 136
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/122.wav",
+   "source_sha256": "9bbbd71be4a3e340f73c4def964c6828ae8b981e6f85d4453acee53960a1b364",
+   "speech_seconds": 5.82,
+   "chars_per_min": 175
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/123.wav",
+   "source_sha256": "23b77ab938975bf2d326edd3bde449174a9caea5bca622f48837288341c479cf",
+   "speech_seconds": 8.48,
+   "chars_per_min": 255
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/124.wav",
+   "source_sha256": "71de525e3a482454b2d63fca88c9aa51da55d35b81fa1576e254c2d541cdc6ef",
+   "speech_seconds": 6.1,
+   "chars_per_min": 236
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/125.wav",
+   "source_sha256": "f12cd886199b81a55b9fadfc1ff701e1b739b173bc06c18958e029b54eb7ee9c",
+   "speech_seconds": 0.92,
+   "chars_per_min": 130
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/126.wav",
+   "source_sha256": "fcd3fe8d6db9c14661e22a7216f76756cce82e0374c367d69ecb47394070f32b",
+   "speech_seconds": 10.62,
+   "chars_per_min": 277
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/127.wav",
+   "source_sha256": "39e3a90e36f0e390a82d3f38e8d5490d8b4a742a0d19167acc8e9cb64b7e0911",
+   "speech_seconds": 2.78,
+   "chars_per_min": 237
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/128.wav",
+   "source_sha256": "3659219fe28ac7f412436657a3832f37df2328fa2156141d005ff18c35f47afc",
+   "speech_seconds": 4.54,
+   "chars_per_min": 211
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/129.wav",
+   "source_sha256": "d35c634a166d7940e8d4219bee014ffa416949ae5ba6ec40ed11dc362a49dfcc",
+   "speech_seconds": 6.38,
+   "chars_per_min": 235
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/130.wav",
+   "source_sha256": "938ce0658ca60d28c6f1513cf396fe2298e02659d989c32483668996c0cffb4b",
+   "speech_seconds": 12.42,
+   "chars_per_min": 227
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/131.wav",
+   "source_sha256": "709829e00025357dd69b5650f022e7fd52b5acdda2b754f22071482705550769",
+   "speech_seconds": 0.42,
+   "chars_per_min": 143
+  },
+  {
+   "id": "132",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/132.wav",
+   "source_sha256": "8e51beda2cd48e4406a54b46e9274e26595ab47e0629a503352029f034ecadea",
+   "speech_seconds": 0.42,
+   "chars_per_min": 143
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/133.wav",
+   "source_sha256": "365fd30a10609aee5c3d8cbe8b0b7773c9ea771c2ad12510b2a83db15af4d10c",
+   "speech_seconds": 1.92,
+   "chars_per_min": 125
+  },
+  {
+   "id": "134",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/134.wav",
+   "source_sha256": "cf47bc301ce4a0c630204035770c9be319f9592c6603a5b193bb56d796396616",
+   "speech_seconds": 6.14,
+   "chars_per_min": 225
+  },
+  {
+   "id": "135",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/135.wav",
+   "source_sha256": "5bc064e5c0c2364a06bf840b609f506c86745b3acddefb49673b94b136dcfdef",
+   "speech_seconds": 6.26,
+   "chars_per_min": 240
+  },
+  {
+   "id": "136",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/136.wav",
+   "source_sha256": "1265442ef4d4a04fbd5a4554b0a696883b9b2ff6497186e0ba79a99f7190e9ae",
+   "speech_seconds": 8.52,
+   "chars_per_min": 225
+  },
+  {
+   "id": "137",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/137.wav",
+   "source_sha256": "d595aca3ce96b51cda200ceddec4a56b3601e861c11cfdac21786bc397b39316",
+   "speech_seconds": 7.34,
+   "chars_per_min": 221
+  },
+  {
+   "id": "138",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/138.wav",
+   "source_sha256": "5148dbcfb58229d4f679eef86275cfa1c93c939cbb3032b2d3bb9a6df29c194b",
+   "speech_seconds": 6.58,
+   "chars_per_min": 246
+  },
+  {
+   "id": "139",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/139.wav",
+   "source_sha256": "de6b6179b9b44f8053a9375a8d6c32fa531ddb21caea78cef2f8a35829043655",
+   "speech_seconds": 7.66,
+   "chars_per_min": 235
+  },
+  {
+   "id": "140",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/140.wav",
+   "source_sha256": "1f0f7fb41b2beb41e1225c58ec70405eaac5b1bb60a775306128a309cfcfb32d",
+   "speech_seconds": 7.66,
+   "chars_per_min": 235
+  },
+  {
+   "id": "141",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/141.wav",
+   "source_sha256": "a4e872be9eacf6a61a5824ffa576e0b94bba5dd23b7a9f96b1ac5cc7fee66a06",
+   "speech_seconds": 2.18,
+   "chars_per_min": 220
+  },
+  {
+   "id": "142",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/142.wav",
+   "source_sha256": "bc754103e7a1fd4af59ff84597a94500d1d060e6ccf039a2b927ebc228fe547e",
+   "speech_seconds": 7.48,
+   "chars_per_min": 217
+  },
+  {
+   "id": "143",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/143.wav",
+   "source_sha256": "d5debed39fa1b191812d62f3ee1f973913ac95dc19d20e73a78a9a556d93704b",
+   "speech_seconds": 12.56,
+   "chars_per_min": 201
+  },
+  {
+   "id": "144",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/144.wav",
+   "source_sha256": "9bb92b215eb1c5bef91666ce2f6b35df87d0447c930010f26750227aa65836fd",
+   "speech_seconds": 4.66,
+   "chars_per_min": 258
+  },
+  {
+   "id": "145",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/145.wav",
+   "source_sha256": "f4cd3fad64141f1e4ba94d9d295ef491772fe444c2aea5715814c8d3b6734c17",
+   "speech_seconds": 9.08,
+   "chars_per_min": 264
+  },
+  {
+   "id": "146",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/146.wav",
+   "source_sha256": "17f7a217d5214aa945e1d5bff97d46a78400dd7caeef92eba45fc05aa6c861b8",
+   "speech_seconds": 4.96,
+   "chars_per_min": 242
+  },
+  {
+   "id": "147",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/147.wav",
+   "source_sha256": "9b34997a20c4d85653ea78dfb9218f9c94685418e136d5834641ebe3257b4dcd",
+   "speech_seconds": 4.56,
+   "chars_per_min": 237
+  },
+  {
+   "id": "148",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/148.wav",
+   "source_sha256": "1c6cbf31d80d2bb7cdd5bdd6716e98251f96a5fbbe66eb6ae1c2effba0eb5c56",
+   "speech_seconds": 4.66,
+   "chars_per_min": 219
+  },
+  {
+   "id": "149",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/149.wav",
+   "source_sha256": "dac73d48d01cde05f749b58e03b74e3bfcdba367599a69958673d81b8d4804d1",
+   "speech_seconds": 6.72,
+   "chars_per_min": 196
+  },
+  {
+   "id": "150",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/150.wav",
+   "source_sha256": "093098f72de65b9fa4b9d2c0c619e26af05c259cc2a80516f8a312bac35c4e70",
+   "speech_seconds": 2.68,
+   "chars_per_min": 201
+  },
+  {
+   "id": "151",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/151.wav",
+   "source_sha256": "ac7293917c6b98e8d3e3e9cdd19e93eb13bcf984210e7c7d9c055ecd6451283b",
+   "speech_seconds": 9.54,
+   "chars_per_min": 245
+  },
+  {
+   "id": "152",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/152.wav",
+   "source_sha256": "6e04e3048f20cdaf3875a83ef30ef7ca94dd3c45543814db5b32bb18f637064f",
+   "speech_seconds": 5.04,
+   "chars_per_min": 250
+  },
+  {
+   "id": "153",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/153.wav",
+   "source_sha256": "3bab66d36835651cf96256045a20dd5e148a0c2c7c96e9fe277316ba8121b81c",
+   "speech_seconds": 2.04,
+   "chars_per_min": 206
+  },
+  {
+   "id": "154",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/154.wav",
+   "source_sha256": "b754e10c0ca1908661188701a79f0200bd9b7c0724486f4d7df084affa7d0092",
+   "speech_seconds": 1.06,
+   "chars_per_min": 226
+  },
+  {
+   "id": "155",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/155.wav",
+   "source_sha256": "40f8f84560a7fdbd9b5ced1a10760be513a028f50e523dd8806c9c6f3748b959",
+   "speech_seconds": 0.76,
+   "chars_per_min": 158
+  },
+  {
+   "id": "156",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/156.wav",
+   "source_sha256": "88c0a7b86f401934690c7a6c41a0a37830e5d0290f6200a46023803f7a21f634",
+   "speech_seconds": 0.52,
+   "chars_per_min": 115
+  },
+  {
+   "id": "157",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/157.wav",
+   "source_sha256": "e94e9fc4cf974680e70792f71595b3428759d4d18fa1a008ca34ad30c7c9dcab",
+   "speech_seconds": 0.82,
+   "chars_per_min": 146
+  },
+  {
+   "id": "158",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/158.wav",
+   "source_sha256": "cf4788dcbe0e3dac8ae7a61a9ba67ecd6384bdd48092ae8d8ddf9a0283bfd7ad",
+   "speech_seconds": 7.32,
+   "chars_per_min": 213
+  },
+  {
+   "id": "159",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/159.wav",
+   "source_sha256": "887acd890b157cd93ccb0d6da7ddd2ed0775361e6463e703a8a98de42260eb0a",
+   "speech_seconds": 0.46,
+   "chars_per_min": 130
+  },
+  {
+   "id": "160",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/160.wav",
+   "source_sha256": "805b518e142672c0f762c716996bc712c09038271b962bf9a79718dd3124fc14",
+   "speech_seconds": 0.8,
+   "chars_per_min": 225
+  },
+  {
+   "id": "161",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/161.wav",
+   "source_sha256": "d0487f18284439dec7f4177f3b2e1c93a87998a1d8def72db0baa83ac67a37f7",
+   "speech_seconds": 0.48,
+   "chars_per_min": 125
+  },
+  {
+   "id": "162",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/162.wav",
+   "source_sha256": "40fe3f167a624782b9ff1d59039bc0a7fde2172215204295aa4a9c80648c98c7",
+   "speech_seconds": 1.08,
+   "chars_per_min": 222
+  },
+  {
+   "id": "163",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/163.wav",
+   "source_sha256": "0099981e003560fb2208741e8660fc21486476b98d68e4ca0527ef8c2a8af20b",
+   "speech_seconds": 6.76,
+   "chars_per_min": 222
+  },
+  {
+   "id": "164",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/164.wav",
+   "source_sha256": "0b172d3bf69ec0027a6fe2b5db7390b175f3ae87e0502bea739cc51c34b2531a",
+   "speech_seconds": 4.76,
+   "chars_per_min": 164,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 233
+  },
+  {
+   "id": "165",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/165.wav",
+   "source_sha256": "b9623e956ab62d762a09f170dec4e4257c54ff94d9a796d4ffb7bbdaa86c1f8d",
+   "speech_seconds": 3.3,
+   "chars_per_min": 273
+  },
+  {
+   "id": "166",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/166.wav",
+   "source_sha256": "309c984b165da81aab87c5d323241c949451987f2ed82050ce85374a3df9efa3",
+   "speech_seconds": 3.28,
+   "chars_per_min": 201
+  },
+  {
+   "id": "167",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/167.wav",
+   "source_sha256": "c32502eda6d2b2e98e81abd45d7a09b62562a400809c04cbabb6382d4ce0e08d",
+   "speech_seconds": 2.96,
+   "chars_per_min": 223
+  },
+  {
+   "id": "168",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/168.wav",
+   "source_sha256": "b08f6df227a3eb6c2a087bc05494bed0a715bce31e0d3e0c1a53ee7d442a631d",
+   "speech_seconds": 0.78,
+   "chars_per_min": 154
+  },
+  {
+   "id": "169",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/169.wav",
+   "source_sha256": "cf7aa9295995464bc353526244b5057ce16a99f9a33b9a89db64b55b73c99e80",
+   "speech_seconds": 0.76,
+   "chars_per_min": 158
+  },
+  {
+   "id": "170",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/170.wav",
+   "source_sha256": "cd6a5e08c19e7f189bace202e44e754255a8cf1dbabf8e6180cfdcd55a649d78",
+   "speech_seconds": 2.76,
+   "chars_per_min": 217
+  },
+  {
+   "id": "171",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/171.wav",
+   "source_sha256": "6e8466b1368df66f1f633dd99a36175808bf4714cc3b8ed46ecc06379c775c1a",
+   "speech_seconds": 3.98,
+   "chars_per_min": 151
+  },
+  {
+   "id": "172",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/172.wav",
+   "source_sha256": "9bf46391f13709d8963508036325f0a87f33398938856af483140a0686e0e314",
+   "speech_seconds": 3.44,
+   "chars_per_min": 209
+  },
+  {
+   "id": "173",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/173.wav",
+   "source_sha256": "072493135c54d854d05fe32012f968e834a0d8f6d0c32b5906736db335f0b7ba",
+   "speech_seconds": 3.12,
+   "chars_per_min": 250
+  },
+  {
+   "id": "174",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/174.wav",
+   "source_sha256": "2a2ece038c310964436c4e870c07b8f712eab644c5f927ffa11eb4fabf29bc5e",
+   "speech_seconds": 2.72,
+   "chars_per_min": 243
+  },
+  {
+   "id": "175",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/175.wav",
+   "source_sha256": "7e183e4850441a7687f91ba32fe5de90c23c54654ee27d808978865b8c5f40a5",
+   "speech_seconds": 2.72,
+   "chars_per_min": 265
+  },
+  {
+   "id": "176",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/176.wav",
+   "source_sha256": "270ae3ca15c36a6c4222d208e690b9c9418c53a59a4a1114ae0e8f77001230d6",
+   "speech_seconds": 3.0,
+   "chars_per_min": 180
+  },
+  {
+   "id": "177",
+   "file": "lectures/audio/story-folklore-inn-room13-01/甜妹音/segments/177.wav",
+   "source_sha256": "50b6f93c4f4d07a2c208670aa58e0e5af76ea8cadf0d0a78c020fd4d72db1e7c",
+   "speech_seconds": 0.64,
+   "chars_per_min": 188
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}
