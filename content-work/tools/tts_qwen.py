@@ -6,6 +6,7 @@ Tool output only; never marks human approval.
   audition 用几段候选克隆朗读同一组测试文本，对比真正读稿时的效果
   pick     把挑中的候选设为这位主播的身份录音
   narrate  讲稿 -> 分段 -> 用身份录音逐段克隆 -> 拼成成品（可断点续跑）
+           有 lectures/directions/<id>.json 导演表、主播有 moods/ 情绪录音时，按每段的情绪朗读，并按导演表调整停顿
 
   .venv\\Scripts\\python tools\\tts_qwen.py design lectures/voices/甜妹音
   .venv\\Scripts\\python tools\\tts_qwen.py pick lectures/voices/甜妹音 3
@@ -150,6 +151,40 @@ def voice_fingerprint(d,v):
   dn=v['design_narration'];return hashlib.sha256(json.dumps([dn['model'],dn['instruct'],dn['seed']],ensure_ascii=False).encode()).hexdigest()
  return narration.sha(d/v['identity']['audio'])
 
+def load_moods(d):
+ p=Path(d)/'moods'/'moods.json'
+ return json.loads(p.read_text(encoding='utf-8')) if p.is_file() else None
+
+def load_direction(script):
+ """导演表：每段的情绪和段后停顿。不改稿子本身；稿子改过后必须重新核对，不然情绪会对错段。"""
+ p=ROOT/'lectures'/'directions'/f'{Path(script).stem}.json'
+ if not p.is_file():return None
+ x=json.loads(p.read_text(encoding='utf-8'))
+ if x['script_sha256']!=narration.sha(script):sys.exit(f'稿子改过了，导演表已过期，请重新核对：{narration.rel(p)}')
+ return {r['id']:r for r in x['segments']}
+
+def apply_direction(doc,direction,casting):
+ """把情绪和停顿写进分段表；assemble 按分段表里的停顿拼接。"""
+ if {s['id'] for s in doc['segments']}!=set(direction):sys.exit('导演表和分段对不上，请重新核对。')
+ for s in doc['segments']:
+  r=direction[s['id']]
+  if not s['text'].startswith(r['text']):sys.exit(f'导演表第 {s["id"]} 段的文字和稿子对不上。')
+  moods=load_moods(casting[s.get('speaker')][0])
+  if not moods or r['mood'] not in moods:sys.exit(f'{casting[s.get("speaker")][0].name} 没有"{r["mood"]}"这段情绪录音。')
+  s['mood']=r['mood']
+  if 'pause_after_s' in r:s['pause_after_s']=r['pause_after_s']
+
+def take_penalty(path,text,cfg,guard):
+ """工具测量：语速超出这种情绪的范围、出现气泡音或音高跑偏就扣分，0 分算合格。不代替试听。"""
+ r=pitch_report(path,None,text)
+ if 'error' in r:return 99.0
+ p=0.0;cpm=r['chars_per_min'];lo,hi=guard['f0_median_hz']
+ if narration.han(text)>=8:
+  p+=max(0,cpm-cfg['max_cpm'])/cfg['max_cpm']+max(0,guard['min_cpm']-cpm)/guard['min_cpm']
+ p+=max(0,guard['f0_p5_min_hz']-r['f0_p5_hz'])/guard['f0_p5_min_hz']
+ p+=max(0,lo-r['f0_median_hz'])/lo+max(0,r['f0_median_hz']-hi)/hi
+ return round(float(p),3)
+
 def narrate(a):
  script=Path(a.script);cid=script.stem
  casting,voices=cast(a,script)
@@ -167,6 +202,9 @@ def narrate(a):
   if voices:d0['voices']=voices
   seg_file.write_text(json.dumps(d0,ensure_ascii=False,indent=1),encoding='utf-8')
  doc=json.loads(seg_file.read_text(encoding='utf-8'));segdir=work/'segments';segdir.mkdir(exist_ok=True)
+ direction=load_direction(script)
+ if direction:
+  apply_direction(doc,direction,casting);seg_file.write_text(json.dumps(doc,ensure_ascii=False,indent=1),encoding='utf-8')
  if old:  # 讲稿改过：文字或说话人变了的片段作废，没变的保留
   before={s['id']:(s['text'],s.get('speaker')) for s in old['segments']};now_ids={s['id'] for s in doc['segments']}
   stale=[s['id'] for s in doc['segments'] if before.get(s['id'])!=(s['text'],s.get('speaker'))]+[i for i in before if i not in now_ids]
@@ -176,8 +214,12 @@ def narrate(a):
  only=set(a.only.split(',')) if a.only else None
  log_p=work/'generation-log.json';log=json.loads(log_p.read_text(encoding='utf-8')) if log_p.is_file() else {}
  ident_sha={r:voice_fingerprint(d,v) for r,(d,v) in casting.items()}
+ def seg_sha(s):  # 情绪录音换了，用它生成的片段也作废
+  base=ident_sha[s.get('speaker')]
+  if not s.get('mood'):return base
+  return hashlib.sha256((base+narration.sha(casting[s.get('speaker')][0]/'moods'/f'{s["mood"]}.wav')).encode()).hexdigest()
  def fresh(s):  # 片段存在，且是用这个角色当前的声音设置生成的
-  return (segdir/f'{s["id"]}.wav').is_file() and log.get(s['id'],{}).get('identity_sha256')==ident_sha[s.get('speaker')]
+  return (segdir/f'{s["id"]}.wav').is_file() and log.get(s['id'],{}).get('identity_sha256')==seg_sha(s)
  todo=[s for s in doc['segments'] if (only is None or s['id'] in only) and (a.force or only or not fresh(s))]
  if todo:
   # 克隆模式和直接设计模式用不同的模型；8GB 显存放不下两个，所以按模型分批生成
@@ -189,19 +231,36 @@ def narrate(a):
    for r,(d,v) in casting.items():
     if narration_model(v)==model_name and v.get('mode','clone')=='clone':
      prompts[r]=m.create_voice_clone_prompt(ref_audio=str(d/v['identity']['audio']),ref_text=(d/v['identity']['text']).read_text(encoding='utf-8').strip())
+   def mood_prompt(r,mood):  # 音色取身份录音，说话方式取情绪录音，这样情绪变了音色不跑
+    if (r,mood) not in prompts:
+     d=casting[r][0];x=load_moods(d)[mood]
+     it=m.create_voice_clone_prompt(ref_audio=str(d/'moods'/f'{mood}.wav'),ref_text=x['text'])[0]
+     prompts[r,mood]=[type(it)(ref_code=it.ref_code,ref_spk_embedding=prompts[r][0].ref_spk_embedding,x_vector_only_mode=False,icl_mode=True,ref_text=it.ref_text)]
+    return prompts[r,mood]
    for s in segs:
     r=s.get('speaker');d,v=casting[r];t=time.time()
     if v.get('mode','clone')=='design':  # 直接设计：每段都用同一套描述和同一个种子，声音最接近设计原声
      dn=v['design_narration'];n=dn['seed']+a.retry;seed(n)
      wavs,sr=m.generate_voice_design(text=s['text'],language=v['language'],instruct=dn['instruct'])
+    elif s.get('mood'):  # 按情绪朗读：不合格就换种子重录，最多三次，留分数最好的一次
+     moods=load_moods(d);takes=[]
+     for k in range(3):
+      n=v['clone']['seed']+int(s['id'])+(a.retry*1000)+k*100;seed(n)
+      wavs,sr=m.generate_voice_clone(text=s['text'],language=v['language'],voice_clone_prompt=mood_prompt(r,s['mood']),**v['clone'].get('generate_kwargs',{}))
+      tp=segdir/f'{s["id"]}.take{k}.wav';sf.write(tp,wavs[0],sr);takes.append((take_penalty(tp,s['text'],moods[s['mood']],moods['_guard']),k,n,tp,wavs[0]))
+      if takes[-1][0]==0:break
+     best=min(takes,key=lambda t:t[0]);n=best[2];wavs=[best[4]]
+     for x in takes:x[3].unlink()
     else:
      n=v['clone']['seed']+int(s['id'])+(a.retry*1000);seed(n)
      wavs,sr=m.generate_voice_clone(text=s['text'],language=v['language'],voice_clone_prompt=prompts[r],**v['clone'].get('generate_kwargs',{}))
     sf.write(segdir/f'{s["id"]}.wav',wavs[0],sr);done+=s['han_chars']
-    log[s['id']]=dict(seed=n,seconds=round(len(wavs[0])/sr,2),generated_at=now(),voice=v['name'],identity_sha256=ident_sha[r],model=model_name,mode=v.get('mode','clone'))
+    log[s['id']]=dict(seed=n,seconds=round(len(wavs[0])/sr,2),generated_at=now(),voice=v['name'],identity_sha256=seg_sha(s),model=model_name,mode=v.get('mode','clone'))
+    if s.get('mood'):log[s['id']].update(mood=s['mood'],takes=len(takes),penalty=best[0])
     if r:log[s['id']]['speaker']=r
     left=(time.time()-t0)/done*(total-done)
     who=f' {r}' if r else ''
+    if s.get('mood'):who+=f' [{s["mood"]}·录{len(takes)}次·扣{best[0]}]'
     print(f'{s["id"]}/{doc["segments"][-1]["id"]}{who}  {len(wavs[0])/sr:5.1f} 秒音频，用时 {time.time()-t:4.1f} 秒，预计还要 {left/60:.0f} 分钟',flush=True)
     log_p.write_text(json.dumps(log,ensure_ascii=False,indent=1),encoding='utf-8')
    del m,prompts

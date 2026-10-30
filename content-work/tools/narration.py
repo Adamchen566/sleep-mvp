@@ -164,8 +164,8 @@ def assemble(a):
  x=np.concatenate(pieces)
  rates=np.array([r['chars_per_min'] for r in report if not r.get('missing') and r['chars_per_min']>0])
  med=float(np.median(rates)) if len(rates) else 0
- # 渐弱段本来就该更慢，所以按段落类型（对谈再按角色）分别比较；太短的片段语速测量不稳定，不参与判断
- key={s['id']:(s.get('part','body'),s.get('speaker')) for s in doc['segments']};chars={s['id']:s['han_chars'] for s in doc['segments']}
+ # 渐弱段本来就该更慢，所以按段落类型（对谈再按角色，有情绪的再按情绪）分别比较；太短的片段语速测量不稳定，不参与判断
+ key={s['id']:(s.get('part','body'),s.get('speaker'),s.get('mood')) for s in doc['segments']};chars={s['id']:s['han_chars'] for s in doc['segments']}
  group_med={}
  for k in set(key.values()):
   v=[r['chars_per_min'] for r in report if not r.get('missing') and r['chars_per_min']>0 and key[r['id']]==k and chars[r['id']]>=MIN_FLAG_CHARS]
@@ -189,7 +189,7 @@ def assemble(a):
  subprocess.run(['ffmpeg','-v','error','-y','-i',str(wav),'-c:a','libmp3lame','-b:a','128k','-ac','1',str(mp3)],check=True)
  final=ebur128(wav);dur=len(x)/SR
  speech=sum(r.get('speech_seconds',0) for r in report)
- label=lambda k:k[0] if k[1] is None else f'{k[0]}/{k[1]}'
+ label=lambda k:'/'.join(x for x in k if x)
  man=dict(content_id=cid,voice=voice,script_sha256=doc['script_sha256'],segments_total=len(doc['segments']),segments_missing=missing,
   duration_seconds=round(dur,1),duration_minutes=round(dur/60,2),speech_seconds=round(speech,1),median_chars_per_min=round(med),part_median_chars_per_min={label(k):round(v) for k,v in group_med.items()},
   target_lufs=TARGET_LUFS,applied_gain_db=round(gain,2),loudness=final,warnings=warn,
