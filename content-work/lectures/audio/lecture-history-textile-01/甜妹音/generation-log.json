@@ -1,0 +1,506 @@
+{
+ "001": {
+  "seed": 1030,
+  "seconds": 6.64,
+  "generated_at": "2026-10-30T13:52:11+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "002": {
+  "seed": 1031,
+  "seconds": 14.32,
+  "generated_at": "2026-10-30T13:52:31+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "003": {
+  "seed": 1032,
+  "seconds": 10.08,
+  "generated_at": "2026-10-30T13:52:44+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "004": {
+  "seed": 1033,
+  "seconds": 16.16,
+  "generated_at": "2026-10-30T13:53:06+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "005": {
+  "seed": 1034,
+  "seconds": 18.72,
+  "generated_at": "2026-10-30T13:53:32+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "006": {
+  "seed": 1035,
+  "seconds": 21.52,
+  "generated_at": "2026-10-30T13:54:01+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "007": {
+  "seed": 1036,
+  "seconds": 19.52,
+  "generated_at": "2026-10-30T13:54:28+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "008": {
+  "seed": 1037,
+  "seconds": 7.76,
+  "generated_at": "2026-10-30T13:54:38+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "009": {
+  "seed": 1038,
+  "seconds": 23.92,
+  "generated_at": "2026-10-30T13:55:10+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "010": {
+  "seed": 1039,
+  "seconds": 23.52,
+  "generated_at": "2026-10-30T13:55:42+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "011": {
+  "seed": 1040,
+  "seconds": 7.36,
+  "generated_at": "2026-10-30T13:55:52+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "012": {
+  "seed": 1041,
+  "seconds": 15.84,
+  "generated_at": "2026-10-30T13:56:14+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "013": {
+  "seed": 1042,
+  "seconds": 20.48,
+  "generated_at": "2026-10-30T13:56:41+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "014": {
+  "seed": 1043,
+  "seconds": 7.92,
+  "generated_at": "2026-10-30T13:56:52+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "015": {
+  "seed": 1044,
+  "seconds": 14.64,
+  "generated_at": "2026-10-30T13:57:11+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "016": {
+  "seed": 1045,
+  "seconds": 11.68,
+  "generated_at": "2026-10-30T13:57:27+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "017": {
+  "seed": 1046,
+  "seconds": 14.4,
+  "generated_at": "2026-10-30T13:57:46+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "018": {
+  "seed": 1047,
+  "seconds": 10.64,
+  "generated_at": "2026-10-30T13:58:00+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "019": {
+  "seed": 1048,
+  "seconds": 25.04,
+  "generated_at": "2026-10-30T13:58:33+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "020": {
+  "seed": 1049,
+  "seconds": 20.64,
+  "generated_at": "2026-10-30T13:59:00+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "021": {
+  "seed": 1050,
+  "seconds": 13.2,
+  "generated_at": "2026-10-30T13:59:18+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "022": {
+  "seed": 1051,
+  "seconds": 18.24,
+  "generated_at": "2026-10-30T13:59:41+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "023": {
+  "seed": 1052,
+  "seconds": 23.92,
+  "generated_at": "2026-10-30T14:00:13+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "024": {
+  "seed": 1053,
+  "seconds": 14.88,
+  "generated_at": "2026-10-30T14:00:32+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "025": {
+  "seed": 1054,
+  "seconds": 15.92,
+  "generated_at": "2026-10-30T14:00:54+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "026": {
+  "seed": 1055,
+  "seconds": 10.48,
+  "generated_at": "2026-10-30T14:01:08+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "027": {
+  "seed": 1056,
+  "seconds": 16.48,
+  "generated_at": "2026-10-30T14:01:31+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "028": {
+  "seed": 1057,
+  "seconds": 15.84,
+  "generated_at": "2026-10-30T14:01:52+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "029": {
+  "seed": 1058,
+  "seconds": 24.56,
+  "generated_at": "2026-10-30T14:02:25+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "030": {
+  "seed": 1059,
+  "seconds": 6.8,
+  "generated_at": "2026-10-30T14:02:35+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "031": {
+  "seed": 1060,
+  "seconds": 13.44,
+  "generated_at": "2026-10-30T14:02:53+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "032": {
+  "seed": 1061,
+  "seconds": 18.24,
+  "generated_at": "2026-10-30T14:03:17+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "033": {
+  "seed": 1062,
+  "seconds": 14.72,
+  "generated_at": "2026-10-30T14:03:38+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "034": {
+  "seed": 1063,
+  "seconds": 3.04,
+  "generated_at": "2026-10-30T14:03:42+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "035": {
+  "seed": 1064,
+  "seconds": 2.0,
+  "generated_at": "2026-10-30T14:03:45+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "036": {
+  "seed": 1065,
+  "seconds": 6.4,
+  "generated_at": "2026-10-30T14:03:53+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "037": {
+  "seed": 1066,
+  "seconds": 6.0,
+  "generated_at": "2026-10-30T14:04:02+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "038": {
+  "seed": 1067,
+  "seconds": 9.2,
+  "generated_at": "2026-10-30T14:04:14+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "039": {
+  "seed": 1068,
+  "seconds": 7.28,
+  "generated_at": "2026-10-30T14:04:24+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "040": {
+  "seed": 1069,
+  "seconds": 7.2,
+  "generated_at": "2026-10-30T14:04:33+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "041": {
+  "seed": 1070,
+  "seconds": 9.2,
+  "generated_at": "2026-10-30T14:04:46+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "042": {
+  "seed": 1071,
+  "seconds": 4.08,
+  "generated_at": "2026-10-30T14:04:51+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "043": {
+  "seed": 1072,
+  "seconds": 11.28,
+  "generated_at": "2026-10-30T14:05:06+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "044": {
+  "seed": 1073,
+  "seconds": 10.72,
+  "generated_at": "2026-10-30T14:05:21+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "045": {
+  "seed": 1074,
+  "seconds": 5.92,
+  "generated_at": "2026-10-30T14:05:28+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "046": {
+  "seed": 1075,
+  "seconds": 7.44,
+  "generated_at": "2026-10-30T14:05:38+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "047": {
+  "seed": 1076,
+  "seconds": 5.52,
+  "generated_at": "2026-10-30T14:05:46+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "048": {
+  "seed": 1077,
+  "seconds": 4.64,
+  "generated_at": "2026-10-30T14:05:52+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "049": {
+  "seed": 1078,
+  "seconds": 1.52,
+  "generated_at": "2026-10-30T14:05:54+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "050": {
+  "seed": 1079,
+  "seconds": 2.32,
+  "generated_at": "2026-10-30T14:05:57+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "051": {
+  "seed": 1080,
+  "seconds": 7.92,
+  "generated_at": "2026-10-30T14:06:08+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "052": {
+  "seed": 1081,
+  "seconds": 3.84,
+  "generated_at": "2026-10-30T14:06:14+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "053": {
+  "seed": 1082,
+  "seconds": 2.96,
+  "generated_at": "2026-10-30T14:06:18+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "054": {
+  "seed": 1083,
+  "seconds": 7.52,
+  "generated_at": "2026-10-30T14:06:28+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "055": {
+  "seed": 1084,
+  "seconds": 7.2,
+  "generated_at": "2026-10-30T14:06:38+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "056": {
+  "seed": 1085,
+  "seconds": 7.68,
+  "generated_at": "2026-10-30T14:06:48+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "057": {
+  "seed": 1086,
+  "seconds": 6.0,
+  "generated_at": "2026-10-30T14:06:56+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "058": {
+  "seed": 1087,
+  "seconds": 4.72,
+  "generated_at": "2026-10-30T14:07:03+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "059": {
+  "seed": 1088,
+  "seconds": 2.0,
+  "generated_at": "2026-10-30T14:07:06+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "060": {
+  "seed": 1089,
+  "seconds": 1.76,
+  "generated_at": "2026-10-30T14:07:08+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "061": {
+  "seed": 1090,
+  "seconds": 3.04,
+  "generated_at": "2026-10-30T14:07:12+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "062": {
+  "seed": 1091,
+  "seconds": 2.64,
+  "generated_at": "2026-10-30T14:07:16+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ "063": {
+  "seed": 1092,
+  "seconds": 0.8,
+  "generated_at": "2026-10-30T14:07:17+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base"
+ }
+}

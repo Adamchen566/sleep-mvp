@@ -1,0 +1,478 @@
+{
+ "content_id": "lecture-history-textile-01",
+ "voice": "甜妹音",
+ "script_sha256": "58263962033b14db93b006a4c45e37f80c7d8fb24ac1ccf2ecf3024092839b2d",
+ "segments_total": 63,
+ "segments_missing": [],
+ "duration_seconds": 839.0,
+ "duration_minutes": 13.98,
+ "speech_seconds": 652.7,
+ "median_chars_per_min": 246,
+ "part_median_chars_per_min": {
+  "body": 251,
+  "intro": 260,
+  "fade": 221
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -7.8,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 5.9,
+  "true_peak_dbtp": -11.0
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/lecture-history-textile-01/甜妹音/master/lecture-history-textile-01-甜妹音.wav",
+  "sha256": "8d5aa8d997bd17b330276ba243f4ccf4994155405d5786b3101c0a4c7b097f5c"
+ },
+ "distribution": {
+  "path": "lectures/audio/lecture-history-textile-01/甜妹音/master/lecture-history-textile-01-甜妹音.mp3",
+  "sha256": "0df2eb611d3ad69a1a60585808578053f7700d5581ca11bc1f6db02bfe32097b",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/001.wav",
+   "source_sha256": "e8cb6f194ea62479219275b9d989dbd06b551f8f75709e96930d15dc41061dc4",
+   "speech_seconds": 6.38,
+   "chars_per_min": 263
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/002.wav",
+   "source_sha256": "bde682bc9906db25abc01e06514698c113f0640c4bbc1c5008cd9cc8e1f263c3",
+   "speech_seconds": 13.78,
+   "chars_per_min": 244
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/003.wav",
+   "source_sha256": "8ea698e4475d8c831a212944635bf77baea2432ca7f902fd24951b3e62d40bdc",
+   "speech_seconds": 9.54,
+   "chars_per_min": 264
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/004.wav",
+   "source_sha256": "75ccf5ac0d0f61b74afa8bd6f797536afed618a745742c60a39fdd42892bf750",
+   "speech_seconds": 15.92,
+   "chars_per_min": 256
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/005.wav",
+   "source_sha256": "5cf179918be5c7e4028afaeef9f3d7345dd1aa744d39ed2b69e9ed256ee0c615",
+   "speech_seconds": 18.38,
+   "chars_per_min": 255
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/006.wav",
+   "source_sha256": "df1a767b1a8be3ab2743bafb87ccd38a2720b0af2a1153467c853ea074f7e3fe",
+   "speech_seconds": 21.28,
+   "chars_per_min": 245
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/007.wav",
+   "source_sha256": "57d14d2253a3fab994fa13d8299e3fb01a05f67de2e0ab7ea594401d36f5e9ce",
+   "speech_seconds": 19.08,
+   "chars_per_min": 258
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/008.wav",
+   "source_sha256": "bf9a18dbc271620c966f285d7eb78197e92819a6538eb59574990736b48e48bd",
+   "speech_seconds": 7.46,
+   "chars_per_min": 225
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/009.wav",
+   "source_sha256": "41dc8512eb29896dc07421929b5897ddcaa274a979ebd2b59d8b94b96a7bb88a",
+   "speech_seconds": 23.62,
+   "chars_per_min": 257
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/010.wav",
+   "source_sha256": "70373c48a858bd6880468e1bc0010ff546b75f9645a75d8577ab7a6ca0ab2aab",
+   "speech_seconds": 23.26,
+   "chars_per_min": 245
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/011.wav",
+   "source_sha256": "bb8939a1363b854af1a115386579777bac651c7019d7f46b277daac0078d5560",
+   "speech_seconds": 7.02,
+   "chars_per_min": 222
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/012.wav",
+   "source_sha256": "a3513fe0a8e7f4e92424f32db4e548b5e55dfeed377fd82ae2663e0154d62fc0",
+   "speech_seconds": 15.46,
+   "chars_per_min": 233
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/013.wav",
+   "source_sha256": "afdb5ec4b4fc1264bf8dbdb1509f85048cd21e7dd52ccb1c475e73c2b955932d",
+   "speech_seconds": 20.28,
+   "chars_per_min": 266
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/014.wav",
+   "source_sha256": "3b6e3180be827efa25da5e05fadbc4d9a6b67ea11077dbb2786a871172210ff3",
+   "speech_seconds": 7.34,
+   "chars_per_min": 229
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/015.wav",
+   "source_sha256": "8c45660cecc7dcd2d73c0f257e73d84b8975e63b884bfecfc09b067c108583e2",
+   "speech_seconds": 14.34,
+   "chars_per_min": 251
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/016.wav",
+   "source_sha256": "b84fa600a57c8a2bc68ca075603af4d22ea5a486e5167690761f28e02c174f82",
+   "speech_seconds": 11.4,
+   "chars_per_min": 242
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/017.wav",
+   "source_sha256": "72af6db9368338dec6077ae9cabf76fe9ede3a041eb1f9443c649ecc61343af3",
+   "speech_seconds": 14.24,
+   "chars_per_min": 265
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/018.wav",
+   "source_sha256": "5d88dfd2b89e9292a490c0d6b371638dcf2412e11016b9f184bc412c517e8364",
+   "speech_seconds": 10.36,
+   "chars_per_min": 249
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/019.wav",
+   "source_sha256": "10973a423af73342bbcfe2db8388793a501a31047c9a785326e5f145158a8c47",
+   "speech_seconds": 24.46,
+   "chars_per_min": 245
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/020.wav",
+   "source_sha256": "5b440edd7630afeabae6ebb2252880e39364ac1bbf8d17226012529284e07d42",
+   "speech_seconds": 20.2,
+   "chars_per_min": 273
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/021.wav",
+   "source_sha256": "4072e8dd2e7a320cb3687f7c0b86ad2dcdea513d41e9d9d820516757f639b8da",
+   "speech_seconds": 12.82,
+   "chars_per_min": 248
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/022.wav",
+   "source_sha256": "21844df9cc41e8bf9f0035a0d376b42346cd951d4865b45e3bb0d715a727fae2",
+   "speech_seconds": 17.8,
+   "chars_per_min": 276
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/023.wav",
+   "source_sha256": "8d52bf9780f820b1834822dd9665b28937e0372207ad599d638099e8c7e09bf1",
+   "speech_seconds": 23.52,
+   "chars_per_min": 247
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/024.wav",
+   "source_sha256": "722b1f30a919ebd9305f7413899c41db0ced2d17a3753935e76d999ef7898d20",
+   "speech_seconds": 14.58,
+   "chars_per_min": 251
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/025.wav",
+   "source_sha256": "32803a810c87a63ed2df43d9635210521225847fbc2fc178795f380cea324042",
+   "speech_seconds": 15.58,
+   "chars_per_min": 250
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/026.wav",
+   "source_sha256": "e08bbcdc782204a234cc6134cb5b38eeb5023c58676dfbe8b4d45e39afcef583",
+   "speech_seconds": 10.0,
+   "chars_per_min": 282
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/027.wav",
+   "source_sha256": "fda336e18e472633db1b0896de283ae2c6b9bc864c25f1addf2193488e908849",
+   "speech_seconds": 16.24,
+   "chars_per_min": 273
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/028.wav",
+   "source_sha256": "5e17c664927d6d2bb5ec9ff767a562b0c35f665051483e75be6dd13b5d9865fb",
+   "speech_seconds": 15.3,
+   "chars_per_min": 239
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/029.wav",
+   "source_sha256": "d65d4dcbda0f54c7aa1879b3ee0273f287dba2e3c6d1ddf3b9a6372375323aea",
+   "speech_seconds": 23.98,
+   "chars_per_min": 255
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/030.wav",
+   "source_sha256": "bb0ac212568c48850b7e72e18224ef5075449bddb94d076dbbe53a5ac1402c65",
+   "speech_seconds": 6.54,
+   "chars_per_min": 257
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/031.wav",
+   "source_sha256": "74bf855575aaf6a27081fdb1edca9550e3099ffb723daa64afb458af6ce0f6e5",
+   "speech_seconds": 13.08,
+   "chars_per_min": 266
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/032.wav",
+   "source_sha256": "bd99c54bc1105f9a8ea898f03cf543e50510c70bd1f880a72a7707580bc5f675",
+   "speech_seconds": 17.84,
+   "chars_per_min": 252
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/033.wav",
+   "source_sha256": "3a72f7f85c96bce7c497536a96d7a074616e6f624093dfa32b3061215189803b",
+   "speech_seconds": 13.82,
+   "chars_per_min": 287
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/034.wav",
+   "source_sha256": "5a7d87512459d3fde9357ad39deb830afc2bb8eb9c5edfd3a9cd821049a8a8ad",
+   "speech_seconds": 2.82,
+   "chars_per_min": 255
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/035.wav",
+   "source_sha256": "3aef9e96fd8dd8ffba81dc92b6f6aa7774033809b3ce60ef3d4a13e7458dc92e",
+   "speech_seconds": 1.2,
+   "chars_per_min": 250
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/036.wav",
+   "source_sha256": "3aad930563aa9bfdb113e9249b89dbb0181c74fbc9f985976db7b41c644011f1",
+   "speech_seconds": 6.22,
+   "chars_per_min": 260
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/037.wav",
+   "source_sha256": "26c72cc60b0c1db12f620f9bfe93af8872d34eaf5f127f7ba8b30f22706b043d",
+   "speech_seconds": 5.36,
+   "chars_per_min": 213
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/038.wav",
+   "source_sha256": "196a49275cf544b2da009286d09eb1c0049f1057957779777e9140227e7d46e8",
+   "speech_seconds": 8.52,
+   "chars_per_min": 246
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/039.wav",
+   "source_sha256": "f2aada6ae62d8399783fb20719ad7c54782ffd4a0270b44cbf002de6103adb2e",
+   "speech_seconds": 6.9,
+   "chars_per_min": 174
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/040.wav",
+   "source_sha256": "8aa1bb9f37e2a2296678c4dd8dba963ed85e8e08f0178dffb975c5ef96611591",
+   "speech_seconds": 6.8,
+   "chars_per_min": 221
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/041.wav",
+   "source_sha256": "32fde8086de258980d5d53c71dd61d04e1a681e72277649dcae6a1bba3479356",
+   "speech_seconds": 8.92,
+   "chars_per_min": 215
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/042.wav",
+   "source_sha256": "4c8768d3e3e0d19162c4eb505450ed7fd864c84e3716f3f14dd0e423e85dec91",
+   "speech_seconds": 3.7,
+   "chars_per_min": 195
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/043.wav",
+   "source_sha256": "4b534c040256110f8a746baee13b5eeffe71cf4bb759e9f15867b33c7b28b046",
+   "speech_seconds": 10.82,
+   "chars_per_min": 250
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/044.wav",
+   "source_sha256": "e90e8173740996f8f319ebde1942b19f9c0e19249262b18d030509f7caf89635",
+   "speech_seconds": 10.48,
+   "chars_per_min": 200
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/045.wav",
+   "source_sha256": "82300191e98e56264a5ab2e89fef780eb7a225b57e5c12eaaa5ef51b4f3882df",
+   "speech_seconds": 5.6,
+   "chars_per_min": 193
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/046.wav",
+   "source_sha256": "5b07def78a641a2fbc9123f9957b94c6cccb156c47926661c8c72c9fe750c488",
+   "speech_seconds": 6.92,
+   "chars_per_min": 243
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/047.wav",
+   "source_sha256": "6e194f546b39c8f1fdf7c8eb2e60dadd7dbd6585345a7126d3c7081333011c35",
+   "speech_seconds": 4.66,
+   "chars_per_min": 232
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/048.wav",
+   "source_sha256": "e2988b083bc4524fea1f3fd0a89cfd5e0d9509ef1926ee8840c20a0699d38dbf",
+   "speech_seconds": 4.18,
+   "chars_per_min": 215
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/049.wav",
+   "source_sha256": "258510e81e8055dc1cb8969d83b20d5f8cceb126c6490a0f6b4ca98c4208d2ca",
+   "speech_seconds": 1.3,
+   "chars_per_min": 277
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/050.wav",
+   "source_sha256": "8edcd11afbcd0d1b2d48d58bc8125379f5b938c5ac3dd6f5122bfebed8aeaebd",
+   "speech_seconds": 1.44,
+   "chars_per_min": 250
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/051.wav",
+   "source_sha256": "f6c7b7812dc7bf836907cfd1a964e69bb0a6ff258049d9c94f7a1b300a997d26",
+   "speech_seconds": 7.56,
+   "chars_per_min": 206
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/052.wav",
+   "source_sha256": "64296a1d2a333ef9d6ac9eebb42d18e1eec4f476e209c84da1dbe447b20a197a",
+   "speech_seconds": 3.22,
+   "chars_per_min": 224
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/053.wav",
+   "source_sha256": "7e35dc87645207d53a8fe6cc7769ddbc4fd3c26f45c658a75f1c0f8577c34ff0",
+   "speech_seconds": 2.16,
+   "chars_per_min": 194
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/054.wav",
+   "source_sha256": "183dfdb78709f41b78d0fe7cd5d4b02edb33c053b8adc74794043f6dd2950faa",
+   "speech_seconds": 6.62,
+   "chars_per_min": 227
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/055.wav",
+   "source_sha256": "2d1b2598e6c80f5ec67c446d9c271ce459338a3c5678b8cc183a37f56f077f51",
+   "speech_seconds": 6.9,
+   "chars_per_min": 235
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/056.wav",
+   "source_sha256": "dfb92e9637f72a582f2a5e367b8bee325a3788986df9062fd29d73f856082c01",
+   "speech_seconds": 6.84,
+   "chars_per_min": 211
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/057.wav",
+   "source_sha256": "28ce472a22e48c0ac3f04c991807db80789947aa3fff81f952a0c1759131b555",
+   "speech_seconds": 5.44,
+   "chars_per_min": 221
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/058.wav",
+   "source_sha256": "6d6ab1573f857d339bdce961fe424bcd0f53864001c1bfc34584661edd80fee5",
+   "speech_seconds": 4.44,
+   "chars_per_min": 270
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/059.wav",
+   "source_sha256": "a6a37a38e86f9ca5504f6650e0f4f10e0f57017a4ab311b2d428b58bfbbe4050",
+   "speech_seconds": 1.78,
+   "chars_per_min": 337
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/060.wav",
+   "source_sha256": "d538ec99792b4015cb2dcc53dcabd8fc7b14deed7cf07dfe3337a14a4de2b8bf",
+   "speech_seconds": 1.66,
+   "chars_per_min": 181
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/061.wav",
+   "source_sha256": "a4e9ece33e8d1f0870d996021ddb88df3af5d09a15e427ec55166c95b04716d3",
+   "speech_seconds": 2.6,
+   "chars_per_min": 208
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/062.wav",
+   "source_sha256": "1328cd008da3be039d98ee16b1850e2bf61bf72deaea4cd189557492081eb378",
+   "speech_seconds": 2.12,
+   "chars_per_min": 142
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/lecture-history-textile-01/甜妹音/segments/063.wav",
+   "source_sha256": "e3018d49da4d17baa1f02422ce582cded95679cf02ec4c1a4697c74557a5f994",
+   "speech_seconds": 0.62,
+   "chars_per_min": 194
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}
