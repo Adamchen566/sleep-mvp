@@ -1,0 +1,787 @@
+[
+ {
+  "content_id": "lecture-history-silkroad-01",
+  "title": "丝路上的驿站与商队",
+  "kind": "lecture",
+  "series": "睡前讲堂",
+  "category": "history",
+  "tags": [
+   "丝绸之路",
+   "汉代",
+   "商队"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 15,
+  "han_chars": 2764,
+  "paragraphs": 53,
+  "estimated_minutes": 14.9,
+  "estimate_note": "按整体每分钟约186字估算（甜妹音实测，2026-10-30用户试听认可）；以TTS实测为准",
+  "script_path": "scripts/K-历史/lecture-history-silkroad-01.txt",
+  "facts_path": "scripts/K-历史/lecture-history-silkroad-01.facts.md",
+  "sha256": "acabe49998b5dbe57652659abacd36a6c44d4f1a095871256cb86080ec9346e8",
+  "generation": "Claude Opus 5.5（Claude Code 会话）撰写，2026-10-29；未检索原始文献，事实见核查清单",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "phase_time_share": {
+   "入场": 0.07,
+   "主体": 0.63,
+   "渐弱": 0.3
+  },
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS 前去掉",
+  "revised": "2026-10-29 三段式改写；2026-10-30 按实测语速扩写到约15分钟",
+  "clc": "K",
+  "clc_name": "历史",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/lecture-history-silkroad-01/甜妹音",
+    "master": {
+     "path": "lectures/audio/lecture-history-silkroad-01/甜妹音/master/lecture-history-silkroad-01-甜妹音.wav",
+     "sha256": "bb53f8e205b514028e51161d094172e2fd003ca31589dc6a3f1ae41109b17dd4"
+    },
+    "distribution": {
+     "path": "lectures/audio/lecture-history-silkroad-01/甜妹音/master/lecture-history-silkroad-01-甜妹音.mp3",
+     "sha256": "dbfa04afc561c71e27a187b1ef6a350c153c1238939bd1e2d8f55f22d081e422",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/lecture-history-silkroad-01/甜妹音/master/manifest.json",
+    "duration_minutes": 14.49,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-30T13:51:50+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "lecture-history-buddhism-01",
+  "title": "佛教如何传入中国",
+  "kind": "lecture",
+  "series": "睡前讲堂",
+  "category": "culture-history",
+  "tags": [
+   "佛教史",
+   "翻译",
+   "石窟"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 15,
+  "han_chars": 2715,
+  "paragraphs": 50,
+  "estimated_minutes": 14.6,
+  "estimate_note": "按整体每分钟约186字估算（甜妹音实测，2026-10-30用户试听认可）；以TTS实测为准",
+  "script_path": "scripts/B-哲学宗教/lecture-history-buddhism-01.txt",
+  "facts_path": "scripts/B-哲学宗教/lecture-history-buddhism-01.facts.md",
+  "sha256": "da4d57262b84b1c51047cfeec90c97f3d681dc5345fefbbebcdf2634796b0a1a",
+  "generation": "Claude Opus 5.5（Claude Code 会话）撰写，2026-10-29；未检索原始文献，事实见核查清单",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "phase_time_share": {
+   "入场": 0.07,
+   "主体": 0.63,
+   "渐弱": 0.3
+  },
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS 前去掉",
+  "revised": "2026-10-29 三段式改写；2026-10-30 按实测语速扩写到约15分钟",
+  "clc": "B",
+  "clc_name": "哲学、宗教",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/lecture-history-buddhism-01/甜妹音",
+    "master": {
+     "path": "lectures/audio/lecture-history-buddhism-01/甜妹音/master/lecture-history-buddhism-01-甜妹音.wav",
+     "sha256": "49c3d456757c43b9a5673ea86ddab01863ab5665e2cc0c4ce8d85013bd99f3d6"
+    },
+    "distribution": {
+     "path": "lectures/audio/lecture-history-buddhism-01/甜妹音/master/lecture-history-buddhism-01-甜妹音.mp3",
+     "sha256": "a8762a5bbdc8094709b75bcfcf49a0ce49a0444df998a343109165a14ce08d97",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/lecture-history-buddhism-01/甜妹音/master/manifest.json",
+    "duration_minutes": 14.2,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-30T14:27:58+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "lecture-history-textile-01",
+  "title": "英国工业革命里的纺织工坊",
+  "kind": "lecture",
+  "series": "睡前讲堂",
+  "category": "economic-history",
+  "tags": [
+   "工业革命",
+   "纺织",
+   "英国"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 15,
+  "han_chars": 2692,
+  "paragraphs": 56,
+  "estimated_minutes": 14.5,
+  "estimate_note": "按整体每分钟约186字估算（甜妹音实测，2026-10-30用户试听认可）；以TTS实测为准",
+  "script_path": "scripts/K-历史/lecture-history-textile-01.txt",
+  "facts_path": "scripts/K-历史/lecture-history-textile-01.facts.md",
+  "sha256": "58263962033b14db93b006a4c45e37f80c7d8fb24ac1ccf2ecf3024092839b2d",
+  "generation": "Claude Opus 5.5（Claude Code 会话）撰写，2026-10-29；未检索原始文献，事实见核查清单",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "phase_time_share": {
+   "入场": 0.07,
+   "主体": 0.64,
+   "渐弱": 0.29
+  },
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS 前去掉",
+  "revised": "2026-10-29 三段式改写；2026-10-30 按实测语速扩写到约15分钟",
+  "clc": "K",
+  "clc_name": "历史",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/lecture-history-textile-01/甜妹音",
+    "master": {
+     "path": "lectures/audio/lecture-history-textile-01/甜妹音/master/lecture-history-textile-01-甜妹音.wav",
+     "sha256": "8d5aa8d997bd17b330276ba243f4ccf4994155405d5786b3101c0a4c7b097f5c"
+    },
+    "distribution": {
+     "path": "lectures/audio/lecture-history-textile-01/甜妹音/master/lecture-history-textile-01-甜妹音.mp3",
+     "sha256": "0df2eb611d3ad69a1a60585808578053f7700d5581ca11bc1f6db02bfe32097b",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/lecture-history-textile-01/甜妹音/master/manifest.json",
+    "duration_minutes": 13.98,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-30T14:07:48+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "story-scifi-moonspring-01",
+  "title": "月球基地的第一个春天",
+  "kind": "story",
+  "form": "宁静科幻（慢故事）",
+  "series": "睡前讲堂",
+  "category": "I",
+  "tags": [
+   "科幻",
+   "未来日常",
+   "月球"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 15,
+  "han_chars": 2261,
+  "paragraphs": 53,
+  "segments": 55,
+  "estimated_minutes": 12.2,
+  "estimate_note": "按整体每分钟约186字估算（甜妹音实测，2026-10-30用户试听认可）；以TTS实测为准",
+  "stimulation": 1,
+  "host": "甜妹（主版本：邻家甜妹）",
+  "script_path": "scripts/I-文学/科幻/story-scifi-moonspring-01.txt",
+  "review_path": "scripts/I-文学/科幻/story-scifi-moonspring-01.review.md",
+  "sha256": "f1633b35dc87a252c6d163cb85e0ce5ebb5afc3d5a3b418e38c0d52080a4724a",
+  "generation": "Claude Opus 5.5（Claude Code 会话）撰写，2026-10-29；原创虚构",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "clc": "I",
+  "clc_name": "文学",
+  "genre": "科幻",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/story-scifi-moonspring-01/甜妹音",
+    "master": {
+     "path": "lectures/audio/story-scifi-moonspring-01/甜妹音/master/story-scifi-moonspring-01-甜妹音.wav",
+     "sha256": "32e2f50540011d37e33d8e6d2a33e707344c630ce090b4624ddca2b88dfd545f"
+    },
+    "distribution": {
+     "path": "lectures/audio/story-scifi-moonspring-01/甜妹音/master/story-scifi-moonspring-01-甜妹音.mp3",
+     "sha256": "753635d3aebf567aa424dc3c03626c3850bfa5459288f01e6bf50f4f00c62409",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/story-scifi-moonspring-01/甜妹音/master/manifest.json",
+    "duration_minutes": 12.16,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 1,
+    "generated_at": "2026-10-30T00:04:55+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "story-mystery-bookshop-letter-01",
+  "title": "旧书店里夹着的一封信",
+  "kind": "story",
+  "form": "温和悬疑",
+  "series": "睡前讲堂",
+  "category": "I",
+  "tags": [
+   "悬疑",
+   "旧书店",
+   "雨夜",
+   "旧信"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 20,
+  "han_chars": 2267,
+  "paragraphs": 69,
+  "estimated_minutes": 12.2,
+  "estimate_note": "按整体每分钟约186字估算（甜妹音实测，2026-10-30用户试听认可）；以TTS实测为准",
+  "stimulation": 2,
+  "information_density": "低",
+  "script_path": "scripts/I-文学/悬疑/story-mystery-bookshop-letter-01.txt",
+  "review_path": "scripts/I-文学/悬疑/story-mystery-bookshop-letter-01.review.md",
+  "sha256": "b27ff962ed3a722fdb4b74e573fa903c74316bf8fd9061b817eb9cfaf98d4ca8",
+  "generation": "Codex（AI），2026-10-29；原创虚构样稿",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "phase_time_share": {
+   "入场": 0.085,
+   "主体": 0.566,
+   "渐弱": 0.349
+  },
+  "structure": "three_phase_v1",
+  "clc": "I",
+  "clc_name": "文学",
+  "genre": "悬疑"
+ },
+ {
+  "content_id": "story-mystery-snow-watch-01",
+  "title": "雪夜山庄里消失的怀表",
+  "kind": "story",
+  "form": "温和悬疑",
+  "series": "睡前讲堂",
+  "category": "I",
+  "genre": "悬疑",
+  "tags": [
+   "悬疑",
+   "山庄",
+   "雪夜",
+   "怀表"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 20,
+  "han_chars": 2280,
+  "paragraphs": 59,
+  "estimated_minutes": 12.3,
+  "estimate_note": "按整体每分钟约186字估算（甜妹音实测，2026-10-30用户试听认可）；以TTS实测为准",
+  "stimulation": 2,
+  "information_density": "低",
+  "script_path": "scripts/I-文学/悬疑/story-mystery-snow-watch-01.txt",
+  "review_path": "scripts/I-文学/悬疑/story-mystery-snow-watch-01.review.md",
+  "sha256": "075e2d5bf5134e3353f60f0436cd86ce578f24ba62f1f54f5e03265d8c07bac2",
+  "generation": "Codex（AI），2026-10-29；原创虚构样稿",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "phase_time_share": {
+   "入场": 0.081,
+   "主体": 0.57,
+   "渐弱": 0.349
+  },
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS前剔除",
+  "clc": "I",
+  "clc_name": "文学"
+ },
+ {
+  "content_id": "story-scifi-cargo-night-01",
+  "title": "星际货船上的夜班",
+  "kind": "story",
+  "form": "宁静科幻",
+  "series": "睡前讲堂",
+  "category": "I",
+  "genre": "科幻",
+  "tags": [
+   "科幻",
+   "货船",
+   "夜航",
+   "未来日常"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 20,
+  "han_chars": 2287,
+  "paragraphs": 57,
+  "estimated_minutes": 12.3,
+  "estimate_note": "按整体每分钟约186字估算（甜妹音实测，2026-10-30用户试听认可）；以TTS实测为准",
+  "stimulation": 1,
+  "information_density": "低",
+  "script_path": "scripts/I-文学/科幻/story-scifi-cargo-night-01.txt",
+  "review_path": "scripts/I-文学/科幻/story-scifi-cargo-night-01.review.md",
+  "sha256": "5e862e67d4b5da514a53e732bd2f1c0ce34d00d25c149ee3395634926f7f3586",
+  "generation": "Codex（AI），2026-10-29；原创虚构样稿",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "phase_time_share": {
+   "入场": 0.086,
+   "主体": 0.555,
+   "渐弱": 0.358
+  },
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS前剔除",
+  "clc": "I",
+  "clc_name": "文学"
+ },
+ {
+  "content_id": "story-healing-snow-bakery-01",
+  "title": "雪天里的面包房",
+  "kind": "story",
+  "form": "慢故事",
+  "series": "睡前讲堂",
+  "category": "I",
+  "genre": "治愈",
+  "tags": [
+   "治愈",
+   "面包房",
+   "雪天",
+   "邻里"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 20,
+  "han_chars": 2220,
+  "paragraphs": 58,
+  "estimated_minutes": 11.9,
+  "estimate_note": "按整体每分钟约186字估算（甜妹音实测，2026-10-30用户试听认可）；以TTS实测为准",
+  "stimulation": 1,
+  "information_density": "低",
+  "script_path": "scripts/I-文学/治愈/story-healing-snow-bakery-01.txt",
+  "review_path": "scripts/I-文学/治愈/story-healing-snow-bakery-01.review.md",
+  "sha256": "d61778603d303f095dfd9a033aac3cec431d29f9a430bb6f52b77cbabd76ce2a",
+  "generation": "Codex（AI），2026-10-29；原创虚构样稿",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "phase_time_share": {
+   "入场": 0.085,
+   "主体": 0.568,
+   "渐弱": 0.347
+  },
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS前剔除",
+  "clc": "I",
+  "clc_name": "文学"
+ },
+ {
+  "content_id": "journey-snowfield-train-01",
+  "title": "穿过雪原的夜车",
+  "kind": "journey",
+  "form": "慢旅行",
+  "series": "睡前讲堂",
+  "category": "Z",
+  "genre": "慢旅行",
+  "tags": [
+   "慢旅行",
+   "夜车",
+   "雪原",
+   "卧铺"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 20,
+  "han_chars": 2238,
+  "paragraphs": 55,
+  "estimated_minutes": 12.0,
+  "estimate_note": "按整体每分钟约186字估算（甜妹音实测，2026-10-30用户试听认可）；以TTS实测为准",
+  "stimulation": 1,
+  "information_density": "低",
+  "script_path": "scripts/Z-特色/慢旅行/journey-snowfield-train-01.txt",
+  "review_path": "scripts/Z-特色/慢旅行/journey-snowfield-train-01.review.md",
+  "sha256": "2e32ebc6ba8b01a0e7cd3a9d2802fd631545da2fd1034498ead04fe3f642b80e",
+  "generation": "Codex（AI），2026-10-29；原创虚构样稿",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "phase_time_share": {
+   "入场": 0.086,
+   "主体": 0.585,
+   "渐弱": 0.329
+  },
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS前剔除",
+  "clc": "Z",
+  "clc_name": "特色形态"
+ },
+ {
+  "content_id": "story-folklore-oldhouse-piano-01",
+  "title": "老宅里每晚准时响起的钢琴声",
+  "kind": "story",
+  "form": "温和怪谈",
+  "series": "睡前讲堂",
+  "category": "I",
+  "genre": "怪谈",
+  "tags": [
+   "怪谈",
+   "老宅",
+   "钢琴",
+   "日常解释"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 20,
+  "han_chars": 2270,
+  "paragraphs": 59,
+  "estimated_minutes": 12.2,
+  "estimate_note": "按整体每分钟约186字估算（甜妹音实测，2026-10-30用户试听认可）；以TTS实测为准",
+  "stimulation": 3,
+  "information_density": "低",
+  "script_path": "scripts/I-文学/怪谈/story-folklore-oldhouse-piano-01.txt",
+  "review_path": "scripts/I-文学/怪谈/story-folklore-oldhouse-piano-01.review.md",
+  "sha256": "c7d75fb3353bae02ff38867090b9b8709115f3c48c8bc5860e2847637072f624",
+  "generation": "Codex（AI），2026-10-29；原创虚构样稿",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "phase_time_share": {
+   "入场": 0.083,
+   "主体": 0.567,
+   "渐弱": 0.35
+  },
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS前剔除",
+  "clc": "I",
+  "clc_name": "文学",
+  "recommendation_policy": "explicit_selection_only",
+  "default_recommendation": false
+ },
+ {
+  "content_id": "dialogue-interview-lighthouse-01",
+  "title": "守塔人老林",
+  "kind": "dialogue",
+  "form": "深夜访谈",
+  "series": "睡前讲堂",
+  "category": "U",
+  "clc": "U",
+  "clc_name": "交通运输",
+  "tags": [
+   "灯塔",
+   "海岛",
+   "职业"
+  ],
+  "language": "zh-CN",
+  "roles": [
+   "主持",
+   "嘉宾"
+  ],
+  "role_char_share": {
+   "主持": 0.21,
+   "嘉宾": 0.79
+  },
+  "voices": {
+   "主持": "甜妹音",
+   "嘉宾": "老教授音"
+  },
+  "han_chars": 1609,
+  "phase_char_share": {
+   "入场": 0.1,
+   "主体": 0.7,
+   "渐弱": 0.2
+  },
+  "estimated_minutes": 8.7,
+  "estimate_note": "按甜妹音实测整体每分钟约186字估算；对谈换人有额外停顿，以TTS实测为准",
+  "stimulation": 1,
+  "default_recommendation": true,
+  "script_path": "scripts/U-交通/dialogue-interview-lighthouse-01.txt",
+  "facts_path": "scripts/U-交通/dialogue-interview-lighthouse-01.facts.md",
+  "sha256": "3728729ab39a9b8f6150e0675665af8395c1700d744bedadc9f7ba3d39339b30",
+  "generation": "Claude Opus 5.5（Claude Code），2026-10-30；两位角色均为虚构，由同一模型分别撰写台词",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "甜妹音+青年音": {
+    "workdir": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+青年音",
+    "master": {
+     "path": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+青年音/master/dialogue-interview-lighthouse-01-甜妹音+青年音.wav",
+     "sha256": "cbd86fd019c4a44dfb974a3fe6d64d87a71e9d072d39dd582a6c10675521962c"
+    },
+    "distribution": {
+     "path": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+青年音/master/dialogue-interview-lighthouse-01-甜妹音+青年音.mp3",
+     "sha256": "8c822316a4e2e3e4194314d2e4ee098f00b12ca8272e36cd78793c328ed8465b",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+青年音/master/manifest.json",
+    "duration_minutes": 8.94,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-30T13:38:03+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null,
+    "voices": {
+     "主持": "甜妹音",
+     "嘉宾": "青年音"
+    }
+   },
+   "甜妹音+老教授音": {
+    "workdir": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音",
+    "master": {
+     "path": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/master/dialogue-interview-lighthouse-01-甜妹音+老教授音.wav",
+     "sha256": "fac09377c9f1a7b4e5f4c21b753e1449bbfa3a61a6f50ee425acc524d5da557d"
+    },
+    "distribution": {
+     "path": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/master/dialogue-interview-lighthouse-01-甜妹音+老教授音.mp3",
+     "sha256": "ac3451e436d32f192077b3dffb02ede3ab36e29c75260689f21ae79a9ac64011",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/master/manifest.json",
+    "script_sha256": "3728729ab39a9b8f6150e0675665af8395c1700d744bedadc9f7ba3d39339b30",
+    "duration_minutes": 9.32,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-30T14:54:55+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null,
+    "voices": {
+     "主持": "甜妹音",
+     "嘉宾": "老教授音"
+    }
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 和 【角色】 都单独成行，TTS前剔除；【角色】标记换人",
+  "revised": "2026-10-30 老林改为不提年龄，青年音与老教授音版本通用"
+ },
+ {
+  "content_id": "dialogue-debate-books-01",
+  "title": "睡前读书：纸质书还是电子书",
+  "kind": "dialogue",
+  "form": "睡前慢辩",
+  "series": "睡前讲堂",
+  "category": "G",
+  "clc": "G",
+  "clc_name": "文化、科学、教育、体育",
+  "tags": [
+   "阅读",
+   "纸质书",
+   "电子书"
+  ],
+  "language": "zh-CN",
+  "roles": [
+   "甲",
+   "乙"
+  ],
+  "role_char_share": {
+   "甲": 0.54,
+   "乙": 0.46
+  },
+  "voices": {
+   "甲": "甜妹音",
+   "乙": "青年音"
+  },
+  "han_chars": 1640,
+  "phase_char_share": {
+   "入场": 0.11,
+   "主体": 0.67,
+   "渐弱": 0.22
+  },
+  "estimated_minutes": 8.8,
+  "estimate_note": "按甜妹音实测整体每分钟约186字估算；对谈换人有额外停顿，以TTS实测为准",
+  "stimulation": 2,
+  "default_recommendation": false,
+  "script_path": "scripts/G-文化教育/dialogue-debate-books-01.txt",
+  "facts_path": "scripts/G-文化教育/dialogue-debate-books-01.facts.md",
+  "sha256": "25d5ba2e1c019ff8f717b19fdfe9aa0093cc63c48a9d7f1f324e839a61fd86a9",
+  "generation": "Claude Opus 5.5（Claude Code），2026-10-30；两位角色均为虚构，由同一模型分别撰写台词",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "甜妹音+青年音": {
+    "workdir": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音",
+    "master": {
+     "path": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/master/dialogue-debate-books-01-甜妹音+青年音.wav",
+     "sha256": "8d1eb82efac424e0c72e8dd55e881b9dcd9ee02f5b5b126e55b23e718c429cb9"
+    },
+    "distribution": {
+     "path": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/master/dialogue-debate-books-01-甜妹音+青年音.mp3",
+     "sha256": "4a603989e06083c434dbd19e253f19f8b740bde48a5a54849da2ed088a5f834f",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/master/manifest.json",
+    "duration_minutes": 8.93,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 1,
+    "generated_at": "2026-10-30T13:27:44+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null,
+    "voices": {
+     "甲": "甜妹音",
+     "乙": "青年音"
+    }
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 和 【角色】 都单独成行，TTS前剔除；【角色】标记换人"
+ },
+ {
+  "content_id": "story-mystery-lighthouse-log-01",
+  "title": "灯塔守护人的航海日志",
+  "kind": "story",
+  "form": "温和悬疑",
+  "series": "睡前讲堂",
+  "category": "I",
+  "genre": "悬疑",
+  "tags": [
+   "悬疑",
+   "灯塔",
+   "海岛",
+   "暗号",
+   "友情"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 30,
+  "han_chars": 5313,
+  "paragraphs": 173,
+  "estimated_minutes": 30.9,
+  "estimate_note": "按配音工具停顿规则估算（说话每分钟约238字；句间1秒、段间2.5秒，渐弱段×1.5）；讲堂用同法估算与实测一致；以TTS实测为准",
+  "stimulation": 2,
+  "information_density": "低",
+  "script_path": "scripts/I-文学/悬疑/story-mystery-lighthouse-log-01.txt",
+  "review_path": "scripts/I-文学/悬疑/story-mystery-lighthouse-log-01.review.md",
+  "sha256": "a71c60d48184af35018e5b80c5b176e7f791096c8bef6603623f987df6e4a5ce",
+  "generation": "Claude Opus 5.5（Claude Code 会话），2026-10-30；原创虚构",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "phase_time_share": {
+   "入场": 0.05,
+   "主体": 0.66,
+   "渐弱": 0.29
+  },
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS前剔除",
+  "clc": "I",
+  "clc_name": "文学",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/story-mystery-lighthouse-log-01/甜妹音",
+    "master": {
+     "path": "lectures/audio/story-mystery-lighthouse-log-01/甜妹音/master/story-mystery-lighthouse-log-01-甜妹音.wav",
+     "sha256": "b078ca8da9d2007b8d1a0acdf07e1c07b83e451e6ed875427feeed19b14eba0b"
+    },
+    "distribution": {
+     "path": "lectures/audio/story-mystery-lighthouse-log-01/甜妹音/master/story-mystery-lighthouse-log-01-甜妹音.mp3",
+     "sha256": "268a34c7e0a91920fd7a3e157bb13ffd41a1149c6934eb455c9f6efc11697755",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/story-mystery-lighthouse-log-01/甜妹音/master/manifest.json",
+    "script_sha256": "a71c60d48184af35018e5b80c5b176e7f791096c8bef6603623f987df6e4a5ce",
+    "duration_minutes": 32.06,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 4,
+    "generated_at": "2026-10-30T16:04:43+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "story-folklore-inn-room13-01",
+  "title": "山村客栈的第十三间房",
+  "kind": "story",
+  "form": "温和怪谈",
+  "series": "睡前讲堂",
+  "category": "I",
+  "genre": "怪谈",
+  "tags": [
+   "怪谈",
+   "山村",
+   "客栈",
+   "雨夜",
+   "自然解释"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 30,
+  "han_chars": 4984,
+  "paragraphs": 174,
+  "estimated_minutes": 29.6,
+  "estimate_note": "按配音工具停顿规则估算（说话每分钟约238字；句间1秒、段间2.5秒，渐弱段×1.5）；讲堂用同法估算与实测一致；以TTS实测为准",
+  "stimulation": 3,
+  "information_density": "低",
+  "script_path": "scripts/I-文学/怪谈/story-folklore-inn-room13-01.txt",
+  "review_path": "scripts/I-文学/怪谈/story-folklore-inn-room13-01.review.md",
+  "sha256": "7a61896f9735602684c7ae48d5d6f9dcab1afcd8ecb4a0fa5ebbf0dcfb5aa172",
+  "generation": "Claude Opus 5.5（Claude Code 会话），2026-10-30；原创虚构",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "phase_time_share": {
+   "入场": 0.05,
+   "主体": 0.66,
+   "渐弱": 0.29
+  },
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS前剔除",
+  "clc": "I",
+  "clc_name": "文学",
+  "recommendation_policy": "explicit_selection_only",
+  "default_recommendation": false,
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/story-folklore-inn-room13-01/甜妹音",
+    "master": {
+     "path": "lectures/audio/story-folklore-inn-room13-01/甜妹音/master/story-folklore-inn-room13-01-甜妹音.wav",
+     "sha256": "64cf05b0a7d89539dad12a9b48bf58235b0edabefe447529850969086439a4ac"
+    },
+    "distribution": {
+     "path": "lectures/audio/story-folklore-inn-room13-01/甜妹音/master/story-folklore-inn-room13-01-甜妹音.mp3",
+     "sha256": "470add8e8b93f85b291456365f28dca190f49dc8186bd579d9b1106d7a9ab631",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/story-folklore-inn-room13-01/甜妹音/master/manifest.json",
+    "script_sha256": "7a61896f9735602684c7ae48d5d6f9dcab1afcd8ecb4a0fa5ebbf0dcfb5aa172",
+    "duration_minutes": 30.64,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 4,
+    "generated_at": "2026-10-30T16:08:42+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ }
+]

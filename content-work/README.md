@@ -4,6 +4,10 @@
 
 ## 先打开
 
+- **声音审阅工具**：双击 `声音审阅工具.bat`，用于逐条试听和审核声音/音乐素材，审核记录保存在 `review-data/`。说明见 [tools/sound_review/README.md](tools/sound_review/README.md)。
+
+- **睡前讲堂（试点）**：AI 讲稿 + 本地 TTS 配音的长篇助眠内容，见 [lectures/README.md](lectures/README.md)。
+
 - `试听与审核.html`：26条单轨、6套真实混合预览及可分别调音的2—3轨候选试听、16篇稿件入口。可在浏览器直接打开；某些预览器会把HTML显示为代码，请用系统浏览器打开。
 - `inventory.csv`：42个目标条目，21类各2条，数量表示目标有相应文件，不表示已验收。
 - `gaps.md`：未完成项、排除原因、审核顺序。

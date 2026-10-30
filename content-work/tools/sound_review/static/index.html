@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>眠屿 · 声音审阅</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><strong>眠屿 · 声音审阅</strong><span id="summary" class="muted"></span></div>
+  <div class="progress" id="progress" aria-label="审核进度"></div>
+  <div class="top-actions">
+    <button id="btn-export" title="按导出规则生成待接入清单">生成待接入清单</button>
+    <button id="btn-rescan" title="新批次加入后重建目录并重新筛查">重建目录</button>
+    <button id="btn-import" title="导入旧审核台导出的JSON">导入记录</button>
+    <input id="import-file" type="file" accept=".json,application/json" hidden>
+    <button id="btn-help" aria-label="快捷键">?</button>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="filters">
+      <input id="f-search" type="search" placeholder="搜索标题 / ID / 类别" aria-label="搜索">
+      <div class="row">
+        <select id="f-group" aria-label="主类"><option value="sound">声音</option><option value="music">音乐</option><option value="all">全部</option></select>
+        <select id="f-sub" aria-label="细类"><option value="all">全部细类</option><option value="noise">噪音</option><option value="environment">环境音</option><option value="asmr">ASMR</option><option value="music">音乐</option></select>
+      </div>
+      <div class="chips" id="f-tier" role="group" aria-label="分级"></div>
+      <div class="row">
+        <select id="f-state" aria-label="审核状态">
+          <option value="all">全部状态</option><option value="pending">未审核</option><option value="approved">已通过</option>
+          <option value="needs_work">需修改</option><option value="rejected">已退回</option><option value="stale">音频已变需重审</option>
+        </select>
+        <select id="f-sort" aria-label="排序">
+          <option value="tier">按分级</option><option value="category">按类别</option><option value="duration">按时长</option><option value="lufs">按响度</option><option value="id">按ID</option>
+        </select>
+      </div>
+    </div>
+    <div class="list" id="list" role="listbox" aria-label="素材列表"></div>
+  </aside>
+
+  <main class="stage" id="stage">
+    <div class="empty" id="empty">从左侧选一条素材开始试听。</div>
+    <section id="player" hidden>
+      <div class="title-row">
+        <div>
+          <h1 id="p-title"></h1>
+          <div class="muted" id="p-meta"></div>
+        </div>
+        <span class="tier-badge" id="p-tier"></span>
+      </div>
+      <div class="screen" id="p-screen"></div>
+
+      <div class="wave-wrap">
+        <canvas id="wave" height="140" aria-label="响度波形，点击跳转"></canvas>
+        <div class="wave-legend muted"><span id="t-cur">0:00</span><span id="p-listened"></span><span id="t-dur">0:00</span></div>
+      </div>
+
+      <div class="transport">
+        <button id="b-back" title="后退5秒 (←)">−5s</button>
+        <button id="b-play" class="primary" title="播放/暂停 (空格)">播放</button>
+        <button id="b-fwd" title="前进5秒 (→)">+5s</button>
+        <label class="toggle" title="循环 (L)"><input type="checkbox" id="b-loop"> 循环</label>
+        <button id="b-seam" title="从结尾前5秒开始循环播放，听首尾衔接 (S)">听接缝</button>
+        <label class="toggle" title="按建议增益统一响度 (M)"><input type="checkbox" id="b-match" checked> 响度匹配</label>
+        <label class="vol">音量 <input type="range" id="b-vol" min="0" max="1" step="0.01" value="0.6"></label>
+      </div>
+
+      <div class="compare">
+        <span>A/B 对比</span>
+        <select id="c-pick" aria-label="对比素材"></select>
+        <button id="c-toggle" title="在当前与对比素材之间切换，保持播放位置 (B)">切换到 B</button>
+        <span class="muted" id="c-state"></span>
+      </div>
+
+      <details class="info" open>
+        <summary>测量与来源</summary>
+        <div class="metrics" id="p-metrics"></div>
+        <div class="source" id="p-source"></div>
+      </details>
+    </section>
+  </main>
+
+  <aside class="review" id="review" hidden>
+    <div class="stale" id="r-stale" hidden>此条的音频已变化，之前的审核作废，需要重新试听。</div>
+    <div class="decision" role="radiogroup" aria-label="审核结论">
+      <button data-d="approved">通过</button>
+      <button data-d="needs_work">需修改</button>
+      <button data-d="rejected">退回</button>
+    </div>
+    <div class="quick" id="r-quick" aria-label="常用原因"></div>
+    <fieldset>
+      <legend>核查（通过时全部必填）</legend>
+      <div id="r-checks"></div>
+    </fieldset>
+    <fieldset>
+      <legend>听感标签（通过时全部必填）</legend>
+      <div id="r-labels"></div>
+      <label class="field" id="r-lang-wrap" hidden>人声语言 <input id="r-lang" placeholder="如：中文、英语"></label>
+    </fieldset>
+    <label class="field">备注 <textarea id="r-notes" rows="3" placeholder="原因、突发声时间点、标签修正、与同类的差异"></textarea></label>
+    <label class="field">审核人 <input id="r-reviewer" autocomplete="name"></label>
+    <div class="save-row">
+      <button id="r-save" class="primary" title="Ctrl+Enter">保存并下一条</button>
+      <button id="r-save-only">仅保存</button>
+    </div>
+    <div class="msg" id="r-msg" role="status"></div>
+    <details class="hist"><summary>本条审核历史</summary><div id="r-history" class="muted"></div></details>
+  </aside>
+</div>
+
+<dialog id="dlg">
+  <div id="dlg-body"></div>
+  <form method="dialog"><button>关闭</button></form>
+</dialog>
+<audio id="audio-a" preload="auto" crossorigin="anonymous"></audio>
+<audio id="audio-b" preload="auto" crossorigin="anonymous"></audio>
+<script src="/static/app.js"></script>
+</body>
+</html>

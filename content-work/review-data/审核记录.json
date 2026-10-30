@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-10-29T08:05:31+00:00",
+  "reviews": [
+    {
+      "content_id": "music-ambient-01",
+      "distribution_sha256": "284d1a85a7ad278d441b3e118cc500a455876233e54b0bb24a04ed999ce094c4",
+      "reviewer": "1",
+      "reviewed_at": "2026-10-29T08:02:49+00:00",
+      "decision": "approved",
+      "checks": {
+        "audio_quality": true,
+        "no_third_party_issue": true,
+        "rights_checked": true,
+        "classification": true,
+        "difference_checked": true,
+        "night_fit": true,
+        "full_listened": true
+      },
+      "labels": {
+        "has_vocals": false,
+        "brightness": "neutral",
+        "energy": "medium",
+        "rhythm": "steady",
+        "texture": "mixed",
+        "volume_variation": "steady",
+        "scene": "mixed",
+        "use_cases": [
+          "solo"
+        ]
+      },
+      "notes": "",
+      "listening": {
+        "coverage": 0.149,
+        "loop_wraps": 0
+      },
+      "tool": "sound_review"
+    },
+    {
+      "content_id": "music-bossa-01",
+      "distribution_sha256": "050a029450de56035cb95df38167e4564194c2524fc998cdf1af7ba5355e1150",
+      "reviewer": "1",
+      "reviewed_at": "2026-10-29T08:03:16+00:00",
+      "decision": "needs_work",
+      "checks": {},
+      "labels": {
+        "use_cases": [
+          "solo"
+        ]
+      },
+      "notes": "需裁剪；需裁剪；需裁剪；需裁剪；需裁剪；需裁剪；需裁剪；需裁剪；需裁剪；需裁剪；需裁剪；需裁剪",
+      "listening": {
+        "coverage": 0.219,
+        "loop_wraps": 0
+      },
+      "tool": "sound_review"
+    },
+    {
+      "content_id": "music-chill-01",
+      "distribution_sha256": "111c113a9efee2e5944778660898919fa3b54c40a75a36cc7d92e3bfe811b9c4",
+      "reviewer": "1",
+      "reviewed_at": "2026-10-29T08:03:51+00:00",
+      "decision": "needs_work",
+      "checks": {
+        "audio_quality": true,
+        "no_third_party_issue": true,
+        "rights_checked": true,
+        "classification": true,
+        "difference_checked": true,
+        "night_fit": true
+      },
+      "labels": {
+        "has_vocals": false,
+        "brightness": "bright",
+        "energy": "low",
+        "rhythm": "steady",
+        "texture": "continuous",
+        "volume_variation": "steady",
+        "scene": "abstract",
+        "use_cases": [
+          "solo"
+        ]
+      },
+      "notes": "需裁剪；需裁剪；需裁剪；需裁剪；需裁剪；需裁剪；需裁剪；需裁剪",
+      "listening": {
+        "coverage": 0.112,
+        "loop_wraps": 1
+      },
+      "tool": "sound_review"
+    },
+    {
+      "content_id": "noise-brown-01",
+      "distribution_sha256": "0bb08d68cc18b3fdf29b825b854ada10d87b54150151721e096b812a589f5b86",
+      "reviewer": "1",
+      "reviewed_at": "2026-10-29T08:02:06+00:00",
+      "decision": "approved",
+      "checks": {
+        "audio_quality": true,
+        "no_third_party_issue": true,
+        "rights_checked": true,
+        "classification": true,
+        "difference_checked": true,
+        "night_fit": true,
+        "three_loops_listened": true,
+        "full_listened": true
+      },
+      "labels": {
+        "has_vocals": false,
+        "brightness": "bright",
+        "energy": "low",
+        "rhythm": "none",
+        "texture": "continuous",
+        "volume_variation": "steady",
+        "scene": "outdoor",
+        "use_cases": [
+          "solo"
+        ]
+      },
+      "notes": "",
+      "listening": {
+        "coverage": 0.5,
+        "loop_wraps": 1
+      },
+      "tool": "sound_review"
+    },
+    {
+      "content_id": "sound-boat-cabin-01",
+      "distribution_sha256": "fe11f17e76e1b74a89113f85a466a83de62abd825d269b48015efde8a37032c3",
+      "reviewer": "1",
+      "reviewed_at": "2026-10-29T08:00:58+00:00",
+      "decision": "approved",
+      "checks": {
+        "audio_quality": true,
+        "no_third_party_issue": true,
+        "three_loops_listened": true,
+        "full_listened": true,
+        "rights_checked": true,
+        "classification": true,
+        "difference_checked": true,
+        "night_fit": true
+      },
+      "labels": {
+        "has_vocals": false,
+        "brightness": "dark",
+        "energy": "low",
+        "rhythm": "none",
+        "texture": "continuous",
+        "volume_variation": "steady",
+        "scene": "outdoor",
+        "use_cases": [
+          "solo"
+        ]
+      },
+      "notes": "",
+      "listening": {
+        "coverage": 1,
+        "loop_wraps": 3
+      },
+      "tool": "sound_review"
+    },
+    {
+      "content_id": "sound-car-01",
+      "distribution_sha256": "525af136dc25a206d2cc79b4add29342450ae133259abcc12d8272f93ec7a638",
+      "reviewer": "1",
+      "reviewed_at": "2026-10-29T08:05:31+00:00",
+      "decision": "approved",
+      "checks": {
+        "audio_quality": true,
+        "no_third_party_issue": true,
+        "rights_checked": true,
+        "classification": true,
+        "difference_checked": true,
+        "night_fit": true,
+        "three_loops_listened": true,
+        "full_listened": true
+      },
+      "labels": {
+        "has_vocals": false,
+        "brightness": "dark",
+        "energy": "low",
+        "rhythm": "steady",
+        "texture": "continuous",
+        "volume_variation": "steady",
+        "scene": "indoor",
+        "use_cases": [
+          "solo"
+        ]
+      },
+      "notes": "",
+      "listening": {
+        "coverage": 0.6,
+        "loop_wraps": 1
+      },
+      "tool": "sound_review"
+    }
+  ]
+}
