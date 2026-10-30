@@ -17,7 +17,7 @@ Codemagic 是自动构建服务，不是长期开着桌面的远程 Mac，也不
 |---|---|---|
 | 网页前端 | `apps/client`，已支持 `--mode ios` | 复用 |
 | Capacitor | core、android、ios、cli 均为 8.5.3 | 随代码提交 |
-| iOS 工程 | 尚未生成；根目录 `codemagic.yaml` 已是首次生成配置 | 云端生成并取回源码 |
+| iOS 工程 | 已于 2026 年 10 月 31 日云端生成并取回到 `apps/client/ios`；根目录 `codemagic.yaml` 已换成不签名的 `ios-compile` | 用 `ios-compile` 验证 Swift 修改 |
 | 原生声音插件 | Swift 版已写在 `apps/client/ios-native/SleepAudio`，规则与 Android 版一致 | 云端编译，再上 iPhone 验收 |
 | 工程接线 | `tools/ios-apply-native.mjs` 自动加入 Swift 文件、后台音频、共享 scheme、版本设置和图标 | 生成工程时自动执行 |
 | API 连接 | 后端接受精确来源 `capacitor://localhost` | 服务器 `APP_ORIGIN` 加上该来源，并提供稳定 HTTPS |
@@ -195,6 +195,7 @@ Codemagic 环境变量中的 VITE_ 前缀值会被打包进网页资源。API �
 4. 检查是否存在 `ios/App/App.xcodeproj`、`ios/App/App.xcworkspace`、Podfile、Podfile.lock 和 App 源文件。
 5. 保存工程、workspace、锁文件和原生源码到 Git；不提交 Pods、build、DerivedData、用户个人 Xcode 状态和签名私钥。工程自带的 `ios/.gitignore` 已排除其中大部分。
 6. 确认模拟器编译通过。工程里的 Swift 文件指向 `apps/client/ios-native/SleepAudio`，不要把它们复制进 `ios` 目录。
+7. 工程进入仓库后，`ios-bootstrap` 会被 `test ! -d apps/client/ios` 挡住。此后用根目录的 `ios-compile` 工作流验证修改，它同样不需要 Apple 账号。
 
 工程不能每次重新生成，否则容易丢失插件、target 设置、后台配置和图标。Windows 解压后检查目录层级，避免误形成 `apps/client/ios/ios`。
 
@@ -249,7 +250,7 @@ YAML 中 `integrations.app_store_connect` 引用的是此处的集成名称，�
 - Codemagic 中有 `sleep-appstore` 集成、匹配签名材料和 `sleep_ios_public` 变量组。
 - Info.plist 的版本值与 Xcode 版本设置可以通过 agvtool 正确更新；检查 Apple Generic Versioning 设置。
 
-配套文件 `codemagic-ios.yaml` 包含完整日常构建模板。复制为仓库根目录 `codemagic.yaml`，修改必要字段后提交。模板默认只上传，不自动送外部 Beta 审核或 App Store 审核。
+配套文件 `codemagic-ios.yaml` 包含完整日常构建模板。把其中的 `ios-testflight` 合并到根目录 `codemagic.yaml` 的 `workflows` 下（与 `ios-compile` 并列），修改必要字段后提交。模板默认只上传，不自动送外部 Beta 审核或 App Store 审核。
 
 ### 9.2 字段说明
 
@@ -480,7 +481,7 @@ publishing:
 - [ ] Apple Developer Program 已有效开通，团队与协议状态正常。
 - [ ] Bundle ID 和 App Store Connect 记录已创建，字段已记录。
 - [ ] ios 依赖和锁文件已提交，Capacitor 版本兼容。（已改好，待提交）
-- [ ] bootstrap 成功，iOS 工程已取回并保存到仓库。
+- [x] bootstrap 成功，iOS 工程已取回并保存到仓库。
 - [ ] Swift SleepAudio 已实现、注册并加入正确 target。（代码和接线脚本已写好，待云端编译）
 - [ ] 后台音频与原生计时正确实现。（代码已写好，待真机验收）
 - [x] Vite iOS 模式、版本显示和 HTTPS 地址校验已调整。
@@ -517,8 +518,8 @@ App 版本：________  构建号：________  iPhone 与 iOS：________
 
 本指南位于 `docs/deployment/ios-cloud/README.md`，两份配套配置在同目录的 `templates` 中：
 
-- [首次生成 iOS 工程](templates/codemagic-bootstrap.yaml)：在云端创建工程、接入 Swift 代码并做模拟器编译，输出可取回的源码 ZIP。当前根目录 `codemagic.yaml` 就是这一份。
-- [日常签名构建与上传](templates/codemagic-ios.yaml)：工程取回并完成签名配置后，复制为根目录 `codemagic.yaml`，替换集成名称、Bundle ID 和其他真实配置；不要直接拼接两个顶层 workflows。
+- [首次生成 iOS 工程](templates/codemagic-bootstrap.yaml)：在云端创建工程、接入 Swift 代码并做模拟器编译，输出可取回的源码 ZIP。工程已取回，这一份仅在需要从头重建时使用。
+- [日常签名构建与上传](templates/codemagic-ios.yaml)：完成签名配置后，把 `ios-testflight` 合并到根目录 `codemagic.yaml`，替换集成名称、Bundle ID 和其他真实配置；不要直接拼接两个顶层 workflows。
 
 iOS 相关代码：`apps/client/ios-native`（Swift 与图标）、`tools/ios-apply-native.mjs`（工程接线）、`tests/unit/ios-native.test.ts`（用 Capacitor 真实模板检查接线）。
 

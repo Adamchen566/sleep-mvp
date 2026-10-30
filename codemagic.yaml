@@ -1,6 +1,6 @@
 workflows:
-  ios-bootstrap:
-    name: Sleep iOS project bootstrap
+  ios-compile:
+    name: Sleep iOS compile check
     instance_type: mac_mini_m2
     max_build_duration: 45
     environment:
@@ -26,24 +26,17 @@ workflows:
           cd "$CM_BUILD_DIR"
           # The client build needs no install scripts, and skipping them avoids compiling the API's better-sqlite3.
           npm ci --ignore-scripts
-      - name: Generate iOS project once
+      - name: Build web and sync iOS
         script: |
           set -euo pipefail
           cd "$CM_BUILD_DIR"
           : "${VITE_API_BASE:?Set VITE_API_BASE in sleep_ios_public}"
-          test ! -d apps/client/ios
           npm run build --workspace @sleep/client -- --mode ios
           cd apps/client
-          npx cap add ios --packagemanager CocoaPods
           npx cap sync ios
-          node ../../tools/ios-apply-native.mjs
-          zip -r "$CM_BUILD_DIR/ios-bootstrap.zip" ios \
-            -x 'ios/App/Pods/*' 'ios/App/build/*' 'ios/App/App/public/*' 'ios/DerivedData/*'
       - name: Compile for the simulator without signing
         script: |
           set -euo pipefail
           cd "$CM_BUILD_DIR/apps/client/ios/App"
           xcodebuild -workspace App.xcworkspace -scheme App -configuration Debug \
             -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
-    artifacts:
-      - ios-bootstrap.zip
