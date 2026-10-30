@@ -31,6 +31,19 @@ for c in assets:
 for path in sorted((WORK/'supplements').glob('*/catalog.json')):
     c=load(path);url,sha,size=copy_asset(c['distribution'],c['content_id'])
     assets.append({'id':c['content_id'],'title':'Rob Marsden 访谈','subtitle':c['intro'],'kind':'interview','category':c['category'],'tags':['访谈','英语','艺术'],'assetUrl':url,'durationMs':round(c['distribution']['duration_seconds']*1000),'loop':False,'color':'#b1a3bb','symbol':'user','source':c['attribution'],'sourceUrl':c['source_url'],'licenseName':c['license'],'licenseUrl':c['license_url'],'sha256':sha,'bytes':size,'approval':APPROVAL,'qualityNotes':'用户批准用于App测试；历史试听记录仍为未进行。','manualOnly':True})
+# Editorial tier A sounds from the expanded library, admitted by the user on 2026-10-30 without per-item listening.
+TIER_A_APPROVAL={'status':'user_approved_for_app','date':'2026-10-30','quote':'先把a类都纳入app直接使用','basis':'editorial_tier_A','humanListeningClaimed':False,'humanFactReviewClaimed':False}
+TIER_A_SUBTITLES={'sound-insects-01':'夏夜田野里的虫鸣，远处偶有农机声','sound-car-01':'行驶中的车内，平稳的低频车噪','sound-ventilation-01':'稳定的通风机械底声','sound-rain-glass-01':'坐在车里，雨点打在挡风玻璃上','sound-rain-roof-01':'雨点落在车顶，均匀的敲击','sound-rain-tarp-01':'雨落进装满水的手推车，细碎的水声','sound-night-after-rain-01':'雨停后的夜晚，湿润安静的空气','sound-ocean-facing-01':'面朝大海，细碎的浪','sound-sea-waves-01':'一阵一阵起伏的海浪','sound-boat-cabin-01':'船舱前部，发动机的低沉轰鸣','sound-train-cabin-01':'列车车厢里平稳的行驶声','sound-brook-01':'细细的流水，作背景很稳定','sound-rain-roof-02':'更大一些的雨，落在车顶','sound-waves-beach-02':'远远的沙滩上，细浪一层层涌来','sound-mountain-stream-01':'山坡上的溪流，五分钟平稳流淌','sound-mountain-stream-02':'同一条溪流的另一段','sound-night-meadow-01':'夜间草地上的蟋蟀，偶有蛙声','sound-wind-indoor-01':'隔着窗户听屋外的风','sound-eurostar-tunnel-01':'隧道中行驶的列车，低沉平稳','sound-small-dam-01':'小水坝落水，持续的水声','asmr-purring-01':'猫咪趴在身边打呼噜','asmr-purring-02':'另一只猫的呼噜声','asmr-clock-01':'老式机械钟的滴答声'}
+APP_CATEGORY={'insects':'forest','night':'forest','waterfall':'stream'}
+HUM={'car','train','boat','ventilation'}
+library=load(WORK/'beta-120/library.json')['items'];screening={s['content_id']:s for s in load(WORK/'beta-120/声音客观筛查.json')['items']}
+present={c['id'] for c in assets}
+for c in library:
+    er=(screening.get(c['content_id']) or {}).get('editorial_review') or {}
+    if c['primary_group']!='sound' or not er.get('tier','').startswith('A') or c['content_id'] in present:continue
+    url,sha,size=copy_asset(c['distribution'],c['content_id']);category=APP_CATEGORY.get(c['category'],c['category'])
+    kind='noise' if c['category'] in HUM else 'asmr' if c['subgroup']=='asmr' else 'nature'
+    assets.append({'id':c['content_id'],'title':c['title'],'subtitle':TIER_A_SUBTITLES[c['content_id']],'kind':kind,'category':category,'tags':list(dict.fromkeys([c['category'],*c.get('keywords',[])])),'assetUrl':url,'durationMs':round(c['distribution']['duration_seconds']*1000),'loop':True,'color':colors.get(category,'#9aa3ad' if kind=='noise' else '#bbaf93'),'symbol':symbols.get(category,'noise' if kind!='nature' else 'forest'),'source':c['source']['attribution'],'sourceUrl':c['source'].get('url'),'licenseName':c['source'].get('license'),'licenseUrl':'https://creativecommons.org/publicdomain/zero/1.0/' if 'CC0' in (c['source'].get('license') or '') else None,'sha256':sha,'bytes':size,'approval':TIER_A_APPROVAL,'qualityNotes':'编辑分级A；尚无人逐条试听。试听要点：'+er.get('note',''),**({'manualOnly':True} if c['content_id']=='asmr-clock-01' else {})})
 drafts=[]
 for c in scripts:
     path=source_path(c['body_path']);raw=path.read_bytes()

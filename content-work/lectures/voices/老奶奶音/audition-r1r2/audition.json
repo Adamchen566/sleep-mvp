@@ -1,0 +1,106 @@
+{
+ "generated_at": "2026-10-30T18:23:40+11:00",
+ "texts": [
+  "出了长安，路渐渐进入河西走廊。这是一条夹在高山与沙漠之间的狭长地带。南边是祁连山，山顶的积雪到了夏天慢慢融化，雪水流下来，在山脚下汇成一条条小河，滋养出一片又一片的绿洲。",
+  "一七三三年，约翰·凯发明了飞梭。长安城外，银行的行长沿着长长的街道走着，重新数了数信上这几行字，数不清有多少重山。",
+  "\"你听见了吗？\"她压低声音说。窗外没有人，只有雨落在铁皮屋顶上，一下，又一下。过了很久，她才轻轻笑了：\"原来是你忘了关的收音机。\"",
+  "飞船的舷窗外，地球像一颗安静的蓝色弹珠。舱里的灯，一盏一盏地暗下来。你什么也不需要想。晚安。"
+ ],
+ "auditions": [
+  {
+   "label": "A",
+   "candidate": "lectures/voices/老奶奶音/candidates-r1/cand-03.wav",
+   "seconds": 65.9,
+   "measure": {
+    "f0_median_hz": 182,
+    "f0_p5_hz": 151,
+    "f0_p95_hz": 264,
+    "f0_range_st": 9.7,
+    "chars_per_min": 200,
+    "checks": {
+     "median": true,
+     "low": true,
+     "high": true,
+     "range": true
+    },
+    "score": 4
+   }
+  },
+  {
+   "label": "B",
+   "candidate": "lectures/voices/老奶奶音/candidates/cand-04.wav",
+   "seconds": 60.5,
+   "measure": {
+    "f0_median_hz": 184,
+    "f0_p5_hz": 149,
+    "f0_p95_hz": 244,
+    "f0_range_st": 8.5,
+    "chars_per_min": 217,
+    "checks": {
+     "median": true,
+     "low": true,
+     "high": true,
+     "range": true
+    },
+    "score": 4
+   }
+  },
+  {
+   "label": "C",
+   "candidate": "lectures/voices/老奶奶音/candidates/cand-08.wav",
+   "seconds": 60.8,
+   "measure": {
+    "f0_median_hz": 194,
+    "f0_p5_hz": 142,
+    "f0_p95_hz": 290,
+    "f0_range_st": 12.4,
+    "chars_per_min": 216,
+    "checks": {
+     "median": true,
+     "low": true,
+     "high": true,
+     "range": false
+    },
+    "score": 3
+   }
+  },
+  {
+   "label": "D",
+   "candidate": "lectures/voices/老奶奶音/candidates/cand-07.wav",
+   "seconds": 62.5,
+   "measure": {
+    "f0_median_hz": 179,
+    "f0_p5_hz": 151,
+    "f0_p95_hz": 236,
+    "f0_range_st": 7.7,
+    "chars_per_min": 211,
+    "checks": {
+     "median": true,
+     "low": true,
+     "high": true,
+     "range": true
+    },
+    "score": 4
+   }
+  },
+  {
+   "label": "E",
+   "candidate": "lectures/voices/老奶奶音/candidates/cand-02.wav",
+   "seconds": 61.9,
+   "measure": {
+    "f0_median_hz": 168,
+    "f0_p5_hz": 139,
+    "f0_p95_hz": 213,
+    "f0_range_st": 7.4,
+    "chars_per_min": 213,
+    "checks": {
+     "median": true,
+     "low": true,
+     "high": true,
+     "range": true
+    },
+    "score": 4
+   }
+  }
+ ]
+}

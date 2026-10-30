@@ -18,6 +18,7 @@ class SoundReviewServerTest(unittest.TestCase):
         t = Path(cls.tmp.name)
         server.DATA, server.REVIEWS, server.HISTORY = t, t / 'reviews.json', t / 'history.jsonl'
         server.ENVELOPES, server.EXPORT_DIR = t / 'env', t / 'export'
+        server.SPOKEN_REVIEWS, server.SPOKEN_HISTORY, server.SPECTROGRAMS = t / 'spoken.json', t / 'spoken.jsonl', t / 'spec'
         cls.httpd = ThreadingHTTPServer(('127.0.0.1', 0), server.Handler)
         cls.base = f'http://127.0.0.1:{cls.httpd.server_address[1]}'
         threading.Thread(target=cls.httpd.serve_forever, daemon=True).start()
@@ -123,6 +124,65 @@ class SoundReviewServerTest(unittest.TestCase):
         r, env = self.get('/api/envelope/noise-pink-01')
         self.assertEqual(env['step_seconds'], 0.25)
         self.assertGreater(len(env['db']), 400)
+
+
+    # ---------- spoken content ----------
+    def spoken(self, decision='needs_work', **kw):
+        x = next(i for i in self.get('/api/spoken')[1]['items'] if i['content_id'] == 'lecture-history-silkroad-01' and i['version'] == '甜妹音')
+        body = dict(content_id=x['content_id'], version=x['version'], distribution_sha256=x['audio']['sha256'], reviewer='测试', decision=decision, checks={}, segment_notes=[], notes='')
+        body.update(kw)
+        return self.post('/api/spoken/review', body)
+
+    def test_spoken_list_and_timeline(self):
+        items = self.get('/api/spoken')[1]['items']
+        self.assertTrue(any(i['version'] is None for i in items))  # scripts without audio are still listed
+        r, d = self.get('/api/spoken/detail?id=lecture-history-silkroad-01&v=%E7%94%9C%E5%A6%B9%E9%9F%B3')
+        segs = d['segments']
+        self.assertGreater(len(segs), 10)
+        self.assertTrue(all(a['end'] <= b['start'] for a, b in zip(segs, segs[1:])))
+        self.assertLess(abs(d['duration'] - segs[-1]['end']), 10)
+        self.assertIn('事实核查', d['docs']['facts'])
+
+    def test_spectrogram_png(self):
+        r, body = self.get('/api/spoken/spectrogram?id=lecture-history-silkroad-01&v=%E7%94%9C%E5%A6%B9%E9%9F%B3')
+        self.assertEqual(r.headers['Content-Type'], 'image/png')
+        self.assertEqual(body[1:4], b'PNG')
+
+    def test_spoken_save_and_rules(self):
+        status, res = self.spoken(segment_notes=[dict(segment_id='003', time=10.0, severity='fix', text='读音')])
+        self.assertEqual(status, 200)
+        self.assertEqual(res['review']['segment_notes'][0]['segment_id'], '003')
+        status, res = self.spoken('approved')
+        self.assertEqual(status, 422)
+        self.assertTrue(any('完整听完' in e for e in res['errors']))
+        checks = dict.fromkeys(server.SPOKEN_CHECKS, True)
+        status, res = self.spoken('approved', checks=checks, segment_notes=[dict(segment_id='003', severity='fix', text='读音')])
+        self.assertEqual(status, 422)
+        status, res = self.spoken('approved', checks=checks)
+        self.assertEqual(status, 200)
+        r, hist = self.get('/api/spoken/history?id=lecture-history-silkroad-01&v=%E7%94%9C%E5%A6%B9%E9%9F%B3')
+        self.assertEqual(hist[-1]['decision'], 'approved')
+
+    def test_spoken_changed_audio_rejected(self):
+        status, res = self.spoken(distribution_sha256='0' * 64)
+        self.assertEqual(status, 422)
+
+
+    def test_spoken_open_rejects_unknown(self):
+        # Valid requests would launch a desktop program, so only the refusal paths are tested here.
+        status, res = self.post('/api/spoken/open', dict(content_id='no-such-id', version='甜妹音', what='script'))
+        self.assertEqual(status, 422)
+        status, res = self.post('/api/spoken/open', dict(content_id='lecture-history-silkroad-01', version='甜妹音', what='../../x'))
+        self.assertEqual(status, 422)
+        status, res = self.post('/api/spoken/open', dict(content_id='story-healing-snow-bakery-01', version=None, what='audio'))
+        self.assertEqual(status, 422)
+
+    def test_spoken_items_have_script_path(self):
+        items = self.get('/api/spoken')[1]['items']
+        x = next(i for i in items if i['content_id'] == 'lecture-history-silkroad-01')
+        self.assertTrue(x['script_path'].startswith('lectures/scripts/'))
+        r, body = self.get('/evidence/' + urllib.request.quote(x['script_path']))
+        self.assertEqual(r.status, 200)
 
 
 if __name__ == '__main__':

@@ -5,7 +5,7 @@
 from pathlib import Path
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlparse, unquote, parse_qs
-import json, sys, os, re, threading, subprocess, datetime, hashlib, argparse, webbrowser, collections
+import json, sys, os, re, socket, threading, subprocess, datetime, hashlib, argparse, webbrowser, collections
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]  # content-work
@@ -19,6 +19,12 @@ REVIEWS = DATA / '审核记录.json'
 HISTORY = DATA / 'history.jsonl'
 ENVELOPES = DATA / 'envelopes'
 EXPORT_DIR = ROOT / 'beta-120/审核后导出'
+APP_CATALOG = ROOT.parent / 'apps/client/public/content-test/catalog.json'
+LECTURES = ROOT / 'lectures'
+SPOKEN_INDEX = LECTURES / 'index.json'
+SPOKEN_REVIEWS = DATA / '人声审核记录.json'
+SPOKEN_HISTORY = DATA / 'spoken-history.jsonl'
+SPECTROGRAMS = DATA / 'spectrograms'
 STATIC = HERE / 'static'
 DECISIONS = ('approved', 'needs_work', 'rejected')
 AUDIO_TYPES = {'.mp3': 'audio/mpeg', '.wav': 'audio/wav', '.flac': 'audio/flac', '.ogg': 'audio/ogg', '.m4a': 'audio/mp4'}
@@ -87,10 +93,15 @@ def inside_root(rel):
     return p if p.is_relative_to(ROOT.resolve()) and p.is_file() else None
 
 
-def slim(x, s, r):
+def app_assets():
+    return {a['id']: a for a in cached(APP_CATALOG, {'assets': []}).get('assets', [])}
+
+
+def slim(x, s, r, app=None):
     d, q, src = x['distribution'], x['qa'], x['source']
     er = (s or {}).get('editorial_review') or {}
     return dict(
+        app=dict(status=(app.get('approval') or {}).get('status'), same_audio=app.get('sha256') == d['sha256']) if app else None,
         content_id=x['content_id'], title=x['title'], intro=x.get('intro', ''), primary_group=x['primary_group'], subgroup=x['subgroup'],
         category=x['category'], keywords=x.get('keywords', []), material_status=x['material_status'], duration_seconds=x['duration_seconds'],
         audio=dict(path=d['path'], sha256=d['sha256'], channels=d.get('channels'), sample_rate=d.get('sample_rate')),
@@ -106,14 +117,17 @@ def slim(x, s, r):
 
 def envelope(item):
     """0.25s RMS envelope in dBFS, cached by audio hash."""
-    sha = item['distribution']['sha256']
+    return envelope_of(ROOT / item['distribution']['path'], item['distribution']['sha256'])
+
+
+def envelope_of(path, sha):
     cache = ENVELOPES / f'{sha}.json'
     hit = read_json(cache)
     if hit:
         return hit
     import numpy as np
     sr = 4000
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(ROOT / item['distribution']['path']), '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-'],
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(path), '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-'],
                          check=True, capture_output=True).stdout
     m = np.frombuffer(raw, dtype=np.float32)
     n = sr // 4
@@ -158,6 +172,179 @@ def humanize(e):
         if e.startswith(prefix):
             return prefix.rstrip(':') + '：' + NAMES.get(e[len(prefix):], e[len(prefix):])
     return e
+
+
+SPOKEN_CHECKS = dict(full_listened='完整听完', ai_disclosure='AI声明', pronunciation='读音', no_skip_repeat='无漏读重复',
+                     pacing='语速停顿', audio_clean='音质', content_ok='内容核查', sleep_fit='睡前适配')
+SEVERITIES = ('fix', 'note')
+KIND_NAMES = dict(lecture='睡前讲堂', story='故事', dialogue='对谈', journey='慢旅行')
+
+
+def file_sha(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest() if p.is_file() else None
+
+
+def lecture_path(rel):
+    """index.json paths are relative to lectures/; audio paths are relative to content-work."""
+    return (LECTURES / rel) if rel else None
+
+
+def spoken_index():
+    return cached(SPOKEN_INDEX, [])
+
+
+def spoken_key(cid, version):
+    return f'{cid}::{version}'
+
+
+def load_spoken_reviews():
+    data = read_json(SPOKEN_REVIEWS, None) or dict(schema_version=1, reviews=[])
+    return {spoken_key(r['content_id'], r['version']): r for r in data['reviews']}
+
+
+def save_spoken_reviews(records):
+    write_json(SPOKEN_REVIEWS, dict(schema_version=1, updated_at=now(),
+                                    reviews=sorted(records.values(), key=lambda r: (r['content_id'], r['version']))))
+
+
+def spoken_version(cid, version):
+    x = next((i for i in spoken_index() if i['content_id'] == cid), None)
+    return x, ((x or {}).get('audio') or {}).get(version)
+
+
+def spoken_list():
+    reviews, out = load_spoken_reviews(), []
+    for x in spoken_index():
+        base = dict(content_id=x['content_id'], title=x['title'], kind=x.get('kind'), form=x.get('form') or x.get('genre') or KIND_NAMES.get(x.get('kind'), x.get('kind')),
+                    genre=x.get('genre'), clc=x.get('clc'), clc_name=x.get('clc_name'), stimulation=x.get('stimulation'),
+                    han_chars=x.get('han_chars'), estimated_minutes=x.get('estimated_minutes'), status=x.get('status'),
+                    script_path=display(lecture_path(x['script_path'])) if x.get('script_path') else None,
+                    default_recommendation=x.get('default_recommendation', True))
+        versions = x.get('audio') or {}
+        if not versions:
+            out.append(dict(base, version=None, voices=None, audio=None, review=None, review_stale=False))
+        for v, a in versions.items():
+            dist = a.get('distribution') or {}
+            r = reviews.get(spoken_key(x['content_id'], v))
+            out.append(dict(base, version=v, voices=a.get('voices') or {'旁白': v},
+                            audio=dict(path=dist.get('path'), sha256=dist.get('sha256'), duration_minutes=a.get('duration_minutes'),
+                                       lufs=a.get('integrated_lufs'), flagged=a.get('flagged_segments'), status=a.get('status')),
+                            review=r, review_stale=bool(r) and r.get('distribution_sha256') != dist.get('sha256')))
+    return out
+
+
+def read_text(p):
+    return p.read_text(encoding='utf-8-sig') if p and p.is_file() else None
+
+
+def spoken_detail(cid, version):
+    x, a = spoken_version(cid, version)
+    if not x:
+        return None
+    script = lecture_path(x.get('script_path'))
+    docs = {k: read_text(lecture_path(x.get(f'{k}_path'))) for k in ('facts', 'review', 'shownotes')}
+    out = dict(content_id=cid, version=version, script=read_text(script), script_sha256=file_sha(script), docs=docs, segments=[], warnings=[])
+    if not a:
+        return out
+    segs = read_json(ROOT / a['workdir'] / 'segments.json', {}) or {}
+    man = read_json(ROOT / a['manifest'], {}) or {}
+    speech = {s['id']: s for s in man.get('segments', [])}
+    flagged = {}
+    for f in man.get('flagged_segments') or []:
+        if isinstance(f, dict):
+            flagged[f.get('id')] = '；'.join(f.get('flags') or []) or '工具标记'
+        else:
+            flagged[str(f)] = '工具标记'
+    # The master is head silence + each segment + its pause + tail silence; rebuild the timeline from that.
+    t = segs.get('head_silence_s', 0.0)
+    for s in segs.get('segments', []):
+        m = speech.get(s['id'], {})
+        dur = m.get('speech_seconds', 0.0)
+        out['segments'].append(dict(id=s['id'], start=round(t, 2), end=round(t + dur, 2), text=s['text'], part=s.get('part'),
+                                    speaker=s.get('speaker'), paragraph=s.get('paragraph'), chars_per_min=m.get('chars_per_min'),
+                                    flag=flagged.get(s['id'])))
+        t += dur + s.get('pause_after_s', 0.0)
+    out.update(duration=man.get('duration_seconds'), median_chars_per_min=man.get('median_chars_per_min'),
+               part_median_chars_per_min=man.get('part_median_chars_per_min'), voices=a.get('voices') or {'旁白': version})
+    if man.get('script_sha256') and out['script_sha256'] and man['script_sha256'] != out['script_sha256']:
+        out['warnings'].append('讲稿在这版配音之后被修改过，音频和稿子可能对不上')
+    out['warnings'] += [str(w) for w in man.get('warnings') or []]
+    return out
+
+
+def spectrogram(cid, version, start=None, dur=30):
+    """Spectrogram PNG (0–8 kHz, log frequency), cached by audio hash.
+    Without start: the whole episode as an overview strip. With start: a dur-second close-up window."""
+    x, a = spoken_version(cid, version)
+    dist = (a or {}).get('distribution') or {}
+    if not dist.get('sha256'):
+        return None
+    look = 'aresample=16000,showspectrumpic=s={}:legend=0:color=viridis:scale=cbrt:fscale=log'
+    if start is None:
+        p, args, size = SPECTROGRAMS / f"{dist['sha256']}-v2.png", [], '1800x120'
+    else:
+        start = max(0, int(float(start)))
+        p, args, size = SPECTROGRAMS / f"{dist['sha256']}-{start}-{dur}.png", ['-ss', str(start), '-t', str(dur)], '1200x200'
+    if not p.exists():
+        p.parent.mkdir(parents=True, exist_ok=True)
+        tmp = p.with_name(p.stem + '.tmp.png')
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', *args, '-i', str(ROOT / dist['path']), '-lavfi', look.format(size), str(tmp)],
+                       check=True, capture_output=True)
+        os.replace(tmp, p)
+    return p
+
+
+def open_target(cid, version, what):
+    """Open a known file of this item with the system's default program. Only paths from the index, only inside content-work."""
+    x, a = spoken_version(cid, version)
+    if not x:
+        return None, '未知的人声内容'
+    audio = ROOT / a['distribution']['path'] if a and (a.get('distribution') or {}).get('path') else None
+    script = lecture_path(x.get('script_path'))
+    p = {'script': script, 'audio': audio, 'folder': audio or script}.get(what)
+    if not p:
+        return None, '这一项没有对应的文件' if what in ('script', 'audio', 'folder') else '未知的打开方式'
+    p = p.resolve()
+    if not p.is_relative_to(ROOT.resolve()) or not p.is_file():
+        return None, '文件不存在：' + display(p)
+    if os.name == 'nt':
+        if what == 'folder':
+            subprocess.Popen(['explorer', '/select,', str(p)])
+        else:
+            os.startfile(str(p))
+    else:
+        subprocess.Popen(['open' if sys.platform == 'darwin' else 'xdg-open', str(p.parent if what == 'folder' else p)])
+    return display(p), None
+
+
+def validate_spoken(body):
+    cid, version = body.get('content_id'), body.get('version')
+    x, a = spoken_version(cid, version)
+    if not a:
+        return None, ['未知的人声内容或配音版本']
+    dist = a.get('distribution') or {}
+    errors = []
+    if body.get('decision') not in DECISIONS:
+        errors.append('审核结论无效')
+    if not str(body.get('reviewer', '')).strip():
+        errors.append('请填写审核人')
+    if body.get('distribution_sha256') != dist.get('sha256'):
+        errors.append('音频文件已变化，请刷新后重新试听')
+    notes = []
+    for n in body.get('segment_notes') or []:
+        if isinstance(n, dict) and str(n.get('text', '')).strip():
+            notes.append(dict(segment_id=str(n.get('segment_id', '')), time=n.get('time'), severity=n.get('severity') if n.get('severity') in SEVERITIES else 'note',
+                              text=str(n['text']).strip()))
+    record = dict(content_id=cid, version=version, distribution_sha256=dist.get('sha256'),
+                  script_sha256=file_sha(lecture_path(x.get('script_path'))), reviewer=str(body.get('reviewer', '')).strip(),
+                  reviewed_at=now(), decision=body.get('decision'), checks={k: (body.get('checks') or {}).get(k) is True for k in SPOKEN_CHECKS},
+                  segment_notes=notes, notes=str(body.get('notes', '')).strip(),
+                  listening=body.get('listening') if isinstance(body.get('listening'), dict) else None, tool='spoken_review')
+    if not errors and record['decision'] == 'approved':
+        errors += [f'未确认：{SPOKEN_CHECKS[k]}' for k, v in record['checks'].items() if not v]
+        if any(n['severity'] == 'fix' for n in notes):
+            errors.append('还有标为"需修改"的片段问题，不能通过')
+    return record, errors
 
 
 def run_rescan():
@@ -241,18 +428,41 @@ class Handler(BaseHTTPRequestHandler):
         url = urlparse(self.path)
         path = url.path
         try:
-            if path in ('/', '/index.html'):
+            if content.handle_get(self, path, {k: v[0] for k, v in parse_qs(url.query).items()}):
+                return
+            if path in ('/', '/index.html', '/sound'):
                 return self.send_file(STATIC / 'index.html', STATIC_TYPES['.html'], {'Cache-Control': 'no-store'})
+            if path in ('/spoken', '/spoken.html'):
+                return self.send_file(STATIC / 'spoken.html', STATIC_TYPES['.html'], {'Cache-Control': 'no-store'})
+            if path == '/api/spoken':
+                return self.send_json(dict(reviews_file=display(SPOKEN_REVIEWS), items=spoken_list()))
+            q = {k: v[0] for k, v in parse_qs(url.query).items()}
+            if path == '/api/spoken/detail':
+                d = spoken_detail(q.get('id'), q.get('v'))
+                return self.send_json(d) if d else self.send_error(404)
+            if path == '/api/spoken/envelope':
+                x, a = spoken_version(q.get('id'), q.get('v'))
+                dist = (a or {}).get('distribution') or {}
+                return self.send_json(envelope_of(ROOT / dist['path'], dist['sha256'])) if dist.get('sha256') else self.send_error(404)
+            if path == '/api/spoken/spectrogram':
+                p = spectrogram(q.get('id'), q.get('v'), q.get('start'))
+                return self.send_file(p, 'image/png', {'Cache-Control': 'max-age=86400'}) if p else self.send_error(404)
+            if path == '/api/spoken/history':
+                key, rows = spoken_key(q.get('id'), q.get('v')), []
+                if SPOKEN_HISTORY.exists():
+                    rows = [r for r in map(json.loads, SPOKEN_HISTORY.read_text(encoding='utf-8').splitlines())
+                            if spoken_key(r.get('content_id'), r.get('version')) == key]
+                return self.send_json(rows[-20:])
             if path.startswith('/static/'):
                 p = (STATIC / path[len('/static/'):]).resolve()
                 if p.is_relative_to(STATIC) and p.is_file() and p.suffix in STATIC_TYPES:
                     return self.send_file(p, STATIC_TYPES[p.suffix], {'Cache-Control': 'no-store'})
                 return self.send_error(404)
             if path == '/api/library':
-                items, scr, reviews = library_items(), screening_items(), load_reviews()
+                items, scr, reviews, app = library_items(), screening_items(), load_reviews(), app_assets()
                 lib = cached(LIBRARY, {})
                 return self.send_json(dict(date=lib.get('date'), targets=lib.get('targets'), reviews_file=display(REVIEWS),
-                                           items=[slim(x, scr.get(cid), reviews.get(cid)) for cid, x in items.items()]))
+                                           items=[slim(x, scr.get(cid), reviews.get(cid), app.get(cid)) for cid, x in items.items()]))
             if path.startswith('/api/envelope/'):
                 item = library_items().get(unquote(path.rsplit('/', 1)[1]))
                 return self.send_json(envelope(item)) if item else self.send_error(404)
@@ -285,6 +495,8 @@ class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
         path = urlparse(self.path).path
         try:
+            if content.handle_post(self, path):
+                return
             if path == '/api/review':
                 body = self.body()
                 with lock:
@@ -297,6 +509,23 @@ class Handler(BaseHTTPRequestHandler):
                     save_reviews(records)
                     HISTORY.parent.mkdir(parents=True, exist_ok=True)
                     with HISTORY.open('a', encoding='utf-8') as f:
+                        f.write(json.dumps(record, ensure_ascii=False) + '\n')
+                return self.send_json(dict(ok=True, review=record))
+            if path == '/api/spoken/open':
+                body = self.body()
+                shown, err = open_target(body.get('content_id'), body.get('version'), body.get('what'))
+                return self.send_json(dict(ok=True, path=shown)) if shown else self.send_json(dict(ok=False, errors=[err]), 422)
+            if path == '/api/spoken/review':
+                body = self.body()
+                with lock:
+                    record, errors = validate_spoken(body)
+                    if errors:
+                        return self.send_json(dict(ok=False, errors=errors), 422)
+                    records = load_spoken_reviews()
+                    records[spoken_key(record['content_id'], record['version'])] = record
+                    save_spoken_reviews(records)
+                    SPOKEN_HISTORY.parent.mkdir(parents=True, exist_ok=True)
+                    with SPOKEN_HISTORY.open('a', encoding='utf-8') as f:
                         f.write(json.dumps(record, ensure_ascii=False) + '\n')
                 return self.send_json(dict(ok=True, review=record))
             if path == '/api/import':
@@ -338,10 +567,20 @@ class Handler(BaseHTTPRequestHandler):
             self.send_json(dict(ok=False, errors=[str(e)]), 500)
 
 
+class Server(ThreadingHTTPServer):
+    # On Windows SO_REUSEADDR lets a second copy bind the same port, and requests then hit whichever copy answers.
+    allow_reuse_address = os.name != 'nt'
+
+    def server_bind(self):
+        if os.name == 'nt':
+            self.socket.setsockopt(socket.SOL_SOCKET, socket.SO_EXCLUSIVEADDRUSE, 1)
+        super().server_bind()
+
+
 def serve(port, open_browser=True):
     for p in range(port, port + 20):
         try:
-            httpd = ThreadingHTTPServer(('127.0.0.1', p), Handler)
+            httpd = Server(('127.0.0.1', p), Handler)
             break
         except OSError:
             continue
@@ -356,6 +595,11 @@ def serve(port, open_browser=True):
     except KeyboardInterrupt:
         pass
     return httpd
+
+
+sys.path.insert(0, str(HERE))
+import content  # noqa: E402  “内容总览”页（/ 与 /content），见 content.py
+content.install(sys.modules[__name__])
 
 
 if __name__ == '__main__':

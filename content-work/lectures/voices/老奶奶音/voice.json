@@ -1,0 +1,94 @@
+{
+ "name": "老奶奶音",
+ "variant": "第3轮：七十五岁、满头白发、搂着小孙女（用户选定 F，直接设计模式）",
+ "profile": "../老奶奶音.md",
+ "language": "Chinese",
+ "design": {
+  "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "instruct": "A very kind grandmother in her mid-seventies with white hair, speaking Mandarin Chinese. Her voice is clearly elderly: soft, a little hoarse and breathy, relaxed and warm, unmistakably an old woman. She is tucking her little granddaughter into bed and telling her an old story in a slow, gentle, loving whisper-soft voice, always smiling, full of tenderness. Very slow and calm. Not a male voice, not deep, not shrill, no obvious trembling, nothing spooky, no excitement.",
+  "ref_text": "乖乖，闭上眼睛，奶奶给你讲个故事。从前啊，山脚下有个小村子，村口有一棵老槐树。夏天的晚上，大家就坐在树底下乘凉，听老人讲以前的事。",
+  "candidates": 6,
+  "seed": 20261333,
+  "history": [
+   {
+    "round": 1,
+    "variant": "主版本：被窝里的老故事",
+    "instruct": "六十多岁的慈祥老奶奶，声音温暖柔和，略带一点沙哑和岁月感，音调中等，像在睡前躺在孙子孙女身边，慢悠悠地讲一个很老很老的故事。说话很轻、很慢，语气慈爱，带着笑意，让人觉得特别安心。语调平稳，句尾轻轻落下。不要声音发抖，不要气喘，不要含糊，不要尖细，不要阴森神秘，不要气泡音，不要激动。",
+    "result": "03号4/4（172 Hz，168字/分）；01/04/05号低到83–94 Hz，接近男声"
+   },
+   {
+    "round": 2,
+    "variant": "变体B：摇着蒲扇的外婆（写明\"女性长辈\"、\"不要低沉\"）",
+    "instruct": "六十五岁左右的外婆，声音温和、慈祥，带一点轻轻的沙哑，音调中等，是一位女性长辈的声音，像夏天的夜里坐在院子里，一边摇着蒲扇，一边给孩子讲以前的事情。说话不紧不慢，语气平和亲切，偶尔轻轻地笑一下。语调平稳，每句话的结尾都轻轻收住。不要发抖，不要含糊，不要尖细，不要低沉，不要阴森，不要气泡音。",
+    "result": "不再出现接近男声的候选；04、08号4/4；07号最平稳最慢"
+   },
+   {
+    "round": "试音1",
+    "result": "A–E 五段试音用户都不满意：听不出老奶奶，也不够慈祥，要更年长"
+   },
+   {
+    "round": 3,
+    "variant": "七十五岁、满头白发、搂着小孙女（中文）",
+    "instruct": "七十五岁左右的老奶奶，满头白发，是一位非常慈祥的女性长辈。嗓音明显苍老，有些沙哑，气声多一点，音色松弛柔软，一听就是上了年纪的老人家。她搂着小孙女，在被窝边慢声细语地讲故事，语气特别疼爱、特别温柔，总是带着笑。说话很慢，每句话都轻轻的。不要男声，不要低沉，不要尖细，不要明显发抖，不要阴森，不要激动。",
+    "result": "语速明显变慢（110–176字/分）；04号4/4（167 Hz）"
+   },
+   {
+    "round": 4,
+    "variant": "英文描述：mid-seventies grandmother tucking granddaughter in",
+    "instruct": "A very kind grandmother in her mid-seventies with white hair, speaking Mandarin Chinese. Her voice is clearly elderly: soft, a little hoarse and breathy, relaxed and warm, unmistakably an old woman. She is tucking her little granddaughter into bed and telling her an old story in a slow, gentle, loving whisper-soft voice, always smiling, full of tenderness. Very slow and calm. Not a male voice, not deep, not shrill, no obvious trembling, nothing spooky, no excitement.",
+    "result": "02/03/04号4/4，语速105–151字/分"
+   },
+   {
+    "round": "方法对比",
+    "result": "F、G原声好，克隆试音全部不好；直接设计朗读（每段同一描述同一种子）节奏约132字/分，用户选 F"
+   }
+  ]
+ },
+ "identity": {
+  "audio": "identity.wav",
+  "text": "identity.txt",
+  "chosen_from": {
+   "round": 3,
+   "candidate": 4,
+   "seed": 20261237,
+   "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "picked_at": "2026-10-30T20:14:10+11:00",
+   "confirmed_by_user_at": "2026-10-30T20:14:10+11:00",
+   "shortlist_label": "F",
+   "sha256": "5be30cec69fa4ade0ee5c8897938713c20c96476127609b94d0d9c444534fba7",
+   "note": "用户选定 F（第3轮04号），并选择直接设计模式；identity.wav 只作为音色参照存档"
+  }
+ },
+ "clone": {
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "seed": 1033,
+  "generate_kwargs": {}
+ },
+ "targets": {
+  "f0_median_hz": [
+   145,
+   195
+  ],
+  "f0_p5_min_hz": 105,
+  "f0_p95_max_hz": 280,
+  "f0_range_st": [
+   6,
+   13
+  ]
+ },
+ "shortlist": {
+  "A": "candidates-r1/cand-03.wav",
+  "B": "candidates-r2/cand-04.wav",
+  "C": "candidates-r2/cand-08.wav",
+  "D": "candidates-r2/cand-07.wav",
+  "E": "candidates-r2/cand-02.wav"
+ },
+ "targets_note": "第3轮起按用户要求\"更年长\"放宽并下移",
+ "mode": "design",
+ "mode_note": "用户比较后选择\"直接设计\"：克隆会丢掉老奶奶慢悠悠、疼爱的说话方式，直接用 VoiceDesign 每段同一描述同一种子生成更接近原声",
+ "design_narration": {
+  "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "instruct": "七十五岁左右的老奶奶，满头白发，是一位非常慈祥的女性长辈。嗓音明显苍老，有些沙哑，气声多一点，音色松弛柔软，一听就是上了年纪的老人家。她搂着小孙女，在被窝边慢声细语地讲故事，语气特别疼爱、特别温柔，总是带着笑。说话很慢，每句话都轻轻的。不要男声，不要低沉，不要尖细，不要明显发抖，不要阴森，不要激动。",
+  "seed": 20261237
+ }
+}

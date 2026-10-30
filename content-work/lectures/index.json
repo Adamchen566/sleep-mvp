@@ -783,5 +783,63 @@
     "human_reviewer": null
    }
   }
+ },
+ {
+  "content_id": "dialogue-life-librarian-canal-01",
+  "title": "周岚：在图书馆待了三十年，然后去走一条河",
+  "kind": "dialogue",
+  "form": "人生访谈",
+  "series": "睡前讲堂",
+  "category": "G",
+  "clc": "G",
+  "clc_name": "文化、科学、教育、体育",
+  "tags": [
+   "人生访谈",
+   "图书馆",
+   "运河",
+   "行走",
+   "读书"
+  ],
+  "language": "zh-CN",
+  "roles": [
+   "主持",
+   "嘉宾"
+  ],
+  "role_char_share": {
+   "主持": 0.15,
+   "嘉宾": 0.85
+  },
+  "voices": null,
+  "han_chars": 6210,
+  "phase_char_share": {
+   "入场": 0.04,
+   "主体": 0.87,
+   "渐弱": 0.1
+  },
+  "chapters": [
+   "第一部分　一本没有开头的书",
+   "第二部分　图书馆的三十年",
+   "第三部分　沿着一条河走",
+   "第四部分　现在",
+   "尾声　运河边的夜晚"
+  ],
+  "estimated_minutes": 34.3,
+  "estimate_note": "按已配对谈实测整体每分钟约181字估算；嘉宾声音不同时会有出入，以TTS实测为准",
+  "stimulation": 1,
+  "default_recommendation": true,
+  "script_path": "scripts/G-文化教育/dialogue-life-librarian-canal-01.txt",
+  "facts_path": "scripts/G-文化教育/dialogue-life-librarian-canal-01.facts.md",
+  "shownotes_path": "scripts/G-文化教育/dialogue-life-librarian-canal-01.shownotes.md",
+  "sha256": "8410bf56f77533e05920c0b42d0ba6b037a7bfe233a477c9b71e7a0eae89c665",
+  "generation": "Claude Opus 5.5（Claude Code），2026-10-30；参考用户喜欢的人生访谈播客的形式，人物与经历均为虚构",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio": null,
+  "preferred_casting_note": "用户偏好两位女声；建议等御姐音做好后试 主持=甜妹音、嘉宾=御姐音",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 和 【角色】 都单独成行，TTS前剔除；【角色】标记换人"
  }
 ]

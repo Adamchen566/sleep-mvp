@@ -1,0 +1,168 @@
+{
+ "generated_at": "2026-10-30T17:58:46+11:00",
+ "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "instruct": "三十岁左右的女性，像一位温柔可靠的姐姐，夜里坐在床边陪你说话，哄你慢慢睡着。声音温暖醇和，音调中等，成熟从容，说话很轻、很慢，语气安稳，让人觉得什么都不用担心。语调平稳，句尾轻轻落下。不要低沉，不要沙哑，不要气泡音，不要性感，不要耳语，不要撒娇，不要激动。",
+ "ref_text": "这封信来自一位住在海边的听众。她说，每天晚上睡觉之前，她都会打开窗户，听一会儿海浪的声音。今天，我们就从这片海说起。",
+ "candidates": [
+  {
+   "candidate": 1,
+   "file": "cand-01.wav",
+   "seed": 20261233,
+   "seconds": 18.6,
+   "measure": {
+    "f0_median_hz": 172,
+    "f0_p5_hz": 99,
+    "f0_p95_hz": 208,
+    "f0_range_st": 12.8,
+    "chars_per_min": 179,
+    "checks": {
+     "median": false,
+     "low": false,
+     "high": true,
+     "range": false
+    },
+    "score": 1
+   }
+  },
+  {
+   "candidate": 2,
+   "file": "cand-02.wav",
+   "seed": 20261234,
+   "seconds": 15.8,
+   "measure": {
+    "f0_median_hz": 180,
+    "f0_p5_hz": 144,
+    "f0_p95_hz": 218,
+    "f0_range_st": 7.1,
+    "chars_per_min": 221,
+    "checks": {
+     "median": false,
+     "low": true,
+     "high": true,
+     "range": true
+    },
+    "score": 3
+   }
+  },
+  {
+   "candidate": 3,
+   "file": "cand-03.wav",
+   "seed": 20261235,
+   "seconds": 18.1,
+   "measure": {
+    "f0_median_hz": 181,
+    "f0_p5_hz": 140,
+    "f0_p95_hz": 213,
+    "f0_range_st": 7.3,
+    "chars_per_min": 188,
+    "checks": {
+     "median": false,
+     "low": false,
+     "high": true,
+     "range": true
+    },
+    "score": 2
+   }
+  },
+  {
+   "candidate": 4,
+   "file": "cand-04.wav",
+   "seed": 20261236,
+   "seconds": 19.0,
+   "measure": {
+    "f0_median_hz": 176,
+    "f0_p5_hz": 87,
+    "f0_p95_hz": 221,
+    "f0_range_st": 16.1,
+    "chars_per_min": 164,
+    "checks": {
+     "median": false,
+     "low": false,
+     "high": true,
+     "range": false
+    },
+    "score": 1
+   }
+  },
+  {
+   "candidate": 5,
+   "file": "cand-05.wav",
+   "seed": 20261237,
+   "seconds": 15.7,
+   "measure": {
+    "f0_median_hz": 215,
+    "f0_p5_hz": 151,
+    "f0_p95_hz": 323,
+    "f0_range_st": 13.2,
+    "chars_per_min": 202,
+    "checks": {
+     "median": true,
+     "low": true,
+     "high": false,
+     "range": false
+    },
+    "score": 2
+   }
+  },
+  {
+   "candidate": 6,
+   "file": "cand-06.wav",
+   "seed": 20261238,
+   "seconds": 14.7,
+   "measure": {
+    "f0_median_hz": 184,
+    "f0_p5_hz": 142,
+    "f0_p95_hz": 247,
+    "f0_range_st": 9.6,
+    "chars_per_min": 220,
+    "checks": {
+     "median": false,
+     "low": true,
+     "high": true,
+     "range": true
+    },
+    "score": 3
+   }
+  },
+  {
+   "candidate": 7,
+   "file": "cand-07.wav",
+   "seed": 20261239,
+   "seconds": 16.5,
+   "measure": {
+    "f0_median_hz": 190,
+    "f0_p5_hz": 164,
+    "f0_p95_hz": 240,
+    "f0_range_st": 6.6,
+    "chars_per_min": 186,
+    "checks": {
+     "median": true,
+     "low": true,
+     "high": true,
+     "range": true
+    },
+    "score": 4
+   }
+  },
+  {
+   "candidate": 8,
+   "file": "cand-08.wav",
+   "seed": 20261240,
+   "seconds": 17.0,
+   "measure": {
+    "f0_median_hz": 191,
+    "f0_p5_hz": 145,
+    "f0_p95_hz": 245,
+    "f0_range_st": 9.1,
+    "chars_per_min": 181,
+    "checks": {
+     "median": true,
+     "low": true,
+     "high": true,
+     "range": true
+    },
+    "score": 4
+   }
+  }
+ ]
+}

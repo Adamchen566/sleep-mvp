@@ -3,6 +3,7 @@ Tool output only; never marks human approval.
 
   design   按 voice.json 的音色描述生成几段候选身份录音，供人工挑选
   measure  重新测量候选的音高，对照 voice.json 的 targets 打分
+  audition 用几段候选克隆朗读同一组测试文本，对比真正读稿时的效果
   pick     把挑中的候选设为这位主播的身份录音
   narrate  讲稿 -> 分段 -> 用身份录音逐段克隆 -> 拼成成品（可断点续跑）
 
@@ -85,6 +86,33 @@ def design(a):
  (out/'candidates.json').write_text(json.dumps(dict(generated_at=now(),model=cfg['model'],instruct=cfg['instruct'],ref_text=cfg['ref_text'],candidates=rows),ensure_ascii=False,indent=1),encoding='utf-8')
  print(f'已生成 {len(rows)} 段候选：{narration.rel(out)}。试听后运行 pick 选定一段。')
 
+AUDITION_TEXTS=[  # 音色对比指南.md 的四段测试文本：讲堂旁白 / 多音字和年份 / 故事对白 / 结尾收束
+ '出了长安，路渐渐进入河西走廊。这是一条夹在高山与沙漠之间的狭长地带。南边是祁连山，山顶的积雪到了夏天慢慢融化，雪水流下来，在山脚下汇成一条条小河，滋养出一片又一片的绿洲。',
+ '一七三三年，约翰·凯发明了飞梭。长安城外，银行的行长沿着长长的街道走着，重新数了数信上这几行字，数不清有多少重山。',
+ '"你听见了吗？"她压低声音说。窗外没有人，只有雨落在铁皮屋顶上，一下，又一下。过了很久，她才轻轻笑了："原来是你忘了关的收音机。"',
+ '飞船的舷窗外，地球像一颗安静的蓝色弹珠。舱里的灯，一盏一盏地暗下来。你什么也不需要想。晚安。']
+
+def audition(a):
+ """用每段候选克隆朗读同一组测试文本，拼成约 1 分钟的试音，方便比较真正读稿时的效果。"""
+ import tempfile
+ d,v=load_voice(a.voice);out=d/'audition';out.mkdir(exist_ok=True);texts=v.get('audition_texts') or AUDITION_TEXTS
+ m=load_model(v['clone']['model']);rows=[]
+ for item in a.cands:
+  label,_,path=item.rpartition('=');path=Path(path) if Path(path).is_absolute() else d/path;label=label or path.stem
+  meta=json.loads((path.parent/'candidates.json').read_text(encoding='utf-8'))
+  prompt=m.create_voice_clone_prompt(ref_audio=str(path),ref_text=meta['ref_text']);pieces=[];t=time.time()
+  with tempfile.TemporaryDirectory() as tmp:
+   for i,text in enumerate(texts):
+    seed(v['clone']['seed']+i);wavs,sr=m.generate_voice_clone(text=text,language=v['language'],voice_clone_prompt=prompt)
+    w=Path(tmp)/f'{i}.wav';sf.write(w,wavs[0],sr);pieces+=[narration.trim(narration.decode(w)),np.zeros(int(narration.SR*1.5),np.float32)]
+  x=np.concatenate(pieces[:-1]);g=narration.TARGET_LUFS-narration.measure(x)['integrated_lufs'];x=x*np.float32(10**(g/20))
+  wav=out/f'{label}.wav';narration.write_wav(x,wav)
+  import subprocess;subprocess.run(['ffmpeg','-v','error','-y','-i',str(wav),'-c:a','libmp3lame','-b:a','128k',str(wav.with_suffix('.mp3'))],check=True)
+  r=pitch_report(wav,v.get('targets'),''.join(texts))  # 字/分含段间 1.5 秒停顿
+  rows.append(dict(label=label,candidate=narration.rel(path),seconds=round(len(x)/narration.SR,1),measure=r))
+  print(f'{label}：试音 {len(x)/narration.SR:.0f} 秒（用时 {time.time()-t:.0f} 秒）｜'+show(0,r).split('：',1)[1],flush=True)
+ (out/'audition.json').write_text(json.dumps(dict(generated_at=now(),texts=texts,auditions=rows),ensure_ascii=False,indent=1),encoding='utf-8')
+
 def pick(a):
  d,v=load_voice(a.voice);out=d/'candidates'
  meta=json.loads((out/'candidates.json').read_text(encoding='utf-8'))
@@ -113,11 +141,22 @@ def cast(a,script):
  if len(set(names))<len(names):sys.exit('对谈的两个角色要用两个不同的声音')
  return {r:got[r] for r in roles},{r:got[r][0].name for r in roles}
 
+def narration_model(v):
+ return v['design_narration']['model'] if v.get('mode','clone')=='design' else v['clone']['model']
+
+def voice_fingerprint(d,v):
+ """片段新鲜度的依据：克隆模式看身份录音；直接设计模式看描述、种子和模型。任何一项变了，旧片段都作废。"""
+ if v.get('mode','clone')=='design':
+  dn=v['design_narration'];return hashlib.sha256(json.dumps([dn['model'],dn['instruct'],dn['seed']],ensure_ascii=False).encode()).hexdigest()
+ return narration.sha(d/v['identity']['audio'])
+
 def narrate(a):
  script=Path(a.script);cid=script.stem
  casting,voices=cast(a,script)
  for d,v in casting.values():
-  if not (d/v['identity']['audio']).is_file():sys.exit(f'{d.name} 还没有身份录音。先运行 design 和 pick。')
+  if v.get('mode','clone')=='design':
+   if not v.get('design_narration'):sys.exit(f'{d.name} 是直接设计模式，但 voice.json 里没有 design_narration')
+  elif not (d/v['identity']['audio']).is_file():sys.exit(f'{d.name} 还没有身份录音。先运行 design 和 pick。')
  label='+'.join(d.name for d,_ in casting.values())  # 单人稿就是主播名；对谈稿按角色出场顺序，例如 御姐音+老教授音
  work=ROOT/'lectures'/'audio'/cid/label  # 每位主播（或每组搭档）一个子目录
  seg_file=work/'segments.json'
@@ -136,28 +175,37 @@ def narrate(a):
   if stale:print(f'讲稿有改动，{len(stale)} 个片段需要重新生成：{", ".join(stale[:20])}{" …" if len(stale)>20 else ""}')
  only=set(a.only.split(',')) if a.only else None
  log_p=work/'generation-log.json';log=json.loads(log_p.read_text(encoding='utf-8')) if log_p.is_file() else {}
- ident_sha={r:narration.sha(d/v['identity']['audio']) for r,(d,v) in casting.items()}
- def fresh(s):  # 片段存在，且是用这个角色当前的身份录音生成的
+ ident_sha={r:voice_fingerprint(d,v) for r,(d,v) in casting.items()}
+ def fresh(s):  # 片段存在，且是用这个角色当前的声音设置生成的
   return (segdir/f'{s["id"]}.wav').is_file() and log.get(s['id'],{}).get('identity_sha256')==ident_sha[s.get('speaker')]
  todo=[s for s in doc['segments'] if (only is None or s['id'] in only) and (a.force or only or not fresh(s))]
  if todo:
-  models={v['clone']['model'] for _,v in casting.values()}
-  if len(models)>1:sys.exit('两个声音用的克隆模型不同，暂不支持')
-  m=load_model(models.pop());prompts={}
-  for r,(d,v) in casting.items():
-   prompts[r]=m.create_voice_clone_prompt(ref_audio=str(d/v['identity']['audio']),ref_text=(d/v['identity']['text']).read_text(encoding='utf-8').strip())
+  # 克隆模式和直接设计模式用不同的模型；8GB 显存放不下两个，所以按模型分批生成
+  groups={}
+  for s in todo:groups.setdefault(narration_model(casting[s.get('speaker')][1]),[]).append(s)
   t0=time.time();total=sum(s['han_chars'] for s in todo);done=0
-  for s in todo:
-   r=s.get('speaker');d,v=casting[r]
-   n=v['clone']['seed']+int(s['id'])+(a.retry*1000);seed(n);t=time.time()
-   wavs,sr=m.generate_voice_clone(text=s['text'],language=v['language'],voice_clone_prompt=prompts[r],**v['clone'].get('generate_kwargs',{}))
-   sf.write(segdir/f'{s["id"]}.wav',wavs[0],sr);done+=s['han_chars']
-   log[s['id']]=dict(seed=n,seconds=round(len(wavs[0])/sr,2),generated_at=now(),voice=v['name'],identity_sha256=ident_sha[r],model=v['clone']['model'])
-   if r:log[s['id']]['speaker']=r
-   left=(time.time()-t0)/done*(total-done)
-   who=f' {r}' if r else ''
-   print(f'{s["id"]}/{doc["segments"][-1]["id"]}{who}  {len(wavs[0])/sr:5.1f} 秒音频，用时 {time.time()-t:4.1f} 秒，预计还要 {left/60:.0f} 分钟',flush=True)
-   log_p.write_text(json.dumps(log,ensure_ascii=False,indent=1),encoding='utf-8')
+  for model_name,segs in groups.items():
+   m=load_model(model_name);prompts={}
+   for r,(d,v) in casting.items():
+    if narration_model(v)==model_name and v.get('mode','clone')=='clone':
+     prompts[r]=m.create_voice_clone_prompt(ref_audio=str(d/v['identity']['audio']),ref_text=(d/v['identity']['text']).read_text(encoding='utf-8').strip())
+   for s in segs:
+    r=s.get('speaker');d,v=casting[r];t=time.time()
+    if v.get('mode','clone')=='design':  # 直接设计：每段都用同一套描述和同一个种子，声音最接近设计原声
+     dn=v['design_narration'];n=dn['seed']+a.retry;seed(n)
+     wavs,sr=m.generate_voice_design(text=s['text'],language=v['language'],instruct=dn['instruct'])
+    else:
+     n=v['clone']['seed']+int(s['id'])+(a.retry*1000);seed(n)
+     wavs,sr=m.generate_voice_clone(text=s['text'],language=v['language'],voice_clone_prompt=prompts[r],**v['clone'].get('generate_kwargs',{}))
+    sf.write(segdir/f'{s["id"]}.wav',wavs[0],sr);done+=s['han_chars']
+    log[s['id']]=dict(seed=n,seconds=round(len(wavs[0])/sr,2),generated_at=now(),voice=v['name'],identity_sha256=ident_sha[r],model=model_name,mode=v.get('mode','clone'))
+    if r:log[s['id']]['speaker']=r
+    left=(time.time()-t0)/done*(total-done)
+    who=f' {r}' if r else ''
+    print(f'{s["id"]}/{doc["segments"][-1]["id"]}{who}  {len(wavs[0])/sr:5.1f} 秒音频，用时 {time.time()-t:4.1f} 秒，预计还要 {left/60:.0f} 分钟',flush=True)
+    log_p.write_text(json.dumps(log,ensure_ascii=False,indent=1),encoding='utf-8')
+   del m,prompts
+   import gc,torch;gc.collect();torch.cuda.empty_cache()
  else:print('所有片段都已存在，直接拼接。需要重做某几段时用 --only 001,002')
  narration.main(['assemble',str(work)])
  update_index(cid,label,work,voices)
@@ -185,10 +233,11 @@ def main(argv=None):
  ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter);sub=ap.add_subparsers(dest='cmd',required=True)
  s=sub.add_parser('design');s.add_argument('voice');s.add_argument('-n',type=int)
  s=sub.add_parser('measure',help='重新测量已有候选的音高');s.add_argument('voice')
+ s=sub.add_parser('audition',help='用几段候选克隆朗读同一组测试文本，做对比试音');s.add_argument('voice');s.add_argument('cands',nargs='+',help='标签=候选文件（相对主播目录），例如 A=candidates-r2/cand-03.wav')
  s=sub.add_parser('pick');s.add_argument('voice');s.add_argument('number',type=int)
  s=sub.add_parser('narrate');s.add_argument('script');s.add_argument('--voice',action='append',required=True,help='单人稿：主播目录；对谈稿：角色=主播目录，每个角色写一次')
  s.add_argument('--only',help='只重做这些片段，例如 012,015');s.add_argument('--force',action='store_true',help='全部重新生成')
- s.add_argument('--retry',type=int,default=0,help='换一组随机种子重做（配合 --only）')
- a=ap.parse_args(argv);dict(design=design,measure=measure,pick=pick,narrate=narrate)[a.cmd](a)
+ s.add_argument('--retry',type=int,default=0,help='换一组随机种子重做（配合 --only）。直接设计模式下换种子可能让这一段音色略有变化')
+ a=ap.parse_args(argv);dict(design=design,measure=measure,audition=audition,pick=pick,narrate=narrate)[a.cmd](a)
 
 if __name__=='__main__':main()

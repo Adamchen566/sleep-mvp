@@ -1,0 +1,128 @@
+{
+ "generated_at": "2026-10-30T18:12:32+11:00",
+ "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "instruct": "六十多岁的慈祥老奶奶，声音温暖柔和，略带一点沙哑和岁月感，音调中等，像在睡前躺在孙子孙女身边，慢悠悠地讲一个很老很老的故事。说话很轻、很慢，语气慈爱，带着笑意，让人觉得特别安心。语调平稳，句尾轻轻落下。不要声音发抖，不要气喘，不要含糊，不要尖细，不要阴森神秘，不要气泡音，不要激动。",
+ "ref_text": "从前啊，山脚下有一个小村子，村口有一棵很大很大的槐树。每到夏天的晚上，大人孩子都搬着小板凳，坐到树底下乘凉。",
+ "candidates": [
+  {
+   "candidate": 1,
+   "file": "cand-01.wav",
+   "seed": 20261034,
+   "seconds": 23.5,
+   "measure": {
+    "f0_median_hz": 94,
+    "f0_p5_hz": 72,
+    "f0_p95_hz": 146,
+    "f0_range_st": 12.2,
+    "chars_per_min": 127,
+    "checks": {
+     "median": false,
+     "low": false,
+     "high": true,
+     "range": false
+    },
+    "score": 1
+   }
+  },
+  {
+   "candidate": 2,
+   "file": "cand-02.wav",
+   "seed": 20261035,
+   "seconds": 22.4,
+   "measure": {
+    "f0_median_hz": 167,
+    "f0_p5_hz": 72,
+    "f0_p95_hz": 244,
+    "f0_range_st": 21.1,
+    "chars_per_min": 136,
+    "checks": {
+     "median": true,
+     "low": false,
+     "high": true,
+     "range": false
+    },
+    "score": 2
+   }
+  },
+  {
+   "candidate": 3,
+   "file": "cand-03.wav",
+   "seed": 20261036,
+   "seconds": 18.7,
+   "measure": {
+    "f0_median_hz": 172,
+    "f0_p5_hz": 129,
+    "f0_p95_hz": 226,
+    "f0_range_st": 9.7,
+    "chars_per_min": 168,
+    "checks": {
+     "median": true,
+     "low": true,
+     "high": true,
+     "range": true
+    },
+    "score": 4
+   }
+  },
+  {
+   "candidate": 4,
+   "file": "cand-04.wav",
+   "seed": 20261037,
+   "seconds": 22.5,
+   "measure": {
+    "f0_median_hz": 91,
+    "f0_p5_hz": 75,
+    "f0_p95_hz": 175,
+    "f0_range_st": 14.6,
+    "chars_per_min": 139,
+    "checks": {
+     "median": false,
+     "low": false,
+     "high": true,
+     "range": false
+    },
+    "score": 1
+   }
+  },
+  {
+   "candidate": 5,
+   "file": "cand-05.wav",
+   "seed": 20261038,
+   "seconds": 19.5,
+   "measure": {
+    "f0_median_hz": 83,
+    "f0_p5_hz": 72,
+    "f0_p95_hz": 132,
+    "f0_range_st": 10.4,
+    "chars_per_min": 159,
+    "checks": {
+     "median": false,
+     "low": false,
+     "high": true,
+     "range": true
+    },
+    "score": 2
+   }
+  },
+  {
+   "candidate": 6,
+   "file": "cand-06.wav",
+   "seed": 20261039,
+   "seconds": 16.6,
+   "measure": {
+    "f0_median_hz": 137,
+    "f0_p5_hz": 81,
+    "f0_p95_hz": 186,
+    "f0_range_st": 14.3,
+    "chars_per_min": 179,
+    "checks": {
+     "median": false,
+     "low": false,
+     "high": true,
+     "range": false
+    },
+    "score": 1
+   }
+  }
+ ]
+}

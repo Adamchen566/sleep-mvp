@@ -16,6 +16,7 @@ TARGET_LUFS=-27.0  # 人声参考电平建议，非已批准标准；环境声�
 TP_CEIL=-1.5
 MIN_FLAG_CHARS=12  # 少于这个字数的片段不做语速判断
 AUDIO_EXT=('.wav','.flac','.mp3','.m4a','.ogg','.webm')
+DISCLOSURE='本期内容由人工智能撰写，并由合成语音朗读。'
 MARKERS={'[入场]':'intro','[主体]':'body','[渐弱]':'fade'}
 ROLE=re.compile(r'^【\s*([^】]+?)\s*】$')
 SENT_END=re.compile(r'(?<=[。！？…])(?![”"」』])|(?<=[。！？…][”"」』])')
@@ -61,10 +62,13 @@ def segment(a):
   elif ROLE.match(l):speaker=ROLE.match(l).group(1)
   else:paras.append((l,part,speaker))
  dialogue=any(sp for _,_,sp in paras)
+ # 法规要求标注 AI 生成：稿子开头没有声明的（较早的短稿），配音时自动在最前面加一句，不改稿子本身
+ disclosure=not any('人工智能' in p for p,_,_ in paras[:3])
+ if disclosure:paras.insert(0,(DISCLOSURE,'intro',paras[0][2]))
  if dialogue and any(sp is None for _,_,sp in paras):sys.exit('对谈稿的第一句话之前缺少【角色】标记。')
  segs=[];total=sum(han(p) for p,_,_ in paras);done=0
  for pi,(p,part,sp) in enumerate(paras,1):
-  if not marked:part='fade' if done/total>=a.fade_from else 'body'
+  if not marked and not (disclosure and pi==1):part='fade' if done/total>=a.fade_from else 'body'
   chunks=split_paragraph(p,a.max_chars)
   for ci,c in enumerate(chunks):
    s=dict(id=f'{len(segs)+1:03d}',paragraph=pi,part=part,text=c,han_chars=han(c),_last=ci==len(chunks)-1)
@@ -80,6 +84,7 @@ def segment(a):
   s['pause_after_s']=round(p*k,2);del s['_last']
  out=Path(a.out or ROOT/'lectures'/'audio'/cid);out.mkdir(parents=True,exist_ok=True);(out/'segments').mkdir(exist_ok=True)
  doc=dict(content_id=cid,script_path=rel(src),script_sha256=sha(src),max_chars=a.max_chars,parts_from='markers' if marked else f'fade_from={a.fade_from}',head_silence_s=a.head,tail_silence_s=a.tail)
+ if disclosure:doc['disclosure_added']=DISCLOSURE
  if dialogue:doc['speakers']=roles(src)
  doc['segments']=segs
  (out/'segments.json').write_text(json.dumps(doc,ensure_ascii=False,indent=1),encoding='utf-8')
@@ -149,9 +154,12 @@ def assemble(a):
    g=ref-v['before_lufs'];v['gain_db']=round(g,2)
    for s in doc['segments']:
     if s.get('speaker')==sp and s['id'] in audio:audio[s['id']]=audio[s['id']]*np.float32(10**(g/20))
- pieces=[np.zeros(int(SR*doc['head_silence_s']),np.float32)]
+ pieces=[np.zeros(int(SR*doc['head_silence_s']),np.float32)];t=doc['head_silence_s'];starts={}
  for s in doc['segments']:
-  if s['id'] in audio:pieces+=[audio[s['id']],np.zeros(int(SR*s['pause_after_s']),np.float32)]
+  if s['id'] in audio:
+   starts[s['id']]=round(t,2);pieces+=[audio[s['id']],np.zeros(int(SR*s['pause_after_s']),np.float32)];t+=len(audio[s['id']])/SR+s['pause_after_s']
+ for r in report:  # 每段在成品里的起始时间（秒），用于章节时间戳和定位问题片段
+  if r['id'] in starts:r['start_s']=starts[r['id']]
  pieces.append(np.zeros(int(SR*doc['tail_silence_s']),np.float32))
  x=np.concatenate(pieces)
  rates=np.array([r['chars_per_min'] for r in report if not r.get('missing') and r['chars_per_min']>0])

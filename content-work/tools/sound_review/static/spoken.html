@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>眠屿 · 人声审阅</title>
+<link rel="stylesheet" href="/static/app.css">
+<link rel="stylesheet" href="/static/spoken.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><strong>眠屿 · 人声审阅</strong><span id="summary" class="muted"></span></div>
+  <nav class="tabs-nav" aria-label="审阅板块"><a href="/">内容总览</a><a href="/sound">声音素材</a><a href="/spoken" aria-current="page">人声内容</a></nav>
+  <div class="progress" id="progress" aria-label="审核进度"></div>
+  <div class="top-actions"><button id="btn-help" aria-label="快捷键">?</button></div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="filters">
+      <input id="f-search" type="search" placeholder="搜索标题 / ID / 声音" aria-label="搜索">
+      <div class="row">
+        <select id="f-clc" aria-label="分类"><option value="all">全部分类</option></select>
+        <select id="f-form" aria-label="形态"><option value="all">全部形态</option></select>
+      </div>
+      <div class="row">
+        <select id="f-state" aria-label="审核状态">
+          <option value="all">全部状态</option><option value="pending">待审核</option><option value="approved">已通过</option>
+          <option value="needs_work">需修改</option><option value="rejected">已退回</option><option value="stale">音频已变需重审</option>
+          <option value="no_audio">未配音</option>
+        </select>
+        <select id="f-voice" aria-label="配音"><option value="all">全部配音</option></select>
+      </div>
+    </div>
+    <div class="list" id="list" role="listbox" aria-label="人声内容列表"></div>
+  </aside>
+
+  <main class="stage" id="stage">
+    <div class="empty" id="empty">从左侧选一条人声内容开始审阅。</div>
+    <section id="player" hidden>
+      <div class="title-row">
+        <div>
+          <h1 id="p-title"></h1>
+          <div class="muted" id="p-meta"></div>
+        </div>
+        <span class="tier-badge" id="p-state"></span>
+      </div>
+      <div class="quick-open" aria-label="快速打开">
+        <button type="button" data-open="script" title="用系统默认程序打开文稿 (O)">打开文稿</button>
+        <button type="button" data-open="audio" title="用系统默认播放器打开这一版音频">打开音频</button>
+        <button type="button" data-open="folder" title="在资源管理器里显示音频文件（没配音时显示文稿）">打开所在文件夹</button>
+        <a id="o-script" target="_blank" rel="noopener">在浏览器看文稿</a>
+        <a id="o-audio" target="_blank" rel="noopener">在浏览器听音频</a>
+        <span class="muted" id="o-msg" role="status"></span>
+      </div>
+      <div class="screen" id="p-warn" hidden></div>
+
+      <div id="audio-block">
+        <div class="spec-label muted">整集</div>
+        <div class="spec-wrap ov" id="spec-wrap">
+          <img id="spec" alt="整集频谱图（0–8 kHz，对数频率）">
+          <canvas id="overlay" aria-label="整集频谱、响度与片段位置，点击跳转"></canvas>
+        </div>
+        <div class="wave-legend muted"><span id="t-cur">0:00</span><span id="p-listened"></span><span id="t-dur">0:00</span></div>
+        <div class="spec-label muted">局部 30 秒 <span id="z-range"></span></div>
+        <div class="spec-wrap zoom" id="zoom-wrap">
+          <img id="zspec" alt="当前 30 秒的频谱图">
+          <canvas id="zoverlay" aria-label="当前 30 秒的频谱和句子分界，点击跳转"></canvas>
+        </div>
+        <div class="spec-key muted"><span><i class="k-seg"></i>片段分界</span><span><i class="k-flag"></i>工具标记</span><span><i class="k-note"></i>你的标注</span><span><i class="k-fade"></i>渐弱段</span></div>
+
+        <div class="transport">
+          <button id="b-prev" title="上一句 ([)">上一句</button>
+          <button id="b-back" title="后退5秒 (←)">−5s</button>
+          <button id="b-play" class="primary" title="播放/暂停 (空格)">播放</button>
+          <button id="b-fwd" title="前进5秒 (→)">+5s</button>
+          <button id="b-next" title="下一句 (])">下一句</button>
+          <label class="toggle" title="当前句只播一遍后暂停 (R)"><input type="checkbox" id="b-one"> 单句</label>
+          <label class="toggle" title="稿子自动滚到当前句 (F)"><input type="checkbox" id="b-follow" checked> 跟随</label>
+          <select id="b-rate" aria-label="播放速度" title="只影响试听，不改文件"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select>
+          <label class="vol">音量 <input type="range" id="b-vol" min="0" max="1" step="0.01" value="0.8"></label>
+        </div>
+      </div>
+      <div class="screen" id="no-audio" hidden>这一篇还没有配音，只能看稿子。配好音后刷新页面即可审阅。</div>
+
+      <div class="script-head"><strong>稿子</strong><span class="muted" id="s-meta"></span></div>
+      <div class="script" id="script" aria-label="稿子，点击句子跳转"></div>
+    </section>
+  </main>
+
+  <aside class="review" id="review" hidden>
+    <div class="doc-tabs" role="tablist">
+      <button role="tab" data-tab="form" aria-selected="true">审核</button>
+      <button role="tab" data-tab="facts">核查清单</button>
+      <button role="tab" data-tab="review">审阅单</button>
+      <button role="tab" data-tab="shownotes">节目说明</button>
+    </div>
+    <div id="tab-form">
+      <div class="stale" id="r-stale" hidden>此版本的音频已变化，之前的审核作废，需要重新试听。</div>
+      <div class="decision" role="radiogroup" aria-label="审核结论">
+        <button data-d="approved">通过</button>
+        <button data-d="needs_work">需修改</button>
+        <button data-d="rejected">退回</button>
+      </div>
+      <fieldset>
+        <legend>核查（通过时全部必填）</legend>
+        <div id="r-checks"></div>
+      </fieldset>
+      <fieldset>
+        <legend>片段标注 <span class="muted" id="n-count"></span></legend>
+        <div class="quick" id="n-quick"></div>
+        <button id="n-add" type="button" title="在正在播放的这一句加标注 (N)">在当前句加标注</button>
+        <div id="n-list"></div>
+      </fieldset>
+      <label class="field">总体备注 <textarea id="r-notes" rows="3" placeholder="整体听感、要改稿的地方、换声音的建议"></textarea></label>
+      <label class="field">审核人 <input id="r-reviewer" autocomplete="name"></label>
+      <div class="save-row">
+        <button id="r-save" class="primary" title="Ctrl+Enter">保存并下一条</button>
+        <button id="r-save-only">仅保存</button>
+      </div>
+      <div class="msg" id="r-msg" role="status"></div>
+      <details class="hist"><summary>本条审核历史</summary><div id="r-history" class="muted"></div></details>
+    </div>
+    <div id="tab-doc" hidden><div class="doc" id="doc-body"></div></div>
+  </aside>
+</div>
+
+<dialog id="dlg">
+  <div id="dlg-body"></div>
+  <form method="dialog"><button>关闭</button></form>
+</dialog>
+<audio id="audio" preload="auto"></audio>
+<script src="/static/spoken.js"></script>
+</body>
+</html>

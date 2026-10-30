@@ -4,7 +4,12 @@
 
 ## 先打开
 
-- **声音审阅工具**：双击 `声音审阅工具.bat`，用于逐条试听和审核声音/音乐素材，审核记录保存在 `review-data/`。说明见 [tools/sound_review/README.md](tools/sound_review/README.md)。
+- **声音审阅工具**：双击 `声音审阅工具.bat`。顶部有三个页面：
+  - **内容总览**（打开后默认显示这一页）：可以看到做了哪些内容、各属于什么分类、有没有音频，点一下分类就能筛出对应的音源。还能试听、复制路径、在资源管理器里打开文件夹，也能在线改稿、审稿、审音频。
+  - **声音素材**：逐条审核环境声、ASMR、噪音和音乐。
+  - **人声内容**：讲稿、声谱和音频同步，逐句标记配音问题。
+
+  审核记录保存在 `review-data/`。每次启动还会重新生成 `内容总览.md`，在 Claude 的文件面板里也能点链接打开文件。说明见 [tools/sound_review/README.md](tools/sound_review/README.md)。
 
 - **睡前讲堂（试点）**：AI 讲稿 + 本地 TTS 配音的长篇助眠内容，见 [lectures/README.md](lectures/README.md)。
 

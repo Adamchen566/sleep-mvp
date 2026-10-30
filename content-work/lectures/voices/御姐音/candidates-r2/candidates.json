@@ -1,0 +1,128 @@
+{
+ "generated_at": "2026-10-30T17:53:22+11:00",
+ "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "instruct": "三十岁左右的女性，像一位温柔可靠的姐姐，夜里坐在床边陪你说话，哄你慢慢睡着。声音温暖醇和，音调中等，成熟从容，说话很轻、很慢，语气安稳，让人觉得什么都不用担心。语调平稳，句尾轻轻落下。不要低沉，不要沙哑，不要气泡音，不要性感，不要耳语，不要撒娇，不要激动。",
+ "ref_text": "这封信来自一位住在海边的听众。她说，每天晚上睡觉之前，她都会打开窗户，听一会儿海浪的声音。今天，我们就从这片海说起。",
+ "candidates": [
+  {
+   "candidate": 1,
+   "file": "cand-01.wav",
+   "seed": 20261133,
+   "seconds": 16.2,
+   "measure": {
+    "f0_median_hz": 179,
+    "f0_p5_hz": 100,
+    "f0_p95_hz": 238,
+    "f0_range_st": 15.0,
+    "chars_per_min": 194,
+    "checks": {
+     "median": false,
+     "low": false,
+     "high": true,
+     "range": false
+    },
+    "score": 1
+   }
+  },
+  {
+   "candidate": 2,
+   "file": "cand-02.wav",
+   "seed": 20261134,
+   "seconds": 18.2,
+   "measure": {
+    "f0_median_hz": 159,
+    "f0_p5_hz": 84,
+    "f0_p95_hz": 186,
+    "f0_range_st": 13.8,
+    "chars_per_min": 178,
+    "checks": {
+     "median": false,
+     "low": false,
+     "high": true,
+     "range": false
+    },
+    "score": 1
+   }
+  },
+  {
+   "candidate": 3,
+   "file": "cand-03.wav",
+   "seed": 20261135,
+   "seconds": 16.7,
+   "measure": {
+    "f0_median_hz": 203,
+    "f0_p5_hz": 151,
+    "f0_p95_hz": 256,
+    "f0_range_st": 9.2,
+    "chars_per_min": 185,
+    "checks": {
+     "median": true,
+     "low": true,
+     "high": true,
+     "range": true
+    },
+    "score": 4
+   }
+  },
+  {
+   "candidate": 4,
+   "file": "cand-04.wav",
+   "seed": 20261136,
+   "seconds": 14.6,
+   "measure": {
+    "f0_median_hz": 201,
+    "f0_p5_hz": 84,
+    "f0_p95_hz": 267,
+    "f0_range_st": 20.0,
+    "chars_per_min": 213,
+    "checks": {
+     "median": true,
+     "low": false,
+     "high": true,
+     "range": false
+    },
+    "score": 2
+   }
+  },
+  {
+   "candidate": 5,
+   "file": "cand-05.wav",
+   "seed": 20261137,
+   "seconds": 16.7,
+   "measure": {
+    "f0_median_hz": 165,
+    "f0_p5_hz": 84,
+    "f0_p95_hz": 204,
+    "f0_range_st": 15.4,
+    "chars_per_min": 185,
+    "checks": {
+     "median": false,
+     "low": false,
+     "high": true,
+     "range": false
+    },
+    "score": 1
+   }
+  },
+  {
+   "candidate": 6,
+   "file": "cand-06.wav",
+   "seed": 20261138,
+   "seconds": 18.2,
+   "measure": {
+    "f0_median_hz": 157,
+    "f0_p5_hz": 127,
+    "f0_p95_hz": 199,
+    "f0_range_st": 7.7,
+    "chars_per_min": 177,
+    "checks": {
+     "median": false,
+     "low": false,
+     "high": true,
+     "range": true
+    },
+    "score": 2
+   }
+  }
+ ]
+}

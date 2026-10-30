@@ -9,6 +9,7 @@
 <body>
 <header class="top">
   <div class="brand"><strong>眠屿 · 声音审阅</strong><span id="summary" class="muted"></span></div>
+  <nav class="tabs-nav" aria-label="审阅板块"><a href="/">内容总览</a><a href="/sound" aria-current="page">声音素材</a><a href="/spoken">人声内容</a></nav>
   <div class="progress" id="progress" aria-label="审核进度"></div>
   <div class="top-actions">
     <button id="btn-export" title="按导出规则生成待接入清单">生成待接入清单</button>
@@ -32,6 +33,7 @@
         <select id="f-state" aria-label="审核状态">
           <option value="all">全部状态</option><option value="pending">未审核</option><option value="approved">已通过</option>
           <option value="needs_work">需修改</option><option value="rejected">已退回</option><option value="stale">音频已变需重审</option>
+          <option value="in_app">已入App</option><option value="not_in_app">未入App</option>
         </select>
         <select id="f-sort" aria-label="排序">
           <option value="tier">按分级</option><option value="category">按类别</option><option value="duration">按时长</option><option value="lufs">按响度</option><option value="id">按ID</option>

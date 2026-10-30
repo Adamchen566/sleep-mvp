@@ -1,0 +1,128 @@
+{
+ "generated_at": "2026-10-30T19:23:38+11:00",
+ "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "instruct": "A very kind grandmother in her mid-seventies with white hair, speaking Mandarin Chinese. Her voice is clearly elderly: soft, a little hoarse and breathy, relaxed and warm, unmistakably an old woman. She is tucking her little granddaughter into bed and telling her an old story in a slow, gentle, loving whisper-soft voice, always smiling, full of tenderness. Very slow and calm. Not a male voice, not deep, not shrill, no obvious trembling, nothing spooky, no excitement.",
+ "ref_text": "乖乖，闭上眼睛，奶奶给你讲个故事。从前啊，山脚下有个小村子，村口有一棵老槐树。夏天的晚上，大家就坐在树底下乘凉，听老人讲以前的事。",
+ "candidates": [
+  {
+   "candidate": 1,
+   "file": "cand-01.wav",
+   "seed": 20261334,
+   "seconds": 21.9,
+   "measure": {
+    "f0_median_hz": 195,
+    "f0_p5_hz": 69,
+    "f0_p95_hz": 266,
+    "f0_range_st": 23.2,
+    "chars_per_min": 155,
+    "checks": {
+     "median": false,
+     "low": false,
+     "high": true,
+     "range": false
+    },
+    "score": 1
+   }
+  },
+  {
+   "candidate": 2,
+   "file": "cand-02.wav",
+   "seed": 20261335,
+   "seconds": 22.6,
+   "measure": {
+    "f0_median_hz": 184,
+    "f0_p5_hz": 144,
+    "f0_p95_hz": 242,
+    "f0_range_st": 9.0,
+    "chars_per_min": 151,
+    "checks": {
+     "median": true,
+     "low": true,
+     "high": true,
+     "range": true
+    },
+    "score": 4
+   }
+  },
+  {
+   "candidate": 3,
+   "file": "cand-03.wav",
+   "seed": 20261336,
+   "seconds": 24.5,
+   "measure": {
+    "f0_median_hz": 162,
+    "f0_p5_hz": 127,
+    "f0_p95_hz": 208,
+    "f0_range_st": 8.5,
+    "chars_per_min": 151,
+    "checks": {
+     "median": true,
+     "low": true,
+     "high": true,
+     "range": true
+    },
+    "score": 4
+   }
+  },
+  {
+   "candidate": 4,
+   "file": "cand-04.wav",
+   "seed": 20261337,
+   "seconds": 33.0,
+   "measure": {
+    "f0_median_hz": 159,
+    "f0_p5_hz": 137,
+    "f0_p95_hz": 215,
+    "f0_range_st": 7.7,
+    "chars_per_min": 105,
+    "checks": {
+     "median": true,
+     "low": true,
+     "high": true,
+     "range": true
+    },
+    "score": 4
+   }
+  },
+  {
+   "candidate": 5,
+   "file": "cand-05.wav",
+   "seed": 20261338,
+   "seconds": 22.8,
+   "measure": {
+    "f0_median_hz": 195,
+    "f0_p5_hz": 169,
+    "f0_p95_hz": 227,
+    "f0_range_st": 5.1,
+    "chars_per_min": 155,
+    "checks": {
+     "median": false,
+     "low": true,
+     "high": true,
+     "range": false
+    },
+    "score": 2
+   }
+  },
+  {
+   "candidate": 6,
+   "file": "cand-06.wav",
+   "seed": 20261339,
+   "seconds": 23.3,
+   "measure": {
+    "f0_median_hz": 199,
+    "f0_p5_hz": 162,
+    "f0_p95_hz": 241,
+    "f0_range_st": 6.8,
+    "chars_per_min": 155,
+    "checks": {
+     "median": false,
+     "low": true,
+     "high": true,
+     "range": true
+    },
+    "score": 3
+   }
+  }
+ ]
+}

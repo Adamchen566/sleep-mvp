@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>眠屿 · 内容总览</title>
+<link rel="stylesheet" href="/static/content.css">
+</head>
+<body>
+<header>
+  <div class="head-row">
+    <div class="brand">眠屿 · 声音审阅</div>
+    <nav class="tabs-nav" aria-label="审阅板块"><a href="/" aria-current="page">内容总览</a><a href="/sound">声音素材</a><a href="/spoken">人声内容</a></nav>
+    <input id="q" type="search" placeholder="搜索标题、ID、分类、标签、主播、文件名……（按 / 聚焦）" aria-label="搜索">
+  </div>
+  <div class="filters">
+    <select id="f-state" aria-label="状态">
+      <option value="">全部状态</option>
+      <option value="has-audio">有音频</option>
+      <option value="script-todo">文稿待审</option>
+      <option value="script-needs">文稿需修改或退回</option>
+      <option value="script-ok">文稿已通过</option>
+      <option value="outdated">稿子改过，需要重新配音</option>
+      <option value="no-audio">还没有音频</option>
+      <option value="audio-todo">音频待审</option>
+      <option value="audio-ok">音频已通过</option>
+      <option value="in-app">已纳入 App</option>
+      <option value="missing">有文件缺失</option>
+    </select>
+    <select id="f-voice" aria-label="主播"><option value="">全部主播</option></select>
+    <span class="muted" id="count"></span>
+    <button id="reload" title="重新读取索引和审核记录">刷新</button>
+  </div>
+</header>
+<main>
+  <section class="summary" aria-label="内容概览">
+    <div class="tiles" id="types" role="group" aria-label="按类型"></div>
+    <div class="cats" id="cats" role="group" aria-label="按分类"></div>
+  </section>
+  <div id="list"><p class="empty">正在读取……</p></div>
+</main>
+
+<dialog id="editor" aria-labelledby="ed-title">
+  <div class="dlg-head">
+    <strong id="ed-title"></strong>
+    <span class="muted" id="ed-dirty"></span>
+    <button id="ed-close">关闭</button>
+  </div>
+  <div class="ed-body">
+    <section class="ed-main">
+      <div class="tabs" id="ed-tabs" role="tablist"></div>
+      <div class="ed-path" id="ed-path"></div>
+      <div class="warn" id="ed-warn" hidden></div>
+      <textarea id="ed-text" spellcheck="false" aria-label="文稿内容"></textarea>
+      <div class="ed-foot">
+        <span id="ed-stats" class="muted"></span>
+        <span class="msg" id="ed-msg" role="status"></span>
+        <button id="ed-open" title="用系统默认程序打开讲稿">外部打开</button>
+        <button id="ed-save" class="primary">保存（Ctrl+S）</button>
+      </div>
+    </section>
+    <aside class="ed-side">
+      <h3>文稿审核</h3>
+      <div id="sr-current" class="muted"></div>
+      <div class="decision" id="sr-decision">
+        <button data-d="approved">通过</button><button data-d="needs_work">需修改</button><button data-d="rejected">退回</button>
+      </div>
+      <fieldset><legend>核查项</legend><div id="sr-checks"></div></fieldset>
+      <label class="field">备注<textarea id="sr-notes" rows="4" placeholder="需要改哪里、为什么"></textarea></label>
+      <label class="field">审核人<input id="sr-reviewer" autocomplete="off"></label>
+      <button id="sr-save" class="primary">保存审核</button>
+      <div class="msg" id="sr-msg" role="status"></div>
+      <p class="muted small">先保存文稿，再审核。审核记录绑定当前版本的讲稿；以后讲稿再改，这条审核会显示"需重审"。</p>
+    </aside>
+  </div>
+</dialog>
+
+<dialog id="viewer" aria-labelledby="v-title">
+  <div class="dlg-head"><strong id="v-title"></strong><button id="v-copy">复制路径</button><button id="v-close">关闭</button></div>
+  <div class="ed-path" id="v-path"></div>
+  <pre id="v-text"></pre>
+</dialog>
+
+<dialog id="areview" aria-labelledby="ar-title">
+  <div class="dlg-head"><strong id="ar-title"></strong><button id="ar-close">关闭</button></div>
+  <div class="ar-body">
+    <audio id="ar-audio" controls preload="none"></audio>
+    <div id="ar-current" class="muted"></div>
+    <div class="decision" id="ar-decision">
+      <button data-d="approved">通过</button><button data-d="needs_work">需修改</button><button data-d="rejected">退回</button>
+    </div>
+    <fieldset><legend>核查项</legend><div id="ar-checks"></div></fieldset>
+    <label class="field">备注<textarea id="ar-notes" rows="3"></textarea></label>
+    <label class="field">审核人<input id="ar-reviewer" autocomplete="off"></label>
+    <div class="row"><button id="ar-save" class="primary">保存审核</button><a href="/spoken">需要逐句标记问题？去"人声内容"</a></div>
+    <div class="msg" id="ar-msg" role="status"></div>
+  </div>
+</dialog>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/static/content.js"></script>
+</body>
+</html>

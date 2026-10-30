@@ -64,7 +64,7 @@ function buildTierChips() {
 function matches(x) {
   const q = $('f-search').value.trim().toLowerCase(), g = $('f-group').value, s = $('f-sub').value, st = $('f-state').value;
   return (g === 'all' || x.primary_group === g) && (s === 'all' || x.subgroup === s) && (tierFilter === 'all' || tierOf(x) === tierFilter)
-    && (st === 'all' || stateOf(x) === st) && (!q || `${x.title} ${x.content_id} ${x.category} ${x.keywords.join(' ')}`.toLowerCase().includes(q));
+    && (st === 'all' || (st === 'in_app' ? !!x.app : st === 'not_in_app' ? !x.app : stateOf(x) === st)) && (!q || `${x.title} ${x.content_id} ${x.category} ${x.keywords.join(' ')}`.toLowerCase().includes(q));
 }
 function sorter() {
   const k = $('f-sort').value, t = x => TIERS.indexOf(tierOf(x)) < 0 ? 9 : TIERS.indexOf(tierOf(x));
@@ -87,7 +87,7 @@ function drawList() {
     const st = stateOf(x);
     const row = el('div', { className: 'item', role: 'option', tabIndex: -1 },
       el('span', { className: `tier ${tierOf(x)}`, textContent: tierOf(x) }),
-      el('div', {}, el('div', { className: 't', textContent: x.title }), el('div', { className: 's', textContent: `${x.category} · ${fmt(x.duration_seconds)} · ${x.content_id}` })),
+      el('div', {}, el('div', { className: 't', textContent: x.title }, x.app ? el('span', { className: 'app-tag', textContent: 'App', title: '已在App中使用' }) : null), el('div', { className: 's', textContent: `${x.category} · ${fmt(x.duration_seconds)} · ${x.content_id}` })),
       el('span', { className: `st ${st}`, textContent: STATE_TEXT[st] || '' }));
     row.dataset.id = x.content_id;
     row.setAttribute('aria-selected', String(cur && cur.content_id === x.content_id));
@@ -205,7 +205,7 @@ function select(id, quiet) {
   const row = document.querySelector(`.item[data-id="${CSS.escape(id)}"]`); if (row && !quiet) row.scrollIntoView({ block: 'nearest' });
   $('empty').hidden = true; $('player').hidden = false; $('review').hidden = false;
   $('p-title').textContent = x.title;
-  $('p-meta').textContent = `${x.content_id} · ${x.primary_group} / ${x.subgroup} / ${x.category} · ${fmt(x.duration_seconds)}${x.material_status === 'short_raw_material' ? ' · 短原料' : ''}`;
+  $('p-meta').textContent = `${x.content_id} · ${x.primary_group} / ${x.subgroup} / ${x.category} · ${fmt(x.duration_seconds)}${x.material_status === 'short_raw_material' ? ' · 短原料' : ''}${x.app ? ` · 已入App（${x.app.status === 'user_approved_for_app' ? 'A级，你批准直接使用' : '测试批准'}${x.app.same_audio ? '' : '，App里是另一版文件'}）` : ''}`;
   const t = tierOf(x), sc = x.screening;
   $('p-tier').className = `tier-badge ${t}`; $('p-tier').textContent = sc && sc.tier ? sc.tier : '未分级';
   const scr = $('p-screen'); scr.replaceChildren();

@@ -47,7 +47,8 @@ class NarrationTest(unittest.TestCase):
   p.write_text('\n\n'.join(f'第{i}段，很平静的一句话。' for i in range(10)),encoding='utf-8')
   n.main(['segment',str(p),'--out',str(Path(self.tmp.name)/'plain')])
   doc=json.loads((Path(self.tmp.name)/'plain'/'segments.json').read_text(encoding='utf-8'))
-  self.assertEqual([s['part'] for s in doc['segments']],['body']*7+['fade']*3)
+  self.assertEqual(doc['segments'][0]['text'],n.DISCLOSURE)  # 没有声明的稿子自动补一句
+  self.assertEqual([s['part'] for s in doc['segments'][1:]],['body']*7+['fade']*3)
 
  def test_quotes_stay_with_sentence(self):
   segs=self.doc['segments']

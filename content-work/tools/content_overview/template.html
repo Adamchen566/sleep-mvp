@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>眠屿内容总览</title>
+<style>
+:root{
+  --bg:#f4f3ee;--panel:#fff;--ink:#22302a;--muted:#66746d;--line:#dfe3dc;--accent:#2f5c48;--accent-ink:#fff;--soft:rgba(47,92,72,.08);
+  --ok:#2f7a52;--warn:#a67c1c;--bad:#b0453a;--info:#5f6f9a;color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#141917;--panel:#1d2421;--ink:#e3ebe6;--muted:#93a39a;--line:#2f3a35;--accent:#6fb592;--accent-ink:#0f1512;--soft:rgba(111,181,146,.12);
+  --ok:#6fc493;--warn:#e0b65a;--bad:#e57d70;--info:#96a6d6;color-scheme:dark;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 system-ui,"Microsoft YaHei","PingFang SC",sans-serif}
+button,input,select{font:inherit;color:inherit}
+button{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+input,select{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 8px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+a{color:var(--accent)}
+[hidden]{display:none!important}
+.muted{color:var(--muted)}
+header{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line);padding:10px 16px}
+.head-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.brand{font-size:17px;font-weight:700;margin-right:auto}
+#q{flex:1;min-width:200px;max-width:460px}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.chips button{border-radius:14px;padding:2px 10px;font-size:13px}
+.chips button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:center}
+.warnbar{margin-top:8px;padding:6px 10px;border-radius:6px;background:var(--soft);border-left:3px solid var(--bad);font-size:13px}
+main{max-width:1180px;margin:0 auto;padding:14px 16px 60px}
+h2{font-size:15px;margin:22px 0 8px;color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.card.compact{padding:8px 12px}
+.top{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.title{font-weight:700;font-size:15px}
+.id{font:12px ui-monospace,Consolas,monospace;color:var(--muted)}
+.badge{font-size:12px;padding:0 7px;border-radius:10px;border:1px solid var(--line);white-space:nowrap}
+.badge.type{background:var(--soft);border-color:transparent}
+.badge.ok{color:var(--ok);border-color:var(--ok)}.badge.warn{color:var(--warn);border-color:var(--warn)}
+.badge.bad{color:var(--bad);border-color:var(--bad)}.badge.info{color:var(--info);border-color:var(--info)}
+.tier{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:5px;font-size:12px;font-weight:700;color:#fff;background:var(--muted)}
+.tier.A{background:var(--ok)}.tier.B{background:var(--warn)}.tier.C{background:var(--info)}.tier.D{background:var(--bad)}
+.meta{font-size:13px;color:var(--muted);margin-top:2px}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:7px}
+.row .lbl{font-size:12px;color:var(--muted);min-width:34px}
+.doc{font-size:13px}
+.doc.missing{color:var(--bad);border-color:var(--bad)}
+.audio{display:grid;grid-template-columns:minmax(110px,auto) minmax(220px,1fr) auto;gap:8px;align-items:center;margin-top:6px;padding-top:6px;border-top:1px dashed var(--line)}
+.audio audio{width:100%;height:32px}
+.audio .v{font-weight:600;font-size:13px}
+.audio .v small{display:block;font-weight:400;color:var(--muted)}
+.audio .acts{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}
+.audio .acts button,.audio .acts a{font-size:12px;padding:2px 8px}
+.empty{color:var(--muted);text-align:center;margin-top:20vh}
+dialog{border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);width:min(900px,94vw);max-height:88vh;padding:0}
+dialog::backdrop{background:rgba(0,0,0,.4)}
+.dlg-head{display:flex;gap:8px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--panel)}
+.dlg-head strong{margin-right:auto}
+.dlg-path{font:12px ui-monospace,Consolas,monospace;color:var(--muted);padding:6px 14px;border-bottom:1px solid var(--line);word-break:break-all}
+#viewer pre{margin:0;padding:14px 18px;white-space:pre-wrap;word-break:break-word;font:15px/1.8 system-ui,"Microsoft YaHei",sans-serif;overflow:auto;max-height:70vh}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:6px 14px;border-radius:16px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast.show{opacity:1}
+@media (max-width:640px){
+  header{padding:10px 12px}main{padding:12px 12px 60px}
+  .audio{grid-template-columns:1fr}.audio .acts{justify-content:flex-start}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="head-row">
+    <div class="brand">眠屿内容总览 <span class="muted" id="built" style="font-size:12px;font-weight:400"></span></div>
+    <input id="q" type="search" placeholder="搜索标题、ID、标签、主播、文件名……（按 / 聚焦）" aria-label="搜索">
+  </div>
+  <div class="chips" id="types" role="group" aria-label="类型"></div>
+  <div class="filters">
+    <select id="f-state" aria-label="状态">
+      <option value="">全部状态</option>
+      <option value="has-audio">有音频</option>
+      <option value="no-audio">还没有音频</option>
+      <option value="unreviewed">音频待人工审核</option>
+      <option value="approved">已人工通过</option>
+      <option value="needs">需修改或退回</option>
+      <option value="in-app">已纳入 App</option>
+      <option value="missing">有文件缺失</option>
+    </select>
+    <select id="f-voice" aria-label="主播"><option value="">全部主播</option></select>
+    <select id="f-clc" aria-label="分类"><option value="">全部分类</option></select>
+    <span class="muted" id="count"></span>
+  </div>
+  <div class="warnbar" id="missing" hidden></div>
+</header>
+<main id="list"></main>
+<dialog id="viewer" aria-labelledby="v-title">
+  <div class="dlg-head"><strong id="v-title"></strong><button id="v-copy">复制路径</button><a id="v-open" target="_blank" rel="noopener">在浏览器打开</a><button id="v-close">关闭</button></div>
+  <div class="dlg-path" id="v-path"></div>
+  <pre id="v-text"></pre>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+const DATA = /*__DATA__*/null;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const href = p => p.split('/').map(encodeURIComponent).join('/');
+const store = {get(k){try{return localStorage.getItem('overview-'+k)}catch(e){return null}}, set(k,v){try{localStorage.setItem('overview-'+k,v)}catch(e){}}};
+const TYPE_ORDER = ['讲堂','故事','对谈','慢旅行','主播音色','声音素材','音乐','外部补充','早期短稿'];
+const state = {q: store.get('q') || '', type: store.get('type') || '', st: store.get('st') || '', voice: '', clc: ''};
+
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),1600)}
+async function copy(text){
+  try{await navigator.clipboard.writeText(text)}catch(e){
+    const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy')}catch(_){}ta.remove();
+  }
+  toast('已复制：'+text);
+}
+
+const voicesOf = x => x.audio.flatMap(a => a.voices ? Object.values(a.voices) : (x.group==='spoken' ? [a.version] : []));
+const searchText = x => [x.title,x.id,x.type,x.form,x.clc,x.clc_name,x.status,x.intro,(x.tags||[]).join(' '),voicesOf(x).join(' '),
+  x.docs.map(d=>d.path).join(' '),x.audio.map(a=>[a.version,a.mp3&&a.mp3.path].join(' ')).join(' ')].join(' ').toLowerCase();
+DATA.items.forEach(x => {
+  x._s = searchText(x);
+  x._missing = [...x.docs, ...x.audio.flatMap(a=>[a.mp3,a.wav])].some(f => f && !f.exists);
+});
+
+function stateOk(x){
+  const rv = x.audio.map(a=>a.review);
+  switch(state.st){
+    case 'has-audio': return x.audio.length>0;
+    case 'no-audio': return x.audio.length===0 && x.group!=='legacy';
+    case 'unreviewed': return x.audio.some(a=>a.mp3 && (!a.review || a.review.stale)) && x.group!=='voice';
+    case 'approved': return rv.some(r=>r && !r.stale && r.decision==='已通过');
+    case 'needs': return rv.some(r=>r && !r.stale && r.decision!=='已通过');
+    case 'in-app': return !!x.in_app;
+    case 'missing': return x._missing;
+  }
+  return true;
+}
+function visible(){
+  const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+  return DATA.items.filter(x => (!state.type || x.type===state.type) && stateOk(x)
+    && (!state.voice || voicesOf(x).includes(state.voice)) && (!state.clc || (x.clc||x.clc_name)===state.clc)
+    && words.every(w => x._s.includes(w)));
+}
+
+function docBtn(d){return `<button class="doc${d.exists?'':' missing'}" data-doc="${esc(d.path)}" data-label="${esc(d.label)}">${esc(d.label)}${d.exists?'':'（缺失）'}</button>`}
+function reviewBadge(r){
+  if(!r) return '<span class="badge">待人工审核</span>';
+  if(r.stale) return '<span class="badge bad" title="音频在审核后变过">需重审</span>';
+  const cls = r.decision==='已通过'?'ok':(r.decision==='需修改'?'warn':'bad');
+  return `<span class="badge ${cls}" title="${esc(r.reviewer||'')} ${esc(r.at||'')}">${esc(r.decision)}</span>`;
+}
+function audioRow(x,a){
+  const who = a.voices ? Object.entries(a.voices).map(([k,v])=>`${k}=${v}`).join('，') : '';
+  const info = [a.minutes!=null?`${a.minutes} 分钟`:'', a.flagged?`标记 ${a.flagged} 段`:'', a.status||''].filter(Boolean).join(' · ');
+  const f = a.mp3;
+  const player = f && f.exists ? `<audio controls preload="none" src="${href(f.path)}"></audio>` : `<span class="badge bad">${f?'音频文件缺失':'无音频'}</span>`;
+  return `<div class="audio">
+    <div class="v">${esc(a.version)}<small>${esc(who)}${who&&info?' · ':''}${esc(info)}</small></div>
+    ${player}
+    <div class="acts">${x.group==='voice'?'':reviewBadge(a.review)}
+      ${f?`<button data-copy="${esc(f.abs)}">复制 MP3 路径</button>`:''}
+      ${a.wav&&a.wav.exists?`<a class="badge" href="${href(a.wav.path)}" target="_blank" rel="noopener">${esc(a.wav.label)}</a>`:''}
+      ${a.folder?`<button data-copy="${esc(a.folder.abs)}">复制文件夹</button>`:''}
+    </div></div>`;
+}
+function card(x){
+  const sound = x.group==='sound' || x.group==='supplement';
+  const meta = sound
+    ? [x.form, x.clc_name, x.seconds?`${Math.round(x.seconds)} 秒`:'', x.license, x.author].filter(Boolean).join(' · ')
+    : [x.form, x.clc?`${x.clc} ${x.clc_name}`:x.clc_name, x.chars?`${x.chars} 字`:'', x.minutes?`约 ${x.minutes} 分钟`:''].filter(Boolean).join(' · ');
+  const badges = [
+    x.status?`<span class="badge info">${esc(x.status)}</span>`:'',
+    x.stimulation>=3||x.default===false?'<span class="badge warn">不进默认推荐</span>':'',
+    x.in_app?'<span class="badge ok">已纳入 App</span>':'',
+    x._missing?'<span class="badge bad">有文件缺失</span>':''].join('');
+  return `<article class="card${sound?' compact':''}">
+    <div class="top">${x.tier?`<span class="tier ${x.tier}" title="${esc(x.tier_note)}">${x.tier}</span>`:''}
+      <span class="badge type">${esc(x.type)}</span><span class="title">${esc(x.title)}</span><span class="id">${esc(x.id)}</span>${badges}</div>
+    <div class="meta">${esc(meta)}${x.tags&&x.tags.length&&!sound?' · '+x.tags.map(esc).join('、'):''}</div>
+    ${sound&&x.intro?`<div class="meta">${esc(x.intro)}</div>`:''}
+    ${x.docs.length?`<div class="row"><span class="lbl">文稿</span>${x.docs.map(docBtn).join('')}</div>`:''}
+    ${x.audio.map(a=>audioRow(x,a)).join('')}
+    ${!x.audio.length&&x.group!=='legacy'?'<div class="row"><span class="badge">还没有音频</span></div>':''}
+  </article>`;
+}
+
+function render(){
+  const rows = visible();
+  $('#count').textContent = `显示 ${rows.length} / ${DATA.items.length} 条`;
+  if(!rows.length){$('#list').innerHTML='<p class="empty">没有符合条件的内容。</p>';return}
+  const groups = TYPE_ORDER.map(t=>[t, rows.filter(x=>x.type===t)]).concat([['其他', rows.filter(x=>!TYPE_ORDER.includes(x.type))]]);
+  $('#list').innerHTML = groups.filter(g=>g[1].length).map(([t,xs])=>`<h2>${esc(t)}（${xs.length}）</h2>${xs.map(card).join('')}`).join('');
+}
+
+function setup(){
+  $('#built').textContent = `生成于 ${DATA.built} · 离线快照，可能不是最新；日常请用 内容工作台.bat`;
+  const types = TYPE_ORDER.filter(t=>DATA.items.some(x=>x.type===t));
+  $('#types').innerHTML = ['', ...types].map(t=>`<button data-type="${esc(t)}" aria-pressed="${state.type===t}">${t?esc(t)+' '+DATA.items.filter(x=>x.type===t).length:'全部 '+DATA.items.length}</button>`).join('');
+  const voices = [...new Set(DATA.items.filter(x=>x.group==='spoken').flatMap(voicesOf))].sort();
+  $('#f-voice').insertAdjacentHTML('beforeend', voices.map(v=>`<option>${esc(v)}</option>`).join(''));
+  const clcs = [...new Set(DATA.items.filter(x=>x.group==='spoken'&&x.clc).map(x=>x.clc))].sort();
+  $('#f-clc').insertAdjacentHTML('beforeend', clcs.map(c=>{const n=DATA.items.find(x=>x.clc===c).clc_name;return `<option value="${esc(c)}">${esc(c)} ${esc(n)}</option>`}).join(''));
+  $('#q').value = state.q; $('#f-state').value = state.st;
+  if(DATA.missing.length){const m=$('#missing');m.hidden=false;m.textContent=`有 ${DATA.missing.length} 个被索引引用的文件不存在，可以用"有文件缺失"筛选查看。`}
+
+  $('#q').addEventListener('input', e=>{state.q=e.target.value;store.set('q',state.q);render()});
+  $('#types').addEventListener('click', e=>{const b=e.target.closest('button');if(!b)return;state.type=b.dataset.type;store.set('type',state.type);
+    $('#types').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed', x===b));render()});
+  $('#f-state').addEventListener('change', e=>{state.st=e.target.value;store.set('st',state.st);render()});
+  $('#f-voice').addEventListener('change', e=>{state.voice=e.target.value;render()});
+  $('#f-clc').addEventListener('change', e=>{state.clc=e.target.value;render()});
+  document.addEventListener('keydown', e=>{if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();$('#q').focus()}});
+  $('#list').addEventListener('click', e=>{
+    const c=e.target.closest('[data-copy]'); if(c){copy(c.dataset.copy);return}
+    const d=e.target.closest('[data-doc]'); if(d) openDoc(d.dataset.doc, d.dataset.label);
+  });
+  // only one player at a time
+  $('#list').addEventListener('play', e=>{document.querySelectorAll('audio').forEach(a=>{if(a!==e.target)a.pause()})}, true);
+  $('#v-close').addEventListener('click', ()=>$('#viewer').close());
+  $('#v-copy').addEventListener('click', ()=>copy($('#v-copy').dataset.abs));
+  render();
+}
+function openDoc(path, label){
+  const item = DATA.items.find(x=>x.docs.some(d=>d.path===path)); const d = item.docs.find(d=>d.path===path);
+  $('#v-title').textContent = `${item.title} · ${label}`;
+  $('#v-path').textContent = d.abs;
+  $('#v-copy').dataset.abs = d.abs;
+  $('#v-open').href = href(path);
+  const text = DATA.texts[path];
+  $('#v-text').textContent = text ?? (d.exists ? '这个文件不是文本，请点"在浏览器打开"。' : '文件不存在。');
+  $('#viewer').showModal(); $('#v-text').scrollTop = 0;
+}
+setup();
+</script>
+</body>
+</html>
