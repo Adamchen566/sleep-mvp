@@ -1,0 +1,82 @@
+workflows:
+  ios-testflight:
+    name: Sleep iOS signed upload
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    integrations:
+      app_store_connect: sleep-appstore
+    environment:
+      node: 24
+      xcode: latest
+      cocoapods: default
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.sleepmvp.app
+      groups:
+        - sleep_ios_public
+      vars:
+        APP_VERSION: "0.1.0"
+        BUILD_NUMBER_OFFSET: "0"
+        XCODE_SCHEME: App
+    scripts:
+      - name: Check prerequisites
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR"
+          : "${VITE_API_BASE:?Set VITE_API_BASE in sleep_ios_public}"
+          node -e 'const u = new URL(process.env.VITE_API_BASE); if (u.protocol !== "https:" || u.pathname !== "/" || u.search || u.hash || u.username || u.password) throw new Error("Use an HTTPS API origin");'
+          test -f apps/client/ios/App/App.xcodeproj/project.pbxproj
+          test -f apps/client/ios/App/Podfile
+          grep -q SleepAudioPlugin.swift apps/client/ios/App/App.xcodeproj/project.pbxproj
+          grep -q UIBackgroundModes apps/client/ios/App/App/Info.plist
+      - name: Fetch app audio from Git LFS
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR"
+          # Only what the app packages (about 215 MB). The repository holds about 5.5 GB of LFS and GitHub's free plan allows 10 GiB of download a month.
+          git lfs install --skip-smudge
+          git lfs pull --include="apps/client/public/**"
+          if git lfs ls-files --include="apps/client/public/**" | grep -Eq '^[0-9a-f]+ - '; then
+            echo "App audio is still a Git LFS pointer"; exit 1
+          fi
+      - name: Install dependencies
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR"
+          # The client build needs no install scripts, and skipping them avoids compiling the API's better-sqlite3.
+          npm ci --ignore-scripts
+      - name: Build web and sync iOS
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR"
+          export VITE_APP_VERSION="$APP_VERSION"
+          npm run build --workspace @sleep/client -- --mode ios
+          cd apps/client
+          npx cap sync ios
+      - name: Set version and build number
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR/apps/client/ios/App"
+          build_no=$((PROJECT_BUILD_NUMBER + BUILD_NUMBER_OFFSET))
+          agvtool new-marketing-version "$APP_VERSION"
+          agvtool new-version -all "$build_no"
+      - name: Apply signing profiles
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR/apps/client/ios/App"
+          xcode-project use-profiles
+      - name: Archive and export IPA
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR/apps/client/ios/App"
+          xcode-project build-ipa \
+            --workspace App.xcworkspace \
+            --scheme "$XCODE_SCHEME"
+    artifacts:
+      - apps/client/ios/App/build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: false
+        submit_to_app_store: false

@@ -1,0 +1,49 @@
+workflows:
+  ios-bootstrap:
+    name: Sleep iOS project bootstrap
+    instance_type: mac_mini_m2
+    max_build_duration: 45
+    environment:
+      node: 24
+      xcode: latest
+      cocoapods: default
+      groups:
+        - sleep_ios_public
+    scripts:
+      - name: Fetch app audio from Git LFS
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR"
+          # Only what the app packages (about 215 MB). The repository holds about 5.5 GB of LFS and GitHub's free plan allows 10 GiB of download a month.
+          git lfs install --skip-smudge
+          git lfs pull --include="apps/client/public/**"
+          if git lfs ls-files --include="apps/client/public/**" | grep -Eq '^[0-9a-f]+ - '; then
+            echo "App audio is still a Git LFS pointer"; exit 1
+          fi
+      - name: Install locked dependencies
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR"
+          # The client build needs no install scripts, and skipping them avoids compiling the API's better-sqlite3.
+          npm ci --ignore-scripts
+      - name: Generate iOS project once
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR"
+          : "${VITE_API_BASE:?Set VITE_API_BASE in sleep_ios_public}"
+          test ! -d apps/client/ios
+          npm run build --workspace @sleep/client -- --mode ios
+          cd apps/client
+          npx cap add ios --packagemanager CocoaPods
+          npx cap sync ios
+          node ../../tools/ios-apply-native.mjs
+          zip -r "$CM_BUILD_DIR/ios-bootstrap.zip" ios \
+            -x 'ios/App/Pods/*' 'ios/App/build/*' 'ios/App/App/public/*' 'ios/DerivedData/*'
+      - name: Compile for the simulator without signing
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR/apps/client/ios/App"
+          xcodebuild -workspace App.xcworkspace -scheme App -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
+    artifacts:
+      - ios-bootstrap.zip
