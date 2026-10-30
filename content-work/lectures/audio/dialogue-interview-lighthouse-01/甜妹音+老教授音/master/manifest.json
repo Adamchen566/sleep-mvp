@@ -1,0 +1,494 @@
+{
+ "content_id": "dialogue-interview-lighthouse-01",
+ "voice": "甜妹音+老教授音",
+ "script_sha256": "3728729ab39a9b8f6150e0675665af8395c1700d744bedadc9f7ba3d39339b30",
+ "segments_total": 55,
+ "segments_missing": [],
+ "duration_seconds": 559.3,
+ "duration_minutes": 9.32,
+ "speech_seconds": 429.3,
+ "median_chars_per_min": 224,
+ "part_median_chars_per_min": {
+  "body/嘉宾": 224,
+  "intro/主持": 259,
+  "fade/主持": 254,
+  "intro/嘉宾": 224,
+  "fade/嘉宾": 203,
+  "body/主持": 276
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -5.8,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 7.7,
+  "true_peak_dbtp": -6.5
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/master/dialogue-interview-lighthouse-01-甜妹音+老教授音.wav",
+  "sha256": "fac09377c9f1a7b4e5f4c21b753e1449bbfa3a61a6f50ee425acc524d5da557d"
+ },
+ "distribution": {
+  "path": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/master/dialogue-interview-lighthouse-01-甜妹音+老教授音.mp3",
+  "sha256": "ac3451e436d32f192077b3dffb02ede3ab36e29c75260689f21ae79a9ac64011",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/001.wav",
+   "source_sha256": "064d3fbacc39ca399de5f6933a4b9a2e508b712e1a6a50b7942e26fcfe67665e",
+   "speech_seconds": 11.66,
+   "chars_per_min": 273,
+   "speaker": "主持"
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/002.wav",
+   "source_sha256": "7ef31a130e635b880074ddaf00ae065467085a1729fca0944eb029427ec53c43",
+   "speech_seconds": 18.14,
+   "chars_per_min": 245,
+   "speaker": "主持"
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/003.wav",
+   "source_sha256": "49e9832850e5d4672f21fca05cc6a7a13b99db9daa6744325d87177c61627368",
+   "speech_seconds": 1.8,
+   "chars_per_min": 167,
+   "speaker": "主持"
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/004.wav",
+   "source_sha256": "71acfdaef32a560f0e8a81b34f8d2e4c547fc6911a58bbd6054e66984be3007d",
+   "speech_seconds": 6.44,
+   "chars_per_min": 224,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/005.wav",
+   "source_sha256": "491bd6b9525246225b172a8845044341ce144ec9c1340a6d4e78a1d102ff4df1",
+   "speech_seconds": 2.32,
+   "chars_per_min": 336,
+   "speaker": "主持"
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/006.wav",
+   "source_sha256": "748e2e856d656b3f6f7a6da4e44b4ba2c2b764ef4f9d2a9d35d77a1b625aac1d",
+   "speech_seconds": 16.26,
+   "chars_per_min": 255,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/007.wav",
+   "source_sha256": "11b469df4749011f185c7e6078eeaf34afaa38af7ad90f6249df14531284fa3a",
+   "speech_seconds": 13.82,
+   "chars_per_min": 234,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/008.wav",
+   "source_sha256": "24997f55cb0c5c254bf01bb231d435930b6ca8d8d80f19cc092b9bac1475898b",
+   "speech_seconds": 2.6,
+   "chars_per_min": 231,
+   "speaker": "主持"
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/009.wav",
+   "source_sha256": "06b23c9b9801fb964e20864d45c42da1a643597dd41f6893e6e858a32e4044ff",
+   "speech_seconds": 13.46,
+   "chars_per_min": 263,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/010.wav",
+   "source_sha256": "649b53fed96396f4ae8852f010f886fe9bfaea490c73d107d424d485ee8940bd",
+   "speech_seconds": 3.12,
+   "chars_per_min": 250,
+   "speaker": "主持"
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/011.wav",
+   "source_sha256": "1d55d2adf44e141ec00bcc5d90eda00e02bf250266642656b6c907e381a41368",
+   "speech_seconds": 2.66,
+   "chars_per_min": 226,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/012.wav",
+   "source_sha256": "c2a095f595e9cf60b58040a4783d8e480ad214127353b41dcf7b41351b159dff",
+   "speech_seconds": 12.22,
+   "chars_per_min": 216,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/013.wav",
+   "source_sha256": "9ed8ca300e8c1c2b239a5b34dac03c82c7c63356c5839c346125e7ebccf696d4",
+   "speech_seconds": 14.1,
+   "chars_per_min": 255,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/014.wav",
+   "source_sha256": "818828430a1cc43278baf4f21ac6ed796903e96f21034305fbcc859b98298e13",
+   "speech_seconds": 19.36,
+   "chars_per_min": 245,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/015.wav",
+   "source_sha256": "b016d726e04dbcd6bd20e3b9da1d1f96bd435efaaa7eec64162602ffd007be83",
+   "speech_seconds": 3.0,
+   "chars_per_min": 280,
+   "speaker": "主持"
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/016.wav",
+   "source_sha256": "670e0b559783aa09ee8f8f646811afe51f43d696c92d69148e4b6f36b19112f4",
+   "speech_seconds": 14.14,
+   "chars_per_min": 250,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/017.wav",
+   "source_sha256": "fe43e9e1191c4eb6177f51e661fee8e918fba4508a8658d63bb261f7148e231e",
+   "speech_seconds": 14.22,
+   "chars_per_min": 224,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/018.wav",
+   "source_sha256": "e13e3ab61a289ad529d3f48f8d3730858ee3f53ad2156fe02df38bbc762d6956",
+   "speech_seconds": 11.78,
+   "chars_per_min": 194,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/019.wav",
+   "source_sha256": "6e1962944e0f12b8f2d040bb5add2164daa6c32cdd5ec0a1ae53a392ac6c9905",
+   "speech_seconds": 2.54,
+   "chars_per_min": 260,
+   "speaker": "主持"
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/020.wav",
+   "source_sha256": "34f9de4241e1267fd76e50d1a72fa218512f35e610e427e3054b2329b62a2bb1",
+   "speech_seconds": 7.56,
+   "chars_per_min": 183,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/021.wav",
+   "source_sha256": "de3c322c862a142e73d59ea47fe5e1bd22a1cea418f9da1832461b25a5b9fa8e",
+   "speech_seconds": 14.42,
+   "chars_per_min": 262,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/022.wav",
+   "source_sha256": "ac917e6497ab108088fe2466e5e5d70c456b8ad2a32edfab02446c1e9ae8a6a2",
+   "speech_seconds": 15.38,
+   "chars_per_min": 257,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/023.wav",
+   "source_sha256": "de02f5899cc416ba04f4cc7831c1e99531843d4b43ba052ee8c2af46f6704a9f",
+   "speech_seconds": 3.74,
+   "chars_per_min": 225,
+   "speaker": "主持"
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/024.wav",
+   "source_sha256": "b9bfe136383ee0e4f76af34569591f5d4665f1dacdcc1f7774fc78359017afda",
+   "speech_seconds": 8.12,
+   "chars_per_min": 214,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/025.wav",
+   "source_sha256": "7d6a8620ce175229495c3b85e2a3bbad41800bd989b8b5e9c07639075ac9bfb8",
+   "speech_seconds": 16.12,
+   "chars_per_min": 238,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/026.wav",
+   "source_sha256": "e0fb4dc06be0ea4983a011591f262229a84a46aaee2853fae6807b457fc8745b",
+   "speech_seconds": 8.3,
+   "chars_per_min": 202,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/027.wav",
+   "source_sha256": "a3c93663bbe0a20671b670bad4b153e5302ce9f7f01ccbb6aeca1e3228c80874",
+   "speech_seconds": 4.64,
+   "chars_per_min": 272,
+   "speaker": "主持"
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/028.wav",
+   "source_sha256": "4e2236f9c41dfbb4ff2f67ede73d9e0c2ae2acb821e91ae42990d3963ade959e",
+   "speech_seconds": 8.88,
+   "chars_per_min": 209,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/029.wav",
+   "source_sha256": "79fcdd01680da6801de8882ff64f809f003ef0bdecbd0740fd7f1906b730931c",
+   "speech_seconds": 15.68,
+   "chars_per_min": 260,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/030.wav",
+   "source_sha256": "ba5ffc5a6248c3f76db86d358c4c0f8d2becbbd80bb434f8c8c6d3a761552130",
+   "speech_seconds": 2.66,
+   "chars_per_min": 248,
+   "speaker": "主持"
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/031.wav",
+   "source_sha256": "e64169bb35506afcd87528fcd9d022b7864eae71304c5a2df6def4169572f26c",
+   "speech_seconds": 12.88,
+   "chars_per_min": 224,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/032.wav",
+   "source_sha256": "f2202a97d376bc9b5ca97866501d192937379ac2a4cb12f9aaef3162a0eaa5bb",
+   "speech_seconds": 6.46,
+   "chars_per_min": 223,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/033.wav",
+   "source_sha256": "bcbe62f04d443cab0f9f787b164c4d07cb887cd1bb91025849a8110fb6d06403",
+   "speech_seconds": 3.14,
+   "chars_per_min": 287,
+   "speaker": "主持"
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/034.wav",
+   "source_sha256": "f0fcf9b369b671f2a470329ae825e225cb66bdd008a40325966338e776deb0cf",
+   "speech_seconds": 6.38,
+   "chars_per_min": 207,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/035.wav",
+   "source_sha256": "54230d5de9ef42d09a7e71bf6159093f8ed7735fe83712212fcd273ce8877e10",
+   "speech_seconds": 17.44,
+   "chars_per_min": 200,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/036.wav",
+   "source_sha256": "a59ce4c658a786a806403c840c103d1917808ad835ae9d2ed937f8c331e86ed7",
+   "speech_seconds": 11.42,
+   "chars_per_min": 236,
+   "speaker": "主持"
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/037.wav",
+   "source_sha256": "1dd4a7382afc9b79f4dca8f827f03ec12b8b2461867dcd3a7ed887343d764ca0",
+   "speech_seconds": 0.96,
+   "chars_per_min": 63,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/038.wav",
+   "source_sha256": "d98df5c0dcfef1d84d23fa75417dc9fd70c627fd46304f667a7fcf90b7b0665f",
+   "speech_seconds": 2.74,
+   "chars_per_min": 175,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/039.wav",
+   "source_sha256": "11b4a39aa0ae7140e8a4a4939f902de76971259770381a6b20c330b8de8e45d8",
+   "speech_seconds": 7.68,
+   "chars_per_min": 203,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/040.wav",
+   "source_sha256": "8f7a4a94c2c4ddf9b8e30c08a57f0b861803a624fc21f7c78facb7fe60068650",
+   "speech_seconds": 8.52,
+   "chars_per_min": 169,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/041.wav",
+   "source_sha256": "78889e258eaa2afa01b8bb8aa0858c98f53099c33c1dffc12ae928958f1e1e3e",
+   "speech_seconds": 7.2,
+   "chars_per_min": 200,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/042.wav",
+   "source_sha256": "fcdfdd6ee469e1b77bf89cd03c11e4f822786a07ac65b3950a16a7e52676cd5b",
+   "speech_seconds": 8.56,
+   "chars_per_min": 196,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/043.wav",
+   "source_sha256": "53622fe15603d507b558c5840310dc489d47522c486498380bcb1ca44cfd731b",
+   "speech_seconds": 6.52,
+   "chars_per_min": 221,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/044.wav",
+   "source_sha256": "5cffe07227dee2e4e1a75b99b8829f049440a3b317f388887d882061fb65594b",
+   "speech_seconds": 6.66,
+   "chars_per_min": 243,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/045.wav",
+   "source_sha256": "60df481713f13d6bae9d2f9ca463f0e6881735521bc925ce7a9f864b9df7f230",
+   "speech_seconds": 6.02,
+   "chars_per_min": 209,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/046.wav",
+   "source_sha256": "20c7093176911d29a27d7ddb23062b0423ad0dacfb9662cc2884bcbeb41346de",
+   "speech_seconds": 8.46,
+   "chars_per_min": 191,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/047.wav",
+   "source_sha256": "ff25b38ce13e3d74859ebece0ce5e87f5643fa6965757a95bda45358ec0dc2cd",
+   "speech_seconds": 4.82,
+   "chars_per_min": 212,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/048.wav",
+   "source_sha256": "3d66e9185c8946f03c05cb87232aa5f23a12c08b47cad65e59cac77c54f7a2d1",
+   "speech_seconds": 2.56,
+   "chars_per_min": 211,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/049.wav",
+   "source_sha256": "2739942bb049f069b4c8731977e2b2aba1a791fd1c47d313bd1411d9f976bed0",
+   "speech_seconds": 2.16,
+   "chars_per_min": 139,
+   "speaker": "嘉宾"
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/050.wav",
+   "source_sha256": "da6df8bf61f496bfbbadc588bd90057255a4cf89a14fddb536a57e3f922a99fc",
+   "speech_seconds": 0.92,
+   "chars_per_min": 261,
+   "speaker": "主持"
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/051.wav",
+   "source_sha256": "2a2b121835c2f8b864080492eeb3b1da6ac1be3e7d0ce6b9d4278c22b81fae79",
+   "speech_seconds": 3.32,
+   "chars_per_min": 271,
+   "speaker": "主持"
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/052.wav",
+   "source_sha256": "8b1ad3ae8f3aeabc8c9380fbf7a4a8840482060e65244c3dba663583d62e1eab",
+   "speech_seconds": 2.6,
+   "chars_per_min": 185,
+   "speaker": "主持"
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/053.wav",
+   "source_sha256": "06ba23ff666a97e781231f81c4bf57fdd1c05a5e3847c790bd116d84cfc73b7e",
+   "speech_seconds": 1.42,
+   "chars_per_min": 338,
+   "speaker": "主持"
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/054.wav",
+   "source_sha256": "0194877c254810b26bc9d7c94b31a32e87ee2de09e981a35da7bee0556b453c5",
+   "speech_seconds": 0.66,
+   "chars_per_min": 182,
+   "speaker": "主持"
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/055.wav",
+   "source_sha256": "801fce5891bafb6bcaf53b7828994842c6bc740c5d3bf9792054408dbe08edbb",
+   "speech_seconds": 0.66,
+   "chars_per_min": 182,
+   "speaker": "嘉宾"
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过",
+ "voices": {
+  "主持": "甜妹音",
+  "嘉宾": "老教授音"
+ },
+ "speaker_loudness": {
+  "主持": {
+   "before_lufs": -18.9,
+   "gain_db": -2.3
+  },
+  "嘉宾": {
+   "before_lufs": -23.5,
+   "gain_db": 2.3
+  }
+ }
+}

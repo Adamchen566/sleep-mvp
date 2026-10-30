@@ -1,0 +1,497 @@
+{
+ "001": {
+  "seed": 1030,
+  "seconds": 11.92,
+  "generated_at": "2026-10-30T14:44:38+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "002": {
+  "seed": 1031,
+  "seconds": 18.64,
+  "generated_at": "2026-10-30T14:45:03+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "003": {
+  "seed": 1032,
+  "seconds": 2.08,
+  "generated_at": "2026-10-30T14:45:06+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "004": {
+  "seed": 1035,
+  "seconds": 6.8,
+  "generated_at": "2026-10-30T14:45:15+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "005": {
+  "seed": 1034,
+  "seconds": 2.64,
+  "generated_at": "2026-10-30T14:45:19+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "006": {
+  "seed": 1037,
+  "seconds": 16.56,
+  "generated_at": "2026-10-30T14:45:41+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "007": {
+  "seed": 1038,
+  "seconds": 14.08,
+  "generated_at": "2026-10-30T14:45:59+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "008": {
+  "seed": 1037,
+  "seconds": 3.2,
+  "generated_at": "2026-10-30T14:46:04+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "009": {
+  "seed": 1040,
+  "seconds": 14.08,
+  "generated_at": "2026-10-30T14:46:22+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "010": {
+  "seed": 1039,
+  "seconds": 3.36,
+  "generated_at": "2026-10-30T14:46:27+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "011": {
+  "seed": 1042,
+  "seconds": 2.96,
+  "generated_at": "2026-10-30T14:46:31+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "012": {
+  "seed": 1043,
+  "seconds": 12.64,
+  "generated_at": "2026-10-30T14:46:48+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "013": {
+  "seed": 1044,
+  "seconds": 14.56,
+  "generated_at": "2026-10-30T14:47:07+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "014": {
+  "seed": 1045,
+  "seconds": 19.84,
+  "generated_at": "2026-10-30T14:47:33+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "015": {
+  "seed": 1044,
+  "seconds": 3.68,
+  "generated_at": "2026-10-30T14:47:38+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "016": {
+  "seed": 1047,
+  "seconds": 14.48,
+  "generated_at": "2026-10-30T14:47:58+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "017": {
+  "seed": 1048,
+  "seconds": 14.64,
+  "generated_at": "2026-10-30T14:48:17+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "018": {
+  "seed": 1049,
+  "seconds": 12.08,
+  "generated_at": "2026-10-30T14:48:33+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "019": {
+  "seed": 1048,
+  "seconds": 3.04,
+  "generated_at": "2026-10-30T14:48:37+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "020": {
+  "seed": 1051,
+  "seconds": 8.16,
+  "generated_at": "2026-10-30T14:48:48+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "021": {
+  "seed": 1052,
+  "seconds": 14.64,
+  "generated_at": "2026-10-30T14:49:08+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "022": {
+  "seed": 1053,
+  "seconds": 15.76,
+  "generated_at": "2026-10-30T14:49:29+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "023": {
+  "seed": 1052,
+  "seconds": 4.16,
+  "generated_at": "2026-10-30T14:49:34+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "024": {
+  "seed": 1055,
+  "seconds": 8.4,
+  "generated_at": "2026-10-30T14:49:46+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "025": {
+  "seed": 1056,
+  "seconds": 16.4,
+  "generated_at": "2026-10-30T14:50:07+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "026": {
+  "seed": 1057,
+  "seconds": 8.48,
+  "generated_at": "2026-10-30T14:50:19+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "027": {
+  "seed": 1056,
+  "seconds": 4.96,
+  "generated_at": "2026-10-30T14:50:26+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "028": {
+  "seed": 1059,
+  "seconds": 9.2,
+  "generated_at": "2026-10-30T14:50:38+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "029": {
+  "seed": 1060,
+  "seconds": 15.92,
+  "generated_at": "2026-10-30T14:50:59+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "030": {
+  "seed": 1059,
+  "seconds": 2.88,
+  "generated_at": "2026-10-30T14:51:03+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "031": {
+  "seed": 1062,
+  "seconds": 13.2,
+  "generated_at": "2026-10-30T14:51:21+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "032": {
+  "seed": 1063,
+  "seconds": 6.72,
+  "generated_at": "2026-10-30T14:51:30+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "033": {
+  "seed": 1062,
+  "seconds": 3.52,
+  "generated_at": "2026-10-30T14:51:35+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "034": {
+  "seed": 1065,
+  "seconds": 6.8,
+  "generated_at": "2026-10-30T14:51:44+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "035": {
+  "seed": 1066,
+  "seconds": 17.92,
+  "generated_at": "2026-10-30T14:52:08+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "036": {
+  "seed": 1065,
+  "seconds": 11.92,
+  "generated_at": "2026-10-30T14:52:24+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "037": {
+  "seed": 1068,
+  "seconds": 1.52,
+  "generated_at": "2026-10-30T14:52:26+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "038": {
+  "seed": 1069,
+  "seconds": 3.04,
+  "generated_at": "2026-10-30T14:52:30+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "039": {
+  "seed": 1070,
+  "seconds": 8.08,
+  "generated_at": "2026-10-30T14:52:41+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "040": {
+  "seed": 1071,
+  "seconds": 8.88,
+  "generated_at": "2026-10-30T14:52:53+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "041": {
+  "seed": 1072,
+  "seconds": 7.44,
+  "generated_at": "2026-10-30T14:53:03+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "042": {
+  "seed": 1073,
+  "seconds": 8.72,
+  "generated_at": "2026-10-30T14:53:15+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "043": {
+  "seed": 1074,
+  "seconds": 6.96,
+  "generated_at": "2026-10-30T14:53:25+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "044": {
+  "seed": 1075,
+  "seconds": 7.28,
+  "generated_at": "2026-10-30T14:53:34+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "045": {
+  "seed": 1076,
+  "seconds": 6.4,
+  "generated_at": "2026-10-30T14:53:43+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "046": {
+  "seed": 1077,
+  "seconds": 8.88,
+  "generated_at": "2026-10-30T14:53:55+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "047": {
+  "seed": 1078,
+  "seconds": 5.12,
+  "generated_at": "2026-10-30T14:54:02+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "048": {
+  "seed": 1079,
+  "seconds": 2.8,
+  "generated_at": "2026-10-30T14:54:06+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "049": {
+  "seed": 1080,
+  "seconds": 2.96,
+  "generated_at": "2026-10-30T14:54:10+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ },
+ "050": {
+  "seed": 1079,
+  "seconds": 1.12,
+  "generated_at": "2026-10-30T14:54:12+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "051": {
+  "seed": 1080,
+  "seconds": 3.76,
+  "generated_at": "2026-10-30T14:54:17+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "052": {
+  "seed": 1081,
+  "seconds": 3.12,
+  "generated_at": "2026-10-30T14:54:21+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "053": {
+  "seed": 1082,
+  "seconds": 2.08,
+  "generated_at": "2026-10-30T14:54:24+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "054": {
+  "seed": 1083,
+  "seconds": 0.96,
+  "generated_at": "2026-10-30T14:54:26+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "a6d58e7665bac0ea7b36919f28b251bd725f8b621bdc7535aebf1bb9d4aa2d68",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "主持"
+ },
+ "055": {
+  "seed": 1086,
+  "seconds": 1.04,
+  "generated_at": "2026-10-30T14:54:27+11:00",
+  "voice": "老教授音",
+  "identity_sha256": "7dc19d0ae3b4b2a0861f9583a459b3c7a20910cd6c7ceb5115da3e2198573d71",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "speaker": "嘉宾"
+ }
+}
