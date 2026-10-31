@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>眠屿 · 第二轮设计</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600&family=Noto+Sans+SC:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong",serif;
+  --sans:"Inter","Noto Sans SC","PingFang SC","Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;
+  --page:#0d0e10; --page-ink:#e9e7e2; --page-mute:#8d8a84; --page-line:#23252a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--page);color:var(--page-ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+
+/* ───────── 展示外壳 ───────── */
+.top{position:sticky;top:0;z-index:20;background:rgba(13,14,16,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--page-line)}
+.top-in{max-width:1240px;margin:0 auto;padding:14px 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:18px;letter-spacing:.06em;margin-right:auto}
+.brand a{font-family:var(--sans);font-size:12px;color:var(--page-mute);text-decoration:none;border:1px solid var(--page-line);border-radius:999px;padding:4px 10px;letter-spacing:0}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{padding:8px 14px;border-radius:999px;border:1px solid var(--page-line);font-size:13px;color:var(--page-mute);transition:.2s}
+.tab b{font-weight:500;color:var(--page-ink);margin-right:6px}
+.tab[aria-selected=true]{background:var(--page-ink);color:#111;border-color:var(--page-ink)}
+.tab[aria-selected=true] b{color:#111}
+.tab .ln{font-size:10.5px;opacity:.7;margin-left:6px}
+
+.intro{max-width:1240px;margin:0 auto;padding:36px 16px 4px}
+.intro h1{font-family:var(--serif);font-weight:300;font-size:clamp(26px,3.6vw,40px);line-height:1.25}
+.intro p{color:var(--page-mute);font-size:14px;line-height:1.8;margin-top:12px;max-width:860px}
+.map{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.map span{font-size:12.5px;padding:6px 12px;border-radius:999px;border:1px solid var(--page-line);color:var(--page-mute)}
+.map b{color:var(--page-ink);font-weight:500}
+
+.version{display:none;max-width:1240px;margin:0 auto;padding:24px 16px 64px}
+.version.on{display:block;animation:fade .5s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.vhead{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid var(--page-line)}
+.vhead .eyebrow{font-size:12px;letter-spacing:.16em;color:var(--page-mute)}
+.vhead h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.4vw,36px);margin-top:6px}
+.vhead p{font-size:14px;color:var(--page-mute);line-height:1.75;margin-top:8px;max-width:740px}
+.swatches{display:flex;gap:6px}
+.sw{width:30px;height:30px;border-radius:50%;border:1px solid rgba(255,255,255,.12)}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.note{border:1px solid var(--page-line);border-radius:12px;padding:14px;font-size:13px;line-height:1.7;color:var(--page-mute)}
+.note b{color:var(--page-ink);font-weight:500}
+
+.phones{display:flex;gap:28px;justify-content:center;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 16px}
+.shot{flex:0 0 auto;scroll-snap-align:center;display:grid;gap:12px;justify-items:center}
+.cap{font-size:12px;color:var(--page-mute);letter-spacing:.08em}
+.cap b{color:var(--page-ink);font-weight:500;margin-right:6px}
+.phone{position:relative;width:340px;height:720px;border-radius:46px;overflow:hidden;box-shadow:0 0 0 9px #050506,0 0 0 10px #2a2b2f,0 30px 80px rgba(0,0,0,.55);isolation:isolate}
+.sb{position:absolute;top:0;left:0;right:0;height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 26px;font-size:13px;font-weight:600;z-index:5}
+.sb i{display:block;width:16px;height:9px;border-radius:2px;border:1.4px solid currentColor;opacity:.85}
+.island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:96px;height:26px;border-radius:20px;background:#000;z-index:6}
+.scr{position:absolute;inset:0;padding:54px 22px 26px;display:flex;flex-direction:column}
+.home-ind{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:120px;height:4px;border-radius:4px;background:currentColor;opacity:.3;z-index:5}
+.ico{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ico.s{width:16px;height:16px}
+.serif{font-family:var(--serif);font-weight:300}
+h3,h4{text-wrap:balance}
+.row{display:flex;align-items:center;gap:10px}
+.between{display:flex;align-items:center;justify-content:space-between}
+.grow{flex:1}
+.stage{position:relative}
+.bub{position:absolute;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;text-align:center;transition:width .35s cubic-bezier(.2,.8,.2,1),height .35s cubic-bezier(.2,.8,.2,1)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:4px;border-radius:4px;background:var(--rt,rgba(255,255,255,.14));outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:var(--rk,#fff);box-shadow:0 2px 8px rgba(0,0,0,.45)}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border:0;border-radius:50%;background:var(--rk,#fff)}
+.slider-row{display:grid;grid-template-columns:64px 1fr 30px;gap:10px;align-items:center;font-size:12.5px}
+.slider-row em{font-style:normal;text-align:right;opacity:.6;font-size:11.5px}
+@keyframes drift{to{transform:translate(18px,-22px) scale(1.08)}}
+@keyframes floaty{50%{margin-top:-8px}}
+@keyframes breathe{50%{transform:scale(.88);filter:brightness(.85)}}
+
+@media (max-width:900px){.vhead{grid-template-columns:1fr}.notes{grid-template-columns:1fr}.phones{justify-content:flex-start}}
+@media (max-width:420px){.phone{width:300px;height:640px;border-radius:40px}.scr{padding:50px 18px 22px}}
+
+/* ═════════ 1 · 烛光书房 ═════════ */
+.w1{--bg:#18120f;--esp:#2a1a16;--clay:#6b443d;--gold:#ddaa61;--gold-p:#ddbe78;--cream:#f3e9da;--mute:#a8998a;--hair:rgba(243,233,218,.12);
+  background:radial-gradient(120% 60% at 50% 0%,rgba(221,170,97,.16),transparent 60%),var(--bg);color:var(--cream)}
+.w1 .eb{font-size:11px;letter-spacing:.2em;color:var(--mute)}
+.w1 .date{font-family:var(--serif);font-weight:300;font-size:22px;margin-top:4px}
+.w1 .book{margin-top:20px;flex:1;max-height:372px;border-radius:24px;background:linear-gradient(160deg,#7a4d43 0%,#4a2c25 55%,#2a1a16 100%);padding:12px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.08);position:relative;overflow:hidden}
+.w1 .book::before{content:"";position:absolute;width:260px;height:260px;right:-90px;top:-110px;border-radius:50%;background:radial-gradient(circle,rgba(221,170,97,.45),transparent 65%)}
+.w1 .frame{height:100%;border:1px solid rgba(221,190,120,.4);border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px 20px;position:relative}
+.w1 .frame .k{font-size:11px;letter-spacing:.3em;color:var(--gold-p)}
+.w1 .frame h4{font-family:var(--serif);font-weight:400;font-size:29px;line-height:1.35;margin:16px 0}
+.w1 .frame hr{width:36px;border:0;border-top:1px solid var(--gold-p);opacity:.7}
+.w1 .frame p{font-family:var(--serif);font-size:13px;line-height:1.85;color:rgba(243,233,218,.75);margin-top:16px}
+.w1 .frame .m{position:absolute;bottom:16px;font-size:11px;letter-spacing:.14em;color:var(--mute)}
+.w1 .acts{display:flex;gap:10px;margin-top:18px}
+.w1 .cta{flex:1;height:52px;border-radius:999px;background:var(--gold);color:var(--esp);font-size:15px;font-weight:500;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 10px 30px -8px rgba(221,170,97,.55)}
+.w1 .circ{width:52px;height:52px;border-radius:50%;border:1px solid rgba(243,233,218,.3);display:grid;place-items:center}
+.w1 .state{margin-top:14px;font-size:12.5px;color:var(--mute);text-align:center}
+.w1 .state u{color:var(--cream);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:1px}
+.w1 .candles{display:flex;justify-content:space-around;align-items:flex-end;height:300px;margin-top:22px;padding:0 6px}
+.w1 .cdl{display:grid;justify-items:center;gap:10px;font-size:12.5px}
+.w1 .cdl .body{width:54px;height:230px;border-radius:27px;background:rgba(243,233,218,.05);position:relative;overflow:hidden;border:1px solid var(--hair)}
+.w1 .cdl .fill{position:absolute;left:0;right:0;bottom:0;border-radius:27px;background:linear-gradient(180deg,var(--c) 0%,rgba(0,0,0,0) 100%);transition:height .35s}
+.w1 .cdl .fill::before{content:"";position:absolute;left:50%;top:-6px;width:80px;height:80px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,var(--c),transparent 65%);opacity:.8}
+.w1 .cdl small{font-size:11px;color:var(--mute)}
+.w1 .sliders{display:grid;gap:12px;margin-top:auto;padding:16px;border-radius:20px;background:rgba(243,233,218,.04);border:1px solid var(--hair);--rt:rgba(243,233,218,.12);--rk:var(--cream)}
+.w1 .reader{font-family:var(--serif);font-weight:300;font-size:19px;line-height:2.15;margin-top:26px;color:rgba(243,233,218,.32)}
+.w1 .reader .now{color:var(--cream);background:linear-gradient(transparent 62%,rgba(221,170,97,.22) 62%)}
+.w1 .reader .next{color:rgba(243,233,218,.55)}
+.w1 .rbar{margin-top:auto;display:flex;align-items:center;gap:14px}
+.w1 .rbar .prog{flex:1;height:2px;background:var(--hair);position:relative}
+.w1 .rbar .prog i{position:absolute;left:0;top:0;bottom:0;width:38%;background:var(--gold)}
+.w1 .rbar .pp{width:44px;height:44px;border-radius:50%;background:var(--cream);color:var(--esp);display:grid;place-items:center}
+.w1 .chip{font-size:11.5px;color:var(--gold-p);padding:6px 11px;border-radius:999px;background:rgba(221,170,97,.12)}
+
+/* ═════════ 2 · 鼠尾草晨昏 ═════════ */
+.w2{--bg:#151a15;--card:#222a21;--sage:#849671;--sage-p:#ced4b8;--olive:#5c6f5d;--forest:#224228;--gold:#ddbe78;--cream:#eef0e4;--mute:#97a08c;--hair:rgba(206,212,184,.13);
+  background:linear-gradient(180deg,#1d241c 0%,#131712 70%);color:var(--cream)}
+.w2 .eb{font-size:11px;letter-spacing:.18em;color:var(--mute)}
+.w2 h3{font-family:var(--serif);font-weight:300;font-size:30px;line-height:1.3;margin-top:8px}
+.w2 .mood{margin-top:22px;padding:16px;border-radius:24px;background:var(--card);border:1px solid var(--hair);--rt:linear-gradient(90deg,#849671,#ddbe78);--rk:var(--sage-p)}
+.w2 .mood .ends{display:flex;justify-content:space-between;font-size:11.5px;color:var(--mute);margin-top:10px}
+.w2 .mood .val{font-family:var(--serif);font-size:17px;margin-bottom:12px}
+.w2 .rec{margin-top:auto;border-radius:24px;padding:18px;background:linear-gradient(160deg,#2c3a2c,#1f281f);border:1px solid var(--hair)}
+.w2 .rec .k{display:inline-flex;gap:6px;align-items:center;font-size:11.5px;color:var(--sage-p);padding:5px 10px;border-radius:999px;background:rgba(132,150,113,.22)}
+.w2 .rec h4{font-family:var(--serif);font-weight:400;font-size:23px;margin:12px 0 8px;line-height:1.3}
+.w2 .rec p{font-size:12.5px;line-height:1.7;color:var(--mute)}
+.w2 .acts{display:flex;gap:10px;margin-top:16px}
+.w2 .cta{flex:1;height:50px;border-radius:999px;background:var(--sage-p);color:#1b2a1d;font-weight:500;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px}
+.w2 .ghost{height:50px;padding:0 16px;border-radius:999px;border:1px solid rgba(206,212,184,.3);display:flex;align-items:center;gap:6px;font-size:13.5px}
+.w2 .rings{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}
+.w2 .rg{display:grid;justify-items:center;gap:8px;font-size:12.5px}
+.w2 .rg .r{position:relative;width:88px;height:88px}
+.w2 .rg svg{width:100%;height:100%;transform:rotate(-90deg)}
+.w2 .rg circle{transition:stroke-dashoffset .35s}
+.w2 .rg .n{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-size:24px}
+.w2 .rg small{color:var(--mute);font-size:11px}
+.w2 .sliders{display:grid;gap:12px;margin-top:18px;--rt:rgba(206,212,184,.14);--rk:var(--sage-p)}
+.w2 .sets{margin-top:auto}
+.w2 .sets .eb{margin-bottom:10px}
+.w2 .set{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:var(--card);border:1px solid var(--hair);margin-top:8px;font-size:13.5px}
+.w2 .set .dots{display:flex}
+.w2 .set .dots i{width:14px;height:14px;border-radius:50%;margin-left:-4px;border:2px solid var(--card)}
+.w2 .set small{margin-left:auto;color:var(--mute);font-size:11.5px}
+.w2 .big{position:relative;width:250px;height:250px;margin:30px auto 0}
+.w2 .big svg{width:100%;height:100%;transform:rotate(-90deg)}
+.w2 .big .c{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.w2 .big big{font-family:var(--serif);font-weight:300;font-size:64px;line-height:1;display:block}
+.w2 .big small{font-size:12px;color:var(--mute);letter-spacing:.12em}
+.w2 .np-t{text-align:center;margin-top:26px}
+.w2 .np-t h4{font-family:var(--serif);font-weight:400;font-size:21px}
+.w2 .np-t p{font-size:12px;color:var(--mute);margin-top:4px}
+.w2 .ctl{display:flex;justify-content:space-around;align-items:center;margin-top:auto}
+.w2 .ctl .pp{width:64px;height:64px;border-radius:50%;background:var(--sage-p);color:#1b2a1d;display:grid;place-items:center}
+.w2 .nextup{margin-top:18px;padding:12px 14px;border-radius:16px;background:var(--card);border:1px solid var(--hair);font-size:12.5px;color:var(--mute);display:flex;gap:8px;align-items:center}
+.w2 .nextup b{color:var(--cream);font-weight:400}
+
+/* ═════════ 3 · 月光薄雾 ═════════ */
+.w3{--bg:#0a0a0f;--lav:#c8b8e0;--sky:#a8c8e8;--rose:#e8b8c4;--ink:#292524;--soft:#a8a29e;--hair:rgba(255,255,255,.08);background:var(--bg);color:#fff}
+.w3 .mist{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.w3 .mist i{position:absolute;border-radius:50%;filter:blur(60px);opacity:.28;animation:drift 20s ease-in-out infinite alternate}
+.w3 .meta{font-size:12px;color:var(--soft)}
+.w3 .states{display:flex;gap:14px;justify-content:center;margin-top:18px;font-size:12.5px;color:var(--soft)}
+.w3 .states button.on{color:#fff;border-bottom:1px solid rgba(255,255,255,.6);padding-bottom:3px}
+.w3 .moon{width:270px;height:270px;margin:26px auto 0;border-radius:50%;position:relative;cursor:pointer;
+  background:radial-gradient(circle at 36% 30%,#ffffff 0%,#ece6f6 22%,var(--lav) 48%,#9fb7d8 78%,#7e98c0 100%);
+  box-shadow:0 0 80px 10px rgba(200,184,224,.28),inset -24px -30px 60px rgba(60,50,90,.35);display:grid;place-items:center;text-align:center;color:var(--ink);animation:floaty 9s ease-in-out infinite}
+.w3 .moon .k{font-size:11px;letter-spacing:.2em;opacity:.65}
+.w3 .moon h4{font-family:var(--serif);font-weight:300;font-size:26px;line-height:1.3;margin:10px 26px 8px}
+.w3 .moon .m{font-size:12px;opacity:.65}
+.w3 .why{text-align:center;font-size:13px;line-height:1.75;color:var(--soft);margin:24px 10px 0}
+.w3 .dots{display:flex;gap:6px;justify-content:center;margin-top:14px}
+.w3 .dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.25);transition:.3s}
+.w3 .dots i.on{width:18px;border-radius:4px;background:#fff}
+.w3 .swipe{text-align:center;font-size:11px;color:#6f6a66;margin-top:8px}
+.w3 .cta{margin-top:auto;height:52px;border-radius:999px;background:#fff;color:var(--ink);font-weight:500;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px}
+.w3 .field{position:absolute;inset:44px 0 90px}
+.w3 .bub{color:var(--ink);box-shadow:inset -10px -16px 30px rgba(0,0,0,.14),inset 10px 12px 24px rgba(255,255,255,.55),0 18px 50px -14px var(--g);animation:floaty 8s ease-in-out infinite}
+.w3 .bub span{font-size:12.5px;font-weight:500}
+.w3 .bub.sel::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:1.5px dashed rgba(255,255,255,.55)}
+.w3 .bub .knob{display:none;position:absolute;right:-6px;bottom:6%;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.5)}
+.w3 .bub.sel .knob{display:block}
+.w3 .hint{position:absolute;left:0;right:0;bottom:100px;text-align:center;font-size:12px;color:var(--soft)}
+.w3 .hint b{color:#fff;font-weight:500}
+.w3 .bar{position:absolute;left:22px;right:22px;bottom:30px;display:flex;gap:10px}
+.w3 .bar .g{flex:1;height:48px;border-radius:999px;border:1px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;gap:6px;font-size:13.5px}
+.w3 .dim{background:#030304}
+.w3 .dim .tiny{width:84px;height:84px;margin:120px auto 0;border-radius:50%;background:radial-gradient(circle at 36% 30%,#fff,var(--lav) 45%,rgba(168,200,232,0) 72%);opacity:.55;animation:breathe 8s ease-in-out infinite}
+.w3 .dim h4{font-family:var(--serif);font-weight:300;font-size:22px;text-align:center;margin-top:34px;color:rgba(255,255,255,.62)}
+.w3 .dim .t{font-family:var(--serif);font-weight:300;text-align:center;font-size:44px;color:rgba(255,255,255,.35);margin-top:30px;letter-spacing:.04em}
+.w3 .dim .wake{margin-top:auto;text-align:center;font-size:11.5px;color:#4a4744}
+
+/* ═════════ 4 · 深海萤光 ═════════ */
+.w4{--deep:#04090d;--sea:#071a24;--mint:#a7e5d3;--sky:#a8c8e8;--soft:#8aa3ad;--hair:rgba(167,229,211,.12);
+  background:linear-gradient(180deg,#0a2330 0%,#061620 45%,#03080b 100%);color:#e9f6f2}
+.w4 .sparks{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.w4 .sparks i{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;background:var(--mint);box-shadow:0 0 10px 2px rgba(167,229,211,.6);opacity:0;animation:rise linear infinite}
+@keyframes rise{10%{opacity:.8}90%{opacity:.5}to{transform:translateY(-760px);opacity:0}}
+.w4 .meta{font-size:12px;color:var(--soft)}
+.w4 h3{font-family:var(--serif);font-weight:300;font-size:30px;line-height:1.3;margin-top:22px}
+.w4 .orbs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:22px}
+.w4 .orbs button{display:grid;justify-items:center;gap:8px;font-size:11.5px;color:var(--soft)}
+.w4 .orbs button i{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.5),var(--c) 60%);opacity:.38;transition:.3s}
+.w4 .orbs button.on{color:#fff}
+.w4 .orbs button.on i{opacity:1;box-shadow:0 0 26px 4px var(--c)}
+.w4 .glass{background:rgba(10,35,48,.55);border:1px solid var(--hair);border-radius:24px;backdrop-filter:blur(16px)}
+.w4 .rec{margin-top:auto;padding:18px}
+.w4 .rec .b{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;color:var(--mint)}
+.w4 .rec .b i{width:6px;height:6px;border-radius:50%;background:var(--mint);box-shadow:0 0 8px var(--mint)}
+.w4 .rec h4{font-family:var(--serif);font-weight:300;font-size:24px;margin:10px 0 6px;line-height:1.3}
+.w4 .rec p{font-size:12.5px;line-height:1.7;color:var(--soft)}
+.w4 .acts{display:flex;gap:10px;margin-top:16px}
+.w4 .cta{flex:1;height:50px;border-radius:999px;background:var(--mint);color:#06231d;font-weight:500;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 0 30px -6px rgba(167,229,211,.6)}
+.w4 .circ{width:50px;height:50px;border-radius:50%;border:1px solid rgba(167,229,211,.3);display:grid;place-items:center}
+.w4 .tank{flex:1;margin:12px -22px 0}
+.w4 .bub{color:#06231d;background:radial-gradient(circle at 34% 28%,rgba(255,255,255,.95),var(--c) 50%,var(--c2) 100%);box-shadow:0 0 40px -6px var(--c),inset -8px -12px 24px rgba(0,0,0,.15);animation:floaty 7s ease-in-out infinite}
+.w4 .bub span{font-size:12.5px;font-weight:500}
+.w4 .mixer{padding:16px;display:grid;gap:12px;--rt:rgba(167,229,211,.15);--rk:var(--mint)}
+.w4 .wave{margin-top:44px}
+.w4 .wave svg{width:100%;height:120px;overflow:visible}
+.w4 .wave .lab{display:flex;justify-content:space-between;font-size:11px;color:var(--soft);margin-top:4px}
+.w4 .tm{text-align:center;margin-top:34px}
+.w4 .tm big{font-family:var(--serif);font-weight:300;font-size:54px;display:block}
+.w4 .tm small{font-size:12px;color:var(--soft)}
+.w4 .np{margin-top:auto;padding:14px 16px;display:flex;align-items:center;gap:12px}
+.w4 .np .cv{width:46px;height:46px;border-radius:14px;background:radial-gradient(circle at 35% 30%,#fff,var(--mint) 45%,#2c7f74);flex:none}
+.w4 .np b{display:block;font-weight:400;font-size:14px}
+.w4 .np span{font-size:11.5px;color:var(--soft)}
+.w4 .np .pp{margin-left:auto;width:44px;height:44px;border-radius:50%;background:var(--mint);color:#06231d;display:grid;place-items:center}
+
+/* ═════════ 5 · 暖雾 ═════════ */
+.w5{--bg:#1a1310;--esp:#2a1a16;--peach:#f4c5a8;--gold:#ddaa61;--rose:#e8b8c4;--cream:#f7efe6;--mute:#ab9b8f;--hair:rgba(247,239,230,.1);
+  background:var(--bg);color:var(--cream)}
+.w5 .haze{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.w5 .haze i{position:absolute;border-radius:50%;filter:blur(50px);animation:drift 16s ease-in-out infinite alternate}
+.w5 .eb{font-size:11px;letter-spacing:.18em;color:var(--mute)}
+.w5 h3{font-family:var(--serif);font-weight:300;font-size:30px;line-height:1.35;margin-top:150px}
+.w5 .cluster{position:absolute;top:70px;left:50%;width:220px;height:130px;transform:translateX(-50%)}
+.w5 .cluster i{position:absolute;border-radius:50%;box-shadow:inset -8px -10px 22px rgba(0,0,0,.18),inset 8px 8px 18px rgba(255,255,255,.4);animation:floaty 8s ease-in-out infinite}
+.w5 .card{margin-top:auto;padding:18px;border-radius:24px;background:rgba(42,26,22,.72);border:1px solid var(--hair);backdrop-filter:blur(16px)}
+.w5 .card .k{font-size:11.5px;color:var(--gold)}
+.w5 .card h4{font-family:var(--serif);font-weight:400;font-size:23px;margin:8px 0;line-height:1.3}
+.w5 .card p{font-size:12.5px;line-height:1.75;color:var(--mute)}
+.w5 .acts{display:flex;gap:10px;margin-top:16px}
+.w5 .cta{flex:1;height:50px;border-radius:999px;background:var(--cream);color:var(--esp);font-weight:500;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px}
+.w5 .ghost{height:50px;padding:0 16px;border-radius:999px;border:1px solid rgba(247,239,230,.28);display:flex;align-items:center;gap:6px;font-size:13.5px}
+.w5 .states{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.w5 .states button{font-size:11.5px;padding:7px 9px;border-radius:999px;border:1px solid var(--hair);color:var(--mute)}
+.w5 .states button.on{background:rgba(244,197,168,.16);border-color:rgba(244,197,168,.45);color:var(--peach)}
+.w5 .pond{flex:1;margin:6px -22px 0}
+.w5 .bub{color:var(--esp);box-shadow:inset -10px -14px 26px rgba(0,0,0,.16),inset 10px 10px 22px rgba(255,255,255,.5),0 20px 50px -12px var(--g)}
+.w5 .bub span{font-size:12.5px;font-weight:500;line-height:1.35}
+.w5 .bub small{display:block;font-size:10.5px;opacity:.6;font-weight:400}
+.w5 .bub svg{position:absolute;inset:-12px;width:calc(100% + 24px);height:calc(100% + 24px);transform:rotate(-90deg);overflow:visible}
+.w5 .bub svg circle{transition:stroke-dashoffset .35s}
+.w5 .mixer{padding:16px;border-radius:22px;background:rgba(42,26,22,.65);border:1px solid var(--hair);display:grid;gap:12px;--rt:rgba(247,239,230,.13);--rk:var(--cream)}
+.w5 .glow{position:absolute;left:50%;top:120px;width:300px;height:300px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(244,197,168,.35),rgba(221,170,97,.12) 45%,transparent 70%);z-index:-1;animation:breathe 9s ease-in-out infinite}
+.w5 .reader{font-family:var(--serif);font-weight:300;font-size:18px;line-height:2.05;margin-top:30px;color:rgba(247,239,230,.35)}
+.w5 .reader .now{color:var(--cream)}
+.w5 .player{margin-top:auto;padding:14px 16px;border-radius:22px;background:rgba(42,26,22,.72);border:1px solid var(--hair);backdrop-filter:blur(16px)}
+.w5 .prog{height:3px;border-radius:3px;background:var(--hair);position:relative;margin-top:12px}
+.w5 .prog i{position:absolute;left:0;top:0;bottom:0;width:38%;border-radius:3px;background:linear-gradient(90deg,var(--peach),var(--gold))}
+.w5 .ctl{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.w5 .ctl .pp{width:52px;height:52px;border-radius:50%;background:var(--cream);color:var(--esp);display:grid;place-items:center}
+.w5 .tchip{font-size:11.5px;color:var(--peach);padding:6px 11px;border-radius:999px;background:rgba(244,197,168,.12);display:inline-flex;gap:6px;align-items:center}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor" stroke="none"/><rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M4 7h3.5a5 5 0 0 1 4 2l2 3a5 5 0 0 0 4 2H20M17 11l3 3-3 3M4 17h3.5a5 5 0 0 0 3-1M14 8.5a5 5 0 0 1 3.5-1.5H20M17 4l3 3-3 3"/></symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="19" cy="12" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M13 12L5 6v12zM19 6v12" fill="currentColor"/></symbol>
+  <symbol id="i-text" viewBox="0 0 24 24"><path d="M5 6h14M5 11h14M5 16h9"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="top-in">
+    <div class="brand">眠屿 · 第二轮 <a href="index.html">← 第一轮</a><a href="deep-sea.html" style="color:var(--page-ink)">深海萤光完整稿 →</a></div>
+    <nav class="tabs" role="tablist">
+      <button class="tab" role="tab" data-v="1" aria-selected="true"><b>1</b>烛光书房<span class="ln">A</span></button>
+      <button class="tab" role="tab" data-v="2" aria-selected="false"><b>2</b>鼠尾草晨昏<span class="ln">A</span></button>
+      <button class="tab" role="tab" data-v="3" aria-selected="false"><b>3</b>月光薄雾<span class="ln">B</span></button>
+      <button class="tab" role="tab" data-v="4" aria-selected="false"><b>4</b>深海萤光<span class="ln">B</span></button>
+      <button class="tab" role="tab" data-v="5" aria-selected="false"><b>5</b>暖雾<span class="ln">A×B</span></button>
+    </nav>
+  </div>
+</header>
+
+<section class="intro">
+  <h1>沿“暖纸夜读”和“雾光气泡”两个方向，再推五版</h1>
+  <p>同样是三屏：今晚首页 → 声音空间 → 收听中。这一轮不只是换颜色，每版的首页推荐、混音方式和收听页都换了交互思路。带滑杆的混音页可以直接拖；点“换一个”会切换推荐内容。</p>
+  <div class="map"><span><b>A 线</b> 1 烛光书房 · 2 鼠尾草晨昏</span><span><b>B 线</b> 3 月光薄雾 · 4 深海萤光</span><span><b>A×B 融合</b> 5 暖雾</span></div>
+</section>
+
+<!-- ═══════════ 1 烛光书房 ═══════════ -->
+<section class="version on" id="v-1">
+  <div class="vhead">
+    <div>
+      <div class="eyebrow">A 线 · 加深书卷气</div>
+      <h2>1 · 烛光书房</h2>
+      <p>今晚的推荐被做成一本“书”：烫金细框、居中衬线标题、一句推荐理由，像从书架上抽出来的那一本。混音变成三支烛光，光柱越高声音越大。收听页是全屏阅读，当前这句话用金色底线标出。</p>
+    </div>
+    <div class="swatches"><i class="sw" style="background:#18120f"></i><i class="sw" style="background:#6b443d"></i><i class="sw" style="background:#ddaa61"></i><i class="sw" style="background:#ddbe78"></i><i class="sw" style="background:#f3e9da"></i></div>
+  </div>
+  <div class="phones">
+    <div class="shot">
+      <div class="phone w1"><div class="island"></div><div class="sb"><span>22:47</span><i></i></div>
+        <div class="scr">
+          <div class="eb">第 12 夜</div>
+          <div class="date">十月二十九日，周三</div>
+          <div class="book" data-rec>
+            <div class="frame">
+              <div class="k" data-f="kind">知识讲解</div>
+              <h4 data-f="title">一杯咖啡的全球旅程</h4>
+              <hr>
+              <p data-f="why">你最近完整听完了两期经济话题；语速慢、没有悬念，适合让思绪慢慢落地。</p>
+              <div class="m" data-f="min">22 分钟 · 慢语速</div>
+            </div>
+          </div>
+          <div class="acts"><button class="cta"><svg class="ico"><use href="#i-play"/></svg>翻开收听</button><button class="circ" data-next aria-label="换一本"><svg class="ico"><use href="#i-shuffle"/></svg></button></div>
+          <div class="state">今晚 · <u>脑子停不下来</u> · 底层：细雨与柴火</div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>01</b>今晚首页 · 一本书</div>
+    </div>
+    <div class="shot">
+      <div class="phone w1"><div class="island"></div><div class="sb"><span>22:48</span><i></i></div>
+        <div class="scr" data-mix>
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="eb">声音空间</span><svg class="ico"><use href="#i-plus"/></svg></div>
+          <div class="candles">
+            <div class="cdl"><div class="body"><div class="fill" data-candle="0" style="--c:#ddaa61"></div></div>柴火<small data-pct="0">74</small></div>
+            <div class="cdl"><div class="body"><div class="fill" data-candle="1" style="--c:#9fb08a"></div></div>细雨<small data-pct="1">54</small></div>
+            <div class="cdl"><div class="body"><div class="fill" data-candle="2" style="--c:#c48f80"></div></div>翻书<small data-pct="2">30</small></div>
+          </div>
+          <div class="sliders">
+            <label class="slider-row">柴火与火焰<input type="range" value="74" data-r="0"><em data-pct="0">74</em></label>
+            <label class="slider-row">细雨与窗<input type="range" value="54" data-r="1"><em data-pct="1">54</em></label>
+            <label class="slider-row">书页与翻页<input type="range" value="30" data-r="2"><em data-pct="2">30</em></label>
+          </div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>02</b>声音空间 · 三支烛光（可拖）</div>
+    </div>
+    <div class="shot">
+      <div class="phone w1"><div class="island"></div><div class="sb"><span>22:51</span><i></i></div>
+        <div class="scr">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="chip">第 2 段 · 还剩 26 分钟</span></div>
+          <div class="reader">十七世纪，咖啡豆从也门的摩卡港出发。<span class="now">商人们把它装进麻袋，沿着红海缓缓北上，</span><span class="next">和香料、布匹一起，在驼队的铃声里穿过漫长的夜。</span>到了威尼斯，人们第一次……</div>
+          <div class="rbar"><svg class="ico" style="color:var(--mute)"><use href="#i-moon"/></svg><div class="prog"><i></i></div><button class="pp"><svg class="ico"><use href="#i-pause"/></svg></button></div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>03</b>收听中 · 全屏阅读</div>
+    </div>
+  </div>
+  <div class="notes">
+    <div class="note"><b>延续 A：</b>暖色大地色系、细衬线标题、24px 大圆角卡片、药丸按钮。</div>
+    <div class="note"><b>这一版的变化：</b>主按钮从 Oura 的蓝色改为烛金色，整页只剩暖色；首页只放一本“书”，信息比 A 更少。</div>
+    <div class="note"><b>适合：</b>把知识讲解和故事当主菜，希望用户“读着听着”睡着。</div>
+  </div>
+</section>
+
+<!-- ═══════════ 2 鼠尾草晨昏 ═══════════ -->
+<section class="version" id="v-2">
+  <div class="vhead">
+    <div>
+      <div class="eyebrow">A 线 · 换成 Oura 的森林绿系</div>
+      <h2>2 · 鼠尾草晨昏</h2>
+      <p>用 Oura 的森林、橄榄、鼠尾草色代替咖啡色，更像“自然疗愈”。今晚状态从四选一按钮改成一根滑杆（念头很多 ↔ 已经很困），推荐随之变化。混音用 Oura 式分数圆环，每条音轨一个环；收听页是大圆环倒计时。</p>
+    </div>
+    <div class="swatches"><i class="sw" style="background:#151a15"></i><i class="sw" style="background:#224228"></i><i class="sw" style="background:#5c6f5d"></i><i class="sw" style="background:#849671"></i><i class="sw" style="background:#ced4b8"></i><i class="sw" style="background:#ddbe78"></i></div>
+  </div>
+  <div class="phones">
+    <div class="shot">
+      <div class="phone w2"><div class="island"></div><div class="sb"><span>22:47</span><i></i></div>
+        <div class="scr">
+          <div class="eb">晚上好</div>
+          <h3>今晚，心里<br>还有多少事？</h3>
+          <div class="mood">
+            <div class="val" id="moodVal">念头还很多</div>
+            <input type="range" value="28" id="moodRange">
+            <div class="ends"><span>念头很多</span><span>已经很困</span></div>
+          </div>
+          <div class="rec" data-rec>
+            <span class="k" data-f="kindmin">知识讲解 · 22 分钟</span>
+            <h4 data-f="title">一杯咖啡的全球旅程</h4>
+            <p data-f="why">你最近完整听完了两期经济话题；语速慢、没有悬念，适合让思绪慢慢落地。</p>
+            <div class="acts"><button class="cta"><svg class="ico"><use href="#i-play"/></svg>开始收听</button><button class="ghost" data-next><svg class="ico s"><use href="#i-shuffle"/></svg>换一个</button></div>
+          </div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>01</b>今晚首页 · 状态滑杆（可拖）</div>
+    </div>
+    <div class="shot">
+      <div class="phone w2"><div class="island"></div><div class="sb"><span>22:48</span><i></i></div>
+        <div class="scr" data-mix>
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="eb">声音空间</span><svg class="ico"><use href="#i-save"/></svg></div>
+          <div class="rings">
+            <div class="rg"><div class="r"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="rgba(206,212,184,.1)" stroke-width="8"/><circle cx="50" cy="50" r="42" fill="none" stroke="#a8c8b0" stroke-width="8" stroke-linecap="round" stroke-dasharray="264" data-arc="0" data-c="264"/></svg><span class="n" data-pct="0">62</span></div>细雨与窗</div>
+            <div class="rg"><div class="r"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="rgba(206,212,184,.1)" stroke-width="8"/><circle cx="50" cy="50" r="42" fill="none" stroke="#ddbe78" stroke-width="8" stroke-linecap="round" stroke-dasharray="264" data-arc="1" data-c="264"/></svg><span class="n" data-pct="1">80</span></div>柴火</div>
+            <div class="rg"><div class="r"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="rgba(206,212,184,.1)" stroke-width="8"/><circle cx="50" cy="50" r="42" fill="none" stroke="#849671" stroke-width="8" stroke-linecap="round" stroke-dasharray="264" data-arc="2" data-c="264"/></svg><span class="n" data-pct="2">40</span></div>树林与风</div>
+          </div>
+          <div class="sliders">
+            <label class="slider-row">细雨与窗<input type="range" value="62" data-r="0"><em data-pct="0">62</em></label>
+            <label class="slider-row">柴火<input type="range" value="80" data-r="1"><em data-pct="1">80</em></label>
+            <label class="slider-row">树林与风<input type="range" value="40" data-r="2"><em data-pct="2">40</em></label>
+          </div>
+          <div class="sets">
+            <div class="eb">我的组合</div>
+            <div class="set"><span class="dots"><i style="background:#a8c8b0"></i><i style="background:#ddbe78"></i><i style="background:#849671"></i></span>林间小屋<small>当前</small></div>
+            <div class="set"><span class="dots"><i style="background:#a8c8b0"></i><i style="background:#c48f80"></i></span>雨夜书房<small>上周常听</small></div>
+          </div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>02</b>声音空间 · 分数圆环（可拖）</div>
+    </div>
+    <div class="shot">
+      <div class="phone w2"><div class="island"></div><div class="sb"><span>22:51</span><i></i></div>
+        <div class="scr">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="eb">正在收听</span><svg class="ico"><use href="#i-text"/></svg></div>
+          <div class="big">
+            <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="none" stroke="rgba(206,212,184,.08)" stroke-width="3"/><circle cx="50" cy="50" r="45" fill="none" stroke="#ced4b8" stroke-width="3" stroke-linecap="round" stroke-dasharray="283" stroke-dashoffset="35"/></svg>
+            <div class="c"><div><big>26</big><small>分钟后渐弱</small></div></div>
+          </div>
+          <div class="np-t"><h4>一杯咖啡的全球旅程</h4><p>知识讲解 · 林间小屋声景</p></div>
+          <div class="nextup"><svg class="ico s"><use href="#i-next"/></svg>接下来 <b>丝绸之路上的骆驼账本</b></div>
+          <div class="ctl"><svg class="ico" style="color:var(--mute)"><use href="#i-heart"/></svg><button class="pp"><svg class="ico" style="width:24px;height:24px"><use href="#i-pause"/></svg></button><svg class="ico" style="color:var(--mute)"><use href="#i-timer"/></svg></div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>03</b>收听中 · 圆环倒计时</div>
+    </div>
+  </div>
+  <div class="notes">
+    <div class="note"><b>延续 A：</b>Oura 的圆环、大地色和衬线字；分数环是 Oura 最有辨识度的元素。</div>
+    <div class="note"><b>这一版的变化：</b>色调从咖啡色换成森林绿；“今晚状态”改成一根滑杆，比四个按钮更快，也能表达程度。</div>
+    <div class="note"><b>适合：</b>想要“自然、健康、疗愈”的气质；也方便以后加入组合收藏和常听统计。</div>
+  </div>
+</section>
+
+<!-- ═══════════ 3 月光薄雾 ═══════════ -->
+<section class="version" id="v-3">
+  <div class="vhead">
+    <div>
+      <div class="eyebrow">B 线 · 更冷、更少</div>
+      <h2>3 · 月光薄雾</h2>
+      <p>首页只有一轮“月亮”：今晚的推荐直接写在光球里，点它或左右滑动就换一个。声音空间去掉所有滑杆，气泡铺满全屏，选中后拖外圈调音量。收听几分钟后自动进入极暗模式，只剩一颗微光和剩余时间。</p>
+    </div>
+    <div class="swatches"><i class="sw" style="background:#0a0a0f"></i><i class="sw" style="background:#c8b8e0"></i><i class="sw" style="background:#a8c8e8"></i><i class="sw" style="background:#e8b8c4"></i><i class="sw" style="background:#fff"></i></div>
+  </div>
+  <div class="phones">
+    <div class="shot">
+      <div class="phone w3"><div class="mist"><i style="width:300px;height:300px;background:#c8b8e0;left:-90px;top:120px"></i><i style="width:240px;height:240px;background:#a8c8e8;right:-90px;top:300px;animation-delay:-8s"></i></div>
+        <div class="island"></div><div class="sb"><span>22:47</span><i></i></div>
+        <div class="scr">
+          <div class="between"><span class="meta">眠屿</span><svg class="ico" style="color:var(--soft)"><use href="#i-more"/></svg></div>
+          <div class="states" data-pills><button class="on">停不下来</button><button>有点累</button><button>想听故事</button><button>只要安静</button></div>
+          <div class="moon" data-rec data-next title="点一下换一个">
+            <div><div class="k" data-f="kind">知识讲解</div><h4 data-f="title">一杯咖啡的全球旅程</h4><div class="m" data-f="min">22 分钟</div></div>
+          </div>
+          <p class="why" data-rec><span data-f="why">你最近完整听完了两期经济话题；语速慢、没有悬念，适合让思绪慢慢落地。</span></p>
+          <div class="dots" data-dots><i class="on"></i><i></i><i></i></div>
+          <div class="swipe">点月亮或左右滑动，换一个</div>
+          <button class="cta"><svg class="ico"><use href="#i-play"/></svg>开始收听</button>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>01</b>今晚首页 · 一轮月亮（可点）</div>
+    </div>
+    <div class="shot">
+      <div class="phone w3"><div class="island"></div><div class="sb"><span>22:48</span><i></i></div>
+        <div class="field" id="field3">
+          <div class="bub sel" data-name="细雨与窗" data-v="62" style="--g:rgba(168,200,232,.4);background:radial-gradient(circle at 32% 28%,#f3f8fd,#a8c8e8 55%,#7ea4cc);left:34%;top:28%;width:150px;height:150px"><span>细雨与窗</span><i class="knob"></i></div>
+          <div class="bub" data-name="柴火" data-v="80" style="--g:rgba(232,184,196,.4);background:radial-gradient(circle at 32% 28%,#fdf2f5,#e8b8c4 55%,#cc8fa0);left:70%;top:52%;width:170px;height:170px;animation-delay:-3s"><span>柴火</span><i class="knob"></i></div>
+          <div class="bub" data-name="翻书" data-v="35" style="--g:rgba(200,184,224,.4);background:radial-gradient(circle at 32% 28%,#f6f1fc,#c8b8e0 55%,#a792c8);left:30%;top:74%;width:110px;height:110px;animation-delay:-5s"><span>翻书</span><i class="knob"></i></div>
+        </div>
+        <div class="hint" id="hint3">已选 <b>细雨与窗</b> · 拖外圈调音量 · 62</div>
+        <div class="bar"><button class="g"><svg class="ico s"><use href="#i-plus"/></svg>加一个声音</button><button class="g"><svg class="ico s"><use href="#i-save"/></svg>存为组合</button></div>
+        <div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>02</b>声音空间 · 全屏气泡（点选）</div>
+    </div>
+    <div class="shot">
+      <div class="phone w3"><div class="island"></div><div class="sb" style="color:#555"><span>22:58</span><i></i></div>
+        <div class="scr dim">
+          <div class="tiny"></div>
+          <h4>一杯咖啡的全球旅程</h4>
+          <div class="t">19:12</div>
+          <div class="wake">屏幕已调到最暗 · 轻触唤醒</div>
+        </div><div class="home-ind" style="opacity:.12"></div>
+      </div>
+      <div class="cap"><b>03</b>收听中 · 自动极暗</div>
+    </div>
+  </div>
+  <div class="notes">
+    <div class="note"><b>延续 B：</b>300 细体衬线、柔和渐变光球、白色药丸为唯一主按钮。</div>
+    <div class="note"><b>这一版的变化：</b>首页把推荐卡片和光球合成一个“月亮”；混音页没有滑杆，最接近 v1.2 “气泡大小即音量”的原始理念。</div>
+    <div class="note"><b>适合：</b>追求极简、几乎不用读字；收听页的极暗模式也最适合躺着用。</div>
+  </div>
+</section>
+
+<!-- ═══════════ 4 深海萤光 ═══════════ -->
+<section class="version" id="v-4">
+  <div class="vhead">
+    <div>
+      <div class="eyebrow">B 线 · 换一个场景隐喻</div>
+      <h2>4 · 深海萤光</h2>
+      <p>把“入睡”比作慢慢沉入深海：深蓝渐变背景，萤光微粒缓缓上浮。今晚状态是四颗可点亮的小光球；混音页气泡像水中的发光生物；定时用一条正弦波表示，越往后波越平，到点归于平静。</p>
+    </div>
+    <div class="swatches"><i class="sw" style="background:#04090d"></i><i class="sw" style="background:#0a2330"></i><i class="sw" style="background:#a7e5d3"></i><i class="sw" style="background:#a8c8e8"></i><i class="sw" style="background:#e9f6f2"></i></div>
+  </div>
+  <div class="phones">
+    <div class="shot">
+      <div class="phone w4"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:47</span><i></i></div>
+        <div class="scr">
+          <div class="meta">眠屿 · 晚上好</div>
+          <h3>沉下去，<br>慢慢地。</h3>
+          <div class="orbs" data-pills>
+            <button class="on" style="--c:#a7e5d3"><i></i>停不下来</button>
+            <button style="--c:#a8c8e8"><i></i>有点累</button>
+            <button style="--c:#c8b8e0"><i></i>想听故事</button>
+            <button style="--c:#6fa8a0"><i></i>只要安静</button>
+          </div>
+          <div class="glass rec" data-rec>
+            <span class="b"><i></i><span data-f="kindmin">知识讲解 · 22 分钟</span></span>
+            <h4 data-f="title">一杯咖啡的全球旅程</h4>
+            <p data-f="why">你最近完整听完了两期经济话题；语速慢、没有悬念，适合让思绪慢慢落地。</p>
+            <div class="acts"><button class="cta"><svg class="ico"><use href="#i-play"/></svg>开始收听</button><button class="circ" data-next aria-label="换一个"><svg class="ico"><use href="#i-shuffle"/></svg></button></div>
+          </div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>01</b>今晚首页 · 点亮状态</div>
+    </div>
+    <div class="shot">
+      <div class="phone w4"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:48</span><i></i></div>
+        <div class="scr" data-mix data-base="70" data-k="1">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="meta">声音空间</span><svg class="ico"><use href="#i-plus"/></svg></div>
+          <div class="stage tank">
+            <div class="bub" data-bub="0" style="--c:#a8c8e8;--c2:#5a88b8;left:30%;top:26%"><span>海浪</span></div>
+            <div class="bub" data-bub="1" style="--c:#a7e5d3;--c2:#4fae98;left:68%;top:48%;animation-delay:-2s"><span>溪流</span></div>
+            <div class="bub" data-bub="2" style="--c:#c8b8e0;--c2:#8a74b0;left:34%;top:76%;animation-delay:-4s"><span>低频<br>棕噪</span></div>
+          </div>
+          <div class="glass mixer">
+            <label class="slider-row">夜海与海浪<input type="range" value="70" data-r="0"><em data-pct="0">70</em></label>
+            <label class="slider-row">溪流与水纹<input type="range" value="52" data-r="1"><em data-pct="1">52</em></label>
+            <label class="slider-row">低频棕色声波<input type="range" value="30" data-r="2"><em data-pct="2">30</em></label>
+          </div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>02</b>声音空间 · 水中光团（可拖）</div>
+    </div>
+    <div class="shot">
+      <div class="phone w4"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:51</span><i></i></div>
+        <div class="scr">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="meta">定时 30 分钟</span><svg class="ico"><use href="#i-text"/></svg></div>
+          <div class="tm"><big>26:12</big><small>之后归于平静</small></div>
+          <div class="wave">
+            <svg viewBox="0 0 296 120" preserveAspectRatio="none" id="wave4"></svg>
+            <div class="lab"><span>22:47 开始</span><span style="margin-right:auto;margin-left:6px;color:#e9f6f2">← 此刻</span><span>23:17 停止</span></div>
+          </div>
+          <div class="glass np"><span class="cv"></span><div><b>一杯咖啡的全球旅程</b><span>知识讲解 · 海浪、溪流</span></div><button class="pp"><svg class="ico"><use href="#i-pause"/></svg></button></div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>03</b>收听中 · 渐平的波</div>
+    </div>
+  </div>
+  <div class="notes">
+    <div class="note"><b>延续 B：</b>深色画布、薄荷与天蓝光球、毛玻璃卡片、细体衬线标题。</div>
+    <div class="note"><b>这一版的变化：</b>背景改为深海蓝渐变并加入上浮微粒；主按钮用薄荷色发光，“今晚状态”做成可点亮的小光球。</div>
+    <div class="note"><b>适合：</b>以自然声、白噪音为主的用户；画面最有沉浸感和故事性。</div>
+  </div>
+</section>
+
+<!-- ═══════════ 5 暖雾 ═══════════ -->
+<section class="version" id="v-5">
+  <div class="vhead">
+    <div>
+      <div class="eyebrow">A × B 融合</div>
+      <h2>5 · 暖雾</h2>
+      <p>A 的咖啡底色、衬线字和阅读页，加上 B 的光球和气泡。首页顶部的三颗小球就是你上次的组合，一眼看到“今晚还是雨和柴火”。混音页的气泡外加一圈 Oura 式细圆环，球的大小和圆环的长度都表示音量。收听页文稿后面有一团缓慢呼吸的暖光。</p>
+    </div>
+    <div class="swatches"><i class="sw" style="background:#1a1310"></i><i class="sw" style="background:#2a1a16"></i><i class="sw" style="background:#f4c5a8"></i><i class="sw" style="background:#ddaa61"></i><i class="sw" style="background:#e8b8c4"></i><i class="sw" style="background:#f7efe6"></i></div>
+  </div>
+  <div class="phones">
+    <div class="shot">
+      <div class="phone w5"><div class="haze"><i style="width:260px;height:260px;background:rgba(244,197,168,.32);left:-60px;top:40px"></i><i style="width:220px;height:220px;background:rgba(221,170,97,.22);right:-70px;top:240px;animation-delay:-7s"></i></div>
+        <div class="island"></div><div class="sb"><span>22:47</span><i></i></div>
+        <div class="scr">
+          <div class="between"><span class="eb">眠屿</span><svg class="ico" style="color:var(--mute)"><use href="#i-more"/></svg></div>
+          <div class="cluster">
+            <i style="width:84px;height:84px;left:18px;top:22px;background:radial-gradient(circle at 32% 28%,#fff6ee,#f4c5a8 55%,#d99e7c)"></i>
+            <i style="width:64px;height:64px;left:108px;top:0;background:radial-gradient(circle at 32% 28%,#fff4dc,#ddaa61 55%,#b78434);animation-delay:-2s"></i>
+            <i style="width:52px;height:52px;left:142px;top:70px;background:radial-gradient(circle at 32% 28%,#fdf2f5,#e8b8c4 55%,#c890a0);animation-delay:-4s"></i>
+          </div>
+          <h3>晚上好，<br>今晚还是雨和柴火？</h3>
+          <div class="states" data-pills><button class="on">停不下来</button><button>有点累</button><button>想听故事</button><button>只要安静</button></div>
+          <div class="card" data-rec>
+            <div class="k" data-f="kindmin">知识讲解 · 22 分钟</div>
+            <h4 data-f="title">一杯咖啡的全球旅程</h4>
+            <p data-f="why">你最近完整听完了两期经济话题；语速慢、没有悬念，适合让思绪慢慢落地。</p>
+            <div class="acts"><button class="cta"><svg class="ico"><use href="#i-play"/></svg>开始收听</button><button class="ghost" data-next><svg class="ico s"><use href="#i-shuffle"/></svg>换一个</button></div>
+          </div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>01</b>今晚首页 · 上次的组合</div>
+    </div>
+    <div class="shot">
+      <div class="phone w5"><div class="island"></div><div class="sb"><span>22:48</span><i></i></div>
+        <div class="scr" data-mix data-base="70" data-k=".95">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="eb">声音空间</span><svg class="ico"><use href="#i-plus"/></svg></div>
+          <div class="stage pond">
+            <div class="bub" data-bub="0" style="--g:rgba(244,197,168,.4);background:radial-gradient(circle at 32% 28%,#fff6ee,#f4c5a8 55%,#d99e7c);left:32%;top:28%"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="none" stroke="rgba(247,239,230,.12)" stroke-width="1.2"/><circle cx="50" cy="50" r="48" fill="none" stroke="#f4c5a8" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="302" data-arc="0" data-c="302"/></svg><span>细雨与窗<small>雨</small></span></div>
+            <div class="bub" data-bub="1" style="--g:rgba(221,170,97,.4);background:radial-gradient(circle at 32% 28%,#fff4dc,#ddaa61 55%,#b78434);left:70%;top:50%"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="none" stroke="rgba(247,239,230,.12)" stroke-width="1.2"/><circle cx="50" cy="50" r="48" fill="none" stroke="#ddaa61" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="302" data-arc="1" data-c="302"/></svg><span>柴火<small>火</small></span></div>
+            <div class="bub" data-bub="2" style="--g:rgba(232,184,196,.4);background:radial-gradient(circle at 32% 28%,#fdf2f5,#e8b8c4 55%,#c890a0);left:32%;top:78%"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="none" stroke="rgba(247,239,230,.12)" stroke-width="1.2"/><circle cx="50" cy="50" r="48" fill="none" stroke="#e8b8c4" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="302" data-arc="2" data-c="302"/></svg><span>翻书<small>纸</small></span></div>
+          </div>
+          <div class="mixer">
+            <label class="slider-row">细雨与窗<input type="range" value="62" data-r="0"><em data-pct="0">62</em></label>
+            <label class="slider-row">柴火<input type="range" value="80" data-r="1"><em data-pct="1">80</em></label>
+            <label class="slider-row">翻书<input type="range" value="35" data-r="2"><em data-pct="2">35</em></label>
+          </div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>02</b>声音空间 · 气泡＋圆环（可拖）</div>
+    </div>
+    <div class="shot">
+      <div class="phone w5"><div class="glow"></div><div class="island"></div><div class="sb"><span>22:51</span><i></i></div>
+        <div class="scr">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="tchip"><svg class="ico s"><use href="#i-timer"/></svg>还剩 26 分钟</span></div>
+          <div class="reader">十七世纪，咖啡豆从也门的摩卡港出发。<span class="now">商人们把它装进麻袋，沿着红海缓缓北上，</span>和香料、布匹一起，在驼队的铃声里穿过漫长的夜……</div>
+          <div class="player">
+            <div class="between"><div><div class="serif" style="font-size:17px;font-weight:400">一杯咖啡的全球旅程</div><div style="font-size:11.5px;color:var(--mute);margin-top:2px">之后自动续播相似内容</div></div><svg class="ico" style="color:var(--mute)"><use href="#i-heart"/></svg></div>
+            <div class="prog"><i></i></div>
+            <div class="ctl"><svg class="ico" style="color:var(--mute)"><use href="#i-text"/></svg><button class="pp"><svg class="ico" style="width:22px;height:22px"><use href="#i-pause"/></svg></button><svg class="ico" style="color:var(--mute)"><use href="#i-next"/></svg></div>
+          </div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>03</b>收听中 · 暖光跟读</div>
+    </div>
+  </div>
+  <div class="notes">
+    <div class="note"><b>取自 A：</b>咖啡底色、衬线标题、跟读文稿、Oura 式细圆环。</div>
+    <div class="note"><b>取自 B：</b>柔和光球、气泡大小即音量、毛玻璃卡片、浅色药丸主按钮。</div>
+    <div class="note"><b>适合：</b>希望声景和讲解内容同样重要；温暖又不失 v1.2 的气泡辨识度。</div>
+  </div>
+</section>
+
+<script>
+// 版本切换
+const tabs=document.querySelectorAll('.tab');
+function show(v){
+  tabs.forEach(t=>t.setAttribute('aria-selected',t.dataset.v===v));
+  document.querySelectorAll('.version').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
+  try{localStorage.setItem('mianyu-r2',v)}catch(e){}
+  history.replaceState(null,'','#'+v);
+}
+tabs.forEach(t=>t.addEventListener('click',()=>show(t.dataset.v)));
+let init=location.hash.slice(1);
+if(!/^[1-5]$/.test(init)){try{init=localStorage.getItem('mianyu-r2')}catch(e){}}
+if(/^[1-5]$/.test(init))show(init);
+
+// 单选胶囊
+document.querySelectorAll('[data-pills]').forEach(g=>g.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+}));
+
+// “换一个”
+const recs=[
+  {title:'一杯咖啡的全球旅程',kind:'知识讲解',min:22,why:'你最近完整听完了两期经济话题；语速慢、没有悬念，适合让思绪慢慢落地。',tag:'慢语速'},
+  {title:'海底图书馆',kind:'虚构故事',min:18,why:'你说今晚脑子停不下来，选了长句、节奏平缓、结局温和的故事。',tag:'温和结局'},
+  {title:'丝绸之路上的骆驼账本',kind:'知识讲解',min:25,why:'你收藏过两期历史讲解；这期细节多但不需要记，适合半听半睡。',tag:'无需记忆'}
+];
+let ri=0;
+function applyRec(){
+  const r=recs[ri];
+  const vals={title:r.title,kind:r.kind,min:r.min+' 分钟',why:r.why,kindmin:r.kind+' · '+r.min+' 分钟'};
+  document.querySelectorAll('[data-rec]').forEach(box=>{
+    box.querySelectorAll('[data-f]').forEach(el=>{
+      const f=el.dataset.f;
+      if(f==='min'&&el.closest('.w1'))el.textContent=r.min+' 分钟 · '+r.tag;
+      else if(vals[f]!=null)el.textContent=vals[f];
+    });
+    box.animate([{opacity:.35},{opacity:1}],{duration:420,easing:'ease-out'});
+  });
+  document.querySelectorAll('[data-dots] i').forEach((d,i)=>d.classList.toggle('on',i===ri));
+}
+document.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();ri=(ri+1)%recs.length;applyRec()}));
+
+// 混音：滑杆联动气泡 / 烛光 / 圆环 / 数字
+document.querySelectorAll('[data-mix]').forEach(m=>{
+  const base=+(m.dataset.base||0),k=+(m.dataset.k||0);
+  const upd=(i,v)=>{
+    m.querySelectorAll('[data-bub="'+i+'"]').forEach(b=>{const d=base+k*v;b.style.width=b.style.height=d+'px'});
+    m.querySelectorAll('[data-candle="'+i+'"]').forEach(c=>c.style.height=Math.max(v,4)+'%');
+    m.querySelectorAll('[data-arc="'+i+'"]').forEach(a=>a.style.strokeDashoffset=(+a.dataset.c)*(1-v/100));
+    m.querySelectorAll('[data-pct="'+i+'"]').forEach(p=>p.textContent=v);
+  };
+  m.querySelectorAll('[data-r]').forEach(r=>{upd(r.dataset.r,+r.value);r.addEventListener('input',()=>upd(r.dataset.r,+r.value))});
+});
+
+// 2：状态滑杆
+const mr=document.getElementById('moodRange'),mv=document.getElementById('moodVal');
+const moods=[[25,'念头还很多'],[50,'有点乱，但想放松'],[75,'开始有点困'],[101,'已经很困了']];
+mr.addEventListener('input',()=>{mv.textContent=moods.find(x=>mr.value<x[0])[1]});
+
+// 3：点选气泡
+const hint=document.getElementById('hint3');
+document.querySelectorAll('#field3 .bub').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('#field3 .bub').forEach(x=>x.classList.toggle('sel',x===b));
+  hint.innerHTML='已选 <b>'+b.dataset.name+'</b> · 拖外圈调音量 · '+b.dataset.v;
+}));
+
+// 4：上浮微粒 + 渐平的波
+document.querySelectorAll('.w4 .sparks').forEach(s=>{for(let i=0;i<16;i++){const p=document.createElement('i');p.style.left=(Math.random()*100)+'%';p.style.animationDuration=(9+Math.random()*10)+'s';p.style.animationDelay=(-Math.random()*18)+'s';const z=2+Math.random()*3;p.style.width=p.style.height=z+'px';s.appendChild(p)}});
+(()=>{const svg=document.getElementById('wave4'),W=296,H=120,now=.13*W;let past='',fut='';
+  for(let x=0;x<=W;x+=2){const amp=46*Math.pow(1-x/W,1.4)+1;const y=H/2+Math.sin(x/12)*amp;(x<=now?(past+=(past?'L':'M')+x+' '+y.toFixed(1)):0);fut+=(fut?'L':'M')+x+' '+y.toFixed(1)}
+  const yn=H/2+Math.sin(now/12)*(46*Math.pow(1-now/W,1.4)+1);
+  svg.innerHTML='<path d="'+fut+'" fill="none" stroke="rgba(167,229,211,.22)" stroke-width="1.5"/><path d="'+past+'" fill="none" stroke="#a7e5d3" stroke-width="2.2" style="filter:drop-shadow(0 0 6px #a7e5d3)"/><circle cx="'+now+'" cy="'+yn.toFixed(1)+'" r="5" fill="#e9f6f2" style="filter:drop-shadow(0 0 8px #a7e5d3)"/>';
+})();
+</script>
+</body>
+</html>

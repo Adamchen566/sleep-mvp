@@ -65,6 +65,20 @@ describe('feedback, authorization, extra grants and protected files',()=>{
   it('persists accounts, sessions, feedback and favorites through a server restart',async()=>{const folder=resolve('.tools','test-dbs');mkdirSync(folder,{recursive:true});const path=resolve(folder,randomUUID()+'.db'),first=createApplication({databasePath:path});const user=await first.auth.register('reader',password);first.sync.merge(user.user.id,{mode:'merge',favorites:[{contentId:'rain'}]});const feedback=first.feedback.submit(user.user,{kind:'suggestion',message:'重启后仍保留',idempotencyKey:randomUUID()});await first.app.close();const second=createApplication({databasePath:path});try{expect(second.auth.session(user.token)?.user.id).toBe(user.user.id);expect(second.sync.snapshot(user.user.id).favorites).toHaveLength(1);expect(second.feedback.get(user.user,feedback.id).message).toBe('重启后仍保留');}finally{await second.app.close();}});
 });
 
+describe('iOS app sessions',()=>{
+  const app='capacitor://localhost';
+  it('allows only the exact Capacitor origin over plain-scheme production origins',()=>{
+    for(const origin of ['capacitor://evil.invalid','capacitor://localhost.evil.invalid','http://localhost'])expect(()=>createApplication({databasePath:':memory:',origins:[origin],production:true})).toThrow('HTTPS');
+  });
+  it('answers the WKWebView preflight with the headers the app sends and issues a Bearer session',async()=>{const f=createApplication({databasePath:':memory:',origins:[app],production:true});try{
+    const ok=await f.app.inject({method:'OPTIONS',url:'/v1/auth/register',headers:{origin:app,'access-control-request-method':'POST'}});expect(ok.statusCode).toBe(204);expect(ok.headers['access-control-allow-origin']).toBe(app);
+    for(const header of ['Content-Type','Authorization','X-Session-Transport','X-CSRF-Token'])expect(String(ok.headers['access-control-allow-headers'])).toContain(header);
+    expect((await f.app.inject({method:'OPTIONS',url:'/v1/auth/register',headers:{origin:'capacitor://other'}})).statusCode).toBe(403);
+    const response=await f.app.inject({method:'POST',url:'/v1/auth/register',headers:{origin:app,'x-session-transport':'bearer'},payload:{username:'ios-reader',password}});expect(response.statusCode).toBe(200);const data=response.json();expect(response.headers['set-cookie']).toBeUndefined();expect(response.headers['access-control-allow-origin']).toBe(app);
+    expect((await f.app.inject({url:'/v1/me',headers:bearer(data.sessionToken)})).json().user.username).toBe('ios-reader');
+  }finally{await f.app.close();}},15000);
+});
+
 describe('Android app sessions',()=>{
   const app='https://localhost';
   function nativeFixture(){return createApplication({databasePath:':memory:',origins:[app],production:true});}

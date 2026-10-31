@@ -1,6 +1,6 @@
 import {getLocal,setLocal} from '../storage/local';
-// Web build: same-origin /v1 with an HttpOnly cookie. Android build (vite --mode android): absolute VITE_API_BASE with a stored Bearer token,
-// because the WebView origin https://localhost is cross-site to the server and never receives the SameSite cookie.
+// Web build: same-origin /v1 with an HttpOnly cookie. Native builds (vite --mode android|ios): absolute VITE_API_BASE with a stored Bearer token,
+// because the WebView origin (https://localhost, capacitor://localhost) is cross-site to the server and never receives the SameSite cookie.
 const base=(import.meta.env.VITE_API_BASE??'').replace(/\/+$/,''),bearer=!!base;
 let csrfToken='',sessionToken:Promise<string>|null=null;
 export function setCsrf(value:string){csrfToken=value;}

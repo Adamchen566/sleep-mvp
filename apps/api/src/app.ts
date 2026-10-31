@@ -20,10 +20,10 @@ const constantEqual=(a:string,b:string)=>{const x=Buffer.from(a),y=Buffer.from(b
 const cookieToken=(header:string|undefined)=>header?.split(';').map(x=>x.trim()).find(x=>x.startsWith('sleep_session='))?.slice('sleep_session='.length);
 export function createApplication(options:AppOptions={}){
   const now=options.now??Date.now,production=options.production??process.env.NODE_ENV==='production';
-  // APP_ORIGIN may list several origins separated by commas; the Android app's WebView origin is https://localhost.
+  // APP_ORIGIN may list several origins separated by commas; the WebView origin is https://localhost on Android and capacitor://localhost on iOS.
   const configured=(process.env.APP_ORIGIN??'').split(',').map(x=>x.trim()).filter(Boolean);
   const origins=new Set(options.origins??(production?configured:[...configured,'http://localhost:5173','http://localhost:5176','http://127.0.0.1:5173','http://127.0.0.1:5176']));
-  if(production&&[...origins].some(origin=>!origin.startsWith('https://')))throw new Error('Production APP_ORIGIN must use HTTPS');
+  if(production&&[...origins].some(origin=>!origin.startsWith('https://')&&origin!=='capacitor://localhost'))throw new Error('Production APP_ORIGIN must use HTTPS');
   const db=openDatabase(options.databasePath??resolve(project,process.env.DATABASE_PATH??'data/sleep.db'));
   const auth=authService(db,now),quota=quotaService(db,now),feedback=feedbackService(db,now),aiKeys=aiKeyService(db,now,options.aiKeySecret);
   const fixturePath=resolve(project,'apps/client/public/audio/manifest.json');

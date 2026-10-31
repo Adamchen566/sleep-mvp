@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>眠屿 · 深海萤光设计稿</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400&family=Noto+Sans+SC:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong",serif;
+  --sans:"Inter","Noto Sans SC","PingFang SC","Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;
+  /* 深海萤光 tokens */
+  --abyss:#03080b; --deep:#061620; --sea:#0a2330; --reef:#0f2f3d;
+  --mint:#a7e5d3; --mint-d:#4fae98; --sky:#a8c8e8; --lav:#c8b8e0; --kelp:#6fa8a0; --sand:#d9cba3; --coral:#f4c5a8;
+  --on-mint:#06231d; --text:#e9f6f2; --soft:#8aa3ad; --faint:#5b7480;
+  --hair:rgba(167,229,211,.12); --hair-s:rgba(167,229,211,.24); --glass:rgba(10,35,48,.55); --glass-s:rgba(13,44,58,.82);
+  --page:#020507;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+html,body{background:var(--page);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input,textarea{font:inherit;color:inherit}
+h3,h4{text-wrap:balance}
+
+/* ───────── 展示外壳 ───────── */
+.top{position:sticky;top:0;z-index:30;background:rgba(2,5,7,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--hair)}
+.top-in{max-width:1280px;margin:0 auto;padding:14px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:18px;margin-right:auto}
+.brand i{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,var(--mint) 55%,var(--mint-d));box-shadow:0 0 14px var(--mint)}
+.brand a{font-family:var(--sans);font-size:12px;color:var(--soft);text-decoration:none;border:1px solid var(--hair);border-radius:999px;padding:4px 10px}
+.nav{display:flex;gap:6px;flex-wrap:wrap}
+.nav a{font-size:13px;color:var(--soft);text-decoration:none;padding:7px 13px;border-radius:999px;border:1px solid var(--hair)}
+.nav a:hover{color:var(--text);border-color:var(--hair-s)}
+
+.hero{max-width:1280px;margin:0 auto;padding:44px 16px 10px;position:relative}
+.hero h1{font-family:var(--serif);font-weight:300;font-size:clamp(30px,4.4vw,52px);line-height:1.2}
+.hero p{font-size:14.5px;line-height:1.85;color:var(--soft);margin-top:14px;max-width:780px}
+.hero .stats{display:flex;gap:28px;margin-top:22px;flex-wrap:wrap}
+.hero .stats div{font-size:12px;color:var(--soft)}
+.hero .stats b{display:block;font-family:var(--serif);font-weight:300;font-size:30px;color:var(--text)}
+
+.sec{max-width:1280px;margin:0 auto;padding:46px 16px 20px}
+.sec-h{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--hair);padding-bottom:14px;margin-bottom:28px;flex-wrap:wrap}
+.sec-h h2{font-family:var(--serif);font-weight:300;font-size:30px}
+.sec-h span{font-size:12px;letter-spacing:.16em;color:var(--mint)}
+.sec-h p{font-size:13.5px;color:var(--soft);flex-basis:100%;line-height:1.7}
+
+.phones{display:flex;flex-wrap:wrap;gap:40px 30px;justify-content:center}
+.shot{display:grid;gap:10px;justify-items:center;width:340px}
+.cap{font-size:12.5px;color:var(--soft);text-align:center;line-height:1.6}
+.cap b{color:var(--text);font-weight:500;margin-right:6px}
+.cap small{display:block;font-size:11.5px;color:var(--faint)}
+
+/* ───────── 设计规范 ───────── */
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{border:1px solid var(--hair);border-radius:20px;padding:20px;background:linear-gradient(180deg,rgba(10,35,48,.45),rgba(6,22,32,.25))}
+.card h5{font-size:12px;letter-spacing:.14em;color:var(--mint);font-weight:500;margin-bottom:14px}
+.pal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.pal div{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--soft);line-height:1.4}
+.pal i{width:34px;height:34px;border-radius:50%;flex:none;border:1px solid rgba(255,255,255,.1)}
+.pal b{display:block;color:var(--text);font-weight:500;font-size:12.5px}
+.type div{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:8px 0;border-bottom:1px solid var(--hair)}
+.type div:last-child{border:0}
+.type small{font-size:11px;color:var(--faint);white-space:nowrap}
+.comp{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.rules{font-size:13px;line-height:1.8;color:var(--soft);padding-left:18px}
+.rules b{color:var(--text);font-weight:500}
+
+/* ───────── 手机 ───────── */
+.phone{position:relative;width:340px;height:720px;border-radius:46px;overflow:hidden;box-shadow:0 0 0 9px #050506,0 0 0 10px #22272b,0 30px 80px rgba(0,0,0,.6);isolation:isolate;
+  background:linear-gradient(180deg,#0a2330 0%,#061620 45%,#03080b 100%);color:var(--text)}
+.phone.abyss{background:linear-gradient(180deg,#05141c 0%,#020608 100%)}
+.phone.dawn{background:linear-gradient(180deg,#183844 0%,#0d2632 45%,#081820 100%)}
+.sb{position:absolute;top:0;left:0;right:0;height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 26px;font-size:13px;font-weight:600;z-index:9}
+.sb i{display:block;width:16px;height:9px;border-radius:2px;border:1.4px solid currentColor;opacity:.85}
+.island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:96px;height:26px;border-radius:20px;background:#000;z-index:10}
+.home-ind{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:120px;height:4px;border-radius:4px;background:currentColor;opacity:.3;z-index:9}
+.scr{position:absolute;inset:0;padding:54px 22px 26px;display:flex;flex-direction:column}
+.sparks{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.sparks i{position:absolute;bottom:-10px;border-radius:50%;background:var(--mint);box-shadow:0 0 10px 2px rgba(167,229,211,.55);opacity:0;animation:rise linear infinite}
+@keyframes rise{10%{opacity:.75}90%{opacity:.4}to{transform:translateY(-760px);opacity:0}}
+@keyframes floaty{50%{margin-top:-8px}}
+@keyframes pulse{50%{transform:scale(.86);opacity:.7}}
+@keyframes shimmer{to{background-position:-200% 0}}
+
+.ico{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ico.s{width:16px;height:16px}
+.serif{font-family:var(--serif);font-weight:300}
+.between{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.row{display:flex;align-items:center;gap:10px}
+.meta{font-size:12px;color:var(--soft)}
+.faint{color:var(--faint)}
+.h-xl{font-family:var(--serif);font-weight:300;font-size:30px;line-height:1.3}
+.h-lg{font-family:var(--serif);font-weight:300;font-size:24px;line-height:1.3}
+.h-md{font-family:var(--serif);font-weight:300;font-size:20px;line-height:1.35}
+.body{font-size:12.5px;line-height:1.7;color:var(--soft)}
+.mt8{margin-top:8px}.mt12{margin-top:12px}.mt16{margin-top:16px}.mt20{margin-top:20px}.mt24{margin-top:24px}.mta{margin-top:auto}
+
+.glass{background:var(--glass);border:1px solid var(--hair);border-radius:24px;backdrop-filter:blur(16px)}
+.pad{padding:18px}
+.btn{height:50px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:15px;font-weight:500;padding:0 20px}
+.btn.mint{background:var(--mint);color:var(--on-mint);box-shadow:0 0 30px -6px rgba(167,229,211,.6)}
+.btn.ghost{border:1px solid var(--hair-s);font-weight:400;font-size:14px}
+.btn.sm{height:40px;font-size:13px;padding:0 14px}
+.btn.full{width:100%}
+.btn.grow{flex:1}
+.circ{width:50px;height:50px;border-radius:50%;border:1px solid var(--hair-s);display:grid;place-items:center;flex:none}
+.circ.sm{width:38px;height:38px}
+.chip{font-size:12.5px;padding:8px 13px;border-radius:999px;border:1px solid var(--hair);color:var(--soft);white-space:nowrap;transition:.25s}
+.chip.on{color:var(--on-mint);background:var(--mint);border-color:var(--mint);box-shadow:0 0 18px -4px var(--mint)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips.scroll{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -22px;padding:0 22px}
+.chips.scroll::-webkit-scrollbar{display:none}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:rgba(6,22,32,.7);border:1px solid var(--hair);border-radius:999px;padding:4px}
+.seg button{font-size:13px;padding:8px 0;border-radius:999px;color:var(--soft);transition:.25s}
+.seg button.on{background:rgba(167,229,211,.16);color:var(--text);box-shadow:inset 0 0 0 1px var(--hair-s)}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;color:var(--mint)}
+.badge i{width:6px;height:6px;border-radius:50%;background:var(--mint);box-shadow:0 0 8px var(--mint)}
+.pill-tag{font-size:11px;padding:3px 9px;border-radius:999px;border:1px solid var(--hair);color:var(--soft)}
+.pill-tag.mint{color:var(--mint);border-color:rgba(167,229,211,.35)}
+.pill-tag.coral{color:var(--coral);border-color:rgba(244,197,168,.35)}
+.orb{border-radius:50%;background:radial-gradient(circle at 34% 28%,rgba(255,255,255,.95),var(--c) 50%,var(--c2,var(--c)) 100%);box-shadow:0 0 34px -6px var(--c),inset -8px -12px 24px rgba(0,0,0,.15);flex:none}
+.bub{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;text-align:center;color:var(--on-mint);animation:floaty 7s ease-in-out infinite;transition:width .35s cubic-bezier(.2,.8,.2,1),height .35s cubic-bezier(.2,.8,.2,1)}
+.bub span{font-size:12.5px;font-weight:500;line-height:1.3}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--mint) var(--p,50%),rgba(167,229,211,.15) var(--p,50%));outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:var(--text);box-shadow:0 0 0 4px rgba(167,229,211,.18),0 2px 8px rgba(0,0,0,.5)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border:0;border-radius:50%;background:var(--text)}
+.sl{display:grid;grid-template-columns:76px 1fr 30px;gap:10px;align-items:center;font-size:12.5px}
+.sl em{font-style:normal;text-align:right;color:var(--soft);font-size:11.5px}
+.field{height:50px;border-radius:16px;background:rgba(3,8,11,.55);border:1px solid var(--hair);padding:0 16px;display:flex;align-items:center;font-size:14px;color:var(--soft);width:100%}
+.field.focus{border-color:rgba(167,229,211,.5);box-shadow:0 0 0 3px rgba(167,229,211,.12);color:var(--text)}
+.field.area{height:auto;min-height:120px;align-items:flex-start;padding:14px 16px;line-height:1.7;resize:none;outline:none;background:rgba(3,8,11,.55)}
+.list{border-radius:20px;overflow:hidden;border:1px solid var(--hair);background:var(--glass)}
+.li{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--hair);font-size:14px}
+.li:last-child{border-bottom:0}
+.li .ico{color:var(--soft)}
+.li .r{margin-left:auto;font-size:12px;color:var(--faint);display:flex;align-items:center;gap:6px}
+.scrim{position:absolute;inset:0;background:rgba(2,6,9,.62);backdrop-filter:blur(3px);z-index:3}
+.sheet{position:absolute;left:0;right:0;bottom:0;z-index:4;border-radius:30px 30px 0 0;background:var(--glass-s);border-top:1px solid var(--hair-s);backdrop-filter:blur(22px);padding:12px 22px 30px}
+.sheet .grab{width:38px;height:4px;border-radius:4px;background:rgba(233,246,242,.25);margin:0 auto 16px}
+.toast{position:absolute;left:22px;right:22px;bottom:34px;z-index:6;display:flex;gap:10px;align-items:center;padding:12px 14px;border-radius:16px;background:rgba(15,47,61,.95);border:1px solid var(--hair-s);font-size:12.5px;line-height:1.5;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.toast .ico{color:var(--mint)}
+.toast.warn .ico{color:var(--coral)}
+.skel{border-radius:8px;background:linear-gradient(90deg,rgba(167,229,211,.06) 0%,rgba(167,229,211,.16) 50%,rgba(167,229,211,.06) 100%);background-size:200% 100%;animation:shimmer 1.8s linear infinite}
+
+/* 页面专属 */
+.interest{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.interest button{display:flex;align-items:center;gap:8px;padding:9px 14px 9px 9px;border-radius:999px;border:1px solid var(--hair);font-size:13px;color:var(--soft);transition:.25s}
+.interest button i{width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.6),var(--c) 60%);opacity:.35;transition:.25s}
+.interest button.on{color:var(--text);border-color:rgba(167,229,211,.4);background:rgba(167,229,211,.08)}
+.interest button.on i{opacity:1;box-shadow:0 0 14px var(--c)}
+.steps{display:flex;gap:6px}
+.steps i{width:22px;height:4px;border-radius:4px;background:rgba(167,229,211,.18)}
+.steps i.on{background:var(--mint)}
+.moods{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:22px}
+.moods button{display:grid;justify-items:center;gap:8px;font-size:11.5px;color:var(--soft)}
+.moods button i{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.5),var(--c) 60%);opacity:.35;transition:.3s}
+.moods button.on{color:var(--text)}
+.moods button.on i{opacity:1;box-shadow:0 0 26px 4px var(--c)}
+.tank{position:relative;flex:1;margin:10px -22px 0}
+.wave svg{width:100%;height:120px;overflow:visible}
+.wave .lab{display:flex;justify-content:space-between;font-size:11px;color:var(--soft);margin-top:4px}
+.big-t{font-family:var(--serif);font-weight:300;font-size:54px;text-align:center;line-height:1.1}
+.np{display:flex;align-items:center;gap:12px;padding:14px 16px}
+.np .cv{width:46px;height:46px;border-radius:14px;background:radial-gradient(circle at 35% 30%,#fff,var(--mint) 45%,#2c7f74);flex:none}
+.np b{display:block;font-weight:400;font-size:14px}
+.np span{font-size:11.5px;color:var(--soft)}
+.pp{width:44px;height:44px;border-radius:50%;background:var(--mint);color:var(--on-mint);display:grid;place-items:center;flex:none}
+.timer-opts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px}
+.timer-opts button{height:74px;border-radius:20px;border:1px solid var(--hair);display:grid;place-items:center;align-content:center;gap:2px;color:var(--soft)}
+.timer-opts button b{font-family:var(--serif);font-weight:300;font-size:24px;color:var(--text)}
+.timer-opts button small{font-size:10.5px}
+.timer-opts button.on{border-color:rgba(167,229,211,.55);background:rgba(167,229,211,.1);box-shadow:0 0 20px -6px var(--mint)}
+.toggle{width:44px;height:26px;border-radius:13px;background:var(--mint);position:relative;flex:none}
+.toggle::after{content:"";position:absolute;right:3px;top:3px;width:20px;height:20px;border-radius:50%;background:var(--on-mint)}
+.toggle.off{background:rgba(167,229,211,.15)}
+.toggle.off::after{right:auto;left:3px;background:var(--soft)}
+.reader{font-family:var(--serif);font-weight:300;font-size:18px;line-height:2.1;color:rgba(233,246,242,.3);margin-top:18px}
+.reader p+p{margin-top:14px}
+.reader .now{color:var(--text);text-shadow:0 0 18px rgba(167,229,211,.25)}
+.lock-t{text-align:center;margin-top:46px}
+.lock-t .d{font-size:15px;color:rgba(233,246,242,.75)}
+.lock-t big{display:block;font-size:84px;font-weight:300;letter-spacing:-2px;line-height:1.05}
+.media{border-radius:26px;padding:16px;background:rgba(15,40,52,.6);border:1px solid var(--hair);backdrop-filter:blur(24px)}
+.media .bar{height:4px;border-radius:4px;background:rgba(233,246,242,.15);margin-top:14px;position:relative}
+.media .bar i{position:absolute;left:0;top:0;bottom:0;width:46%;border-radius:4px;background:var(--text)}
+.rate{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+.rate button{display:grid;justify-items:center;gap:10px;font-size:12.5px;color:var(--soft);padding:16px 0;border-radius:22px;border:1px solid var(--hair);transition:.25s}
+.rate button .orb{width:46px;height:46px}
+.rate button.on{border-color:rgba(167,229,211,.5);background:rgba(167,229,211,.08);color:var(--text)}
+.lib{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.tile{border-radius:20px;border:1px solid var(--hair);padding:14px 6px 12px;display:grid;justify-items:center;gap:9px;font-size:12px;color:var(--soft);position:relative;background:rgba(6,22,32,.4)}
+.tile .orb{width:44px;height:44px}
+.tile.sel{border-color:rgba(167,229,211,.5);color:var(--text);background:rgba(167,229,211,.07)}
+.tile .ck{position:absolute;top:8px;right:8px;width:18px;height:18px;border-radius:50%;background:var(--mint);color:var(--on-mint);display:grid;place-items:center}
+.tile .lk{position:absolute;top:8px;right:9px;font-size:10px;color:var(--faint)}
+.combo{display:flex;align-items:center;gap:12px;padding:14px;border-radius:20px;border:1px solid var(--hair);background:var(--glass);margin-top:10px}
+.combo .dots{display:flex}
+.combo .dots .orb{width:24px;height:24px;margin-left:-8px;box-shadow:none;border:2px solid #0b2531}
+.combo .dots .orb:first-child{margin-left:0}
+.combo b{font-weight:400;font-size:14px;display:block}
+.combo small{font-size:11.5px;color:var(--faint)}
+.combo .acts{margin-left:auto;display:flex;gap:4px;color:var(--soft)}
+.combo .acts button{width:32px;height:32px;border-radius:50%;display:grid;place-items:center}
+.pref{padding:12px 0;border-bottom:1px solid var(--hair)}
+.pref:last-child{border-bottom:0}
+.pref .between{font-size:13.5px;margin-bottom:10px}
+.pref .between span:first-child{display:flex;align-items:center;gap:10px}
+.pref .orb{width:18px;height:18px;box-shadow:0 0 10px -2px var(--c)}
+.pref em{font-style:normal;font-size:11.5px;color:var(--mint)}
+.code{font-family:ui-monospace,"SF Mono",Consolas,monospace;font-size:20px;letter-spacing:.12em;text-align:center;padding:16px;border-radius:16px;border:1px dashed rgba(167,229,211,.45);background:rgba(167,229,211,.06);color:var(--mint)}
+.quota{display:flex;align-items:baseline;gap:6px}
+.quota b{font-family:var(--serif);font-weight:300;font-size:46px;line-height:1}
+.fb{padding:14px;border-radius:18px;border:1px solid var(--hair);background:rgba(6,22,32,.45);margin-top:10px}
+.fb p{font-size:13px;line-height:1.65;margin-top:8px}
+.fb .reply{margin-top:10px;padding:10px 12px;border-radius:12px;background:rgba(167,229,211,.08);color:var(--mint);font-size:12.5px;line-height:1.6}
+.vip-price{display:flex;align-items:baseline;gap:6px;margin-top:6px}
+.vip-price b{font-family:var(--serif);font-weight:300;font-size:46px}
+.vt{margin-top:16px;border:1px solid var(--hair);border-radius:20px;overflow:hidden;background:var(--glass)}
+.vt div{display:grid;grid-template-columns:1.5fr 1fr 1fr;padding:10px 14px;font-size:12px;border-bottom:1px solid var(--hair);color:var(--soft);gap:6px}
+.vt div:last-child{border:0}
+.vt div span:nth-child(3){color:var(--mint)}
+.vt .h{color:var(--faint);font-size:11px;background:rgba(3,8,11,.35)}
+.vt .h span:nth-child(3){color:var(--mint)}
+.step{display:flex;align-items:center;border:1px solid var(--hair);border-radius:999px;overflow:hidden}
+.step button{width:40px;height:40px;display:grid;place-items:center;color:var(--soft)}
+.step b{width:36px;text-align:center;font-weight:400}
+.ms-orb{width:150px;height:150px;margin:60px auto 0;animation:pulse 3.2s ease-in-out infinite}
+
+@media (max-width:420px){
+  .shot{width:300px}
+  .phone{width:300px;height:640px;border-radius:40px}
+  .scr{padding:50px 18px 22px}
+  .chips.scroll{margin:0 -18px;padding:0 18px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor" stroke="none"/><rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M4 7h3.5a5 5 0 0 1 4 2l2 3a5 5 0 0 0 4 2H20M17 11l3 3-3 3M4 17h3.5a5 5 0 0 0 3-1M14 8.5a5 5 0 0 1 3.5-1.5H20M17 4l3 3-3 3"/></symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="19" cy="12" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M13 12L5 6v12zM19 6v12" fill="currentColor"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M11 12l8-6v12zM5 6v12" fill="currentColor"/></symbol>
+  <symbol id="i-text" viewBox="0 0 24 24"><path d="M5 6h14M5 11h14M5 16h9"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.5-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1-1 9z"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="top-in">
+    <div class="brand"><i></i>眠屿 · 深海萤光 <a href="round2.html#4">← 第二轮</a></div>
+    <nav class="nav">
+      <a href="#spec">设计规范</a><a href="#flow-sleep">入睡主线</a><a href="#flow-sound">声音</a><a href="#flow-account">账号与支持</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>深海萤光 · 完整设计稿</h1>
+  <p>选定方向的全套页面：把“入睡”比作慢慢沉入深海。所有页面都来自眠屿现有功能（推荐、3 层混音、声音库、收藏与组合、偏好、定时、文稿、账号与恢复码、反馈与额度申请、会员、管理员），另外补了首次兴趣选择、锁屏播放、次日轻评价三个产品文档里要求、但界面尚未实现的页面。主要的按钮、滑杆、分段切换可以直接点。</p>
+  <div class="stats"><div><b>19</b>个页面</div><div><b>3</b>条流程</div><div><b>1</b>种主强调色</div><div><b>0</b>个新增功能承诺</div></div>
+</section>
+
+<!-- ═════════ 设计规范 ═════════ -->
+<section class="sec" id="spec">
+  <div class="sec-h"><span>00</span><h2>设计规范</h2><p>源自 ElevenLabs DESIGN.md 的“柔和光球＋细体衬线＋单一药丸主按钮”，换成深海场景。完整规范另存为同目录的 deep-sea-DESIGN.md，可直接交给前端落地。</p></div>
+  <div class="spec">
+    <div class="card">
+      <h5>色彩</h5>
+      <div class="pal">
+        <div><i style="background:#0a2330"></i><span><b>Sea #0a2330</b>页面顶部</span></div>
+        <div><i style="background:#03080b"></i><span><b>Abyss #03080b</b>页面底部 / 极暗</span></div>
+        <div><i style="background:#a7e5d3;box-shadow:0 0 14px #a7e5d3"></i><span><b>Mint #a7e5d3</b>唯一强调色</span></div>
+        <div><i style="background:#e9f6f2"></i><span><b>Foam #e9f6f2</b>主文字</span></div>
+        <div><i style="background:#8aa3ad"></i><span><b>Soft #8aa3ad</b>次要文字</span></div>
+        <div><i style="background:#5b7480"></i><span><b>Faint #5b7480</b>提示 / 禁用</span></div>
+        <div><i style="background:#a8c8e8"></i><span><b>Sky / Lav / Kelp</b>声音类别色</span></div>
+        <div><i style="background:#f4c5a8"></i><span><b>Coral #f4c5a8</b>仅用于提醒</span></div>
+      </div>
+    </div>
+    <div class="card type">
+      <h5>字体</h5>
+      <div><span class="serif" style="font-size:30px">沉下去，慢慢地</span><small>衬线 300 · 30</small></div>
+      <div><span class="serif" style="font-size:24px">一杯咖啡的全球旅程</span><small>衬线 300 · 24</small></div>
+      <div><span style="font-size:15px;font-weight:500">开始收听</span><small>无衬线 500 · 15</small></div>
+      <div><span style="font-size:12.5px;color:var(--soft)">推荐理由与说明文字</span><small>无衬线 400 · 12.5</small></div>
+      <div><span class="serif" style="font-size:40px">26:12</span><small>时间数字用衬线</small></div>
+    </div>
+    <div class="card">
+      <h5>组件</h5>
+      <div class="comp">
+        <button class="btn mint sm"><svg class="ico s"><use href="#i-play"/></svg>主按钮</button>
+        <button class="btn ghost sm">次按钮</button>
+        <button class="circ sm"><svg class="ico s"><use href="#i-shuffle"/></svg></button>
+        <span class="chip on">已选</span><span class="chip">未选</span>
+        <span class="badge"><i></i>AI 推荐</span>
+        <span class="orb" style="--c:#a7e5d3;--c2:#4fae98;width:34px;height:34px"></span>
+        <span class="orb" style="--c:#a8c8e8;--c2:#5a88b8;width:26px;height:26px"></span>
+        <span class="orb" style="--c:#c8b8e0;--c2:#8a74b0;width:20px;height:20px"></span>
+        <div class="seg" style="width:100%"><button class="on">收藏</button><button>组合</button></div>
+        <input type="range" value="62" style="--p:62%">
+      </div>
+    </div>
+    <div class="card">
+      <h5>规则</h5>
+      <ul class="rules">
+        <li><b>一屏一个主按钮</b>，用薄荷色；其余都是描边或纯图标。</li>
+        <li><b>光球＝声音</b>：大小只表示音量，颜色只表示声音类别。</li>
+        <li><b>标题不加粗</b>，衬线 300；正文 400／500。</li>
+        <li><b>越晚越暗</b>：收听页与锁屏不用大面积亮色，极暗模式只留微光。</li>
+        <li><b>不使用红色</b>；提醒用珊瑚色，语气平静。</li>
+        <li>点击区域 ≥ 44px，卡片圆角 24，按钮全部做成药丸形或圆形。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ 01 入睡主线 ═════════ -->
+<section class="sec" id="flow-sleep">
+  <div class="sec-h"><span>01</span><h2>入睡主线</h2><p>首次打开 → 今晚推荐 → 收听 → 定时 / 文稿 → 锁屏 → 次日轻评价。目标是 30 秒内开始听。</p></div>
+  <div class="phones">
+
+    <div class="shot">
+      <div class="phone"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:41</span><i></i></div>
+        <div class="scr">
+          <div class="between"><div class="steps"><i class="on"></i><i></i></div><button class="meta">跳过</button></div>
+          <div class="h-xl mt24">什么能让你<br>放空、沉进去？</div>
+          <div class="body mt8">选几个感兴趣的，推荐会从这里开始。之后随时可以改。</div>
+          <div class="interest" data-multi>
+            <button class="on" style="--c:#a7e5d3"><i></i>经济</button>
+            <button style="--c:#a8c8e8"><i></i>科技</button>
+            <button class="on" style="--c:#c8b8e0"><i></i>历史</button>
+            <button style="--c:#6fa8a0"><i></i>科普</button>
+            <button style="--c:#d9cba3"><i></i>商业</button>
+            <button style="--c:#c8b8e0"><i></i>悬疑故事</button>
+            <button class="on" style="--c:#a8c8e8"><i></i>温和故事</button>
+            <button style="--c:#a8c8e8"><i></i>雨声</button>
+            <button style="--c:#a7e5d3"><i></i>海浪</button>
+            <button style="--c:#c8b8e0"><i></i>白噪音</button>
+            <button style="--c:#d9cba3"><i></i>翻书 ASMR</button>
+          </div>
+          <button class="btn mint full mta">选好了 · 3 项</button>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>1.1</b>首次打开 · 选兴趣<small>新增：对应“AI 理解兴趣”的起点，可跳过</small></div>
+    </div>
+
+    <div class="shot">
+      <div class="phone"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:47</span><i></i></div>
+        <div class="scr">
+          <div class="between"><span class="meta">眠屿 · 晚上好</span><button class="circ sm" style="border:0"><svg class="ico"><use href="#i-more"/></svg></button></div>
+          <div class="h-xl mt20">沉下去，<br>慢慢地。</div>
+          <div class="moods" data-pills>
+            <button class="on" style="--c:#a7e5d3"><i></i>停不下来</button>
+            <button style="--c:#a8c8e8"><i></i>有点累</button>
+            <button style="--c:#c8b8e0"><i></i>想听故事</button>
+            <button style="--c:#6fa8a0"><i></i>只要安静</button>
+          </div>
+          <div class="glass pad mta" data-rec>
+            <span class="badge"><i></i><span data-f="kindmin">知识讲解 · 22 分钟</span></span>
+            <div class="h-lg mt8" data-f="title">一杯咖啡的全球旅程</div>
+            <p class="body mt8" data-f="why">你最近完整听完了两期经济话题；语速慢、没有悬念，适合让思绪慢慢落地。</p>
+            <div class="row mt16"><button class="btn mint grow"><svg class="ico"><use href="#i-play"/></svg>开始收听</button><button class="circ" data-next aria-label="换一个"><svg class="ico"><use href="#i-shuffle"/></svg></button></div>
+          </div>
+          <div class="meta mt12" style="text-align:center">底层声景：海浪 · 溪流 · 定时 30 分钟</div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>1.2</b>今晚首页<small>点“换一个”切换推荐；状态可点</small></div>
+    </div>
+
+    <div class="shot">
+      <div class="phone"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:47</span><i></i></div>
+        <div class="scr">
+          <div class="between"><span class="meta">眠屿 · 晚上好</span><svg class="ico"><use href="#i-more"/></svg></div>
+          <div class="orb ms-orb" style="--c:#a7e5d3;--c2:#2c7f74"></div>
+          <div class="h-md mt24" style="text-align:center">正在为你挑选……</div>
+          <div class="meta mt8" style="text-align:center">参考：停不下来 · 经济 · 历史</div>
+          <div class="glass pad mta">
+            <div class="skel" style="width:40%;height:12px"></div>
+            <div class="skel mt12" style="width:80%;height:22px"></div>
+            <div class="skel mt12" style="width:100%;height:12px"></div>
+            <div class="skel mt8" style="width:70%;height:12px"></div>
+            <div class="row mt16"><div class="skel" style="flex:1;height:50px;border-radius:999px"></div><div class="skel" style="width:50px;height:50px;border-radius:50%"></div></div>
+          </div>
+          <div style="height:84px"></div>
+        </div>
+        <div class="toast warn"><svg class="ico"><use href="#i-alert"/></svg><span>AI 暂时不可用，已按你的本地偏好先推荐一条。</span></div>
+        <div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>1.3</b>推荐中 / 失败回退<small>对应现有“正在推荐…”与回退提示</small></div>
+    </div>
+
+    <div class="shot">
+      <div class="phone"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:51</span><i></i></div>
+        <div class="scr">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><button class="pill-tag mint" style="padding:6px 12px;font-size:12px">定时 30 分钟</button><svg class="ico"><use href="#i-text"/></svg></div>
+          <div class="big-t mt24">26:12</div>
+          <div class="meta" style="text-align:center;margin-top:6px">之后归于平静</div>
+          <div class="wave mt24">
+            <svg viewBox="0 0 296 120" preserveAspectRatio="none" class="wave-svg"></svg>
+            <div class="lab"><span>22:47 开始</span><span style="margin-right:auto;margin-left:6px;color:var(--text)">← 此刻</span><span>23:17 停止</span></div>
+          </div>
+          <div class="glass np mta"><span class="cv"></span><div><b>一杯咖啡的全球旅程</b><span>知识讲解 · 海浪、溪流</span></div><button class="pp" style="margin-left:auto"><svg class="ico"><use href="#i-pause"/></svg></button></div>
+          <div class="between mt16" style="padding:0 12px;color:var(--soft)"><svg class="ico"><use href="#i-heart"/></svg><svg class="ico"><use href="#i-sliders"/></svg><svg class="ico"><use href="#i-next"/></svg></div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>1.4</b>收听中<small>波越往后越平；之后自动续播相似内容</small></div>
+    </div>
+
+    <div class="shot">
+      <div class="phone"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:52</span><i></i></div>
+        <div class="scr">
+          <div class="big-t mt24" style="opacity:.5">26:12</div>
+        </div>
+        <div class="scrim"></div>
+        <div class="sheet">
+          <div class="grab"></div>
+          <div class="between"><span class="h-md">睡眠定时</span><span class="meta">剩余 26 分钟</span></div>
+          <div class="timer-opts" data-pills>
+            <button><b>15</b><small>分钟</small></button>
+            <button class="on"><b>30</b><small>分钟</small></button>
+            <button><b>60</b><small>分钟</small></button>
+            <button><b>∞</b><small>不定时</small></button>
+          </div>
+          <div class="list mt16">
+            <div class="li">结束前 30 秒渐弱<span class="r"><span class="toggle"></span></span></div>
+            <div class="li">播完当前这条再停<span class="r"><span class="toggle off"></span></span></div>
+          </div>
+          <button class="btn mint full mt16">好</button>
+        </div>
+        <div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>1.5</b>睡眠定时<small>15 / 30 / 60 分钟，与现有选项一致</small></div>
+    </div>
+
+    <div class="shot">
+      <div class="phone abyss"><div class="island"></div><div class="sb"><span>22:55</span><i></i></div>
+        <div class="scr">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="pill-tag">知识 · AI 生成文稿 · 暂无人声</span></div>
+          <div class="h-md mt20">一杯咖啡的全球旅程</div>
+          <div class="reader">
+            <p>十七世纪，咖啡豆从也门的摩卡港出发。</p>
+            <p class="now">商人们把它装进麻袋，沿着红海缓缓北上，和香料、布匹一起，在驼队的铃声里穿过漫长的夜。</p>
+            <p>到了威尼斯，人们第一次在小小的瓷杯里尝到它……</p>
+          </div>
+          <div class="glass np mta" style="padding:10px 12px"><span class="cv" style="width:36px;height:36px;border-radius:10px"></span><div><b style="font-size:13px">第 2 段 / 4</b><span>还剩 23 分钟</span></div><button class="pp" style="margin-left:auto;width:38px;height:38px"><svg class="ico s"><use href="#i-pause"/></svg></button></div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>1.6</b>文稿阅读<small>如实标注“AI 生成 · 暂无人声”</small></div>
+    </div>
+
+    <div class="shot">
+      <div class="phone abyss" style="background:radial-gradient(120% 70% at 50% 100%,#0a2a36,#020608 70%)"><div class="sparks"></div><div class="island"></div><div class="sb"><span></span><i></i></div>
+        <div class="scr">
+          <div class="lock-t"><div class="d">10月29日 星期三</div><big>23:02</big></div>
+          <div class="media mta">
+            <div class="row"><span class="np" style="padding:0"><span class="cv" style="width:40px;height:40px;border-radius:10px"></span></span><div><div style="font-size:13.5px">一杯咖啡的全球旅程</div><div class="meta">眠屿 · 定时剩余 15 分钟</div></div></div>
+            <div class="bar"><i></i></div>
+            <div class="between mt12" style="padding:0 18px"><svg class="ico"><use href="#i-prev"/></svg><svg class="ico" style="width:30px;height:30px"><use href="#i-pause"/></svg><svg class="ico"><use href="#i-next"/></svg></div>
+          </div>
+          <div class="meta" style="text-align:center;margin-top:20px;opacity:.6">向上轻扫以解锁</div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>1.7</b>锁屏播放<small>首版必须：锁屏 / 后台持续播放</small></div>
+    </div>
+
+    <div class="shot">
+      <div class="phone dawn"><div class="island"></div><div class="sb"><span>07:32</span><i></i></div>
+        <div class="scr">
+          <div class="between"><span class="meta">早上好</span><button class="meta">跳过</button></div>
+          <div class="orb mt24" style="--c:#f4c5a8;--c2:#d99e7c;width:64px;height:64px;opacity:.9"></div>
+          <div class="h-lg mt20">昨晚听的<br>《一杯咖啡的全球旅程》，<br>感觉怎么样？</div>
+          <div class="rate" data-pills>
+            <button><span class="orb" style="--c:#a7e5d3;--c2:#4fae98"></span>很快睡着</button>
+            <button class="on"><span class="orb" style="--c:#a8c8e8;--c2:#5a88b8"></span>还不错</button>
+            <button><span class="orb" style="--c:#c8b8e0;--c2:#8a74b0;opacity:.6"></span>没帮上</button>
+          </div>
+          <div class="body mt16" style="text-align:center">只用来调整之后的推荐，不会打扰你收听。</div>
+          <button class="btn ghost full mta">完成</button>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>1.8</b>次日轻评价<small>新增：一次点击、可跳过、不挡播放</small></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═════════ 02 声音 ═════════ -->
+<section class="sec" id="flow-sound">
+  <div class="sec-h"><span>02</span><h2>声音</h2><p>声音空间、单个声音设置、声音库、收藏与组合、声音偏好。最多同时 3 层；“音量”只管今晚，“偏好”影响以后的推荐。</p></div>
+  <div class="phones">
+
+    <div class="shot">
+      <div class="phone"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:48</span><i></i></div>
+        <div class="scr" data-mix data-base="70" data-k="1">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="meta">声音空间 · 3/3</span><svg class="ico"><use href="#i-plus"/></svg></div>
+          <div class="tank">
+            <div class="bub orb" data-bub="0" style="--c:#a8c8e8;--c2:#5a88b8;left:30%;top:26%"><span>海浪</span></div>
+            <div class="bub orb" data-bub="1" style="--c:#a7e5d3;--c2:#4fae98;left:68%;top:48%;animation-delay:-2s"><span>溪流</span></div>
+            <div class="bub orb" data-bub="2" style="--c:#c8b8e0;--c2:#8a74b0;left:34%;top:76%;animation-delay:-4s"><span>棕色<br>噪音</span></div>
+          </div>
+          <div class="glass pad" style="display:grid;gap:12px">
+            <label class="sl">慢慢起伏的海<input type="range" value="70" data-r="0"><em data-pct="0">70</em></label>
+            <label class="sl">溪流与水纹<input type="range" value="52" data-r="1"><em data-pct="1">52</em></label>
+            <label class="sl">棕色噪音<input type="range" value="30" data-r="2"><em data-pct="2">30</em></label>
+          </div>
+          <div class="row mt12"><button class="btn ghost sm grow"><svg class="ico s"><use href="#i-save"/></svg>存为组合</button><button class="btn ghost sm grow"><svg class="ico s"><use href="#i-star"/></svg>按偏好组合</button></div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>2.1</b>声音空间<small>拖滑杆，光团跟着变大变小</small></div>
+    </div>
+
+    <div class="shot">
+      <div class="phone"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:49</span><i></i></div>
+        <div class="scr">
+          <div class="tank" style="flex:none;height:300px">
+            <div class="bub orb" style="--c:#a8c8e8;--c2:#5a88b8;left:50%;top:50%;width:150px;height:150px;box-shadow:0 0 0 14px rgba(168,200,232,.08),0 0 60px -4px #a8c8e8"><span>海浪</span></div>
+          </div>
+        </div>
+        <div class="sheet">
+          <div class="grab"></div>
+          <div class="between"><div><div class="h-md">慢慢起伏的海</div><div class="meta">自然 · 轻柔的海浪起伏</div></div><button class="circ sm"><svg class="ico s"><use href="#i-heart"/></svg></button></div>
+          <div class="mt20" style="display:grid;gap:18px">
+            <div><div class="between meta" style="margin-bottom:10px"><span>今晚音量</span><span data-out="vol">70</span></div><input type="range" value="70" data-live="vol"></div>
+            <div><div class="between meta" style="margin-bottom:10px"><span>以后更常听到它</span><span data-out="pref" style="color:var(--mint)">喜欢</span></div><input type="range" value="62" data-live="pref"></div>
+          </div>
+          <div class="row mt20"><button class="btn ghost sm grow">移出</button><button class="btn mint sm grow">完成</button></div>
+        </div>
+        <div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>2.2</b>单个声音设置<small>音量与偏好分开调；可收藏、移出</small></div>
+    </div>
+
+    <div class="shot">
+      <div class="phone"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:49</span><i></i></div>
+        <div class="scr">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="h-md">声音库</span><span class="pill-tag mint">已选 3/3</span></div>
+          <div class="chips scroll mt16" data-pills>
+            <button class="chip on">全部</button><button class="chip">自然</button><button class="chip">噪音</button><button class="chip">ASMR</button><button class="chip">知识</button><button class="chip">故事</button><button class="chip">访谈</button><button class="chip">组合</button>
+          </div>
+          <div class="lib">
+            <div class="tile"><span class="orb" style="--c:#a8c8e8;--c2:#5a88b8"></span>窗边细雨</div>
+            <div class="tile sel"><span class="ck"><svg class="ico" style="width:11px;height:11px;stroke-width:3"><use href="#i-check"/></svg></span><span class="orb" style="--c:#a8c8e8;--c2:#5a88b8"></span>起伏的海</div>
+            <div class="tile"><span class="orb" style="--c:#6fa8a0;--c2:#3b7a70"></span>林间的风</div>
+            <div class="tile"><span class="orb" style="--c:#f4c5a8;--c2:#d99e7c"></span>小小篝火</div>
+            <div class="tile sel"><span class="ck"><svg class="ico" style="width:11px;height:11px;stroke-width:3"><use href="#i-check"/></svg></span><span class="orb" style="--c:#a7e5d3;--c2:#4fae98"></span>溪流水纹</div>
+            <div class="tile"><span class="orb" style="--c:#dfe6ea;--c2:#9aa6ad"></span>白噪音</div>
+            <div class="tile"><span class="orb" style="--c:#e8b8c4;--c2:#c890a0"></span>粉红噪音</div>
+            <div class="tile sel"><span class="ck"><svg class="ico" style="width:11px;height:11px;stroke-width:3"><use href="#i-check"/></svg></span><span class="orb" style="--c:#c8b8e0;--c2:#8a74b0"></span>棕色噪音</div>
+            <div class="tile"><span class="orb" style="--c:#d9cba3;--c2:#a8976a"></span>翻过一页</div>
+          </div>
+        </div>
+        <div class="toast warn"><svg class="ico"><use href="#i-alert"/></svg><span>最多 3 种声音，先移出一种。</span></div>
+        <div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>2.3</b>声音库<small>分类与现有 8 个筛选一致；满 3 层时平静提示</small></div>
+    </div>
+
+    <div class="shot">
+      <div class="phone"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:50</span><i></i></div>
+        <div class="scr">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="h-md">收藏与组合</span><span style="width:20px"></span></div>
+          <div class="seg mt16" data-pills><button>收藏声音</button><button class="on">我的组合</button></div>
+          <button class="btn mint full mt16 sm" style="height:46px"><svg class="ico s"><use href="#i-save"/></svg>保存当前组合</button>
+          <div class="combo"><span class="dots"><span class="orb" style="--c:#a8c8e8"></span><span class="orb" style="--c:#a7e5d3"></span><span class="orb" style="--c:#c8b8e0"></span></span><div><b>深夜潜水</b><small>海浪 · 溪流 · 棕色噪音</small></div><span class="acts"><button><svg class="ico s"><use href="#i-edit"/></svg></button><button><svg class="ico s"><use href="#i-trash"/></svg></button></span></div>
+          <div class="combo"><span class="dots"><span class="orb" style="--c:#a8c8e8"></span><span class="orb" style="--c:#d9cba3"></span></span><div><b>雨夜读书</b><small>细雨 · 翻页</small></div><span class="acts"><button><svg class="ico s"><use href="#i-edit"/></svg></button><button><svg class="ico s"><use href="#i-trash"/></svg></button></span></div>
+          <div class="meta mt24" style="letter-spacing:.12em">推荐组合</div>
+          <div class="combo"><span class="dots"><span class="orb" style="--c:#a8c8e8"></span><span class="orb" style="--c:#e8b8c4"></span></span><div><b>海边慢下来</b><small>海浪与粉红噪音</small></div><span class="acts"><button><svg class="ico s"><use href="#i-play"/></svg></button></span></div>
+          <div class="combo"><span class="dots"><span class="orb" style="--c:#6fa8a0"></span><span class="orb" style="--c:#c8b8e0"></span></span><div><b>林间安静处</b><small>微风与低沉的棕色噪音</small></div><span class="acts"><button><svg class="ico s"><use href="#i-play"/></svg></button></span></div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>2.4</b>收藏与组合<small>改名 / 删除 / 播放；推荐组合来自现有配方</small></div>
+    </div>
+
+    <div class="shot">
+      <div class="phone"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:50</span><i></i></div>
+        <div class="scr">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="h-md">声音偏好</span><span style="width:20px"></span></div>
+          <div class="body mt12">告诉眠屿以后想多听什么。不会改变今晚的音量。</div>
+          <div class="glass mt16" style="padding:4px 18px">
+            <div class="pref"><div class="between"><span><span class="orb" style="--c:#a8c8e8"></span>海浪</span><em data-out="p0">很喜欢</em></div><input type="range" value="82" data-live="p0"></div>
+            <div class="pref"><div class="between"><span><span class="orb" style="--c:#a8c8e8"></span>雨声</span><em data-out="p1">喜欢</em></div><input type="range" value="60" data-live="p1"></div>
+            <div class="pref"><div class="between"><span><span class="orb" style="--c:#6fa8a0"></span>森林</span><em data-out="p2">偶尔听</em></div><input type="range" value="40" data-live="p2"></div>
+            <div class="pref"><div class="between"><span><span class="orb" style="--c:#c8b8e0"></span>噪音</span><em data-out="p3">喜欢</em></div><input type="range" value="55" data-live="p3"></div>
+            <div class="pref"><div class="between"><span><span class="orb" style="--c:#d9cba3"></span>翻页 ASMR</span><em data-out="p4">少推荐</em></div><input type="range" value="12" data-live="p4"></div>
+          </div>
+          <button class="btn mint full mta"><svg class="ico s"><use href="#i-star"/></svg>按我的偏好组合</button>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>2.5</b>声音偏好<small>五档语义：少推荐 / 偶尔听 / 喜欢 / 很喜欢 / 最常听</small></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═════════ 03 账号与支持 ═════════ -->
+<section class="sec" id="flow-account">
+  <div class="sec-h"><span>03</span><h2>账号与支持</h2><p>都收在首页右上角的“更多”里，不打扰入睡。登录不是必需的；反馈和次日评价是两件事。</p></div>
+  <div class="phones">
+
+    <div class="shot">
+      <div class="phone"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:53</span><i></i></div>
+        <div class="scr"><div class="h-xl mt24" style="opacity:.4">沉下去，<br>慢慢地。</div></div>
+        <div class="scrim"></div>
+        <div class="sheet">
+          <div class="grab"></div>
+          <div class="row"><span class="orb" style="--c:#a7e5d3;--c2:#4fae98;width:44px;height:44px"></span><div><div style="font-size:15px">小鲸鱼</div><div class="meta">今天还能生成 2 次 · 已同步</div></div><svg class="ico" style="margin-left:auto;color:var(--soft)"><use href="#i-chev"/></svg></div>
+          <div class="list mt16">
+            <div class="li"><svg class="ico"><use href="#i-star"/></svg>声音偏好<span class="r"><svg class="ico s"><use href="#i-chev"/></svg></span></div>
+            <div class="li"><svg class="ico"><use href="#i-heart"/></svg>收藏与组合<span class="r">2 个组合<svg class="ico s"><use href="#i-chev"/></svg></span></div>
+            <div class="li"><svg class="ico"><use href="#i-timer"/></svg>睡眠定时<span class="r">30 分钟<svg class="ico s"><use href="#i-chev"/></svg></span></div>
+          </div>
+          <div class="list mt12">
+            <div class="li"><svg class="ico"><use href="#i-chat"/></svg>使用反馈<span class="r"><svg class="ico s"><use href="#i-chev"/></svg></span></div>
+            <div class="li"><svg class="ico"><use href="#i-moon"/></svg>眠屿会员<span class="r"><span class="pill-tag mint">内测免费</span><svg class="ico s"><use href="#i-chev"/></svg></span></div>
+          </div>
+        </div>
+        <div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>3.1</b>更多菜单<small>首页唯一的次级入口</small></div>
+    </div>
+
+    <div class="shot">
+      <div class="phone"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:53</span><i></i></div>
+        <div class="scr">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span style="width:20px"></span></div>
+          <div class="h-xl mt20">登录后，<br>换手机也能接着听</div>
+          <div class="body mt8">同步收藏、组合和偏好。不登录也能正常使用。</div>
+          <div class="seg mt20" data-pills><button class="on">登录</button><button>注册</button><button>找回</button></div>
+          <div class="mt16" style="display:grid;gap:10px">
+            <div class="field focus">小鲸鱼<span style="width:1.5px;height:18px;background:var(--mint);margin-left:2px;animation:pulse 1s steps(1) infinite"></span></div>
+            <div class="field">密码</div>
+          </div>
+          <button class="btn mint full mt20">登录</button>
+          <div class="meta mt16" style="text-align:center">注册时会给你一个恢复码，用来找回密码</div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>3.2</b>登录 / 注册 / 找回<small>用户名＋密码；找回时需要恢复码</small></div>
+    </div>
+
+    <div class="shot">
+      <div class="phone"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:54</span><i></i></div>
+        <div class="scr">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="meta">账号</span><span style="width:20px"></span></div>
+          <div class="glass pad mt16" style="border-color:rgba(167,229,211,.35)">
+            <div class="row"><svg class="ico" style="color:var(--mint)"><use href="#i-shield"/></svg><span style="font-size:14px">恢复码 · 请妥善保存</span></div>
+            <div class="code mt12">示例-XXXX-XXXX</div>
+            <div class="body mt12">关闭后不再显示。忘记密码时需要它。</div>
+            <button class="btn ghost sm full mt12">已保存，关闭</button>
+          </div>
+          <div class="row mt24"><span class="orb" style="--c:#a7e5d3;--c2:#4fae98;width:40px;height:40px"></span><div style="font-size:16px">小鲸鱼</div></div>
+          <div class="glass pad mt12">
+            <div class="meta">今天可用生成次数</div>
+            <div class="quota mt8"><b>2</b><span class="meta">次 · 每日 2 · 额外 0</span></div>
+            <div class="row mt16"><button class="btn ghost sm grow"><svg class="ico s"><use href="#i-cloud"/></svg>同步收藏</button><button class="btn ghost sm grow">申请次数</button></div>
+          </div>
+          <button class="meta mta" style="align-self:center">退出登录</button>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>3.3</b>账号 · 恢复码<small>恢复码只在注册 / 重置后显示一次</small></div>
+    </div>
+
+    <div class="shot">
+      <div class="phone"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:55</span><i></i></div>
+        <div class="scr">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="h-md">使用反馈</span><span style="width:20px"></span></div>
+          <div class="seg mt16" data-pills><button class="on">建议</button><button>问题</button><button>申请次数</button></div>
+          <textarea class="field area mt12" rows="4">希望能加一点“远处火车”的声音，小时候在铁路边长大，听着很安心。</textarea>
+          <button class="btn mint full mt12 sm" style="height:46px">发送</button>
+          <div class="meta mt20" style="letter-spacing:.12em">我的反馈</div>
+          <div class="fb"><div class="between"><span class="pill-tag">额度申请</span><span class="pill-tag mint">已回复</span></div><p>这周想多试几个故事，申请 5 次。</p><div class="reply">已为你增加 5 次，11 月 5 日前有效。</div></div>
+          <div class="fb"><div class="between"><span class="pill-tag">问题</span><span class="pill-tag coral">待处理</span></div><p>锁屏后偶尔会停一下。</p></div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>3.4</b>使用反馈<small>建议 / 问题 / 申请次数；草稿自动保存</small></div>
+    </div>
+
+    <div class="shot">
+      <div class="phone"><div class="sparks"></div><div class="island"></div><div class="sb"><span>22:55</span><i></i></div>
+        <div class="scr">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="meta">眠屿会员</span><span style="width:20px"></span></div>
+          <div class="orb mt20" style="--c:#a7e5d3;--c2:#2c7f74;width:56px;height:56px"></div>
+          <div class="vip-price"><b>¥19</b><span class="meta">/ 月 · 正式版</span></div>
+          <div class="body">内测期间完成问卷，可免费使用整个内测期。</div>
+          <div class="vt">
+            <div class="h"><span>权益</span><span>免费</span><span>会员</span></div>
+            <div><span>声音库</span><span>全部</span><span>全部</span></div>
+            <div><span>睡眠定时</span><span>15/30/60</span><span>15/30/60</span></div>
+            <div><span>AI 按偏好推荐</span><span>每天 3 次</span><span>每天 20 次</span></div>
+            <div><span>故事、知识、访谈</span><span>部分</span><span>全部</span></div>
+            <div><span>收藏组合</span><span>最多 5 个</span><span>不限</span></div>
+            <div><span>多设备同步</span><span>—</span><span>✓</span></div>
+            <div><span>新声音抢先听</span><span>—</span><span>✓</span></div>
+          </div>
+          <button class="btn mint full mta">填问卷，内测期免费</button>
+          <div class="meta mt8" style="text-align:center;font-size:11px">权益为草案，支付尚未开通</div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>3.5</b>会员<small>沿用现有权益草案，不做支付</small></div>
+    </div>
+
+    <div class="shot">
+      <div class="phone"><div class="sparks"></div><div class="island"></div><div class="sb"><span>23:10</span><i></i></div>
+        <div class="scr">
+          <div class="between"><svg class="ico"><use href="#i-back"/></svg><span class="h-md">处理反馈</span><span class="pill-tag coral">3 待处理</span></div>
+          <div class="fb mt16"><div class="between"><span class="pill-tag">额度申请 · 小鲸鱼</span><span class="meta">今天</span></div><p>这周想多试几个故事，申请 5 次。</p></div>
+          <div class="glass pad mt12" style="border-color:rgba(167,229,211,.35)">
+            <textarea class="field area" rows="3" style="min-height:84px">已为你增加 5 次，11 月 5 日前有效。</textarea>
+            <div class="between mt12"><span class="meta">增加次数</span><div class="step"><button>−</button><b>5</b><button>＋</button></div></div>
+            <div class="between mt12"><span class="meta">到期时间</span><div class="field" style="width:auto;height:40px;font-size:13px;color:var(--text)">2026-11-05</div></div>
+            <button class="btn mint full sm mt16" style="height:46px">提交处理</button>
+          </div>
+          <div class="fb"><div class="between"><span class="pill-tag">建议 · 匿名</span><span class="meta">昨天</span></div><p>希望能加一点“远处火车”的声音……</p></div>
+        </div><div class="home-ind"></div>
+      </div>
+      <div class="cap"><b>3.6</b>管理员 · 处理反馈<small>仅管理员可见</small></div>
+    </div>
+
+  </div>
+</section>
+
+<div style="height:60px"></div>
+
+<script>
+// 光点
+document.querySelectorAll('.sparks').forEach(s=>{for(let i=0;i<12;i++){const p=document.createElement('i');p.style.left=(Math.random()*100)+'%';p.style.animationDuration=(10+Math.random()*10)+'s';p.style.animationDelay=(-Math.random()*20)+'s';const z=2+Math.random()*3;p.style.width=p.style.height=z+'px';s.appendChild(p)}});
+
+// 单选 / 多选
+document.querySelectorAll('[data-pills]').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!g.contains(b))return;[...g.children].forEach(x=>x.classList.toggle('on',x===b))}));
+document.querySelectorAll('[data-multi]').forEach(g=>{
+  const cta=g.parentElement.querySelector('.btn.mint');
+  const upd=()=>{const n=g.querySelectorAll('.on').length;cta.textContent=n?'选好了 · '+n+' 项':'先随便听听'};
+  g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;b.classList.toggle('on');upd()});
+});
+
+// 换一个
+const recs=[
+  {title:'一杯咖啡的全球旅程',kind:'知识讲解',min:22,why:'你最近完整听完了两期经济话题；语速慢、没有悬念，适合让思绪慢慢落地。'},
+  {title:'海底图书馆',kind:'虚构故事',min:18,why:'你说今晚脑子停不下来，选了长句、节奏平缓、结局温和的故事。'},
+  {title:'丝绸之路上的骆驼账本',kind:'知识讲解',min:25,why:'你选了“历史”；这期细节多但不需要记，适合半听半睡。'}
+];
+let ri=0;
+document.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',()=>{
+  ri=(ri+1)%recs.length;const r=recs[ri],v={title:r.title,why:r.why,kindmin:r.kind+' · '+r.min+' 分钟'};
+  document.querySelectorAll('[data-rec]').forEach(box=>{box.querySelectorAll('[data-f]').forEach(el=>el.textContent=v[el.dataset.f]);box.animate([{opacity:.35},{opacity:1}],{duration:420,easing:'ease-out'})});
+}));
+
+// 滑杆填充
+const fill=r=>r.style.setProperty('--p',r.value+'%');
+document.querySelectorAll('input[type=range]').forEach(r=>{fill(r);r.addEventListener('input',()=>fill(r))});
+
+// 混音联动
+document.querySelectorAll('[data-mix]').forEach(m=>{
+  const base=+m.dataset.base,k=+m.dataset.k;
+  const upd=(i,v)=>{m.querySelectorAll('[data-bub="'+i+'"]').forEach(b=>{b.style.width=b.style.height=(base+k*v)+'px'});m.querySelectorAll('[data-pct="'+i+'"]').forEach(p=>p.textContent=v)};
+  m.querySelectorAll('[data-r]').forEach(r=>{upd(r.dataset.r,+r.value);r.addEventListener('input',()=>upd(r.dataset.r,+r.value))});
+});
+
+// 偏好五档
+const label=v=>v<20?'少推荐':v<45?'偶尔听':v<70?'喜欢':v<90?'很喜欢':'最常听';
+document.querySelectorAll('[data-live]').forEach(r=>{
+  const out=document.querySelector('[data-out="'+r.dataset.live+'"]');
+  const upd=()=>{out.textContent=r.dataset.live==='vol'?r.value:label(+r.value)};
+  upd();r.addEventListener('input',upd);
+});
+
+// 渐平的波
+document.querySelectorAll('.wave-svg').forEach(svg=>{
+  const W=296,H=120,now=.13*W,amp=x=>46*Math.pow(1-x/W,1.4)+1;let past='',fut='';
+  for(let x=0;x<=W;x+=2){const y=(H/2+Math.sin(x/12)*amp(x)).toFixed(1);if(x<=now)past+=(past?'L':'M')+x+' '+y;fut+=(fut?'L':'M')+x+' '+y}
+  const yn=(H/2+Math.sin(now/12)*amp(now)).toFixed(1);
+  svg.innerHTML='<path d="'+fut+'" fill="none" stroke="rgba(167,229,211,.22)" stroke-width="1.5"/><path d="'+past+'" fill="none" stroke="#a7e5d3" stroke-width="2.2" style="filter:drop-shadow(0 0 6px #a7e5d3)"/><circle cx="'+now+'" cy="'+yn+'" r="5" fill="#e9f6f2" style="filter:drop-shadow(0 0 8px #a7e5d3)"/>';
+});
+</script>
+</body>
+</html>
