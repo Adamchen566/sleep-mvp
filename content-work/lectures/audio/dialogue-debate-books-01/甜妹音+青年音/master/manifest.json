@@ -1,504 +1,560 @@
 {
  "content_id": "dialogue-debate-books-01",
  "voice": "甜妹音+青年音",
- "script_sha256": "25d5ba2e1c019ff8f717b19fdfe9aa0093cc63c48a9d7f1f324e839a61fd86a9",
- "segments_total": 56,
+ "script_sha256": "1b9c94331a56c90a2a10a43ab254b219135405a459854f9b9c8138619339df38",
+ "segments_total": 57,
  "segments_missing": [],
- "duration_seconds": 536.0,
- "duration_minutes": 8.93,
- "speech_seconds": 409.1,
- "median_chars_per_min": 238,
+ "duration_seconds": 489.4,
+ "duration_minutes": 8.16,
+ "speech_seconds": 393.1,
+ "median_chars_per_min": 243,
  "part_median_chars_per_min": {
-  "body/甲": 237,
-  "body/乙": 267,
-  "fade/乙": 255,
-  "fade/甲": 213,
-  "intro/乙": 218,
-  "intro/甲": 226
+  "body/甲/chat": 249,
+  "intro/乙/chat": 283,
+  "body/乙/tender": 264,
+  "body/乙/chat": 261,
+  "body/乙/reveal": 246,
+  "body/甲/reveal": 239,
+  "fade/甲/tender": 240,
+  "fade/乙/fade": 225,
+  "fade/甲/fade": 220,
+  "body/甲/curious": 258,
+  "body/乙/curious": 270,
+  "intro/甲/chat": 256,
+  "intro/甲/plain": 256,
+  "intro/甲/hook": 295
  },
  "target_lufs": -27.0,
- "applied_gain_db": -6.6,
+ "applied_gain_db": -5.6,
  "loudness": {
   "integrated_lufs": -27.0,
-  "lra_lu": 6.0,
-  "true_peak_dbtp": -7.4
+  "lra_lu": 5.6,
+  "true_peak_dbtp": -6.9
  },
  "warnings": [],
  "master": {
   "path": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/master/dialogue-debate-books-01-甜妹音+青年音.wav",
-  "sha256": "8d1eb82efac424e0c72e8dd55e881b9dcd9ee02f5b5b126e55b23e718c429cb9"
+  "sha256": "8869818e96fe549515a8a781daf87d7cbb6e7685e290ad205ec0b9e5dd98eecb"
  },
  "distribution": {
   "path": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/master/dialogue-debate-books-01-甜妹音+青年音.mp3",
-  "sha256": "4a603989e06083c434dbd19e253f19f8b740bde48a5a54849da2ed088a5f834f",
+  "sha256": "760c8d7c0255d0be413630de0628c4360b1746842b55622b6cd1b88c38e509a2",
   "codec": "mp3 128k mono"
  },
- "flagged_segments": [
-  {
-   "id": "047",
-   "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/047.wav",
-   "source_sha256": "1d60af60d3b82a751a3b4950791e30e24861e041d9191f43c1d28a3f1ded941d",
-   "speech_seconds": 4.52,
-   "chars_per_min": 186,
-   "speaker": "乙",
-   "flags": [
-    "语速明显偏慢：可能重复、拖音或杂音"
-   ],
-   "part_median_chars_per_min": 255
-  }
- ],
+ "flagged_segments": [],
  "segments": [
   {
    "id": "001",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/001.wav",
-   "source_sha256": "276ea7d03912db6309efdf0bf2029a4713f6c1087b9426b4a87b9662e3155c86",
-   "speech_seconds": 11.06,
-   "chars_per_min": 266,
-   "speaker": "甲"
+   "source_sha256": "ac6137d052010ed3ba666caa01fd7f14d403c9d23024de2b344aa979f66e0046",
+   "speech_seconds": 7.74,
+   "chars_per_min": 295,
+   "speaker": "甲",
+   "start_s": 1.5
   },
   {
    "id": "002",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/002.wav",
-   "source_sha256": "9b8816d0a48b5ee58489532e74d65d9e4bbbf89fe3e21b199b1e51c5ced28684",
-   "speech_seconds": 14.78,
-   "chars_per_min": 215,
-   "speaker": "甲"
+   "source_sha256": "adadcef32e8a0e74711b832ead9ec225180b8d7683f52f52d81e2b047f44d3ea",
+   "speech_seconds": 8.44,
+   "chars_per_min": 256,
+   "speaker": "甲",
+   "start_s": 10.64
   },
   {
    "id": "003",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/003.wav",
-   "source_sha256": "739a07b1308cb22b18a6198f599e388367c7d519e26058e24082fddb9ce80f3e",
-   "speech_seconds": 12.5,
-   "chars_per_min": 226,
-   "speaker": "甲"
+   "source_sha256": "e2590d9618b813cdaabb80eb71b3d3d93445426b2a4acdf243a90811f7245c6c",
+   "speech_seconds": 11.26,
+   "chars_per_min": 256,
+   "speaker": "甲",
+   "start_s": 20.08
   },
   {
    "id": "004",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/004.wav",
-   "source_sha256": "59135b60c2a8970061dd1568bddf73d04ce66bf62f6a4235e74ce75e68177338",
-   "speech_seconds": 7.7,
-   "chars_per_min": 218,
-   "speaker": "乙"
+   "source_sha256": "e9d304569b8a5d202fdf00bad6f07eb7b1019ca43d55b6c8c760fa337a1d1221",
+   "speech_seconds": 7.2,
+   "chars_per_min": 283,
+   "speaker": "乙",
+   "start_s": 32.24
   },
   {
    "id": "005",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/005.wav",
-   "source_sha256": "cb1c53b7474448485fe35352a8f5f8a351d23c38cc481b641aa7332d807a74de",
-   "speech_seconds": 1.04,
-   "chars_per_min": 288,
-   "speaker": "甲"
+   "source_sha256": "3c503efb4fad17c946f38f988dc691f52e9e043ac13cbc059f7905c6de152eee",
+   "speech_seconds": 4.68,
+   "chars_per_min": 256,
+   "speaker": "甲",
+   "start_s": 40.34
   },
   {
    "id": "006",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/006.wav",
-   "source_sha256": "dafae78735ee5748708a982b91e0b0df48e1f514866c9fc8a6f924c14042d461",
-   "speech_seconds": 14.12,
-   "chars_per_min": 221,
-   "speaker": "甲"
+   "source_sha256": "e7209d55bfa2437174b7efcb495b1347afe284f85ecba06c17cf8b79283adaed",
+   "speech_seconds": 0.9,
+   "chars_per_min": 333,
+   "speaker": "甲",
+   "start_s": 46.82
   },
   {
    "id": "007",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/007.wav",
-   "source_sha256": "0bedf9b63ce6138b9371f8374295822ded0d96800dd985daade43b82bac3cdce",
-   "speech_seconds": 14.5,
-   "chars_per_min": 223,
-   "speaker": "甲"
+   "source_sha256": "ed7e3c53d0647299afc3c7c663a6782ad45c54c8d729db5de00d7275aa504eec",
+   "speech_seconds": 12.1,
+   "chars_per_min": 258,
+   "speaker": "甲",
+   "start_s": 48.52
   },
   {
    "id": "008",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/008.wav",
-   "source_sha256": "7716a3b1acac8c4309921e76b7c89cbaa134cbc3a4a5a43cad8ae11a440c45a6",
-   "speech_seconds": 0.98,
-   "chars_per_min": 306,
-   "speaker": "乙"
+   "source_sha256": "ca394cee71b5750a3975488c777a80aec1ed5d0dc00d3ffb252356b3457f363e",
+   "speech_seconds": 13.46,
+   "chars_per_min": 241,
+   "speaker": "甲",
+   "start_s": 61.62
   },
   {
    "id": "009",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/009.wav",
-   "source_sha256": "09b49d1fbe66cefed873e3747dbe43da554989ca9acf7808d51140235a41177d",
-   "speech_seconds": 13.94,
-   "chars_per_min": 275,
-   "speaker": "乙"
+   "source_sha256": "7d6e308f741bc3889aa30d124cca538c421c56838cb629cfdbf25dae55c9c8f6",
+   "speech_seconds": 0.88,
+   "chars_per_min": 341,
+   "speaker": "乙",
+   "start_s": 75.98
   },
   {
    "id": "010",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/010.wav",
-   "source_sha256": "5d29cf74707712d1362b74be6358f0ded08b12e1021c85983f11697653b7c759",
-   "speech_seconds": 11.72,
-   "chars_per_min": 235,
-   "speaker": "乙"
+   "source_sha256": "dd6132bfb0032c34f91b8eb72721cd00ba995d40a48d314633cafcbb130ef79a",
+   "speech_seconds": 13.76,
+   "chars_per_min": 279,
+   "speaker": "乙",
+   "start_s": 77.66
   },
   {
    "id": "011",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/011.wav",
-   "source_sha256": "9c1794ff74a387711a626edb1297cdd47ecfd48860f41617f497201e326dba22",
-   "speech_seconds": 7.9,
-   "chars_per_min": 205,
-   "speaker": "甲"
+   "source_sha256": "e1aeef08a89a20624174b26c897dc7e47bcf2969ba6e16a8cb16abd9dbd87215",
+   "speech_seconds": 10.92,
+   "chars_per_min": 253,
+   "speaker": "乙",
+   "start_s": 92.42
   },
   {
    "id": "012",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/012.wav",
-   "source_sha256": "2f58f35d17e2a1cf4af4e2f235835a622a6e0e680e4acdeb6fdf34e032af589d",
-   "speech_seconds": 21.48,
-   "chars_per_min": 240,
-   "speaker": "甲"
+   "source_sha256": "d811d624c33a43edd8c14a40651cb4dc8726a8f1a4f7333634460c38432d4489",
+   "speech_seconds": 6.78,
+   "chars_per_min": 239,
+   "speaker": "甲",
+   "start_s": 104.24
   },
   {
    "id": "013",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/013.wav",
-   "source_sha256": "5b1a5ce50420e526fa863f2198edb6e0fd6c4b3a6ed4303503ff1e1150d96c87",
-   "speech_seconds": 4.5,
-   "chars_per_min": 280,
-   "speaker": "乙"
+   "source_sha256": "d6d34d2ce589a9301fbb8e94665fc3d7d327c7f08ad0f7cd6d93f193b223d812",
+   "speech_seconds": 20.02,
+   "chars_per_min": 258,
+   "speaker": "甲",
+   "start_s": 112.02
   },
   {
    "id": "014",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/014.wav",
-   "source_sha256": "8b2037404272d643c5c123a9a9bee71fd7af52648c42fd67593aa39e155bc939",
-   "speech_seconds": 5.46,
-   "chars_per_min": 286,
-   "speaker": "乙"
+   "source_sha256": "6151e6df3ed5113cf189fe9f9f6dd38bb195bace1353d7139f915fb786756e0c",
+   "speech_seconds": 4.62,
+   "chars_per_min": 273,
+   "speaker": "乙",
+   "start_s": 132.94
   },
   {
    "id": "015",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/015.wav",
-   "source_sha256": "60bcdba39c2db2e6197464d8c42efe3bb2d4fdaf13b1ae348a5821b6e61f1e87",
-   "speech_seconds": 16.7,
-   "chars_per_min": 266,
-   "speaker": "乙"
+   "source_sha256": "09548a53c75dd8dde85c7359d71d6df5c8cacbf6f7f94f1e3bc10252bee780f6",
+   "speech_seconds": 5.96,
+   "chars_per_min": 262,
+   "speaker": "乙",
+   "start_s": 138.56
   },
   {
    "id": "016",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/016.wav",
-   "source_sha256": "ae27e58bd6011c3b344ce4d075f7275a11b97b5803a05cdd90b32e7d8a7716c0",
-   "speech_seconds": 1.3,
-   "chars_per_min": 277,
-   "speaker": "甲"
+   "source_sha256": "b2d683cf62dfa7abeac60e9409494ccf8c9615380ab93426cfc75280229ba2fa",
+   "speech_seconds": 16.84,
+   "chars_per_min": 264,
+   "speaker": "乙",
+   "start_s": 145.52
   },
   {
    "id": "017",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/017.wav",
-   "source_sha256": "da15be7cf93f65a9e52072025a83a3c7265d8b2f517faab633c6f609e7d80362",
-   "speech_seconds": 13.1,
-   "chars_per_min": 243,
-   "speaker": "甲"
+   "source_sha256": "88d067291f43540f6ed2bb719eb8209a6662a71ad5787e337f24bf5fe9f3fab3",
+   "speech_seconds": 1.24,
+   "chars_per_min": 290,
+   "speaker": "甲",
+   "start_s": 163.26
   },
   {
    "id": "018",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/018.wav",
-   "source_sha256": "9d62ae6a9d82d9c65d324940bca9b4db567d7a6457c4b92ad4306b9139ecf7e6",
-   "speech_seconds": 0.82,
-   "chars_per_min": 366,
-   "speaker": "乙"
+   "source_sha256": "9ea6c4b76ae8bff5bc6af6c54d3eb42784eb73dbfaa640ad9e8da04580288e86",
+   "speech_seconds": 12.16,
+   "chars_per_min": 242,
+   "speaker": "甲",
+   "start_s": 165.3
   },
   {
    "id": "019",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/019.wav",
-   "source_sha256": "e3d0040ffdfeb3d664cbb1366aa5f296fd4d548f2f28a9e89d406be146030edd",
-   "speech_seconds": 15.88,
-   "chars_per_min": 276,
-   "speaker": "乙"
+   "source_sha256": "8769dbaa76cc6ce3f83fb568c5f7a51ff599a983f9f78366d662b2aa715aa7a4",
+   "speech_seconds": 0.82,
+   "chars_per_min": 366,
+   "speaker": "乙",
+   "start_s": 178.36
   },
   {
    "id": "020",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/020.wav",
-   "source_sha256": "cef2573e3a081cfafa3ca74424c108bbee7be7ebc32c4afc62d386471a7a97e6",
-   "speech_seconds": 10.98,
-   "chars_per_min": 262,
-   "speaker": "甲"
+   "source_sha256": "465267e32a91fa9f943e8d266613d72aae56abf0de4903f03183ef1ba437d75a",
+   "speech_seconds": 16.78,
+   "chars_per_min": 261,
+   "speaker": "乙",
+   "start_s": 179.98
   },
   {
    "id": "021",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/021.wav",
-   "source_sha256": "f71f4d6206501c561cb9bc0ab1211e4703c821650d17369d0e150e50b2df1361",
-   "speech_seconds": 5.84,
-   "chars_per_min": 257,
-   "speaker": "乙"
+   "source_sha256": "4b61a2c669516aad3a95d08aeb3ab0e621d0b49165f98be2788274ec14637b15",
+   "speech_seconds": 10.5,
+   "chars_per_min": 274,
+   "speaker": "甲",
+   "start_s": 197.66
   },
   {
    "id": "022",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/022.wav",
-   "source_sha256": "c862865561814bd42b7415c156718cd9f7533ab37bafe7494cc89a65e64982f2",
-   "speech_seconds": 7.98,
-   "chars_per_min": 286,
-   "speaker": "乙"
+   "source_sha256": "2f5880e71c70c9e2fbb6f8523c16c70e7ff7cc820dc593efcf0cf841388d9022",
+   "speech_seconds": 5.66,
+   "chars_per_min": 265,
+   "speaker": "乙",
+   "start_s": 209.06
   },
   {
    "id": "023",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/023.wav",
-   "source_sha256": "8c156508b68604be90d25b6d89d455246f657cbffe01e160e08e16a2f6db6b62",
-   "speech_seconds": 0.64,
-   "chars_per_min": 188,
-   "speaker": "甲"
+   "source_sha256": "62d7a6098f80ef040442e1b1ecfe02c0a4f19746a8c185e20f09f6b8e5f6c476",
+   "speech_seconds": 6.62,
+   "chars_per_min": 299,
+   "speaker": "乙",
+   "start_s": 215.72
   },
   {
    "id": "024",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/024.wav",
-   "source_sha256": "b1ffa3288fae1d546ac8527938410c0f88f8a61dd83f28e64315d8634d64eeaf",
-   "speech_seconds": 17.16,
-   "chars_per_min": 248,
-   "speaker": "甲"
+   "source_sha256": "dc8aff07b3ef94b32921bd4f3ebe5871d6cfc8674a5cb71c9e566658745907b2",
+   "speech_seconds": 0.62,
+   "chars_per_min": 194,
+   "speaker": "甲",
+   "start_s": 223.24
   },
   {
    "id": "025",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/025.wav",
-   "source_sha256": "b3eadfe15a0e88b5d4ee86aa6198afbab5f0307a820a83d359d385f3180d4720",
-   "speech_seconds": 7.82,
-   "chars_per_min": 253,
-   "speaker": "甲"
+   "source_sha256": "4b090d2cb9edf7d734a834cc6d6cd0f434db92b34a691db240e8da6974369220",
+   "speech_seconds": 15.4,
+   "chars_per_min": 277,
+   "speaker": "甲",
+   "start_s": 224.66
   },
   {
    "id": "026",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/026.wav",
-   "source_sha256": "0c89f6bbcac19624da1992a47160187d1b6942595d68b5166fd94f5f6f0529f5",
-   "speech_seconds": 5.4,
-   "chars_per_min": 278,
-   "speaker": "乙"
+   "source_sha256": "9d0b20ce5fc11a1390ebbec9d0d71e0c88f0490bfcd3d129f563a83e3bcfc582",
+   "speech_seconds": 6.92,
+   "chars_per_min": 286,
+   "speaker": "甲",
+   "start_s": 241.06
   },
   {
    "id": "027",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/027.wav",
-   "source_sha256": "7184b61569de6ce5c214c0d7ec474239d20d10f52805d3b32056e73f60ec03e5",
-   "speech_seconds": 11.08,
-   "chars_per_min": 222,
-   "speaker": "乙"
+   "source_sha256": "8857b416a4b985134a51b506299b317e207d976e7fe3a3463ed78eb0665b3903",
+   "speech_seconds": 5.84,
+   "chars_per_min": 257,
+   "speaker": "乙",
+   "start_s": 248.88
   },
   {
    "id": "028",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/028.wav",
-   "source_sha256": "2bb21ab2e8306f2e6830f14e12648521c0556f45a62c6fedd93f4efd70fbac51",
-   "speech_seconds": 3.66,
-   "chars_per_min": 230,
-   "speaker": "甲"
+   "source_sha256": "9f9ef3d9e75d447fb6edb5e4c4506e634274eaf1ad411112ef8981f8a4d664bc",
+   "speech_seconds": 11.12,
+   "chars_per_min": 221,
+   "speaker": "乙",
+   "start_s": 255.72
   },
   {
    "id": "029",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/029.wav",
-   "source_sha256": "35e9c20d76c377dbb5ccf3beaed5222a0f764eab53f9891d61d430672b43e691",
-   "speech_seconds": 4.86,
-   "chars_per_min": 222,
-   "speaker": "乙"
+   "source_sha256": "b7080c60c5ed6a8947d53d6273da56e9cd63c1d4327cd2e83aed695ff0cdf3ca",
+   "speech_seconds": 4.32,
+   "chars_per_min": 194,
+   "speaker": "甲",
+   "start_s": 267.74
   },
   {
    "id": "030",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/030.wav",
-   "source_sha256": "ce311a293a7da9ae65395ada46b46d7376bf98e00e8d55e0f55f6f76bc66bb66",
-   "speech_seconds": 8.28,
-   "chars_per_min": 268,
-   "speaker": "乙"
+   "source_sha256": "94cd4e62e98265cd65d41eb720eddd09b11ea65253fd5764413fa2ca138db41b",
+   "speech_seconds": 4.66,
+   "chars_per_min": 232,
+   "speaker": "乙",
+   "start_s": 272.96
   },
   {
    "id": "031",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/031.wav",
-   "source_sha256": "97582a471dc010ed916abee438294899927898c76244de39c3edf2df3012cf70",
-   "speech_seconds": 6.42,
-   "chars_per_min": 234,
-   "speaker": "甲"
+   "source_sha256": "7ed916217b5ae3b403b18ae6a7c77a28740aaa7fd60a5cd85cad3530a7d28ce3",
+   "speech_seconds": 9.04,
+   "chars_per_min": 246,
+   "speaker": "乙",
+   "start_s": 278.62
   },
   {
    "id": "032",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/032.wav",
-   "source_sha256": "d273c82a319a877d1bf1f55509a2e111ff2f73d736cf671c539375e3e9a59ecb",
-   "speech_seconds": 7.0,
-   "chars_per_min": 240,
-   "speaker": "甲"
+   "source_sha256": "43a1fc7335051985f94e0e30ac85c0eb23d76bdcaec154c73d10e788ac6f2658",
+   "speech_seconds": 6.28,
+   "chars_per_min": 239,
+   "speaker": "甲",
+   "start_s": 288.56
   },
   {
    "id": "033",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/033.wav",
-   "source_sha256": "887e100b6dee6a76d0be3d45f6eea49e38f74fc5798c2536806b4cc668478147",
-   "speech_seconds": 5.56,
-   "chars_per_min": 216,
-   "speaker": "乙"
+   "source_sha256": "82990d2d8e1d4e85ca2ae2b5aeb3e98124ccb2ed7f8b3b2cced3f8babfee89c8",
+   "speech_seconds": 7.24,
+   "chars_per_min": 249,
+   "speaker": "甲",
+   "start_s": 295.94
   },
   {
    "id": "034",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/034.wav",
-   "source_sha256": "e033a9ffd45d05fdd51c812b761f134e1cc9d874ba16b3c132559a67e49d5769",
-   "speech_seconds": 0.66,
-   "chars_per_min": 273,
-   "speaker": "甲"
+   "source_sha256": "5a019894a8d722d9a5b53e7799ced21eb1351cfcb522c025880907d05c0e13f9",
+   "speech_seconds": 4.44,
+   "chars_per_min": 270,
+   "speaker": "乙",
+   "start_s": 304.08
   },
   {
    "id": "035",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/035.wav",
-   "source_sha256": "70a91445f619690756a31e2f28a3a2251735cfd734b2435fcd6ca275697dccbf",
-   "speech_seconds": 11.16,
-   "chars_per_min": 247,
-   "speaker": "乙"
+   "source_sha256": "a49c698944b8a67190093002bb7d0292bbd522c92aaf97ac715da49c43883fdd",
+   "speech_seconds": 0.8,
+   "chars_per_min": 225,
+   "speaker": "甲",
+   "start_s": 309.42
   },
   {
    "id": "036",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/036.wav",
-   "source_sha256": "8a2fae73360d18682708ac4943dcd4192f9d397ff4032645e5a8fbd13c7738c1",
-   "speech_seconds": 8.78,
-   "chars_per_min": 191,
-   "speaker": "甲"
+   "source_sha256": "75004fa575d159a6baa255b7fd9dd1829828416c801b879a930a5ecdb1294f95",
+   "speech_seconds": 10.68,
+   "chars_per_min": 258,
+   "speaker": "乙",
+   "start_s": 311.12
   },
   {
    "id": "037",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/037.wav",
-   "source_sha256": "85b87ad61e84868ba67d290f2a851ad9489427c7642e1b0a81ddf38e3cc4b73a",
-   "speech_seconds": 2.24,
-   "chars_per_min": 241,
-   "speaker": "甲"
+   "source_sha256": "5c8d71f5ff8f3b96bdae2b074435171eb5fb36209e8e9b2a7766ed1644ed54c5",
+   "speech_seconds": 8.38,
+   "chars_per_min": 200,
+   "speaker": "甲",
+   "start_s": 322.7
   },
   {
    "id": "038",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/038.wav",
-   "source_sha256": "43c3dec61334753c104eb4cc8d4df0d4122448be27ba912a7c533e083a40820d",
-   "speech_seconds": 6.48,
-   "chars_per_min": 213,
-   "speaker": "甲"
+   "source_sha256": "0bfd31a54380a097c4888f57aad13a4d662fea4c20d624cf4a65a4b71fcc2425",
+   "speech_seconds": 2.22,
+   "chars_per_min": 243,
+   "speaker": "甲",
+   "start_s": 333.88
   },
   {
    "id": "039",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/039.wav",
-   "source_sha256": "6233aa891ba0c141bde5a909827113e4848ef541aa69e2c7bb6c19fce9c7d2e0",
-   "speech_seconds": 7.72,
-   "chars_per_min": 187,
-   "speaker": "甲"
+   "source_sha256": "2dbc90e5e5301c1357687e66bd8336567cf6cb0b5f417717bc0ddb226bad86b7",
+   "speech_seconds": 5.76,
+   "chars_per_min": 240,
+   "speaker": "甲",
+   "start_s": 338.3
   },
   {
    "id": "040",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/040.wav",
-   "source_sha256": "00a8999640e666206e666e18a00312ac567a781168b95405dda5dc134afbf010",
-   "speech_seconds": 7.8,
-   "chars_per_min": 208,
-   "speaker": "甲"
+   "source_sha256": "014620584ce59dce4992e9876f69643e91fc0047eab990e576944bd895d0ec57",
+   "speech_seconds": 7.1,
+   "chars_per_min": 203,
+   "speaker": "甲",
+   "start_s": 346.26
   },
   {
    "id": "041",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/041.wav",
-   "source_sha256": "66a62e39be7918be14955b6019930aa94e2440d3c8a86c5f29a7fe1636ac0529",
-   "speech_seconds": 11.08,
-   "chars_per_min": 222,
-   "speaker": "甲"
+   "source_sha256": "2d438562b8a4c5d912a3409215f720ec773b8bdad3466d2368cf0a4711c18065",
+   "speech_seconds": 7.4,
+   "chars_per_min": 219,
+   "speaker": "甲",
+   "start_s": 357.11
   },
   {
    "id": "042",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/042.wav",
-   "source_sha256": "f0ce92c99bb464abdd6fdaea7f6c787d65c4c2d27eceacdd79dac6edbcb7af9d",
-   "speech_seconds": 8.46,
-   "chars_per_min": 255,
-   "speaker": "甲"
+   "source_sha256": "87db4a48c89852d7c70b0e557aae53e9d7c5b14614d66f0786ad8eee2daae40f",
+   "speech_seconds": 11.1,
+   "chars_per_min": 222,
+   "speaker": "甲",
+   "start_s": 368.26
   },
   {
    "id": "043",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/043.wav",
-   "source_sha256": "3a1734d07803d261384805949772573e8916f9d2d634b218df0ececdc31258ef",
-   "speech_seconds": 4.0,
-   "chars_per_min": 210,
-   "speaker": "甲"
+   "source_sha256": "4ee3287a6ae8ed88c8e51e14e5be4f742fd2e829eb522fcbad35c36dd3cb0b6b",
+   "speech_seconds": 8.52,
+   "chars_per_min": 254,
+   "speaker": "甲",
+   "start_s": 383.11
   },
   {
    "id": "044",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/044.wav",
-   "source_sha256": "44939a6a033e9613f39c614f124fe7b4f4823efbb3935c2d3a5317033b7596e4",
-   "speech_seconds": 4.66,
-   "chars_per_min": 219,
-   "speaker": "甲"
+   "source_sha256": "e1afe6474aa16bea55f111bf79bbf1b788014b12d858904c706817519b684f74",
+   "speech_seconds": 3.82,
+   "chars_per_min": 220,
+   "speaker": "甲",
+   "start_s": 395.38
   },
   {
    "id": "045",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/045.wav",
-   "source_sha256": "f55bdfc4d99f1e05f65d3d2c33d452795e41261c0ea42071e49a3aabf7146947",
-   "speech_seconds": 2.58,
-   "chars_per_min": 186,
-   "speaker": "乙"
+   "source_sha256": "a1da7b649600a1f478faa50d6aec23bd4486a41b1e4aa22a44fc95153d220287",
+   "speech_seconds": 4.68,
+   "chars_per_min": 218,
+   "speaker": "甲",
+   "start_s": 402.95
   },
   {
    "id": "046",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/046.wav",
-   "source_sha256": "4c3ac3c09aa19be750487be173a7c7cad64877c6555ce7576aef959f8633aa98",
-   "speech_seconds": 4.5,
-   "chars_per_min": 267,
-   "speaker": "乙"
+   "source_sha256": "22d1b263ce8628d0648efc6639d23b5b6da7166527c4acf017ecb1617785c5a9",
+   "speech_seconds": 2.64,
+   "chars_per_min": 182,
+   "speaker": "乙",
+   "start_s": 409.28
   },
   {
    "id": "047",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/047.wav",
-   "source_sha256": "1d60af60d3b82a751a3b4950791e30e24861e041d9191f43c1d28a3f1ded941d",
-   "speech_seconds": 4.52,
-   "chars_per_min": 186,
+   "source_sha256": "a1cc279d6de67381232e4bee7abbedb81409801cfac41043606b00d976ff1a52",
+   "speech_seconds": 5.48,
+   "chars_per_min": 219,
    "speaker": "乙",
-   "flags": [
-    "语速明显偏慢：可能重复、拖音或杂音"
-   ],
-   "part_median_chars_per_min": 255
+   "start_s": 415.67
   },
   {
    "id": "048",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/048.wav",
-   "source_sha256": "34945ea513c4bccf7532c6326a060ee7d6efab60f1e325eebba6a31a18a07689",
-   "speech_seconds": 13.2,
-   "chars_per_min": 255,
-   "speaker": "乙"
+   "source_sha256": "0ef43019e09be39c16ed9e5bd049167dd674808909c882a60108b714082c1003",
+   "speech_seconds": 3.88,
+   "chars_per_min": 216,
+   "speaker": "乙",
+   "start_s": 424.9
   },
   {
    "id": "049",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/049.wav",
-   "source_sha256": "d8c09d7eeae91aa49075f81b82936f8bbc9291999338a9b471145b4092a6a67a",
-   "speech_seconds": 4.9,
-   "chars_per_min": 282,
-   "speaker": "乙"
+   "source_sha256": "23bb6f797b74b7638a324466fc9ab16c9d77aa961b09daa1cfb2b28138a4f508",
+   "speech_seconds": 14.52,
+   "chars_per_min": 231,
+   "speaker": "乙",
+   "start_s": 432.53
   },
   {
    "id": "050",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/050.wav",
-   "source_sha256": "4049f50f09a9304dada8397926389a49ffbc99fe729e44b782cccff3792c8c94",
-   "speech_seconds": 6.98,
-   "chars_per_min": 223,
-   "speaker": "乙"
+   "source_sha256": "d55d7d9a9f2f67f1760841494f3fbce196e16c315e1079352f2320539f7da17b",
+   "speech_seconds": 6.12,
+   "chars_per_min": 225,
+   "speaker": "乙",
+   "start_s": 450.8
   },
   {
    "id": "051",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/051.wav",
-   "source_sha256": "99d58aa4c0a94e7e158dbab6780048bb39e558165b74673671a0b2be2acf6267",
-   "speech_seconds": 1.14,
-   "chars_per_min": 211,
-   "speaker": "甲"
+   "source_sha256": "a1f20478ad3547935569c73fae390b5de0c427c05fa53a7a067056b92665073a",
+   "speech_seconds": 6.84,
+   "chars_per_min": 228,
+   "speaker": "乙",
+   "start_s": 460.67
   },
   {
    "id": "052",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/052.wav",
-   "source_sha256": "c0a35af30784f624564e37769a45b477231ac4d68a6f20c5cd9110157f101847",
-   "speech_seconds": 1.28,
-   "chars_per_min": 188,
-   "speaker": "乙"
+   "source_sha256": "ffa9dfe13ec1c8dfac9283fa724d20b49ae57a5505c1b698c83b44ca8b3d1cd8",
+   "speech_seconds": 1.02,
+   "chars_per_min": 235,
+   "speaker": "甲",
+   "start_s": 469.16
   },
   {
    "id": "053",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/053.wav",
-   "source_sha256": "bb2e5a8894d33987e469c9d059a8aee98c3f33d7ff8cc04f2da1d8c1b391965b",
-   "speech_seconds": 2.28,
-   "chars_per_min": 237,
-   "speaker": "甲"
+   "source_sha256": "02817b2d5e92d5c7b982b6986dcf5a76393c9779738ad0802a6a848ea7cca766",
+   "speech_seconds": 1.04,
+   "chars_per_min": 231,
+   "speaker": "乙",
+   "start_s": 471.83
   },
   {
    "id": "054",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/054.wav",
-   "source_sha256": "be0238b5a0bb7f636fc2cf4ee3ef56658418c2197d035a8b455b1701079325a6",
-   "speech_seconds": 1.38,
-   "chars_per_min": 304,
-   "speaker": "乙"
+   "source_sha256": "695ac4582b8d943e9bc552b3ab5b51d24823ebfef6f9712bdec6985da235c347",
+   "speech_seconds": 2.6,
+   "chars_per_min": 208,
+   "speaker": "甲",
+   "start_s": 474.52
   },
   {
    "id": "055",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/055.wav",
-   "source_sha256": "edceee24599ed1814be4e62218cacc54a912298cafc28d3357175deab32360a1",
-   "speech_seconds": 0.6,
-   "chars_per_min": 200,
-   "speaker": "甲"
+   "source_sha256": "b887b2e8d0a3b51495dd7703cb4751df075842cfa4551d0ea4f22f4ea87fd5d4",
+   "speech_seconds": 2.04,
+   "chars_per_min": 206,
+   "speaker": "乙",
+   "start_s": 478.77
   },
   {
    "id": "056",
    "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/056.wav",
-   "source_sha256": "3181c5e9b1cb65d4a8402fc2c22f677086672d77e75dad8bc610c8f4274fe327",
-   "speech_seconds": 0.56,
-   "chars_per_min": 214,
-   "speaker": "乙"
+   "source_sha256": "a5af4777a7965159fe8b75dca749e1a60d8bad11dca5b108ce475a5aa82cc2fc",
+   "speech_seconds": 0.62,
+   "chars_per_min": 194,
+   "speaker": "甲",
+   "start_s": 482.46
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/segments/057.wav",
+   "source_sha256": "70f1430e74fbe4dc3d75a96de0e9036561818254766eab4af9fb36ca085f4482",
+   "speech_seconds": 0.66,
+   "chars_per_min": 182,
+   "speaker": "乙",
+   "start_s": 484.73
   }
  ],
  "note": "工具测量，不代表人工试听通过",
@@ -508,12 +564,12 @@
  },
  "speaker_loudness": {
   "甲": {
-   "before_lufs": -19.1,
-   "gain_db": -1.3
+   "before_lufs": -19.7,
+   "gain_db": -1.7
   },
   "乙": {
-   "before_lufs": -21.7,
-   "gain_db": 1.3
+   "before_lufs": -23.1,
+   "gain_db": 1.7
   }
  }
 }

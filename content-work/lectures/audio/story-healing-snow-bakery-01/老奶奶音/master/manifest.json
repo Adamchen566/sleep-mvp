@@ -1,0 +1,765 @@
+{
+ "content_id": "story-healing-snow-bakery-01",
+ "voice": "老奶奶音",
+ "script_sha256": "ea909ad0263fb17661700e7ba74cd38633e9c4648dfc62069846bb5fb4750a7d",
+ "segments_total": 84,
+ "segments_missing": [],
+ "duration_seconds": 1140.5,
+ "duration_minutes": 19.01,
+ "speech_seconds": 981.9,
+ "median_chars_per_min": 135,
+ "part_median_chars_per_min": {
+  "intro/narrate": 157,
+  "body/reveal": 144,
+  "fade/tender": 149,
+  "fade/fade": 130,
+  "intro/plain": 150,
+  "body/narrate": 143,
+  "intro/hook": 131,
+  "intro/chat": 143,
+  "intro/reveal": 133,
+  "body/chat": 129
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -2.8,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 12.9,
+  "true_peak_dbtp": -6.4
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/master/story-healing-snow-bakery-01-老奶奶音.wav",
+  "sha256": "4b741985b3f4b6c5954eaf079808235d60d68db9a5f5313bae6343a380a67ce4"
+ },
+ "distribution": {
+  "path": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/master/story-healing-snow-bakery-01-老奶奶音.mp3",
+  "sha256": "e3d12af208483e37f4cdfd76f915d54baf260676ee88f796801a6fbc6017eab2",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [
+  {
+   "id": "044",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/044.wav",
+   "source_sha256": "29d3f654a920c12c8529c306796cb6725d1731e4efa18a43d1c4910e65da2213",
+   "speech_seconds": 14.52,
+   "chars_per_min": 186,
+   "start_s": 570.02,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 143
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/056.wav",
+   "source_sha256": "d93baef236276f9040d59770b0f0c798d080728e2c1d431815d921e94f9ec1e7",
+   "speech_seconds": 8.7,
+   "chars_per_min": 83,
+   "start_s": 732.46,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 143
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/076.wav",
+   "source_sha256": "a7a4b08368afc00186d625810d8c091c0f8c0489065aba5b86573e4332b88c3e",
+   "speech_seconds": 10.98,
+   "chars_per_min": 87,
+   "start_s": 1034.02,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 130
+  }
+ ],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/001.wav",
+   "source_sha256": "334a9c3fe2a68397d316e664f23b35afe6f636291bab58b42df78aae6d3a6958",
+   "speech_seconds": 11.88,
+   "chars_per_min": 131,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/002.wav",
+   "source_sha256": "26a467560fc71cccdd860e151c61dde603148498273280f3ac3b9694dc1f507b",
+   "speech_seconds": 15.18,
+   "chars_per_min": 150,
+   "start_s": 14.78
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/003.wav",
+   "source_sha256": "f623fa0bfc022071354359e312a54b9655fd7a50ce92ddd00d1ffa1caac58e07",
+   "speech_seconds": 21.66,
+   "chars_per_min": 172,
+   "start_s": 30.96
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/004.wav",
+   "source_sha256": "2ab54f32841a60d041297a1c3eb08b0de5d063183e1ae84ec576d1eaf175a60f",
+   "speech_seconds": 8.46,
+   "chars_per_min": 142,
+   "start_s": 53.62
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/005.wav",
+   "source_sha256": "60e4fcb50902d7fd5342221390c7e5f7d181c035770696c8b6f0452491983f41",
+   "speech_seconds": 12.56,
+   "chars_per_min": 139,
+   "start_s": 63.08
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/006.wav",
+   "source_sha256": "b0660a79a86c44e9fec904980a3ec8242b92335f9188d628f702f44c2c544044",
+   "speech_seconds": 6.28,
+   "chars_per_min": 143,
+   "start_s": 76.64
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/007.wav",
+   "source_sha256": "7456376aa2c5a567db0b2bbdc17f91bc982add58df795d7e7cbe31db757920e1",
+   "speech_seconds": 9.0,
+   "chars_per_min": 133,
+   "start_s": 83.92
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/008.wav",
+   "source_sha256": "fde08f126a410a966c3c0fa418906d8cee48cbc121d4b1c10175108f9553364f",
+   "speech_seconds": 4.58,
+   "chars_per_min": 183,
+   "start_s": 94.02
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/009.wav",
+   "source_sha256": "443caed104ca222d75aa028c8d14c4b0aaba8c80061718650825086606c34e0d",
+   "speech_seconds": 15.58,
+   "chars_per_min": 158,
+   "start_s": 100.4
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/010.wav",
+   "source_sha256": "db53acd4169900ea116a121ab28a896cd8ac7361333e8951886b05950f3b26d8",
+   "speech_seconds": 25.82,
+   "chars_per_min": 132,
+   "start_s": 116.98
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/011.wav",
+   "source_sha256": "07ffc734eeaf52436e651d87f9afa7fe2fb608beb8154db77980834893d9e084",
+   "speech_seconds": 9.64,
+   "chars_per_min": 143,
+   "start_s": 143.9
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/012.wav",
+   "source_sha256": "ef20e25f0bf4808f1dea3802ad5290b426f6ba69f83c46eb8d39f68b32db34bb",
+   "speech_seconds": 15.96,
+   "chars_per_min": 139,
+   "start_s": 154.54
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/013.wav",
+   "source_sha256": "67aad778f02e5f72d6452f739210c45be683978a2785c871865cba0ac8bdee59",
+   "speech_seconds": 20.48,
+   "chars_per_min": 138,
+   "start_s": 171.5
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/014.wav",
+   "source_sha256": "5c6157dfb7b1af48e6555a2158234a9614c023227595345884fd6f882bc924eb",
+   "speech_seconds": 14.76,
+   "chars_per_min": 167,
+   "start_s": 192.98
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/015.wav",
+   "source_sha256": "aa6904f316398c460d4c189922d163600dac06d1276ee6a57bacbc59b561d06e",
+   "speech_seconds": 8.36,
+   "chars_per_min": 129,
+   "start_s": 208.74
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/016.wav",
+   "source_sha256": "b6e2d99390cf576cf019d8916def40f92d348543c870c6d77fd3b006aa479e4e",
+   "speech_seconds": 21.12,
+   "chars_per_min": 128,
+   "start_s": 218.1
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/017.wav",
+   "source_sha256": "534253933ea77c84126b0392129b50dc1876395dabb3033a726fdd827d584aca",
+   "speech_seconds": 8.56,
+   "chars_per_min": 154,
+   "start_s": 240.22
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/018.wav",
+   "source_sha256": "5eb60e57db311b0adfd0848ae10fdd972a493f5d9c6bb8ffd74b809fc87beb04",
+   "speech_seconds": 1.62,
+   "chars_per_min": 185,
+   "start_s": 249.78
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/019.wav",
+   "source_sha256": "0ad2f82804f676cf1cf34bf3ed3518e36b9b8ee12b76ef8f458e71f5833fde87",
+   "speech_seconds": 18.9,
+   "chars_per_min": 143,
+   "start_s": 252.2
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/020.wav",
+   "source_sha256": "92d974583cc08b40b24628bc756acbb754fd1637020c347df9f5ebe48631a430",
+   "speech_seconds": 2.72,
+   "chars_per_min": 154,
+   "start_s": 272.1
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/021.wav",
+   "source_sha256": "e347d20f8e4b3c3a7d2859263b1ed60212f69be20c06cc3f864dff7098a6868f",
+   "speech_seconds": 4.98,
+   "chars_per_min": 157,
+   "start_s": 275.62
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/022.wav",
+   "source_sha256": "2cdb71d7632d6a2c65a8110b391abe5bc75b1a2001a46c21c1a648e06533eadf",
+   "speech_seconds": 4.0,
+   "chars_per_min": 135,
+   "start_s": 281.6
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/023.wav",
+   "source_sha256": "88eab52e59b3c286735ef40e4bfcb0d747e340e1dbd359a10a0288e70f268954",
+   "speech_seconds": 18.3,
+   "chars_per_min": 154,
+   "start_s": 286.4
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/024.wav",
+   "source_sha256": "cd770ad9a5b44ebe6bc8be207c9fcdc5e6b4d68cac08f2927a6676f977b677d8",
+   "speech_seconds": 24.1,
+   "chars_per_min": 132,
+   "start_s": 305.7
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/025.wav",
+   "source_sha256": "ee95e1ec03e132ce1184255a4bfdd934a56f00d00c01934e757a341584190c91",
+   "speech_seconds": 7.32,
+   "chars_per_min": 156,
+   "start_s": 330.8
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/026.wav",
+   "source_sha256": "eba3144aa908672bfa205c220129766cda4839cc97bfea7e391560a325c8b2a1",
+   "speech_seconds": 5.92,
+   "chars_per_min": 132,
+   "start_s": 339.12
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/027.wav",
+   "source_sha256": "99f7a7aadcbf01eeb9ea5074b89728480a805bea24dbd246aa8adf27e3626d2c",
+   "speech_seconds": 7.14,
+   "chars_per_min": 143,
+   "start_s": 346.04
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/028.wav",
+   "source_sha256": "b36d7596fdb596873609a05ee8c651272718f6bcb8a227d2cce0b5ed00e692dc",
+   "speech_seconds": 19.74,
+   "chars_per_min": 155,
+   "start_s": 354.18
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/029.wav",
+   "source_sha256": "0f6f1215e3a279aad4130c426c0606182462abcbb9aa8376abe076569263b966",
+   "speech_seconds": 14.92,
+   "chars_per_min": 125,
+   "start_s": 374.92
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/030.wav",
+   "source_sha256": "bef4b5440215dbab19c10fa9e9c3d6346ce9edbc06a625bd980c4d8a45c999bf",
+   "speech_seconds": 17.7,
+   "chars_per_min": 163,
+   "start_s": 390.84
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/031.wav",
+   "source_sha256": "c666d681406276cbb32a78e72db293d44bdf2eea852291dadde73599f57b45bb",
+   "speech_seconds": 4.32,
+   "chars_per_min": 167,
+   "start_s": 409.54
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/032.wav",
+   "source_sha256": "543a1f88d3dd05c249cca510a7f4914cee3dfaf2f8788d5ba1d7922ab68ae2a4",
+   "speech_seconds": 14.34,
+   "chars_per_min": 155,
+   "start_s": 414.86
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/033.wav",
+   "source_sha256": "a5bdce2c25f5099501a80d6fe59fd0b8d0b24b72b76394592caf37db64bf1212",
+   "speech_seconds": 9.3,
+   "chars_per_min": 110,
+   "start_s": 430.2
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/034.wav",
+   "source_sha256": "ef07d30d5aeed0878bdc2cf17ddd496f375c2398d92cbb33746d07113345b1e8",
+   "speech_seconds": 13.5,
+   "chars_per_min": 129,
+   "start_s": 440.5
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/035.wav",
+   "source_sha256": "f83c6986600ed6f98b4b923edb15c9a2aae5bd1a97c4d0decd00d93c2bd996ec",
+   "speech_seconds": 1.9,
+   "chars_per_min": 189,
+   "start_s": 455.0
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/036.wav",
+   "source_sha256": "163f96fd5da763d8b4eea0fa5c021b2795b95752964fa893087c205a75db06f6",
+   "speech_seconds": 16.4,
+   "chars_per_min": 135,
+   "start_s": 457.7
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/037.wav",
+   "source_sha256": "cc8c556cc2ec44a3c49fddc925d2e306bcc017b9a2cfb52311e1f795a90dc71e",
+   "speech_seconds": 22.98,
+   "chars_per_min": 157,
+   "start_s": 475.1
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/038.wav",
+   "source_sha256": "7eab020ced6ac6c6edf88ffa7b536785474857d7ee2c155051df7a9d21cea945",
+   "speech_seconds": 5.34,
+   "chars_per_min": 135,
+   "start_s": 499.08
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/039.wav",
+   "source_sha256": "85f52c2ef81fe074a35c1addde2f78bcd64ffeb1164d809dbd2790db95e5b541",
+   "speech_seconds": 2.32,
+   "chars_per_min": 129,
+   "start_s": 505.42
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/040.wav",
+   "source_sha256": "0ab10ce03651cdd9896c83df98d98901483421102fff2918dfd0954f8a6976c6",
+   "speech_seconds": 12.88,
+   "chars_per_min": 144,
+   "start_s": 508.54
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/041.wav",
+   "source_sha256": "e7a5775a666c10db8fc76a1b398cf7c3263e782a45fe35d6f716eee4759689af",
+   "speech_seconds": 6.48,
+   "chars_per_min": 157,
+   "start_s": 522.42
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/042.wav",
+   "source_sha256": "f66f5b8c5df3156dd58506924f401ee9e4f1421038f92ad84942efe3da2307c1",
+   "speech_seconds": 15.56,
+   "chars_per_min": 123,
+   "start_s": 530.0
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/043.wav",
+   "source_sha256": "0b30338b8b1bd3283097e99d64d0276bc834e920fbd49e5e37243da91ae11632",
+   "speech_seconds": 22.46,
+   "chars_per_min": 118,
+   "start_s": 546.56
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/044.wav",
+   "source_sha256": "29d3f654a920c12c8529c306796cb6725d1731e4efa18a43d1c4910e65da2213",
+   "speech_seconds": 14.52,
+   "chars_per_min": 186,
+   "start_s": 570.02,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 143
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/045.wav",
+   "source_sha256": "7023da37fe5bbcb9e77d6c0b2c2052470fbbc06997c316ab232ff6de86022bfb",
+   "speech_seconds": 4.18,
+   "chars_per_min": 144,
+   "start_s": 585.54
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/046.wav",
+   "source_sha256": "a278b7a28228e390a67ddeabf737dffd8169f8d34c12a9bd463c8f6607044849",
+   "speech_seconds": 23.74,
+   "chars_per_min": 157,
+   "start_s": 590.52
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/047.wav",
+   "source_sha256": "ecbbdd22801fe685d32e1dc73c618eb25599d7cf96d3265bfd9b8bffb8b83f4e",
+   "speech_seconds": 9.12,
+   "chars_per_min": 112,
+   "start_s": 615.26
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/048.wav",
+   "source_sha256": "8fb9524d9bf6b98fd626189d822af18fc1a191298811c8ce9deb6ffae1c1a83d",
+   "speech_seconds": 19.98,
+   "chars_per_min": 153,
+   "start_s": 625.38
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/049.wav",
+   "source_sha256": "46046fd6b6aea28b74a4ad014c8f2013729fd0c748dbd8c859411074352f3044",
+   "speech_seconds": 16.0,
+   "chars_per_min": 154,
+   "start_s": 646.36
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/050.wav",
+   "source_sha256": "573a76bf9746e3f4d335693945ece7b780306b9201cdd576f037ce09630b6c11",
+   "speech_seconds": 12.84,
+   "chars_per_min": 173,
+   "start_s": 663.36
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/051.wav",
+   "source_sha256": "150f7bdc452533fd6e8ab1fad43601ca89a9041a109d1bc1983af2ddcc996f94",
+   "speech_seconds": 4.04,
+   "chars_per_min": 149,
+   "start_s": 677.2
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/052.wav",
+   "source_sha256": "ed9c552366d28233ec9763f9483ee3372d0c8a782aa9664e4e8d26a7d59963f0",
+   "speech_seconds": 2.28,
+   "chars_per_min": 158,
+   "start_s": 682.04
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/053.wav",
+   "source_sha256": "582d5c1523157403f84a6a21c84c63bc53427fcd9b118638cfa7a8cb24734c98",
+   "speech_seconds": 16.18,
+   "chars_per_min": 122,
+   "start_s": 685.12
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/054.wav",
+   "source_sha256": "dbaf3884672eeabf5a6d3973059f122f4d2a37ebfbc1b0b6ef0107d96875ad37",
+   "speech_seconds": 8.62,
+   "chars_per_min": 111,
+   "start_s": 702.3
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/055.wav",
+   "source_sha256": "88c3cd12e08b156a9dda0a8eee8846b948bfd36e43b506ac3c28bedb75d0809a",
+   "speech_seconds": 19.54,
+   "chars_per_min": 123,
+   "start_s": 711.92
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/056.wav",
+   "source_sha256": "d93baef236276f9040d59770b0f0c798d080728e2c1d431815d921e94f9ec1e7",
+   "speech_seconds": 8.7,
+   "chars_per_min": 83,
+   "start_s": 732.46,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 143
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/057.wav",
+   "source_sha256": "472c19a158907385eda36514e770679fd07bf6d73c52918afc71798e29c24c0f",
+   "speech_seconds": 20.86,
+   "chars_per_min": 135,
+   "start_s": 742.16
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/058.wav",
+   "source_sha256": "57b220644271126261af98a02165f68a922839fdc8a8f6d3d8105494d321eb99",
+   "speech_seconds": 3.96,
+   "chars_per_min": 121,
+   "start_s": 765.82
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/059.wav",
+   "source_sha256": "58d4e7ba06d93901f1f22afb420228a4cb85867f5a9eab9e6cb0dbda85a2b18e",
+   "speech_seconds": 18.88,
+   "chars_per_min": 149,
+   "start_s": 771.98
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/060.wav",
+   "source_sha256": "c7eb5800dfadfc3b59518aac5d3227feda6adee75ad478ee587809c652e6b0a3",
+   "speech_seconds": 5.32,
+   "chars_per_min": 135,
+   "start_s": 793.06
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/061.wav",
+   "source_sha256": "86fbe196dad49a987ee5d06010e09c76c08aacae69ed5892d7521243d29abe00",
+   "speech_seconds": 20.14,
+   "chars_per_min": 131,
+   "start_s": 802.13
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/062.wav",
+   "source_sha256": "e365525365e1e414bc3ac0be6eed2d8a4cc371bac91bd486d7129914f4b4114a",
+   "speech_seconds": 2.82,
+   "chars_per_min": 85,
+   "start_s": 826.02
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/063.wav",
+   "source_sha256": "358981eb9917396688e9d514c587c30907c53c68d8373ae4adc59cd7d4ba31e5",
+   "speech_seconds": 18.22,
+   "chars_per_min": 132,
+   "start_s": 832.59
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/064.wav",
+   "source_sha256": "7ef2ee7feafbe2379bb1baa315958b3dc62bae8eb0f1d071731b6210aaecae13",
+   "speech_seconds": 23.24,
+   "chars_per_min": 98,
+   "start_s": 854.56
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/065.wav",
+   "source_sha256": "47d54bd18010a648cf2649cd5a8121c413603e0c2b7de03051d101a93a438880",
+   "speech_seconds": 4.92,
+   "chars_per_min": 85,
+   "start_s": 881.55
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/066.wav",
+   "source_sha256": "79b2a0d347037077da1dcd6c03e77b39a80b8bc424dcf26d6b2d2460450c097c",
+   "speech_seconds": 14.86,
+   "chars_per_min": 149,
+   "start_s": 890.22
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/067.wav",
+   "source_sha256": "598f508533a2becc5b96b8f008c5e3fcc4bf23c6c4388f10b64ca81930294665",
+   "speech_seconds": 5.16,
+   "chars_per_min": 81,
+   "start_s": 908.83
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/068.wav",
+   "source_sha256": "58c009b7d676a94d5aff4e2357b14147781b74d65467e4823b291d473df38e8a",
+   "speech_seconds": 18.1,
+   "chars_per_min": 149,
+   "start_s": 917.74
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/069.wav",
+   "source_sha256": "ac950d58251d102cca16f4597a4fa1eff050e7bac47b770dc3997dea2c5879c1",
+   "speech_seconds": 8.3,
+   "chars_per_min": 101,
+   "start_s": 939.59
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/070.wav",
+   "source_sha256": "4e5c1bcc39f0557a4bbd77ff6cb0b47f5eb98b4d81a1e250edf2a87bc50d35c1",
+   "speech_seconds": 14.72,
+   "chars_per_min": 155,
+   "start_s": 951.64
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/071.wav",
+   "source_sha256": "5bde5fc9c364aab127b8dbdc96cb45337448640d0687b9efa20b77c09d503f6f",
+   "speech_seconds": 4.86,
+   "chars_per_min": 86,
+   "start_s": 970.11
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/072.wav",
+   "source_sha256": "e964468e9f4298f628a5189a31a6c63e1cd3aa33c54db44b73f1dab65712427a",
+   "speech_seconds": 5.54,
+   "chars_per_min": 97,
+   "start_s": 978.72
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/073.wav",
+   "source_sha256": "9de87399b0865eadb067d3d8a85b83282ba6b80c7acaa423ca799d26fd43ceb9",
+   "speech_seconds": 14.76,
+   "chars_per_min": 134,
+   "start_s": 988.01
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/074.wav",
+   "source_sha256": "738428110a99557f3145efafed1a1335a86e9e68951a08b0cf0abde9ae1e2a2d",
+   "speech_seconds": 5.98,
+   "chars_per_min": 120,
+   "start_s": 1006.52
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/075.wav",
+   "source_sha256": "42dd6a936dfcc5ecde1050eada7812789984206c4a9f8d34965b2bcb7242bf48",
+   "speech_seconds": 14.02,
+   "chars_per_min": 128,
+   "start_s": 1016.25
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/076.wav",
+   "source_sha256": "a7a4b08368afc00186d625810d8c091c0f8c0489065aba5b86573e4332b88c3e",
+   "speech_seconds": 10.98,
+   "chars_per_min": 87,
+   "start_s": 1034.02,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 130
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/077.wav",
+   "source_sha256": "e96ddeec74a4397e9818bcd99c5a905c579cde7500fc4509a22e173f692e9299",
+   "speech_seconds": 6.94,
+   "chars_per_min": 121,
+   "start_s": 1048.75
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/078.wav",
+   "source_sha256": "b3d2dfc647862aab15c649cab2f882784746acc266b2972afa4302df2ce6c031",
+   "speech_seconds": 17.7,
+   "chars_per_min": 125,
+   "start_s": 1059.44
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/079.wav",
+   "source_sha256": "c26fc758837cf5ffecd4cf6158057261832dad22e577d6484c005bb67a984c35",
+   "speech_seconds": 5.22,
+   "chars_per_min": 92,
+   "start_s": 1080.89
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/080.wav",
+   "source_sha256": "ae68430dcbfb23f92ecbf1c9147f6df6cfe51ecffffeaca76c95890228db0928",
+   "speech_seconds": 6.38,
+   "chars_per_min": 94,
+   "start_s": 1089.86
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/081.wav",
+   "source_sha256": "2d8eefca02175eb140adae1e19f3e3089ab921f743ab5cde1f04b4454e50397d",
+   "speech_seconds": 9.96,
+   "chars_per_min": 139,
+   "start_s": 1099.99
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/082.wav",
+   "source_sha256": "2feb819db991bcad3dede250034aafae7e5b415f853d090300ccbc9a698eb24c",
+   "speech_seconds": 4.04,
+   "chars_per_min": 89,
+   "start_s": 1113.7
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/083.wav",
+   "source_sha256": "f6e6b7b5036410f62bdd1c441fc722b09d78d92352f830051b10d87fbc5c70bd",
+   "speech_seconds": 7.74,
+   "chars_per_min": 109,
+   "start_s": 1121.49
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/084.wav",
+   "source_sha256": "f5dfd54060ceb06452b66c15e9da538020e207b6b747fa27da4e8b90864abbdc",
+   "speech_seconds": 3.54,
+   "chars_per_min": 34,
+   "start_s": 1132.98
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

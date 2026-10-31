@@ -1,7 +1,7 @@
 {
  "content_id": "dialogue-debate-books-01",
  "script_path": "lectures/scripts/G-文化教育/dialogue-debate-books-01.txt",
- "script_sha256": "25d5ba2e1c019ff8f717b19fdfe9aa0093cc63c48a9d7f1f324e839a61fd86a9",
+ "script_sha256": "1b9c94331a56c90a2a10a43ab254b219135405a459854f9b9c8138619339df38",
  "max_chars": 120,
  "parts_from": "markers",
  "head_silence_s": 1.5,
@@ -15,496 +15,551 @@
    "id": "001",
    "paragraph": 1,
    "part": "intro",
-   "text": "这里是眠屿的睡前慢辩。本期节目由人工智能撰写，两位对谈者都是人工智能扮演的虚构角色，声音也由人工智能合成。",
-   "han_chars": 49,
+   "text": "我把旧车票夹进书里当书签，对面这位朋友，却把几百本书装进了一只手就能拿住的阅读器。",
+   "han_chars": 38,
    "speaker": "甲",
-   "pause_after_s": 2.5
+   "pause_after_s": 1.4,
+   "mood": "hook"
   },
   {
    "id": "002",
    "paragraph": 2,
    "part": "intro",
-   "text": "我们这档节目里的辩论，和别的地方不太一样。不比输赢，不抢话，也不用说服谁。两个人，各说各的喜欢，慢慢地聊，聊到困了，就停下来。",
-   "han_chars": 53,
+   "text": "本期节目由人工智能撰写，对谈角色均为虚构，由人工智能扮演，声音也由人工智能合成。",
+   "han_chars": 36,
    "speaker": "甲",
-   "pause_after_s": 2.5
+   "pause_after_s": 1.0,
+   "mood": "plain"
   },
   {
    "id": "003",
    "paragraph": 3,
    "part": "intro",
-   "text": "今晚的题目是：睡前读书，读纸质书好，还是读电子书好。我站纸质书这一边。坐在我对面的，是一位喜欢电子书的朋友。",
-   "han_chars": 47,
+   "text": "这里是眠屿的睡前慢辩。今晚聊聊床头那本书：一边是纸页的手感，一边是小屏幕的方便。我们各说各的喜欢，困了就停。",
+   "han_chars": 48,
    "speaker": "甲",
-   "pause_after_s": 1.1
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "004",
    "paragraph": 4,
    "part": "intro",
-   "text": "晚上好。先说好，我也很喜欢纸质书。只是这些年，读得最多的，是电子书。",
-   "han_chars": 28,
+   "text": "我也喜欢纸书，只是书架放满了。后来开始用阅读器，出门时就不用在书架前挑半天。",
+   "han_chars": 34,
    "speaker": "乙",
-   "pause_after_s": 1.1
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "005",
    "paragraph": 5,
-   "part": "body",
-   "text": "那我先说吧。",
-   "han_chars": 5,
+   "part": "intro",
+   "text": "那先从你放进包里的书，和我手里的这本，慢慢聊。",
+   "han_chars": 20,
    "speaker": "甲",
-   "pause_after_s": 2.5
+   "pause_after_s": 1.8,
+   "mood": "chat"
   },
   {
    "id": "006",
    "paragraph": 6,
    "part": "body",
-   "text": "我喜欢纸质书，最先喜欢的，是它的手感。纸有一点点粗糙，指尖摸过去，能感觉到细细的纹路。翻页的时候，会有一声很轻的沙沙声。",
-   "han_chars": 52,
+   "text": "那我先说吧。",
+   "han_chars": 5,
    "speaker": "甲",
-   "pause_after_s": 2.5
+   "pause_after_s": 0.8,
+   "mood": "chat"
   },
   {
    "id": "007",
    "paragraph": 7,
    "part": "body",
-   "text": "还有气味。新书有一股淡淡的油墨味，旧书有一股说不清的、像旧木头一样的味道。我有时候拿起一本书，还没开始读，先凑过去闻一闻。",
-   "han_chars": 54,
+   "text": "我喜欢纸质书，最先喜欢的，是它的手感。纸有一点点粗糙，指尖摸过去，能感觉到细细的纹路。翻页的时候，会有一声很轻的沙沙声。",
+   "han_chars": 52,
    "speaker": "甲",
-   "pause_after_s": 1.1
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "008",
    "paragraph": 8,
    "part": "body",
-   "text": "这些我都认。",
-   "han_chars": 5,
-   "speaker": "乙",
-   "pause_after_s": 2.5
+   "text": "还有气味。新书有一股淡淡的油墨味，旧书有一股说不清的、像旧木头一样的味道。我有时候拿起一本书，还没开始读，先凑过去闻一闻。",
+   "han_chars": 54,
+   "speaker": "甲",
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "009",
    "paragraph": 9,
    "part": "body",
-   "text": "我喜欢电子书，最先是因为轻。一个小小的阅读器，和一本薄薄的书差不多重，里面却能装下几百本书。出门旅行的时候，不用纠结带哪一本，想读哪本，就读哪本。",
-   "han_chars": 64,
+   "text": "这些我都认。",
+   "han_chars": 5,
    "speaker": "乙",
-   "pause_after_s": 2.5
+   "pause_after_s": 0.8,
+   "mood": "chat"
   },
   {
    "id": "010",
    "paragraph": 10,
    "part": "body",
-   "text": "还有，睡前躺着读，我可以一只手拿着它，另一只手放在被子里。字太小了，就调大一点。不用戴眼镜，也不用凑近台灯。",
-   "han_chars": 46,
+   "text": "我喜欢电子书，最先是因为轻。一个小小的阅读器，和一本薄薄的书差不多重，里面却能装下几百本书。出门旅行的时候，不用纠结带哪一本，想读哪本，就读哪本。",
+   "han_chars": 64,
    "speaker": "乙",
-   "pause_after_s": 1.1
+   "pause_after_s": 1.0,
+   "mood": "curious"
   },
   {
    "id": "011",
    "paragraph": 11,
    "part": "body",
-   "text": "这一点，我得承认，你说得对。厚一点的纸质书，躺着举久了，手腕会酸。",
-   "han_chars": 27,
-   "speaker": "甲",
-   "pause_after_s": 2.5
+   "text": "还有，睡前躺着读，我可以一只手拿着它，另一只手放在被子里。字太小了，就调大一点。不用戴眼镜，也不用凑近台灯。",
+   "han_chars": 46,
+   "speaker": "乙",
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "012",
    "paragraph": 12,
    "part": "body",
-   "text": "不过，纸质书有一个地方，我觉得电子书比不了。一本书读到哪里，是看得见、摸得着的。书签夹在中间，左边一沓是读过的，右边一沓是还没读的。左边一天天变厚，右边一天天变薄。那种\"慢慢走了很远\"的感觉，我很喜欢。",
-   "han_chars": 86,
+   "text": "这一点，我得承认，你说得对。厚一点的纸质书，躺着举久了，手腕会酸。",
+   "han_chars": 27,
    "speaker": "甲",
-   "pause_after_s": 1.1
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "013",
    "paragraph": 13,
    "part": "body",
-   "text": "电子书也有进度，屏幕下面会显示，读到了百分之几。",
-   "han_chars": 21,
-   "speaker": "乙",
-   "pause_after_s": 2.5
+   "text": "不过，纸质书有一个地方，我觉得电子书比不了。一本书读到哪里，是看得见、摸得着的。书签夹在中间，左边一沓是读过的，右边一沓是还没读的。左边一天天变厚，右边一天天变薄。那种\"慢慢走了很远\"的感觉，我很喜欢。",
+   "han_chars": 86,
+   "speaker": "甲",
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "014",
    "paragraph": 14,
    "part": "body",
-   "text": "不过我同意，一个数字，确实不如捏在手里的一半书页来得踏实。",
-   "han_chars": 26,
+   "text": "电子书也有进度，屏幕下面会显示，读到了百分之几。",
+   "han_chars": 21,
    "speaker": "乙",
-   "pause_after_s": 2.5
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "015",
    "paragraph": 15,
    "part": "body",
-   "text": "那我也替电子书说一个好处吧。碰到不认识的字，或者想知道一个地名在哪里，长按一下，就能查到。以前读纸质书，遇到这种时候，要么放下书去翻字典，要么就跳过去，心里一直惦记着。",
-   "han_chars": 74,
+   "text": "不过我同意，一个数字，确实不如捏在手里的一半书页来得踏实。",
+   "han_chars": 26,
    "speaker": "乙",
-   "pause_after_s": 1.1
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "016",
    "paragraph": 16,
    "part": "body",
-   "text": "这个确实方便。",
-   "han_chars": 6,
-   "speaker": "甲",
-   "pause_after_s": 2.5
+   "text": "那我也替电子书说一个好处吧。碰到不认识的字，或者想知道一个地名在哪里，长按一下，就能查到。以前读纸质书，遇到这种时候，要么放下书去翻字典，要么就跳过去，心里一直惦记着。",
+   "han_chars": 74,
+   "speaker": "乙",
+   "pause_after_s": 0.9,
+   "mood": "tender"
   },
   {
    "id": "017",
    "paragraph": 17,
    "part": "body",
-   "text": "可是睡前读书，我倒不太想查东西。我觉得睡前读书，好像不是为了弄懂什么，而是为了让脑子慢下来。读懂一半，剩下一半，留给明天。",
-   "han_chars": 53,
+   "text": "这个确实方便。",
+   "han_chars": 6,
    "speaker": "甲",
-   "pause_after_s": 1.1
+   "pause_after_s": 0.8,
+   "mood": "chat"
   },
   {
    "id": "018",
    "paragraph": 18,
    "part": "body",
-   "text": "这个我同意。",
-   "han_chars": 5,
-   "speaker": "乙",
-   "pause_after_s": 2.5
+   "text": "可是睡前读书，我倒不太想查东西。睡前翻到不懂的地方，我常常就停在那里，不急着查清楚。读懂一半，剩下一半，留给明天。",
+   "han_chars": 49,
+   "speaker": "甲",
+   "pause_after_s": 0.9,
+   "mood": "curious"
   },
   {
    "id": "019",
    "paragraph": 19,
    "part": "body",
-   "text": "说到慢下来，我想替电子书再说一句。现在很多阅读器用的是电子墨水屏。屏幕本身不发光，看起来更像纸。在暗处读，要打开一盏很柔和的前光。它和手机不一样，不会一直亮闪闪的。",
-   "han_chars": 73,
+   "text": "这个我同意。",
+   "han_chars": 5,
    "speaker": "乙",
-   "pause_after_s": 1.1
+   "pause_after_s": 0.8,
+   "mood": "chat"
   },
   {
    "id": "020",
    "paragraph": 20,
    "part": "body",
-   "text": "那我也替纸质书说一句。纸质书没有电量，也没有通知。它不会在你读到一半的时候，突然亮起来，告诉你有一条新消息。",
-   "han_chars": 48,
-   "speaker": "甲",
-   "pause_after_s": 1.1
+   "text": "说到慢下来，我想替电子书再说一句。现在很多阅读器用的是电子墨水屏。屏幕本身不发光，看起来更像纸。在暗处读，要打开一盏很柔和的前光。它和手机不一样，不会一直亮闪闪的。",
+   "han_chars": 73,
+   "speaker": "乙",
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "021",
    "paragraph": 21,
    "part": "body",
-   "text": "说得对。所以我睡前读书的时候，都会把阅读器调成飞行模式。",
-   "han_chars": 25,
-   "speaker": "乙",
-   "pause_after_s": 2.5
+   "text": "那我也替纸质书说一句。纸质书没有电量，也没有通知。它不会在你读到一半的时候，突然亮起来，告诉你有一条新消息。",
+   "han_chars": 48,
+   "speaker": "甲",
+   "pause_after_s": 0.9,
+   "mood": "curious"
   },
   {
    "id": "022",
    "paragraph": 22,
    "part": "body",
-   "text": "这么一说，读书的时候最要紧的，可能不是用什么读，而是那一段时间里，没有别的事情来打扰。",
-   "han_chars": 38,
+   "text": "说得对。所以我睡前读书的时候，都会把阅读器调成飞行模式。",
+   "han_chars": 25,
    "speaker": "乙",
-   "pause_after_s": 1.1
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "023",
    "paragraph": 23,
    "part": "body",
-   "text": "是的。",
-   "han_chars": 2,
-   "speaker": "甲",
-   "pause_after_s": 2.5
+   "text": "我开了飞行模式以后，往往一坐就是一会儿。只有书页在眼前，没有别的消息进来。",
+   "han_chars": 33,
+   "speaker": "乙",
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "024",
    "paragraph": 24,
    "part": "body",
-   "text": "还有一件小事，我也很喜欢。纸质书会留下痕迹。书页上折过的角，铅笔划过的线，不小心滴上去的一点茶渍。过了好多年再翻出来，就能想起自己是在哪一个冬天，读的这一本书。",
-   "han_chars": 71,
+   "text": "是的。",
+   "han_chars": 2,
    "speaker": "甲",
-   "pause_after_s": 2.5
+   "pause_after_s": 0.8,
+   "mood": "chat"
   },
   {
    "id": "025",
    "paragraph": 25,
    "part": "body",
-   "text": "有时候，我还会把书借给朋友。书还回来的时候，里面多了一张对方夹着的小纸条。",
-   "han_chars": 33,
+   "text": "还有一件小事，我也很喜欢。纸质书会留下痕迹。书页上折过的角，铅笔划过的线，不小心滴上去的一点茶渍。过了好多年再翻出来，就能想起自己是在哪一个冬天，读的这一本书。",
+   "han_chars": 71,
    "speaker": "甲",
-   "pause_after_s": 1.1
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "026",
    "paragraph": 26,
    "part": "body",
-   "text": "电子书里划的线、写的笔记，也都存着，还能一下子全部找出来。",
-   "han_chars": 25,
-   "speaker": "乙",
-   "pause_after_s": 2.5
+   "text": "有时候，我还会把书借给朋友。书还回来的时候，里面多了一张对方夹着的小纸条。",
+   "han_chars": 33,
+   "speaker": "甲",
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "027",
    "paragraph": 27,
    "part": "body",
-   "text": "不过，我得承认，屏幕上的划线，不会泛黄，也不会留下茶渍。它们很整齐，很干净，可是好像少了一点温度。",
-   "han_chars": 41,
+   "text": "电子书里划的线、写的笔记，也都存着，还能一下子全部找出来。",
+   "han_chars": 25,
    "speaker": "乙",
-   "pause_after_s": 1.1
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "028",
    "paragraph": 28,
    "part": "body",
-   "text": "你看，聊着聊着，你都快被我说动了。",
-   "han_chars": 14,
-   "speaker": "甲",
-   "pause_after_s": 1.1
+   "text": "不过，我得承认，屏幕上的划线，不会泛黄，也不会留下茶渍。它们很整齐，很干净，可是好像少了一点温度。",
+   "han_chars": 41,
+   "speaker": "乙",
+   "pause_after_s": 0.9,
+   "mood": "curious"
   },
   {
    "id": "029",
    "paragraph": 29,
    "part": "body",
-   "text": "那倒没有。我只是觉得，你说的那些，我也喜欢。",
-   "han_chars": 18,
-   "speaker": "乙",
-   "pause_after_s": 2.5
+   "text": "你看，聊着聊着，你都快被我说动了。",
+   "han_chars": 14,
+   "speaker": "甲",
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "030",
    "paragraph": 30,
    "part": "body",
-   "text": "只不过，我住的房子很小，书架早就放满了。电子书让我可以一直读下去，不用为放不下发愁。",
-   "han_chars": 37,
+   "text": "那倒没有。我只是觉得，你说的那些，我也喜欢。",
+   "han_chars": 18,
    "speaker": "乙",
-   "pause_after_s": 1.1
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "031",
    "paragraph": 31,
    "part": "body",
-   "text": "这个我懂。我的书架也早就满了，书只好一摞一摞地堆在地上。",
-   "han_chars": 25,
-   "speaker": "甲",
-   "pause_after_s": 2.5
+   "text": "只不过，我住的房子很小，书架早就放满了。电子书让我可以一直读下去，不用为放不下发愁。",
+   "han_chars": 37,
+   "speaker": "乙",
+   "pause_after_s": 0.9,
+   "mood": "reveal"
   },
   {
    "id": "032",
    "paragraph": 32,
    "part": "body",
-   "text": "不过，每次看着那几摞书，我都觉得，它们是房间里最安静的一道风景。",
-   "han_chars": 28,
+   "text": "这个我懂。我的书架也早就满了，书只好一摞一摞地堆在地上。",
+   "han_chars": 25,
    "speaker": "甲",
-   "pause_after_s": 1.1
+   "pause_after_s": 1.1,
+   "mood": "reveal"
   },
   {
    "id": "033",
    "paragraph": 33,
    "part": "body",
-   "text": "聊到这里，我发现，我们俩喜欢的，其实是同一件事。",
-   "han_chars": 20,
-   "speaker": "乙",
-   "pause_after_s": 1.1
+   "text": "不过，每次看着那几摞书，我都觉得，它们靠在墙边，我坐下来就能抽出一本。",
+   "han_chars": 30,
+   "speaker": "甲",
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "034",
    "paragraph": 34,
    "part": "body",
-   "text": "是什么？",
-   "han_chars": 3,
-   "speaker": "甲",
-   "pause_after_s": 1.1
+   "text": "聊到这里，我发现，我们俩喜欢的，其实是同一件事。",
+   "han_chars": 20,
+   "speaker": "乙",
+   "pause_after_s": 0.9,
+   "mood": "curious"
   },
   {
    "id": "035",
    "paragraph": 35,
    "part": "body",
-   "text": "是睡前那一小段，只属于自己的时间。灯是暗的，被子是暖的，手里有一本书。不管它是纸做的，还是一块小小的屏幕。",
-   "han_chars": 46,
-   "speaker": "乙",
-   "pause_after_s": 1.1
+   "text": "是什么？",
+   "han_chars": 3,
+   "speaker": "甲",
+   "pause_after_s": 0.9,
+   "mood": "curious"
   },
   {
    "id": "036",
    "paragraph": 36,
    "part": "body",
-   "text": "嗯。读什么，用什么读，都好。只要读着读着，能慢慢地困了，就是一本好书。",
-   "han_chars": 28,
-   "speaker": "甲",
-   "pause_after_s": 2.5
+   "text": "是睡前那一小段，只属于自己的时间。灯是暗的，被子是暖的，手里有一本书。不管它是纸做的，还是一块小小的屏幕。",
+   "han_chars": 46,
+   "speaker": "乙",
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "037",
    "paragraph": 37,
-   "part": "fade",
-   "text": "那今晚，就聊到这里吧。",
-   "han_chars": 9,
+   "part": "body",
+   "text": "嗯。读什么，用什么读，都好。只要读着读着，能慢慢地困了，就是一本好书。",
+   "han_chars": 28,
    "speaker": "甲",
-   "pause_after_s": 3.75
+   "pause_after_s": 2.8,
+   "mood": "chat"
   },
   {
    "id": "038",
    "paragraph": 38,
    "part": "fade",
-   "text": "最后，我们各自说说，自己睡前读书的那个小角落。我先说。",
-   "han_chars": 23,
+   "text": "那今晚，就聊到这里吧。",
+   "han_chars": 9,
    "speaker": "甲",
-   "pause_after_s": 3.75
+   "pause_after_s": 2.2,
+   "mood": "tender"
   },
   {
    "id": "039",
    "paragraph": 39,
    "part": "fade",
-   "text": "我的角落，在床头。一盏小台灯，灯罩是米色的，光是暖黄色的。",
-   "han_chars": 24,
+   "text": "最后，我们各自说说，自己睡前读书的那个小角落。我先说。",
+   "han_chars": 23,
    "speaker": "甲",
-   "pause_after_s": 3.75
+   "pause_after_s": 2.2,
+   "mood": "tender"
   },
   {
    "id": "040",
    "paragraph": 40,
    "part": "fade",
-   "text": "床头柜上，摞着三四本书。最上面那一本，夹着一张旧车票，当作书签。",
-   "han_chars": 27,
+   "text": "我的角落，在床头。一盏小台灯，灯罩是米色的，光是暖黄色的。",
+   "han_chars": 24,
    "speaker": "甲",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "041",
    "paragraph": 41,
    "part": "fade",
-   "text": "被子是刚晒过的，有一股太阳的味道。我把枕头垫高一点，靠在床头，膝盖微微弯起来，书就搭在膝盖上。",
-   "han_chars": 41,
+   "text": "床头柜上，摞着三四本书。最上面那一本，夹着一张旧车票，当作书签。",
+   "han_chars": 27,
    "speaker": "甲",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "042",
    "paragraph": 42,
    "part": "fade",
-   "text": "有时候读到一句喜欢的话，我会停下来，在心里再念一遍，然后看着那一行字，发一会儿呆。",
-   "han_chars": 36,
+   "text": "被子是刚晒过的，有一股太阳的味道。我把枕头垫高一点，靠在床头，膝盖微微弯起来，书就搭在膝盖上。",
+   "han_chars": 41,
    "speaker": "甲",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "043",
    "paragraph": 43,
    "part": "fade",
-   "text": "我读几页，就把书合上，轻轻放回去。",
-   "han_chars": 14,
+   "text": "有时候读到一句喜欢的话，我会停下来，在心里再念一遍，然后看着那一行字，发一会儿呆。",
+   "han_chars": 36,
    "speaker": "甲",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "044",
    "paragraph": 44,
    "part": "fade",
-   "text": "灯一关，屋里只剩下窗帘缝里，一点点月光。",
-   "han_chars": 17,
+   "text": "我读几页，就把书合上，轻轻放回去。",
+   "han_chars": 14,
    "speaker": "甲",
-   "pause_after_s": 1.65
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "045",
    "paragraph": 45,
    "part": "fade",
-   "text": "我的角落，也在床头。",
-   "han_chars": 8,
-   "speaker": "乙",
-   "pause_after_s": 3.75
+   "text": "灯一关，屋里只剩下窗帘缝里，一点点月光。",
+   "han_chars": 17,
+   "speaker": "甲",
+   "pause_after_s": 1.65,
+   "mood": "fade"
   },
   {
    "id": "046",
    "paragraph": 46,
    "part": "fade",
-   "text": "阅读器的前光，我调得很暗，暗到只够看清一行字。",
-   "han_chars": 20,
+   "text": "我的角落，也在床头。",
+   "han_chars": 8,
    "speaker": "乙",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "047",
    "paragraph": 47,
    "part": "fade",
-   "text": "窗外偶尔有车开过，声音很远，很轻。",
-   "han_chars": 14,
+   "text": "阅读器的前光，我调得很暗，暗到只够看清一行字。",
+   "han_chars": 20,
    "speaker": "乙",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "048",
    "paragraph": 48,
    "part": "fade",
-   "text": "我喜欢读那种没有什么情节的书。写一座小城，写一条河，写一年四季的天气。读着读着，就好像自己也走进了那座小城，在河边慢慢地散步。",
-   "han_chars": 56,
+   "text": "窗外偶尔有车开过，声音很远，很轻。",
+   "han_chars": 14,
    "speaker": "乙",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "049",
    "paragraph": 49,
    "part": "fade",
-   "text": "我读着读着，字就开始变得有一点模糊，眼皮也越来越沉。",
-   "han_chars": 23,
+   "text": "我喜欢读那种没有什么情节的书。写一座小城，写一条河，写一年四季的天气。读着读着，就好像自己也走进了那座小城，在河边慢慢地散步。",
+   "han_chars": 56,
    "speaker": "乙",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "050",
    "paragraph": 50,
    "part": "fade",
-   "text": "我就把阅读器扣在枕头边上。屏幕停在那一页，等明天，再接着读。",
-   "han_chars": 26,
+   "text": "我读着读着，字就开始变得有一点模糊，眼皮也越来越沉。",
+   "han_chars": 23,
    "speaker": "乙",
-   "pause_after_s": 1.65
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "051",
    "paragraph": 51,
    "part": "fade",
-   "text": "书合上了。",
-   "han_chars": 4,
-   "speaker": "甲",
-   "pause_after_s": 1.65
+   "text": "我就把阅读器扣在枕头边上。屏幕停在那一页，等明天，再接着读。",
+   "han_chars": 26,
+   "speaker": "乙",
+   "pause_after_s": 1.65,
+   "mood": "fade"
   },
   {
    "id": "052",
    "paragraph": 52,
    "part": "fade",
-   "text": "屏幕暗了。",
+   "text": "书合上了。",
    "han_chars": 4,
-   "speaker": "乙",
-   "pause_after_s": 1.65
+   "speaker": "甲",
+   "pause_after_s": 1.65,
+   "mood": "fade"
   },
   {
    "id": "053",
    "paragraph": 53,
    "part": "fade",
-   "text": "今晚的慢辩，没有输赢。",
-   "han_chars": 9,
-   "speaker": "甲",
-   "pause_after_s": 1.65
+   "text": "屏幕暗了。",
+   "han_chars": 4,
+   "speaker": "乙",
+   "pause_after_s": 1.65,
+   "mood": "fade"
   },
   {
    "id": "054",
    "paragraph": 54,
    "part": "fade",
-   "text": "只有一点点困意。",
-   "han_chars": 7,
-   "speaker": "乙",
-   "pause_after_s": 1.65
+   "text": "今晚的慢辩，没有输赢。",
+   "han_chars": 9,
+   "speaker": "甲",
+   "pause_after_s": 1.65,
+   "mood": "fade"
   },
   {
    "id": "055",
    "paragraph": 55,
    "part": "fade",
-   "text": "晚安。",
-   "han_chars": 2,
-   "speaker": "甲",
-   "pause_after_s": 1.65
+   "text": "只有一点点困意。",
+   "han_chars": 7,
+   "speaker": "乙",
+   "pause_after_s": 1.65,
+   "mood": "fade"
   },
   {
    "id": "056",
@@ -512,8 +567,19 @@
    "part": "fade",
    "text": "晚安。",
    "han_chars": 2,
+   "speaker": "甲",
+   "pause_after_s": 1.65,
+   "mood": "fade"
+  },
+  {
+   "id": "057",
+   "paragraph": 57,
+   "part": "fade",
+   "text": "晚安。",
+   "han_chars": 2,
    "speaker": "乙",
-   "pause_after_s": 0.0
+   "pause_after_s": 0.0,
+   "mood": "fade"
   }
  ],
  "voice": "甜妹音+青年音",

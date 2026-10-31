@@ -1,0 +1,153 @@
+{
+ "content_id": "knowledge-economy-01",
+ "voice": "御姐音",
+ "script_sha256": "e16070a6c2bee120be22e2344be7673cd4091defc84f9301849bcf35b9375f8d",
+ "segments_total": 14,
+ "segments_missing": [],
+ "duration_seconds": 286.4,
+ "duration_minutes": 4.77,
+ "speech_seconds": 262.8,
+ "median_chars_per_min": 272,
+ "part_median_chars_per_min": {
+  "body/hook": 263,
+  "body/reveal": 262,
+  "fade/tender": 290,
+  "fade/fade": 282,
+  "body/curious": 301,
+  "intro/plain": 274,
+  "body/narrate": 268
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -8.7,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 5.1,
+  "true_peak_dbtp": -12.0
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/knowledge-economy-01/御姐音/master/knowledge-economy-01-御姐音.wav",
+  "sha256": "68300cc877226ffcaccf67ed8a8fb77c898821c689cb6ce34197a5d678efad43"
+ },
+ "distribution": {
+  "path": "lectures/audio/knowledge-economy-01/御姐音/master/knowledge-economy-01-御姐音.mp3",
+  "sha256": "94213ca06d28b7698f45838cec05e854bf57aaaeb58b48f23350ffb2ba6e4958",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/knowledge-economy-01/御姐音/segments/001.wav",
+   "source_sha256": "9f361356cd06d8260766b050f53759495c23014e023ec0ba4a53f69cfd2e8e65",
+   "speech_seconds": 4.16,
+   "chars_per_min": 274,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/knowledge-economy-01/御姐音/segments/002.wav",
+   "source_sha256": "7a5402b301ef9f4587bd581d4fdc917bc6ab431162350f2c7fca608ae413c977",
+   "speech_seconds": 21.64,
+   "chars_per_min": 263,
+   "start_s": 7.46
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/knowledge-economy-01/御姐音/segments/003.wav",
+   "source_sha256": "2c8e736f6acc49aaa4793f0a70007d645406a89a463c4a57da73ed058b150210",
+   "speech_seconds": 21.38,
+   "chars_per_min": 264,
+   "start_s": 30.5
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/knowledge-economy-01/御姐音/segments/004.wav",
+   "source_sha256": "87264099957c500b6446e1617d166c414bfb0dc3b6f82ecf35909c1ec3b6c65a",
+   "speech_seconds": 21.12,
+   "chars_per_min": 270,
+   "start_s": 52.88
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/knowledge-economy-01/御姐音/segments/005.wav",
+   "source_sha256": "06a178b1fd37521b4dab8bd02535ca168c27cad5dc22ca0527892ddae26d260e",
+   "speech_seconds": 20.16,
+   "chars_per_min": 262,
+   "start_s": 75.0
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/knowledge-economy-01/御姐音/segments/006.wav",
+   "source_sha256": "9ecf49134b3a7c7f307422cf5e6e5f7662da5ba24167cb3bea300160430ef599",
+   "speech_seconds": 6.08,
+   "chars_per_min": 257,
+   "start_s": 95.86
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/knowledge-economy-01/御姐音/segments/007.wav",
+   "source_sha256": "c4e38488a9243c4a9a20d67f9501db8045138b140648f2f989596ced206aff8d",
+   "speech_seconds": 21.74,
+   "chars_per_min": 268,
+   "start_s": 102.94
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/knowledge-economy-01/御姐音/segments/008.wav",
+   "source_sha256": "2ed36984ebd8c47a38c54be39293ad76a114afa72f8e7336ddfbe0744a1093e8",
+   "speech_seconds": 19.9,
+   "chars_per_min": 302,
+   "start_s": 125.68
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/knowledge-economy-01/御姐音/segments/009.wav",
+   "source_sha256": "62f8a2e4618ecdc8151dd7658ee4bcd27737225e8934e7757a9865eac7f8d20d",
+   "speech_seconds": 22.82,
+   "chars_per_min": 268,
+   "start_s": 146.58
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/knowledge-economy-01/御姐音/segments/010.wav",
+   "source_sha256": "0f4113aeb1660afadeaf18bb159feacf8f03a71dcbc9dffb15c3d6a77c7cac65",
+   "speech_seconds": 22.56,
+   "chars_per_min": 274,
+   "start_s": 170.4
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/knowledge-economy-01/御姐音/segments/011.wav",
+   "source_sha256": "37a2eb2b918754333d1def84354cf088de9da78915964263d786639693e6a2bc",
+   "speech_seconds": 19.02,
+   "chars_per_min": 300,
+   "start_s": 193.96
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/knowledge-economy-01/御姐音/segments/012.wav",
+   "source_sha256": "7d4460adfde0e965cbd44fe0cd65bba54601ba0854e79ffee476e62d5c331a22",
+   "speech_seconds": 20.84,
+   "chars_per_min": 288,
+   "start_s": 215.78
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/knowledge-economy-01/御姐音/segments/013.wav",
+   "source_sha256": "8e344f3a5edbc3f3596e55ac1d1348b8f6e9343a01ba95d7de0402b4b97c2eac",
+   "speech_seconds": 20.68,
+   "chars_per_min": 293,
+   "start_s": 238.82
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/knowledge-economy-01/御姐音/segments/014.wav",
+   "source_sha256": "f29b0db592f709cd1076579f2af282303ca863681fbdadbdaa4886a159a5b32d",
+   "speech_seconds": 20.66,
+   "chars_per_min": 282,
+   "start_s": 261.7
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

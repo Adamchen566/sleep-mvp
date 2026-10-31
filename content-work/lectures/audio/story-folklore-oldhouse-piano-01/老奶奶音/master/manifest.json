@@ -1,0 +1,584 @@
+{
+ "content_id": "story-folklore-oldhouse-piano-01",
+ "voice": "老奶奶音",
+ "script_sha256": "fee1a9374cdd5fbfc46ee1a6b394b4f8100254d7d43af7186730c48aa5896323",
+ "segments_total": 59,
+ "segments_missing": [],
+ "duration_seconds": 1053.2,
+ "duration_minutes": 17.55,
+ "speech_seconds": 931.2,
+ "median_chars_per_min": 143,
+ "part_median_chars_per_min": {
+  "body/letter": 149,
+  "intro/narrate": 147,
+  "intro/curious": 152,
+  "body/reveal": 156,
+  "fade/tender": 142,
+  "fade/fade": 133,
+  "body/curious": 180,
+  "intro/plain": 155,
+  "intro/tender": 138,
+  "intro/hook": 136,
+  "body/narrate": 155,
+  "body/tender": 143,
+  "body/chat": 143
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -3.0,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 11.4,
+  "true_peak_dbtp": -5.0
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/master/story-folklore-oldhouse-piano-01-老奶奶音.wav",
+  "sha256": "f9358cc53b39b632a8a6b747081234d345da6ecd5cd30ae3c4e29e0a9cb3844e"
+ },
+ "distribution": {
+  "path": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/master/story-folklore-oldhouse-piano-01-老奶奶音.mp3",
+  "sha256": "cf09768bdbe55d10e5df1addec9b04f8b16d632edb0e51ae52336418ae8a6b79",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [
+  {
+   "id": "026",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/026.wav",
+   "source_sha256": "28b94844677052db87665551e7f4fb79f66db74cd47a23ea609d9a8dafa45995",
+   "speech_seconds": 15.52,
+   "chars_per_min": 116,
+   "start_s": 422.24,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 155
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/045.wav",
+   "source_sha256": "a5da171924912b370ed62bd46aadde585f848575d8a79b1ca33f8cfaf0cae41a",
+   "speech_seconds": 22.98,
+   "chars_per_min": 185,
+   "start_s": 794.27,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 133
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/047.wav",
+   "source_sha256": "4f23822d126dc25e363050d62e3a1ff28b5b42497108f5e247e2a7f60bf28d9c",
+   "speech_seconds": 21.7,
+   "chars_per_min": 97,
+   "start_s": 837.55,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 133
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/048.wav",
+   "source_sha256": "a93ba99671412278cc17ed75611a3fc81c9a695606f930ec42b743faf585868e",
+   "speech_seconds": 27.52,
+   "chars_per_min": 76,
+   "start_s": 863.0,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 133
+  }
+ ],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/001.wav",
+   "source_sha256": "a795ff77fe74f0336a30dd0e9ee31f6275f947f99cef95969fa581a5a393de22",
+   "speech_seconds": 14.54,
+   "chars_per_min": 136,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/002.wav",
+   "source_sha256": "801339116ea082b72e1a187b6a4d0388eb53e6d31b2a7179149a816da9b390ff",
+   "speech_seconds": 19.38,
+   "chars_per_min": 155,
+   "start_s": 17.44
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/003.wav",
+   "source_sha256": "7b93fb4ada3266317651760117503e17e062cd9d5c110eb90394b8769f21d4b3",
+   "speech_seconds": 15.04,
+   "chars_per_min": 152,
+   "start_s": 37.82
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/004.wav",
+   "source_sha256": "4d3d8e389090911e4e2a87638b834cf5df7739839646b1518e207fa56385553d",
+   "speech_seconds": 10.2,
+   "chars_per_min": 147,
+   "start_s": 53.86
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/005.wav",
+   "source_sha256": "73183d393889b39a8111255f25ad7575b4d93cea0ac8e8f68bc611b029d0dc7d",
+   "speech_seconds": 15.18,
+   "chars_per_min": 138,
+   "start_s": 65.06
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/006.wav",
+   "source_sha256": "fb6893340446c9d9ade88608a73feaf6b08aa374315f7eac48f31986d8867314",
+   "speech_seconds": 6.64,
+   "chars_per_min": 190,
+   "start_s": 82.04
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/007.wav",
+   "source_sha256": "06dbba687f71581226c24c96b6915a7fb2edc7cbea5ce861038a84f920d9ea2a",
+   "speech_seconds": 18.48,
+   "chars_per_min": 159,
+   "start_s": 89.68
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/008.wav",
+   "source_sha256": "b1c5e9c7bbbf87b01b83893339503d98f4e6e94f483626790bd582d1a6f5cbb8",
+   "speech_seconds": 23.66,
+   "chars_per_min": 127,
+   "start_s": 109.16
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/009.wav",
+   "source_sha256": "6edef81c2f52bf13e48844100e970f143fb1613b86f62bc6e2eac3d1a24b58d3",
+   "speech_seconds": 18.64,
+   "chars_per_min": 126,
+   "start_s": 133.82
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/010.wav",
+   "source_sha256": "76560af54379b80ab50116366441961e495380fe753a1bed157783875d8ed81c",
+   "speech_seconds": 14.86,
+   "chars_per_min": 198,
+   "start_s": 153.46
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/011.wav",
+   "source_sha256": "953c29affa54cc43fe24ade061dbc2781fdbd52579d8ffa3d9e5d8a22f7ccc0c",
+   "speech_seconds": 7.56,
+   "chars_per_min": 143,
+   "start_s": 169.32
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/012.wav",
+   "source_sha256": "48ee7d9ffb7422552ea8c9636b79d4bc4ea394759fccddef762d7f075544db2a",
+   "speech_seconds": 24.0,
+   "chars_per_min": 140,
+   "start_s": 177.88
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/013.wav",
+   "source_sha256": "d946201355b632775cb78c5d9a21b8206edf27a234435668b9c8509965517985",
+   "speech_seconds": 16.62,
+   "chars_per_min": 162,
+   "start_s": 202.88
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/014.wav",
+   "source_sha256": "64c2ca7e818a028d715ade94d1f1f35b3fd781960aef9760d32b420a65e7efa5",
+   "speech_seconds": 11.46,
+   "chars_per_min": 152,
+   "start_s": 220.5
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/015.wav",
+   "source_sha256": "9796941473459fef4a119df426d3cc0c3eb4685e916298e6fd4f40044e4187d9",
+   "speech_seconds": 28.22,
+   "chars_per_min": 189,
+   "start_s": 233.26
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/016.wav",
+   "source_sha256": "aa78ebf50574822a3078bb6d63e8f5dcaa37d3356b17fad7179dbd0ce9108acb",
+   "speech_seconds": 19.0,
+   "chars_per_min": 139,
+   "start_s": 262.48
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/017.wav",
+   "source_sha256": "2c83e147c128711b028a11fd4ab288c7099ee2f1faa767f33abb4b8d8cb8113e",
+   "speech_seconds": 4.68,
+   "chars_per_min": 115,
+   "start_s": 282.48
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/018.wav",
+   "source_sha256": "f2be00da3b5728a3d704c3536f9e80d26e4cc472a296206e3484494d0b73075b",
+   "speech_seconds": 18.04,
+   "chars_per_min": 163,
+   "start_s": 287.96
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/019.wav",
+   "source_sha256": "38489ad289798d9a5a37d4e69ff1b8bf3c176c8b843e5933f6c679c1124df2ff",
+   "speech_seconds": 16.26,
+   "chars_per_min": 148,
+   "start_s": 307.0
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/020.wav",
+   "source_sha256": "6c5debcdc15349863ce149ef4df94207673d185e60c7877c1b9584bb9b99d7da",
+   "speech_seconds": 15.26,
+   "chars_per_min": 165,
+   "start_s": 324.26
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/021.wav",
+   "source_sha256": "248fb2881b0492760603a4017f4625ef96d648dc8ed6261a1f26ee13ae078d53",
+   "speech_seconds": 15.98,
+   "chars_per_min": 161,
+   "start_s": 340.52
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/022.wav",
+   "source_sha256": "3e9edfaaadebbae72fc3d27a87ba726c9f1a4e3389fe7f599bd0c94edfe2b613",
+   "speech_seconds": 11.9,
+   "chars_per_min": 156,
+   "start_s": 357.5
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/023.wav",
+   "source_sha256": "68baf921791120a304945f354f592e92a2b2d242b4e70c7895c9408f3ae56f2d",
+   "speech_seconds": 8.96,
+   "chars_per_min": 161,
+   "start_s": 370.4
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/024.wav",
+   "source_sha256": "4722fdabaa466de76ef43063a8a9a0df3aafe549112cff14ec8c0c6c9117955d",
+   "speech_seconds": 21.56,
+   "chars_per_min": 153,
+   "start_s": 380.36
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/025.wav",
+   "source_sha256": "d96dcf1277f1631e6531540338ddd46f34a004fc8b2d7c2f0a56c30861335f6c",
+   "speech_seconds": 18.22,
+   "chars_per_min": 145,
+   "start_s": 403.02
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/026.wav",
+   "source_sha256": "28b94844677052db87665551e7f4fb79f66db74cd47a23ea609d9a8dafa45995",
+   "speech_seconds": 15.52,
+   "chars_per_min": 116,
+   "start_s": 422.24,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 155
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/027.wav",
+   "source_sha256": "056e62c2e496363a277e2bdbe2a8738b8f6815313d86c73e867816ea8d334fea",
+   "speech_seconds": 13.88,
+   "chars_per_min": 134,
+   "start_s": 438.76
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/028.wav",
+   "source_sha256": "0e2f97ef189f8fffe96216d5ba217c8a74eb3475e205b7c8ddc5ac33576c260d",
+   "speech_seconds": 22.2,
+   "chars_per_min": 135,
+   "start_s": 453.94
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/029.wav",
+   "source_sha256": "7e8798238ee567d3e1aa1d91257663f040f90c63b47c20bacfe3f069c573eb0d",
+   "speech_seconds": 15.3,
+   "chars_per_min": 122,
+   "start_s": 477.14
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/030.wav",
+   "source_sha256": "28db39f67d6741fc724aca1fa386b61226fb3055657c41a59821df26e88fc56a",
+   "speech_seconds": 25.6,
+   "chars_per_min": 159,
+   "start_s": 493.44
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/031.wav",
+   "source_sha256": "083a4546a9d740f5858b7b1998466a1b6bebf99814a305f8b59671041a545803",
+   "speech_seconds": 21.52,
+   "chars_per_min": 134,
+   "start_s": 520.14
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/032.wav",
+   "source_sha256": "5dbe29670b80e9f2ac7e1fd1b6b75fd825edd90f704e193874c606c1179a6dae",
+   "speech_seconds": 15.06,
+   "chars_per_min": 155,
+   "start_s": 542.76
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/033.wav",
+   "source_sha256": "a8c4edc93d1edf428e721243b73cfd8b7fedc09abbc6cd965d8d82636ecb458e",
+   "speech_seconds": 18.46,
+   "chars_per_min": 159,
+   "start_s": 558.82
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/034.wav",
+   "source_sha256": "7f94cd57406692451b2e038b026449215202520c59cc06a0b3d5e09c9c0a0114",
+   "speech_seconds": 20.14,
+   "chars_per_min": 161,
+   "start_s": 578.28
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/035.wav",
+   "source_sha256": "554f723edc355ecf641a5536dd8d63c9319a85397bff2345f1af8d1493af00a3",
+   "speech_seconds": 16.86,
+   "chars_per_min": 135,
+   "start_s": 599.42
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/036.wav",
+   "source_sha256": "a32ebbc3517b3fe6f713bbe23401d581ef7c73242c74f63e1c241a5aeba2ae4d",
+   "speech_seconds": 30.34,
+   "chars_per_min": 160,
+   "start_s": 617.28
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/037.wav",
+   "source_sha256": "8d8568d72a0b471f51f88b17a3c5390edf992360dbe0cd76f1fcde9f9e3dbff2",
+   "speech_seconds": 20.48,
+   "chars_per_min": 149,
+   "start_s": 648.72
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/038.wav",
+   "source_sha256": "d31d4cd347e1774918dd805bf82ca66442276ec379ee6527fd6cb47cdc6ec7c7",
+   "speech_seconds": 11.94,
+   "chars_per_min": 141,
+   "start_s": 672.0
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/039.wav",
+   "source_sha256": "d6267ec0b0a873f9bf30537595ff61a3878abcec46f4921cf01b3794c549283e",
+   "speech_seconds": 16.1,
+   "chars_per_min": 142,
+   "start_s": 686.14
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/040.wav",
+   "source_sha256": "8a579f046a970ea40db040e907f82202ba6396b47f7c4ed7a23ddaf8baaf8b9f",
+   "speech_seconds": 16.74,
+   "chars_per_min": 122,
+   "start_s": 704.44
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/041.wav",
+   "source_sha256": "828b967af916ec08865e98a11b21a2be16b631db49dc9339deb40d856347adff",
+   "speech_seconds": 15.94,
+   "chars_per_min": 124,
+   "start_s": 724.93
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/042.wav",
+   "source_sha256": "856322667555d936dc4813a3c287d7f33ae5327d510386e7200e7dc43531271a",
+   "speech_seconds": 6.88,
+   "chars_per_min": 148,
+   "start_s": 744.62
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/043.wav",
+   "source_sha256": "771f1d192099c29f43a48b5b8e7e4b3dd180d74026b5e46543d7088062a38ca5",
+   "speech_seconds": 18.16,
+   "chars_per_min": 135,
+   "start_s": 755.25
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/044.wav",
+   "source_sha256": "c71abc683e7cb09ff3ace1b18d905e6dfdf9ca75913ed4930588ef793d433bb7",
+   "speech_seconds": 13.36,
+   "chars_per_min": 135,
+   "start_s": 777.16
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/045.wav",
+   "source_sha256": "a5da171924912b370ed62bd46aadde585f848575d8a79b1ca33f8cfaf0cae41a",
+   "speech_seconds": 22.98,
+   "chars_per_min": 185,
+   "start_s": 794.27,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 133
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/046.wav",
+   "source_sha256": "a1e221929d106787492340b16d1c7463560abd7f8b53c3fe3ac46e4f187e34ce",
+   "speech_seconds": 12.8,
+   "chars_per_min": 131,
+   "start_s": 821.0
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/047.wav",
+   "source_sha256": "4f23822d126dc25e363050d62e3a1ff28b5b42497108f5e247e2a7f60bf28d9c",
+   "speech_seconds": 21.7,
+   "chars_per_min": 97,
+   "start_s": 837.55,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 133
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/048.wav",
+   "source_sha256": "a93ba99671412278cc17ed75611a3fc81c9a695606f930ec42b743faf585868e",
+   "speech_seconds": 27.52,
+   "chars_per_min": 76,
+   "start_s": 863.0,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 133
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/049.wav",
+   "source_sha256": "cad61967182e65f994ef70b3f2cc26976cbc197a390225cc5cff0457e23b1f37",
+   "speech_seconds": 14.8,
+   "chars_per_min": 142,
+   "start_s": 894.27
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/050.wav",
+   "source_sha256": "faaee3d9c166cde6d611dd870c1312595a3ef24b5e630a27b752cc9136a110b9",
+   "speech_seconds": 13.42,
+   "chars_per_min": 148,
+   "start_s": 912.82
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/051.wav",
+   "source_sha256": "0234be05c907f4ae1ed657dab0f4c042a29eab078a05b970ad3462b9af2299d4",
+   "speech_seconds": 17.34,
+   "chars_per_min": 107,
+   "start_s": 929.99
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/052.wav",
+   "source_sha256": "08c433b3fa567b727d1ea2b2d0f9532ae6714d487d427f19e409d5e0cb359503",
+   "speech_seconds": 17.26,
+   "chars_per_min": 160,
+   "start_s": 951.08
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/053.wav",
+   "source_sha256": "6d728aa15631d55ed827f9b8f227eeb9d06dc903e3df561bd3c518ce08df4c86",
+   "speech_seconds": 4.6,
+   "chars_per_min": 130,
+   "start_s": 972.09
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/054.wav",
+   "source_sha256": "c3a1e67419ef62e818c880e275045ea0aa1fc56c1b39b6e72151315748967009",
+   "speech_seconds": 6.9,
+   "chars_per_min": 104,
+   "start_s": 980.44
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/055.wav",
+   "source_sha256": "1bd5324fb9c2dae7e15745b555c30005d0ff80ec913d1d720ab8b0aa0e7aace0",
+   "speech_seconds": 6.72,
+   "chars_per_min": 152,
+   "start_s": 991.09
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/056.wav",
+   "source_sha256": "e7154a9184cb5aca0aafdd3f8d507f41917df2bc6a48e02b9bcdc677d698c362",
+   "speech_seconds": 9.14,
+   "chars_per_min": 151,
+   "start_s": 1001.56
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/057.wav",
+   "source_sha256": "d5f76d5f885f6b57194bd3c61738685b0d3fac0d8e3a442018cb529d11cc44ad",
+   "speech_seconds": 10.66,
+   "chars_per_min": 124,
+   "start_s": 1014.45
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/058.wav",
+   "source_sha256": "89729cc0aa21ee9a40f6bb211a708c0f00968e765616a7e317c5f0cf6e0a2b57",
+   "speech_seconds": 13.0,
+   "chars_per_min": 111,
+   "start_s": 1028.86
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/segments/059.wav",
+   "source_sha256": "f5dfd54060ceb06452b66c15e9da538020e207b6b747fa27da4e8b90864abbdc",
+   "speech_seconds": 3.54,
+   "chars_per_min": 34,
+   "start_s": 1045.61
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

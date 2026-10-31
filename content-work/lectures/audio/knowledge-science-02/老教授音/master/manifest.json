@@ -1,0 +1,161 @@
+{
+ "content_id": "knowledge-science-02",
+ "voice": "老教授音",
+ "script_sha256": "93ae6998400dffe2cdaccc2883b13bbdc2277a71a60204ba7deb16f21fdcf13e",
+ "segments_total": 15,
+ "segments_missing": [],
+ "duration_seconds": 296.7,
+ "duration_minutes": 4.95,
+ "speech_seconds": 269.1,
+ "median_chars_per_min": 261,
+ "part_median_chars_per_min": {
+  "body/hook": 267,
+  "fade/tender": 264,
+  "fade/fade": 264,
+  "body/curious": 283,
+  "intro/plain": 273,
+  "body/narrate": 251,
+  "body/tender": 261
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -1.7,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 10.3,
+  "true_peak_dbtp": -5.2
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/knowledge-science-02/老教授音/master/knowledge-science-02-老教授音.wav",
+  "sha256": "403f2114979ff7f7b6420fb0823eef863f0974d478623500748ae64a6d57e074"
+ },
+ "distribution": {
+  "path": "lectures/audio/knowledge-science-02/老教授音/master/knowledge-science-02-老教授音.mp3",
+  "sha256": "be053c6e5cdde9eefd8d64bfe3b68b1321333aa4d18719d39af54dcded596e12",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/knowledge-science-02/老教授音/segments/001.wav",
+   "source_sha256": "639040a448d4d94873ae4e0137aa2bf54103157da8b7a7d915834d74d1c38008",
+   "speech_seconds": 4.18,
+   "chars_per_min": 273,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/knowledge-science-02/老教授音/segments/002.wav",
+   "source_sha256": "4cc892eeccc0ed8eec35bdd409a108f8aada9c1cd7003d5c704c7f5d974356e4",
+   "speech_seconds": 20.2,
+   "chars_per_min": 267,
+   "start_s": 7.48
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/knowledge-science-02/老教授音/segments/003.wav",
+   "source_sha256": "54240959ecfc6ed999edb9aa0b642bbcfa3535b9a107281b2045fbac21618583",
+   "speech_seconds": 18.88,
+   "chars_per_min": 245,
+   "start_s": 29.08
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/knowledge-science-02/老教授音/segments/004.wav",
+   "source_sha256": "73798c4d639601ece74d06a4bad119ee6ad0b071e0a446b1480ef9bb06da076b",
+   "speech_seconds": 23.36,
+   "chars_per_min": 249,
+   "start_s": 48.96
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/knowledge-science-02/老教授音/segments/005.wav",
+   "source_sha256": "4bdb68e5a5b103268bdc1d291aeb01ee71e85042a54c9a7dad101881dc0bcfe3",
+   "speech_seconds": 22.3,
+   "chars_per_min": 261,
+   "start_s": 73.32
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/knowledge-science-02/老教授音/segments/006.wav",
+   "source_sha256": "070b41da19c75d9b1ce76c32df17999cfc364d6e674445b2ac0aa9808f442f18",
+   "speech_seconds": 17.92,
+   "chars_per_min": 251,
+   "start_s": 96.62
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/knowledge-science-02/老教授音/segments/007.wav",
+   "source_sha256": "39bf56a082eb737574b5080ff7e620a4f8b3e9aac05f9b52d63bbbf039955de0",
+   "speech_seconds": 8.22,
+   "chars_per_min": 263,
+   "start_s": 115.24
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/knowledge-science-02/老教授音/segments/008.wav",
+   "source_sha256": "b85ed332e5ec655dd2310afc9c7d08d03f8cd35ec4fd351f9e49e5c8f3d5d4b8",
+   "speech_seconds": 21.04,
+   "chars_per_min": 260,
+   "start_s": 124.46
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/knowledge-science-02/老教授音/segments/009.wav",
+   "source_sha256": "17b799df53a37edf1dfa14a069becd2a6f93f4eefbad69ea8e8c65775cdae042",
+   "speech_seconds": 25.32,
+   "chars_per_min": 251,
+   "start_s": 146.5
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/knowledge-science-02/老教授音/segments/010.wav",
+   "source_sha256": "cfca3698a20ee7678eeebc1551be0e32c9758402c56c5722925668f5e796847b",
+   "speech_seconds": 22.06,
+   "chars_per_min": 261,
+   "start_s": 172.82
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/knowledge-science-02/老教授音/segments/011.wav",
+   "source_sha256": "0ebe1339f85a658205b53e08cefb3cded86ded43c122d97ac1f7a6133eb324c7",
+   "speech_seconds": 18.44,
+   "chars_per_min": 283,
+   "start_s": 196.18
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/knowledge-science-02/老教授音/segments/012.wav",
+   "source_sha256": "1c8b0b7741495e0fc9c71cd8cf98d07f0ffd72e0495bfad59cc4bf3adbbd1b02",
+   "speech_seconds": 19.88,
+   "chars_per_min": 275,
+   "start_s": 217.42
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/knowledge-science-02/老教授音/segments/013.wav",
+   "source_sha256": "f914fa6dde9f41c7c1fd54b43ea4cf7643515f4561c3b5fc6ed1165858de6a53",
+   "speech_seconds": 18.08,
+   "chars_per_min": 252,
+   "start_s": 239.5
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/knowledge-science-02/老教授音/segments/014.wav",
+   "source_sha256": "23ba7b94c28474b8d4faa77456fc184ea5763affd5c65e5b6592207a92cc6db2",
+   "speech_seconds": 8.94,
+   "chars_per_min": 262,
+   "start_s": 259.78
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/knowledge-science-02/老教授音/segments/015.wav",
+   "source_sha256": "4fd8046e690cf5499aadd634141d9ed3461d703978d4a446da37c73d6b4430e7",
+   "speech_seconds": 20.24,
+   "chars_per_min": 267,
+   "start_s": 272.47
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

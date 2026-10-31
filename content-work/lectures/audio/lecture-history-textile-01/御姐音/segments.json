@@ -1,0 +1,579 @@
+{
+ "content_id": "lecture-history-textile-01",
+ "script_path": "lectures/scripts/K-历史/lecture-history-textile-01.txt",
+ "script_sha256": "58263962033b14db93b006a4c45e37f80c7d8fb24ac1ccf2ecf3024092839b2d",
+ "max_chars": 120,
+ "parts_from": "markers",
+ "head_silence_s": 1.5,
+ "tail_silence_s": 4.0,
+ "segments": [
+  {
+   "id": "001",
+   "paragraph": 1,
+   "part": "intro",
+   "text": "这里是眠屿睡前讲堂。本期内容由人工智能撰写，并由合成语音朗读。",
+   "han_chars": 28,
+   "pause_after_s": 1.0,
+   "mood": "plain"
+  },
+  {
+   "id": "002",
+   "paragraph": 2,
+   "part": "intro",
+   "text": "请先把肩膀放松下来。今天，我们去两百多年前的英国。不去王宫，也不去战场，只去一间小小的、有纺车的屋子，还有一座建在溪水边的工厂。",
+   "han_chars": 56,
+   "pause_after_s": 1.4,
+   "mood": "hook"
+  },
+  {
+   "id": "003",
+   "paragraph": 3,
+   "part": "intro",
+   "text": "这一路上没有什么需要着急的事。我们只是看看，那时候的人们，怎样一点一点，把一团棉花变成一块布。",
+   "han_chars": 42,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "004",
+   "paragraph": 4,
+   "part": "intro",
+   "text": "想象一条安静的乡间小路。路边是低矮的石墙，石墙那边是绿色的山坡，山坡上有一群羊，正在慢慢地吃草。小路的尽头，有一间石头砌的小屋，烟囱里冒着一缕淡淡的烟。",
+   "han_chars": 68,
+   "pause_after_s": 1.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "005",
+   "paragraph": 5,
+   "part": "body",
+   "text": "在很长的时间里，英格兰最重要的布料是羊毛织成的呢绒。山坡上放牧着大群的羊，每年剪下的羊毛，被洗干净，梳理整齐，再纺成毛线，织成厚实的布。很多村庄和小镇，都靠着这样的手艺过日子。",
+   "han_chars": 78,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "006",
+   "paragraph": 6,
+   "part": "body",
+   "text": "棉花则是后来才多起来的。英格兰本地不长棉花，棉花要从很远的地方用船运来。可是棉布轻便、柔软，又容易清洗，越来越多的人喜欢它。到了十八世纪，英格兰西北部的兰开夏郡一带，纺棉、织棉的人家渐渐多了起来。",
+   "han_chars": 87,
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "007",
+   "paragraph": 7,
+   "part": "body",
+   "text": "那时候，大部分的布不是在工厂里做出来的，而是在一家一家的屋子里，用手做出来的。这种做法，有时被称为\"外包制\"。商人把羊毛或者棉花送到村子里的人家，家里的人把它们纺成纱线，再把纱线织成布。",
+   "han_chars": 82,
+   "pause_after_s": 0.7,
+   "mood": "narrate"
+  },
+  {
+   "id": "008",
+   "paragraph": 7,
+   "part": "body",
+   "text": "过一段时间，商人回来，收走做好的布，付给他们工钱，再留下新的原料。",
+   "han_chars": 28,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "009",
+   "paragraph": 8,
+   "part": "body",
+   "text": "你可以想象，一位商人牵着马，马背上驮着一包包原料，沿着乡间的小路，从一个村子走到另一个村子。每到一户人家，他就停下来，敲敲门，和屋里的人说几句话，看看上次留下的布织得怎么样。然后，他把新的原料卸下来，再牵着马，慢慢走向下一户人家。",
+   "han_chars": 101,
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "010",
+   "paragraph": 9,
+   "part": "body",
+   "text": "我们走进那间小屋看看。屋里有一个壁炉，火不大，刚好能让屋子暖和一点。靠窗的地方光线最好，就放着纺车。纺纱的人一只手转动轮子，另一只手把一团蓬松的纤维，慢慢拉成细细的线。轮子转一圈，又转一圈，发出均匀的、低低的嗡嗡声。",
+   "han_chars": 95,
+   "pause_after_s": 0.7,
+   "mood": "narrate"
+  },
+  {
+   "id": "011",
+   "paragraph": 9,
+   "part": "body",
+   "text": "纺好的线，一圈一圈地绕在锭子上，越绕越粗，像一只小小的线团。",
+   "han_chars": 26,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "012",
+   "paragraph": 10,
+   "part": "body",
+   "text": "在纺纱之前，还要先梳理。人们用两块带着细密铁齿的板子，把棉花放在中间，轻轻地来回梳，直到纤维顺了，变成一片薄薄的、软软的棉絮，像一小片云。",
+   "han_chars": 60,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "013",
+   "paragraph": 11,
+   "part": "body",
+   "text": "织布机要大得多，通常放在屋子的另一头。织布的时候，一排纵向的线绷得紧紧的，叫作经线。织工把装着纬线的梭子，从经线中间穿过去，再用一个像梳子一样的框，把刚穿过的线推紧。一行，又一行，布就这样一点一点地变长。",
+   "han_chars": 90,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "014",
+   "paragraph": 12,
+   "part": "body",
+   "text": "这种节奏，持续了很久很久。直到一些小小的发明，开始让它悄悄改变。",
+   "han_chars": 28,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "015",
+   "paragraph": 13,
+   "part": "body",
+   "text": "一七三三年，一位叫约翰·凯的人，发明了一种\"飞梭\"。织工只要拉一下绳子，梭子就会自己从一边滑到另一边。这样一来，织布快多了，也能织出更宽的布。",
+   "han_chars": 60,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "016",
+   "paragraph": 14,
+   "part": "body",
+   "text": "可是，织布快了，纱线就不够用了。一架纺车一次只能纺一根线，往往要好几个纺纱的人，才能供上一个织工的需要。",
+   "han_chars": 46,
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "017",
+   "paragraph": 15,
+   "part": "body",
+   "text": "十八世纪六十年代，一位叫詹姆斯·哈格里夫斯的人，做出了一种新的纺纱机，后来被人叫作\"珍妮纺纱机\"。它可以让一个人同时纺好几根线，放在家里也能用。",
+   "han_chars": 63,
+   "pause_after_s": 0.7,
+   "mood": "narrate"
+  },
+  {
+   "id": "018",
+   "paragraph": 15,
+   "part": "body",
+   "text": "至于为什么叫\"珍妮\"，有不同的说法，有人说和家里人的名字有关，也有人认为它只是从\"机器\"这个词变来的。",
+   "han_chars": 43,
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "019",
+   "paragraph": 16,
+   "part": "body",
+   "text": "又过了几年，一位叫理查德·阿克赖特的人，做出了用水力带动的纺纱机。它纺出来的线结实，适合做经线。可是它太大了，又需要水流来推动，没办法放进普通人家的小屋里。于是，人们开始在有水的地方盖起专门的厂房，用一个大水轮带动许多机器。",
+   "han_chars": 100,
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "020",
+   "paragraph": 17,
+   "part": "body",
+   "text": "一七七一年，阿克赖特在英格兰中部德比郡一个叫克罗姆福德的地方，建起了一座水力纺纱厂。它常常被看作早期现代工厂的代表之一。这是一座几层高的石头建筑。附近的溪水被引进一条水渠，推动着厂房旁边巨大的水轮。",
+   "han_chars": 92,
+   "pause_after_s": 0.7,
+   "mood": "narrate"
+  },
+  {
+   "id": "021",
+   "paragraph": 17,
+   "part": "body",
+   "text": "每一层楼里，都排着一行一行的机器，许许多多的锭子在同时旋转。工人们不再按自己的节奏干活，而是跟着工厂的钟声上班、下班。",
+   "han_chars": 53,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "022",
+   "paragraph": 18,
+   "part": "body",
+   "text": "克罗姆福德原本只是一个很小的村子。工厂的主人在附近盖起了一排排石头房子，让工人和他们的家人住进来。后来，村子里又有了集市和商店。一个安静的山谷，慢慢变成了一个围着工厂生活的小镇。",
+   "han_chars": 82,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "023",
+   "paragraph": 19,
+   "part": "body",
+   "text": "那条街上的房子，有一些在顶层开着一排长长的窗户。窗户多，光线就好，适合在屋里织布。于是常常是这样：家里有人去工厂纺纱，有人留在家里，在顶楼的窗下织布。纱线从工厂里纺出来，布从家里织出来，两种节奏，在同一个小镇里并排走着。",
+   "han_chars": 97,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "024",
+   "paragraph": 20,
+   "part": "body",
+   "text": "如今，克罗姆福德的老厂房还在。连同德文特河谷里的其他几座老工厂和小镇，它们一起被列入了世界遗产。河水还在山谷里流，只是不再推动水轮了。",
+   "han_chars": 61,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "025",
+   "paragraph": 21,
+   "part": "body",
+   "text": "后来，塞缪尔·克朗普顿把前面两种机器的长处结合起来，做出了\"骡机\"，可以纺出又细又结实的纱线。之所以叫\"骡机\"，是因为它像骡子一样，是两种\"前辈\"结合出来的。",
+   "han_chars": 65,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "026",
+   "paragraph": 22,
+   "part": "body",
+   "text": "再往后，詹姆斯·瓦特改良过的蒸汽机被用来带动纺纱机。工厂不再一定要建在有水流的地方，也可以建在城市里了。",
+   "han_chars": 47,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "027",
+   "paragraph": 23,
+   "part": "body",
+   "text": "要让城市里的工厂一直转下去，就需要源源不断的煤和棉花。早在一七六一年，一条叫布里奇沃特的运河就已经通航，把附近煤矿的煤运到曼彻斯特。后来，越来越多的运河连了起来。",
+   "han_chars": 74,
+   "pause_after_s": 0.7,
+   "mood": "narrate"
+  },
+  {
+   "id": "028",
+   "paragraph": 23,
+   "part": "body",
+   "text": "你可以想象这样的画面：窄窄的运河上，一条长长的平底船慢慢地往前漂，岸边有一匹马，拉着纤绳，沿着小路一步一步地走。船走得很慢，可是一直在走。",
+   "han_chars": 61,
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "029",
+   "paragraph": 24,
+   "part": "body",
+   "text": "棉花大多是从海港上岸的。离曼彻斯特不远，有一座港口城市叫利物浦。一包一包的棉花从远洋船上卸下来，堆在码头的仓库里，再沿着运河，送到兰开夏郡各地的工厂。一八三零年，利物浦和曼彻斯特之间又通了铁路，那是世界上最早的城际铁路之一。",
+   "han_chars": 102,
+   "pause_after_s": 0.7,
+   "mood": "narrate"
+  },
+  {
+   "id": "030",
+   "paragraph": 24,
+   "part": "body",
+   "text": "蒸汽火车拉着一节一节的车厢，冒着白烟，在两座城市之间来来回回。",
+   "han_chars": 28,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "031",
+   "paragraph": 25,
+   "part": "body",
+   "text": "曼彻斯特，慢慢成了一座以棉纺织闻名的城市，后来甚至被人叫作\"棉都\"。城里的烟囱一根一根地立了起来。织布这一环，也渐渐有了动力织布机。",
+   "han_chars": 58,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "032",
+   "paragraph": 26,
+   "part": "body",
+   "text": "这些变化，让布变得越来越便宜，越来越多的人能穿上棉布衣服。可是，变化也带来了别的东西。工厂里的工作时间很长，许多孩子也在工厂里干活，手工织工的手艺越来越难卖出好价钱。",
+   "han_chars": 75,
+   "pause_after_s": 0.7,
+   "mood": "curious"
+  },
+  {
+   "id": "033",
+   "paragraph": 26,
+   "part": "body",
+   "text": "英国议会后来陆续通过了一些法律，比如一八三三年的工厂法，开始对工厂里孩子的工作作出限制。历史就是这样，一边往前走，一边慢慢学着照顾走在路上的人。",
+   "han_chars": 66,
+   "pause_after_s": 2.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "034",
+   "paragraph": 27,
+   "part": "fade",
+   "text": "现在，让我们回到那间小屋吧。",
+   "han_chars": 12,
+   "pause_after_s": 2.2,
+   "mood": "tender"
+  },
+  {
+   "id": "035",
+   "paragraph": 28,
+   "part": "fade",
+   "text": "天已经黑了。",
+   "han_chars": 5,
+   "pause_after_s": 2.2,
+   "mood": "tender"
+  },
+  {
+   "id": "036",
+   "paragraph": 29,
+   "part": "fade",
+   "text": "壁炉里的火还在烧。木柴偶尔发出一声轻轻的噼啪声，又安静下来。",
+   "han_chars": 27,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "037",
+   "paragraph": 30,
+   "part": "fade",
+   "text": "纺车已经停了。轮子不再转动，静静地立在窗边。",
+   "han_chars": 19,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "038",
+   "paragraph": 31,
+   "part": "fade",
+   "text": "织布机上，还挂着一段没织完的布。经线整整齐齐地排着，一根挨着一根，等明天再继续。",
+   "han_chars": 35,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "039",
+   "paragraph": 32,
+   "part": "fade",
+   "text": "窗外，下起了小雨。雨点轻轻敲在玻璃上，很轻，很慢。",
+   "han_chars": 20,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "040",
+   "paragraph": 33,
+   "part": "fade",
+   "text": "远处的溪水还在流。水轮已经停了，只有溪水，不紧不慢地流着。",
+   "han_chars": 25,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "041",
+   "paragraph": 34,
+   "part": "fade",
+   "text": "运河上也静了。平底船停在岸边，拉船的马站在棚子里，低着头，慢慢闭上了眼睛。",
+   "han_chars": 32,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "042",
+   "paragraph": 35,
+   "part": "fade",
+   "text": "山坡上的羊，挤在一起，睡着了。",
+   "han_chars": 12,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "043",
+   "paragraph": 36,
+   "part": "fade",
+   "text": "桌上放着一只陶碗，碗里的汤已经喝完了，还留着一点温度。椅背上搭着一条围巾，是用最软的那一批羊毛织的。",
+   "han_chars": 45,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "044",
+   "paragraph": 37,
+   "part": "fade",
+   "text": "墙角的篮子里，堆着明天要纺的棉花。白白的，松松的，像一小堆云，安安静静地待在暗处。",
+   "han_chars": 35,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "045",
+   "paragraph": 38,
+   "part": "fade",
+   "text": "炉火的光，在墙上轻轻地晃。晃一下，又晃一下。",
+   "han_chars": 18,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "046",
+   "paragraph": 39,
+   "part": "fade",
+   "text": "窗台上，放着一只小小的油灯，灯已经吹灭了，还留着一点淡淡的油味。",
+   "han_chars": 28,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "047",
+   "paragraph": 40,
+   "part": "fade",
+   "text": "屋外的石墙，被雨打湿了，颜色变得深了一些。",
+   "han_chars": 18,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "048",
+   "paragraph": 41,
+   "part": "fade",
+   "text": "羊圈里的羊，偶尔动一动，又安静下来。",
+   "han_chars": 15,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "049",
+   "paragraph": 42,
+   "part": "fade",
+   "text": "小路上没有人。",
+   "han_chars": 6,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "050",
+   "paragraph": 43,
+   "part": "fade",
+   "text": "山谷里没有人。",
+   "han_chars": 6,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "051",
+   "paragraph": 44,
+   "part": "fade",
+   "text": "只有雨，一点一点地落下来，落在屋顶上，落在草地上，落在溪水里。",
+   "han_chars": 26,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "052",
+   "paragraph": 45,
+   "part": "fade",
+   "text": "你听着雨声，慢慢地吸一口气。",
+   "han_chars": 12,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "053",
+   "paragraph": 46,
+   "part": "fade",
+   "text": "再慢慢地，呼出来。",
+   "han_chars": 7,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "054",
+   "paragraph": 47,
+   "part": "fade",
+   "text": "肩膀放下来，手放下来，整个人，一点一点地，沉进柔软的被子里。",
+   "han_chars": 25,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "055",
+   "paragraph": 48,
+   "part": "fade",
+   "text": "门口的小路上，白天留下的车辙里，积了一点雨水，映着一点点天光。",
+   "han_chars": 27,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "056",
+   "paragraph": 49,
+   "part": "fade",
+   "text": "屋里的灯，一盏一盏地熄了。只剩下壁炉里，一点暖暖的红光。",
+   "han_chars": 24,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "057",
+   "paragraph": 50,
+   "part": "fade",
+   "text": "被子是用自己织的布做的。厚厚的，软软的，暖暖的。",
+   "han_chars": 20,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "058",
+   "paragraph": 51,
+   "part": "fade",
+   "text": "你也可以像他们一样，把今天的事情，先放在一边。",
+   "han_chars": 20,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "059",
+   "paragraph": 52,
+   "part": "fade",
+   "text": "就像那一段没织完的布。",
+   "han_chars": 10,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "060",
+   "paragraph": 53,
+   "part": "fade",
+   "text": "明天，再继续。",
+   "han_chars": 5,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "061",
+   "paragraph": 54,
+   "part": "fade",
+   "text": "现在，只需要听着雨声。",
+   "han_chars": 9,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "062",
+   "paragraph": 55,
+   "part": "fade",
+   "text": "慢慢地，休息。",
+   "han_chars": 5,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "063",
+   "paragraph": 56,
+   "part": "fade",
+   "text": "晚安。",
+   "han_chars": 2,
+   "pause_after_s": 0.0,
+   "mood": "fade"
+  }
+ ],
+ "voice": "御姐音"
+}

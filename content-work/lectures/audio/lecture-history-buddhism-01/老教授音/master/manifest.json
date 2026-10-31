@@ -1,0 +1,538 @@
+{
+ "content_id": "lecture-history-buddhism-01",
+ "voice": "老教授音",
+ "script_sha256": "da4d57262b84b1c51047cfeec90c97f3d681dc5345fefbbebcdf2634796b0a1a",
+ "segments_total": 62,
+ "segments_missing": [],
+ "duration_seconds": 819.7,
+ "duration_minutes": 13.66,
+ "speech_seconds": 679.6,
+ "median_chars_per_min": 232,
+ "part_median_chars_per_min": {
+  "intro/narrate": 245,
+  "fade/tender": 230,
+  "fade/fade": 204,
+  "body/curious": 266,
+  "intro/plain": 251,
+  "intro/tender": 233,
+  "intro/hook": 239,
+  "body/narrate": 252
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -0.5,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 11.0,
+  "true_peak_dbtp": -3.9
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/lecture-history-buddhism-01/老教授音/master/lecture-history-buddhism-01-老教授音.wav",
+  "sha256": "4ced68f3f142afbd4211ae64a6c5e1591ea1d9b5efe61c33de45556338557998"
+ },
+ "distribution": {
+  "path": "lectures/audio/lecture-history-buddhism-01/老教授音/master/lecture-history-buddhism-01-老教授音.mp3",
+  "sha256": "dbd26a11fc58b302566bc73e9402c44df96ce05967a0eff2451b3a201dad83d4",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/001.wav",
+   "source_sha256": "04175f96c9cb0bba80bbf0f8603f22d1eb56030797d624358bcfc563e8c8f474",
+   "speech_seconds": 6.68,
+   "chars_per_min": 251,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/002.wav",
+   "source_sha256": "7adefa55d4080a07c41d89b6b967474b6fc7d65c4d7514761e535d8eeb439337",
+   "speech_seconds": 17.34,
+   "chars_per_min": 239,
+   "start_s": 9.18
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/003.wav",
+   "source_sha256": "c1d43c34044eb1c6bb8a70e3afb4f5359186de0e8cc43684716b32373ca6aee6",
+   "speech_seconds": 12.34,
+   "chars_per_min": 233,
+   "start_s": 27.92
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/004.wav",
+   "source_sha256": "04969768b726710e6e766f53cbabd97129879e1681d63b8caaf969873be7499a",
+   "speech_seconds": 14.18,
+   "chars_per_min": 245,
+   "start_s": 41.56
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/005.wav",
+   "source_sha256": "f500fa16b272ed22cfc12ea37bfdb9609ace4cbb514a9851830a1b5c4c83931c",
+   "speech_seconds": 16.72,
+   "chars_per_min": 266,
+   "start_s": 57.54
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/006.wav",
+   "source_sha256": "c594e2af07330bb7c9eea95c886593e296f41b449fd911be72b5892959fc3065",
+   "speech_seconds": 16.02,
+   "chars_per_min": 262,
+   "start_s": 75.26
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/007.wav",
+   "source_sha256": "01872af6bbb4922bfaa35c74a2f97e8755c0134fc0c7151099a6b9d0bcbf7426",
+   "speech_seconds": 6.32,
+   "chars_per_min": 294,
+   "start_s": 92.28
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/008.wav",
+   "source_sha256": "bb6c2a178737965f07749707234e612daf60708306bb51bebb590fe3c4e57e18",
+   "speech_seconds": 23.74,
+   "chars_per_min": 260,
+   "start_s": 99.6
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/009.wav",
+   "source_sha256": "c410d661d9e69c96b996c00fb5d475018f62e5584ed258df39f7d7dac0064e92",
+   "speech_seconds": 17.78,
+   "chars_per_min": 267,
+   "start_s": 124.04
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/010.wav",
+   "source_sha256": "83cddb41c931da5373b1e096a8f9bdc6ffbfe0531a96b37abb21f95595d99888",
+   "speech_seconds": 20.66,
+   "chars_per_min": 253,
+   "start_s": 142.82
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/011.wav",
+   "source_sha256": "c71dc2a9b39e9c4f093a087db2d0323c0464898b38a5d6b78ac45aee229799b4",
+   "speech_seconds": 5.68,
+   "chars_per_min": 243,
+   "start_s": 164.18
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/012.wav",
+   "source_sha256": "6c267c971f295e7243cfec50f8e2abe1be92fd727833c6d3a21e6e98deabead2",
+   "speech_seconds": 22.4,
+   "chars_per_min": 262,
+   "start_s": 170.86
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/013.wav",
+   "source_sha256": "f44e969430b5fe5cbdbbf1d33214f0bb1d3e08cff0cf335f060b028d26e353b2",
+   "speech_seconds": 8.6,
+   "chars_per_min": 251,
+   "start_s": 193.96
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/014.wav",
+   "source_sha256": "9567d91e779baed83010adf2570773cfaf91caf1dddbfd01e5a935da8766eda0",
+   "speech_seconds": 20.02,
+   "chars_per_min": 252,
+   "start_s": 203.56
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/015.wav",
+   "source_sha256": "4097af8a37dded684c093029bd98191de49b06e799ead0edc0a6c0c6dce06649",
+   "speech_seconds": 7.32,
+   "chars_per_min": 254,
+   "start_s": 224.28
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/016.wav",
+   "source_sha256": "c28bba4ec81830f35afa2798bf607cb1a367067e5568a2c69a661f28b998aa81",
+   "speech_seconds": 21.02,
+   "chars_per_min": 260,
+   "start_s": 232.6
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/017.wav",
+   "source_sha256": "08a2f64df70dffa62c377b997ce8bc374198d7f8bcf215879af142db32577307",
+   "speech_seconds": 10.78,
+   "chars_per_min": 217,
+   "start_s": 254.32
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/018.wav",
+   "source_sha256": "8b6f719f156c3bcbb101462b671b89139aa8d7ddd543edbf93f32c765fdb1484",
+   "speech_seconds": 23.36,
+   "chars_per_min": 259,
+   "start_s": 266.1
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/019.wav",
+   "source_sha256": "1adbe8fa1cc82af593600520836ce2078df536eb00bee2d21c77b2f8a4e0a2b6",
+   "speech_seconds": 5.8,
+   "chars_per_min": 217,
+   "start_s": 290.16
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/020.wav",
+   "source_sha256": "49a0e16cb6b0d06341d0add96242a5aa7c365aafc941cdb5edb05e5e333564c2",
+   "speech_seconds": 16.74,
+   "chars_per_min": 262,
+   "start_s": 296.96
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/021.wav",
+   "source_sha256": "49bb0ce0c0845214948dcbf1a9ae82268effc5b036672ad5350c28b59256948d",
+   "speech_seconds": 17.96,
+   "chars_per_min": 241,
+   "start_s": 314.4
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/022.wav",
+   "source_sha256": "231bd6989ae89088bde48d4fe5e03c2ca9088692aa22701eb5edac82e9e9da0d",
+   "speech_seconds": 25.38,
+   "chars_per_min": 248,
+   "start_s": 333.36
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/023.wav",
+   "source_sha256": "ff90f71cb6fec10757d5d6732496ffed2b3a42ef2d23fb177fef7a9e34680ae3",
+   "speech_seconds": 11.18,
+   "chars_per_min": 252,
+   "start_s": 359.44
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/024.wav",
+   "source_sha256": "f1f3779d2aed3d7ddeebcce66187d5b120201ccf6e475a30b2ccf4b71204bbcb",
+   "speech_seconds": 16.68,
+   "chars_per_min": 259,
+   "start_s": 371.62
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/025.wav",
+   "source_sha256": "d296ed29f4b8568145524c33e2396f520d6ecc357c417ccacdee1822e60fb956",
+   "speech_seconds": 11.26,
+   "chars_per_min": 256,
+   "start_s": 389.3
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/026.wav",
+   "source_sha256": "063996dea9880b408d51cbf2a4716649c6de0d42f2265eb4b5d3ecf7bde021ec",
+   "speech_seconds": 20.96,
+   "chars_per_min": 243,
+   "start_s": 401.56
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/027.wav",
+   "source_sha256": "351f7cbbffb2a215811c3bc433621151163c09925d2e73aa17b4611475342b35",
+   "speech_seconds": 23.32,
+   "chars_per_min": 257,
+   "start_s": 423.22
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/028.wav",
+   "source_sha256": "43cbdaeef4f5fee1e3ab96f99f46958fa1f270b06363efc0f50dbf3be7b985c2",
+   "speech_seconds": 6.38,
+   "chars_per_min": 216,
+   "start_s": 447.24
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/029.wav",
+   "source_sha256": "7595a1291fcd658eda893c0b184fcd266efc029b6c795f1f542df4453c206514",
+   "speech_seconds": 22.76,
+   "chars_per_min": 269,
+   "start_s": 454.62
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/030.wav",
+   "source_sha256": "259dae65725f531151099620628a22080a0c3a2a820c8d04d2ee57732cc47a84",
+   "speech_seconds": 4.46,
+   "chars_per_min": 215,
+   "start_s": 478.08
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/031.wav",
+   "source_sha256": "2a819cb2770b8ed55000cda04d925ee0e7b5d917853137b6da9828b828571a5f",
+   "speech_seconds": 23.14,
+   "chars_per_min": 239,
+   "start_s": 483.54
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/032.wav",
+   "source_sha256": "70aba2f4cfe6cb135fb5d5dace66c92639268b4ba7bd64a5353856ed6f95b2b3",
+   "speech_seconds": 11.46,
+   "chars_per_min": 230,
+   "start_s": 507.38
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/033.wav",
+   "source_sha256": "554840756aede8643d466d8e1bcdff724b714d29f63c2f4f8a3969b7d4317a7e",
+   "speech_seconds": 23.54,
+   "chars_per_min": 232,
+   "start_s": 519.84
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/034.wav",
+   "source_sha256": "b3f965d4506b05af98db1d55eb3879b37c614271223b72029cd6d4dc47a3e5c9",
+   "speech_seconds": 3.18,
+   "chars_per_min": 245,
+   "start_s": 546.18
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/035.wav",
+   "source_sha256": "a0f2d5002a23dc633d7d4882be111399c12b90ecf49c53071f80f510c286e72c",
+   "speech_seconds": 4.2,
+   "chars_per_min": 214,
+   "start_s": 551.56
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/036.wav",
+   "source_sha256": "3c65e4e0aa7f24667938f4ece9108db7b4ff2e5f83dce0d6140475823ab5e477",
+   "speech_seconds": 12.12,
+   "chars_per_min": 208,
+   "start_s": 557.96
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/037.wav",
+   "source_sha256": "53c9cd7bf282435b4148965a32c81fd61f05f252d14b926836c5d2f8a721059f",
+   "speech_seconds": 2.6,
+   "chars_per_min": 208,
+   "start_s": 573.83
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/038.wav",
+   "source_sha256": "efc831f8cf3bfcb2ebd2ae2269f75fa84e24a8483b468b0f6aab582285494625",
+   "speech_seconds": 6.8,
+   "chars_per_min": 221,
+   "start_s": 580.18
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/039.wav",
+   "source_sha256": "7f99bf48006b5876bd370516e0328d95cda5bffeee9f7f9d2fd15402d689db98",
+   "speech_seconds": 7.54,
+   "chars_per_min": 207,
+   "start_s": 590.73
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/040.wav",
+   "source_sha256": "13085937e5903cb728e7b7c222de018eb8f4498008ffd937ba423dc18c54ff37",
+   "speech_seconds": 8.3,
+   "chars_per_min": 224,
+   "start_s": 602.02
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/041.wav",
+   "source_sha256": "614f2169a867895ad6c274e55a98d866503c175ebf0f46dccdbd55db3137e8d6",
+   "speech_seconds": 8.1,
+   "chars_per_min": 215,
+   "start_s": 614.07
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/042.wav",
+   "source_sha256": "11ca4f314761f2cea97ea9e41f1a3d50c1281e1e7b807de847991ccb1c3e987b",
+   "speech_seconds": 5.12,
+   "chars_per_min": 234,
+   "start_s": 625.92
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/043.wav",
+   "source_sha256": "42da9834457c10bda84fddce9b5559fd916d8a9da4e157ed654a344e4367dc30",
+   "speech_seconds": 6.38,
+   "chars_per_min": 235,
+   "start_s": 634.79
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/044.wav",
+   "source_sha256": "d19757f36fe7b67c174b6be11d67d3b9e79f090ce1c57d8b2d006ec11f845264",
+   "speech_seconds": 9.38,
+   "chars_per_min": 211,
+   "start_s": 644.92
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/045.wav",
+   "source_sha256": "d137e24c678d4a2b7bb9499942748b3092284ff840497ae3ddd5e27d1e53b502",
+   "speech_seconds": 9.8,
+   "chars_per_min": 208,
+   "start_s": 658.05
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/046.wav",
+   "source_sha256": "e4931e282c87baaf50ddb1e52607025475298991ec41cb276626421c57eccfe7",
+   "speech_seconds": 5.8,
+   "chars_per_min": 166,
+   "start_s": 671.6
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/047.wav",
+   "source_sha256": "d0037b54b0272f188c3610feab55858f7c59d9bbfa6ff0eea0bbb1aa19f3879f",
+   "speech_seconds": 10.76,
+   "chars_per_min": 190,
+   "start_s": 681.15
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/048.wav",
+   "source_sha256": "246fa2c99c1106e7f3f21773b3533f6975c9e4d2da90aefc9a5e6309ee25f1e0",
+   "speech_seconds": 3.08,
+   "chars_per_min": 195,
+   "start_s": 695.66
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/049.wav",
+   "source_sha256": "6468a34dd21d6685e14be04233425bb06b893941b6310af0c02d493aa91effaa",
+   "speech_seconds": 2.1,
+   "chars_per_min": 229,
+   "start_s": 702.49
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/050.wav",
+   "source_sha256": "c7606f164fd0027fe61e99796c364b6eefa9abb62602ce223e7e6b71921afe60",
+   "speech_seconds": 2.36,
+   "chars_per_min": 203,
+   "start_s": 708.34
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/051.wav",
+   "source_sha256": "2a697a940138d8355273323f5f2deddb3bd80dce5696d34e06add50dd448ffc1",
+   "speech_seconds": 4.76,
+   "chars_per_min": 202,
+   "start_s": 714.45
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/052.wav",
+   "source_sha256": "9f5acc7472bfd46df4325a930593abdf1351edc694b9c977579f9d44406df03e",
+   "speech_seconds": 6.04,
+   "chars_per_min": 199,
+   "start_s": 722.96
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/053.wav",
+   "source_sha256": "107f7a8e9ab469d83d986169f8b51dc71623215c1178d85f95ba3925457b58d2",
+   "speech_seconds": 4.46,
+   "chars_per_min": 175,
+   "start_s": 732.75
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/054.wav",
+   "source_sha256": "3e4843ba8b44616ebdaf6bb2e96f1009a7f05701f3c6abadf815d2690eeefa6f",
+   "speech_seconds": 9.14,
+   "chars_per_min": 197,
+   "start_s": 740.96
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/055.wav",
+   "source_sha256": "e1944f26136f175bc000fcb66b26f0db1fe37c594a57ec461d194eff07a791bf",
+   "speech_seconds": 7.5,
+   "chars_per_min": 200,
+   "start_s": 753.85
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/056.wav",
+   "source_sha256": "45da4f4a09e91ef5a24e9cf6484ccfbb770f1bd6c443d58e773961f39dbdcbba",
+   "speech_seconds": 6.82,
+   "chars_per_min": 194,
+   "start_s": 765.1
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/057.wav",
+   "source_sha256": "4328d9942e05caa671a634b5a18342658b846080aaca6ac9e6d9ca9f8c887318",
+   "speech_seconds": 4.02,
+   "chars_per_min": 149,
+   "start_s": 775.67
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/058.wav",
+   "source_sha256": "ae30b01f00191bd3d05cbf7261b0ba83c548066f315e41205755e4c9460d3e4e",
+   "speech_seconds": 4.96,
+   "chars_per_min": 181,
+   "start_s": 783.44
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/059.wav",
+   "source_sha256": "312bd4474b43956f80f32b3d729dbc39a4b243a3d7df26a4b6d60f1bc163b056",
+   "speech_seconds": 6.26,
+   "chars_per_min": 220,
+   "start_s": 792.15
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/060.wav",
+   "source_sha256": "b12b795d19fb32ca14a774be9cec905a86e8f7800f9c5af8ab979d4666fe18c4",
+   "speech_seconds": 1.7,
+   "chars_per_min": 282,
+   "start_s": 802.16
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/061.wav",
+   "source_sha256": "57d7de0249427587c74d22b3b8dee13992b99fa4ff13155d89715668505b048e",
+   "speech_seconds": 3.78,
+   "chars_per_min": 190,
+   "start_s": 807.61
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/lecture-history-buddhism-01/老教授音/segments/062.wav",
+   "source_sha256": "6212284328a994f7d59035f0e3fdf917a802c31f3ccc3063a174888c5b6bc090",
+   "speech_seconds": 0.58,
+   "chars_per_min": 207,
+   "start_s": 815.14
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

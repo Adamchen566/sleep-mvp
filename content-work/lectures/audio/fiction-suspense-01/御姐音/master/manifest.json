@@ -1,0 +1,170 @@
+{
+ "content_id": "fiction-suspense-01",
+ "voice": "御姐音",
+ "script_sha256": "4745b4b5d9d6b9c2f836035d7ee66bad07433cc7dd1946be890f7b483bed09b7",
+ "segments_total": 16,
+ "segments_missing": [],
+ "duration_seconds": 283.1,
+ "duration_minutes": 4.72,
+ "speech_seconds": 254.6,
+ "median_chars_per_min": 264,
+ "part_median_chars_per_min": {
+  "body/plain": 248,
+  "body/hook": 249,
+  "body/reveal": 241,
+  "fade/tender": 264,
+  "fade/fade": 257,
+  "body/curious": 276,
+  "body/narrate": 259,
+  "body/tender": 271
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -8.3,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 4.8,
+  "true_peak_dbtp": -11.3
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/fiction-suspense-01/御姐音/master/fiction-suspense-01-御姐音.wav",
+  "sha256": "b21b4c8402580684ecdefecc682f0150db8d1b257e0a6329e762d6cc15069d0b"
+ },
+ "distribution": {
+  "path": "lectures/audio/fiction-suspense-01/御姐音/master/fiction-suspense-01-御姐音.mp3",
+  "sha256": "365d6ac6fa1fda82a897fa40f8e2706912c015710386a2f3c1085f3b24401df4",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/fiction-suspense-01/御姐音/segments/001.wav",
+   "source_sha256": "21a5fc2ed0630c50d423992a9052fca890f142dbfa9607efd44e4171c85e3051",
+   "speech_seconds": 7.0,
+   "chars_per_min": 249,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/fiction-suspense-01/御姐音/segments/002.wav",
+   "source_sha256": "015fdb85367e6ece4e54e392f784592fb80cc49d84501eacc900396a0895dcdd",
+   "speech_seconds": 9.9,
+   "chars_per_min": 248,
+   "start_s": 9.9
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/fiction-suspense-01/御姐音/segments/003.wav",
+   "source_sha256": "5ffc786ea3bbbf7238e045d56411236fd57acf5ad1258da8c31a257bb95c4d16",
+   "speech_seconds": 10.74,
+   "chars_per_min": 279,
+   "start_s": 20.8
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/fiction-suspense-01/御姐音/segments/004.wav",
+   "source_sha256": "bfbbf34ef602df9af6a5e6218990343f7383477382da7897487d13fef10920bd",
+   "speech_seconds": 14.8,
+   "chars_per_min": 259,
+   "start_s": 32.54
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/fiction-suspense-01/御姐音/segments/005.wav",
+   "source_sha256": "604001a9685fa0dd144bc777480d292db3070ed4dae9e823be1b6912db0d5616",
+   "speech_seconds": 17.12,
+   "chars_per_min": 273,
+   "start_s": 48.34
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/fiction-suspense-01/御姐音/segments/006.wav",
+   "source_sha256": "816920be162346b6ea6ff95f21edabf4a87d846c4f77f13a72f13969ae737101",
+   "speech_seconds": 18.84,
+   "chars_per_min": 223,
+   "start_s": 66.46
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/fiction-suspense-01/御姐音/segments/007.wav",
+   "source_sha256": "3cd1641865ed0e8923d128834a572c9a711815d7f3af382a73cfff9b095691f7",
+   "speech_seconds": 17.16,
+   "chars_per_min": 269,
+   "start_s": 86.3
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/fiction-suspense-01/御姐音/segments/008.wav",
+   "source_sha256": "6931877649713ab09101ef5bdf245eb9c8cb0d078c3d3855290bb929903ef550",
+   "speech_seconds": 16.3,
+   "chars_per_min": 261,
+   "start_s": 104.46
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/fiction-suspense-01/御姐音/segments/009.wav",
+   "source_sha256": "15656644a3281fb183c9be1bac5ecdbc9a7b3089a0d4134311646719727e4de2",
+   "speech_seconds": 19.16,
+   "chars_per_min": 241,
+   "start_s": 122.06
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/fiction-suspense-01/御姐音/segments/010.wav",
+   "source_sha256": "8f083fc78d1dba4d2736bf4cdf55a98d17570e4583c6e4539cdc599bfe6c5e7a",
+   "speech_seconds": 17.04,
+   "chars_per_min": 271,
+   "start_s": 142.32
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/fiction-suspense-01/御姐音/segments/011.wav",
+   "source_sha256": "2775e0473da1d3af1ec0dd091653c62f279a019c3d55a0a8b7c5eb9e1711697f",
+   "speech_seconds": 17.48,
+   "chars_per_min": 281,
+   "start_s": 160.36
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/fiction-suspense-01/御姐音/segments/012.wav",
+   "source_sha256": "acd4795670892297c56ebe224b878184f268b1493261a6f293105ed87e741bd0",
+   "speech_seconds": 15.18,
+   "chars_per_min": 292,
+   "start_s": 179.14
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/fiction-suspense-01/御姐音/segments/013.wav",
+   "source_sha256": "2f89174265efe3eb2408db82bf311d1900837f9b9bfc0618fa6d2a30dcf12bcd",
+   "speech_seconds": 20.38,
+   "chars_per_min": 262,
+   "start_s": 197.12
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/fiction-suspense-01/御姐音/segments/014.wav",
+   "source_sha256": "3ad80062919c27286292e1b625aaf1c5274a8b61ef34f5005baf92cd0e0e2c16",
+   "speech_seconds": 15.86,
+   "chars_per_min": 265,
+   "start_s": 219.7
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/fiction-suspense-01/御姐音/segments/015.wav",
+   "source_sha256": "b84cfacaef0efc48f4f5f1d49463c543c61745f542a6d140f431b7197524520a",
+   "speech_seconds": 20.72,
+   "chars_per_min": 269,
+   "start_s": 237.76
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/fiction-suspense-01/御姐音/segments/016.wav",
+   "source_sha256": "cdbffe92832b602385d069808a0ad8d83cbef4097b23b68c69f1745901b271f6",
+   "speech_seconds": 16.88,
+   "chars_per_min": 245,
+   "start_s": 262.23
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

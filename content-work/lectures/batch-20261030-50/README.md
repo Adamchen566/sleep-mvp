@@ -1,6 +1,6 @@
 # 白名单25领域：15分钟新增稿
 
-2026-10-31用户调整范围：继续完成非长文章，60分钟稿暂停续写。当前15分钟稿已提交：21/25篇；先前已完成的10篇长稿保留。
+2026-10-31用户调整范围：继续完成非长文章，60分钟稿暂停续写。当前15分钟稿已提交：25/25篇；先前已完成的10篇长稿保留。
 篇幅与预计时长均为工具统计。本轮写作未执行音频合成，未作人工事实审核或试听；其它会话的配音工作不由此清单判定。
 本批遵循首句hook、紧随AI声明、主体内收束、渐弱减少信息的规范，使用Humanizer-zh校订中文。
 普通篇按186汉字/分钟粗估。认知洗牌按有效发声与8—12秒画面留白单独估算，需额外配音调度；真实时长均待合成验证。
@@ -26,12 +26,15 @@
 | Q 生物科学 | [一棵树把春天藏在哪里](../scripts/Q-生物/batch50-biology-15.txt) | 2797 | [事实表](../scripts/Q-生物/batch50-biology-15.facts.md) |
 | R 医药卫生 | [入睡以后，夜晚怎样换班](../scripts/R-医药卫生/batch50-health-15.txt) | 2815 | [事实表](../scripts/R-医药卫生/batch50-health-15.facts.md) |
 | S 农业 | [一片茶叶离开枝头以后](../scripts/S-农业/batch50-agriculture-15.txt) | 2796 | [事实表](../scripts/S-农业/batch50-agriculture-15.facts.md) |
-| T 工业技术 | 待完成 | — | — |
-| U 交通运输 | 待完成 | — | — |
-| V 航空航天 | 待完成 | — | — |
-| Z 慢旅行 | 待完成 | — | — |
+| T 工业技术 | [一张纸从水里升起来](../scripts/T-工业技术/batch50-technology-15.txt) | 2804 | [事实表](../scripts/T-工业技术/batch50-technology-15.facts.md) |
+| U 交通运输 | [帆船怎样借风转个弯](../scripts/U-交通/batch50-transport-15.txt) | 2790 | [事实表](../scripts/U-交通/batch50-transport-15.facts.md) |
+| V 航空航天 | [一架滑翔机等待的风](../scripts/V-航空航天/batch50-aerospace-15-v2.txt) | 2798 | [事实表](../scripts/V-航空航天/batch50-aerospace-15-v2.facts.md) |
+| Z 慢旅行 | [闭馆后的博物馆长廊](../scripts/Z-特色/慢旅行/batch50-journey-15.txt) | 2765 | [审阅单](../scripts/Z-特色/慢旅行/batch50-journey-15.review.md) |
 | Z 认知洗牌 | [文具盒里的中性小物](../scripts/Z-特色/认知洗牌/batch50-shuffle-15.txt) | 1965 | [审阅单](../scripts/Z-特色/认知洗牌/batch50-shuffle-15.review.md) · [留白编排](../scripts/Z-特色/认知洗牌/batch50-shuffle-15.timing.json) |
 | Z 夜间播报 | [群岛海区的夜间记录](../scripts/Z-特色/夜间播报/batch50-bulletin-15.txt) | 2780 | [审阅单](../scripts/Z-特色/夜间播报/batch50-bulletin-15.review.md) |
+
+[下载25篇短稿及旁稿](眠屿-25类15分钟稿件.zip) · [15分钟稿元数据](catalog-15.json)
+
 
 ## 交付边界
 

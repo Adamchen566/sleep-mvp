@@ -1,0 +1,170 @@
+{
+ "content_id": "fiction-horror-01",
+ "voice": "御姐音",
+ "script_sha256": "4df08d64818adf510fe69e722db90cdaf984be3cc7da4a2a0db99f78aad0a9b0",
+ "segments_total": 16,
+ "segments_missing": [],
+ "duration_seconds": 288.7,
+ "duration_minutes": 4.81,
+ "speech_seconds": 260.5,
+ "median_chars_per_min": 258,
+ "part_median_chars_per_min": {
+  "body/plain": 274,
+  "body/hook": 261,
+  "body/reveal": 259,
+  "fade/tender": 268,
+  "fade/fade": 253,
+  "body/curious": 269,
+  "body/narrate": 246,
+  "body/tense": 234
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -7.9,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 4.7,
+  "true_peak_dbtp": -10.6
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/fiction-horror-01/御姐音/master/fiction-horror-01-御姐音.wav",
+  "sha256": "4100f0f89d7876e0eb02ecea5afcb80650d75f188bd3192b7342bbcfd1a9eea2"
+ },
+ "distribution": {
+  "path": "lectures/audio/fiction-horror-01/御姐音/master/fiction-horror-01-御姐音.mp3",
+  "sha256": "304a83423b76368924c04d4286d58cd781ea3a6318154b787a60e8f4478d1e24",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/fiction-horror-01/御姐音/segments/001.wav",
+   "source_sha256": "f46fcf577c35f553abaf60dfdbd3216bc71070463c2ad4e5bbf45c1bc5baee55",
+   "speech_seconds": 6.66,
+   "chars_per_min": 261,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/fiction-horror-01/御姐音/segments/002.wav",
+   "source_sha256": "01928910cb240a6b2f666529a8cd7b4dc8c615100846821fc52a2142382e442c",
+   "speech_seconds": 10.06,
+   "chars_per_min": 274,
+   "start_s": 9.56
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/fiction-horror-01/御姐音/segments/003.wav",
+   "source_sha256": "d6818f0d16af2a690e397043fc55044d57e9eeaea8005864d99b070d8b9d527c",
+   "speech_seconds": 13.72,
+   "chars_per_min": 223,
+   "start_s": 20.62
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/fiction-horror-01/御姐音/segments/004.wav",
+   "source_sha256": "5e4e3aaea706477eca1e2fb588c97efbdf8275651c9ec767aa5ed4b612e037bf",
+   "speech_seconds": 17.02,
+   "chars_per_min": 278,
+   "start_s": 35.34
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/fiction-horror-01/御姐音/segments/005.wav",
+   "source_sha256": "8ecc46c821a423e98f537fd532f037f064a62bc69cd6f87404b6aef2245e5da0",
+   "speech_seconds": 15.38,
+   "chars_per_min": 234,
+   "start_s": 53.36
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/fiction-horror-01/御姐音/segments/006.wav",
+   "source_sha256": "5a617bbae6845d7b024fbd0d29c95cff7f668747eb0a642c55dac69b6b6213cb",
+   "speech_seconds": 19.08,
+   "chars_per_min": 242,
+   "start_s": 70.04
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/fiction-horror-01/御姐音/segments/007.wav",
+   "source_sha256": "b2f6453e14219f116be2185dcfd4be8ed5c1345e8df0fad4da908599693938bf",
+   "speech_seconds": 16.22,
+   "chars_per_min": 270,
+   "start_s": 90.12
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/fiction-horror-01/御姐音/segments/008.wav",
+   "source_sha256": "e2e2219e21f6fe591dcf0b37afb76c925c392796e0c631c4dc5b2c96fe30ed60",
+   "speech_seconds": 17.62,
+   "chars_per_min": 249,
+   "start_s": 107.34
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/fiction-horror-01/御姐音/segments/009.wav",
+   "source_sha256": "176922bf999f97b2cb5ddddaf64eaa02249aeae2ce5d3d946babb440ab12c2df",
+   "speech_seconds": 15.02,
+   "chars_per_min": 268,
+   "start_s": 125.96
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/fiction-horror-01/御姐音/segments/010.wav",
+   "source_sha256": "bd0d25e5aa5e73c434b87e4c41642a6bcd12248e2f116a0bf20a01d3657cda42",
+   "speech_seconds": 19.32,
+   "chars_per_min": 261,
+   "start_s": 141.98
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/fiction-horror-01/御姐音/segments/011.wav",
+   "source_sha256": "e6f80771363f75e722c37447e49e4245f2c4db9c05439c6f8ead2baf26218067",
+   "speech_seconds": 18.56,
+   "chars_per_min": 252,
+   "start_s": 162.3
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/fiction-horror-01/御姐音/segments/012.wav",
+   "source_sha256": "b78c483c9919072ce185af61c249d0d373daa489190943dd328355d4f9cb85a5",
+   "speech_seconds": 18.74,
+   "chars_per_min": 259,
+   "start_s": 181.86
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/fiction-horror-01/御姐音/segments/013.wav",
+   "source_sha256": "c05d78da78f741780852b40c144cdba9a397d8dc2ada2c8e9599189331021960",
+   "speech_seconds": 20.84,
+   "chars_per_min": 253,
+   "start_s": 203.4
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/fiction-horror-01/御姐音/segments/014.wav",
+   "source_sha256": "8aa95ef1cb6cd6ea34fa03758403d84009ef995a738287a87fc733347b8e4b14",
+   "speech_seconds": 16.18,
+   "chars_per_min": 282,
+   "start_s": 226.44
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/fiction-horror-01/御姐音/segments/015.wav",
+   "source_sha256": "2795eb5b8be2eff2cee61b50ecbb2ebf6b63df9247f9a814ad9634d565f1b78f",
+   "speech_seconds": 22.32,
+   "chars_per_min": 258,
+   "start_s": 244.82
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/fiction-horror-01/御姐音/segments/016.wav",
+   "source_sha256": "c248d87b9a1b1785bcf93c222d480331017651896af7bbb8833b8d4c11e7c8ef",
+   "speech_seconds": 13.78,
+   "chars_per_min": 248,
+   "start_s": 270.89
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

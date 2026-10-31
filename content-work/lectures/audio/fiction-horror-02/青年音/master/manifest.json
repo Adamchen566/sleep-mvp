@@ -1,0 +1,170 @@
+{
+ "content_id": "fiction-horror-02",
+ "voice": "青年音",
+ "script_sha256": "26b2992d6b721acaafaa08f016f83092295c77b5c81aa8efb9e82f1c348cfba0",
+ "segments_total": 16,
+ "segments_missing": [],
+ "duration_seconds": 274.9,
+ "duration_minutes": 4.58,
+ "speech_seconds": 249.2,
+ "median_chars_per_min": 268,
+ "part_median_chars_per_min": {
+  "body/plain": 277,
+  "body/hook": 250,
+  "body/reveal": 306,
+  "fade/tender": 275,
+  "fade/fade": 272,
+  "body/curious": 264,
+  "body/narrate": 268,
+  "body/tense": 270
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -5.3,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 3.7,
+  "true_peak_dbtp": -6.7
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/fiction-horror-02/青年音/master/fiction-horror-02-青年音.wav",
+  "sha256": "20f0c496ff5732f31dbcbe8f967f73435794de41148ea7114219c94a4343c143"
+ },
+ "distribution": {
+  "path": "lectures/audio/fiction-horror-02/青年音/master/fiction-horror-02-青年音.mp3",
+  "sha256": "d719c5251edc98cc4fc1e30f89895c270865af0eeb97fb6e1aa3ae4097036ae2",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/fiction-horror-02/青年音/segments/001.wav",
+   "source_sha256": "4be837d85ee3415f1ae0abda315651727e74d8949e6df2e26bc79c1d9f0ee2b7",
+   "speech_seconds": 6.72,
+   "chars_per_min": 250,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/fiction-horror-02/青年音/segments/002.wav",
+   "source_sha256": "56b1f4866b0a4c9bc9f52fd96218e06cde72cbda1db51ab57b977c99dd702dd8",
+   "speech_seconds": 10.18,
+   "chars_per_min": 277,
+   "start_s": 9.62
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/fiction-horror-02/青年音/segments/003.wav",
+   "source_sha256": "0bc2decc7667dd775a59dca823808dd2c24105f311d91295d437d3ec326f3705",
+   "speech_seconds": 13.1,
+   "chars_per_min": 256,
+   "start_s": 20.8
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/fiction-horror-02/青年音/segments/004.wav",
+   "source_sha256": "017a9f3a298b21ac7c6ebf0ac9f9b0d4d718dae4687e4e0e274a60a47bd9126a",
+   "speech_seconds": 14.52,
+   "chars_per_min": 285,
+   "start_s": 34.9
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/fiction-horror-02/青年音/segments/005.wav",
+   "source_sha256": "2b86e6f04e6c1810c6438cfa6a3ef4d1e178775cb6f6a2b2b3f5b94451a23a71",
+   "speech_seconds": 15.52,
+   "chars_per_min": 255,
+   "start_s": 50.72
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/fiction-horror-02/青年音/segments/006.wav",
+   "source_sha256": "7de3c724c0ef931361fabb2d43fe00e9dbbd2b47c89bc6f1e113e4490e2a5fd5",
+   "speech_seconds": 15.38,
+   "chars_per_min": 281,
+   "start_s": 67.54
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/fiction-horror-02/青年音/segments/007.wav",
+   "source_sha256": "78b557825739a5b55d01347fddbad2c5f848f82385466f22ffa8e36580b9db22",
+   "speech_seconds": 14.64,
+   "chars_per_min": 266,
+   "start_s": 83.92
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/fiction-horror-02/青年音/segments/008.wav",
+   "source_sha256": "7fef77fd27f3bf5d835ccc234c54989e2e29fcf5834b4fa91c9dcf4c4bd8a9f7",
+   "speech_seconds": 16.62,
+   "chars_per_min": 264,
+   "start_s": 99.56
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/fiction-horror-02/青年音/segments/009.wav",
+   "source_sha256": "faa707d679bd41134465f080b845f9c77aebd6fc1e22b2eda2649797e4092368",
+   "speech_seconds": 15.82,
+   "chars_per_min": 265,
+   "start_s": 117.18
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/fiction-horror-02/青年音/segments/010.wav",
+   "source_sha256": "215a631b3c14065cecf8d77bbff5c2999e17b3880941cbff16ea4ab2672a7da8",
+   "speech_seconds": 16.16,
+   "chars_per_min": 282,
+   "start_s": 134.0
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/fiction-horror-02/青年音/segments/011.wav",
+   "source_sha256": "d7a518d6e7321583522de8fd2a16d72e9e1931d1e18aaae81fc93013757ed1d6",
+   "speech_seconds": 15.86,
+   "chars_per_min": 269,
+   "start_s": 151.16
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/fiction-horror-02/青年音/segments/012.wav",
+   "source_sha256": "a5d28bbf4754459d8a734fbf9ad51a6b12538ac247812fd182f32d9a6db5286a",
+   "speech_seconds": 17.02,
+   "chars_per_min": 254,
+   "start_s": 168.02
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/fiction-horror-02/青年音/segments/013.wav",
+   "source_sha256": "cfa1de3fe5f2fdcb3cad82e54cfd144a87e19eca2c188126ca3e4226554f4487",
+   "speech_seconds": 18.82,
+   "chars_per_min": 306,
+   "start_s": 186.04
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/fiction-horror-02/青年音/segments/014.wav",
+   "source_sha256": "812dc8b20632fcab205597b2fadd299e6358fbb1a9c9af81f4e2fd9fa4621cc7",
+   "speech_seconds": 19.34,
+   "chars_per_min": 289,
+   "start_s": 207.66
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/fiction-horror-02/青年音/segments/015.wav",
+   "source_sha256": "0f2b0a3d08789adde2ae13f92af6a009cd1847767bdef29b73f095f9cce5d02b",
+   "speech_seconds": 21.12,
+   "chars_per_min": 261,
+   "start_s": 229.2
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/fiction-horror-02/青年音/segments/016.wav",
+   "source_sha256": "3a5b48a8c2646a4620ddc366dacf5375175d3c6e8cec7b7240e2039eb6fefeda",
+   "speech_seconds": 18.34,
+   "chars_per_min": 272,
+   "start_s": 252.52
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

@@ -1,0 +1,545 @@
+{
+ "content_id": "lecture-history-textile-01",
+ "voice": "御姐音",
+ "script_sha256": "58263962033b14db93b006a4c45e37f80c7d8fb24ac1ccf2ecf3024092839b2d",
+ "segments_total": 63,
+ "segments_missing": [],
+ "duration_seconds": 801.6,
+ "duration_minutes": 13.36,
+ "speech_seconds": 656.5,
+ "median_chars_per_min": 242,
+ "part_median_chars_per_min": {
+  "intro/narrate": 254,
+  "fade/tender": 216,
+  "fade/fade": 215,
+  "body/curious": 269,
+  "intro/plain": 288,
+  "body/narrate": 251,
+  "intro/hook": 226
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -8.3,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 6.0,
+  "true_peak_dbtp": -12.0
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/lecture-history-textile-01/御姐音/master/lecture-history-textile-01-御姐音.wav",
+  "sha256": "54e0517194d46fc0b085dab30c42422e752108c2aaeb4f8f1a22ea8f8e41416c"
+ },
+ "distribution": {
+  "path": "lectures/audio/lecture-history-textile-01/御姐音/master/lecture-history-textile-01-御姐音.mp3",
+  "sha256": "7adc154d8eee879fb89045934fb2cc00fcfd659b4612e1b2d61f651c27cb89a6",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/001.wav",
+   "source_sha256": "48d86daa62bc05be2d3416846367a4673beae376550730fe29e7211383fc597b",
+   "speech_seconds": 5.84,
+   "chars_per_min": 288,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/002.wav",
+   "source_sha256": "8f5c561a3eb2d5d138fc0a3ee5bcbd5cbb36bde7faade6085d1d8cbf38086137",
+   "speech_seconds": 14.84,
+   "chars_per_min": 226,
+   "start_s": 8.34
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/003.wav",
+   "source_sha256": "68bde29ddadec5519a3d8fefbf3256d09e84dcf2937366e4836f5cfe6957ada2",
+   "speech_seconds": 9.96,
+   "chars_per_min": 253,
+   "start_s": 24.58
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/004.wav",
+   "source_sha256": "91fe24cf209b6db2781bcd7a3e09dfde562df444277258f5f10987d4d60cc170",
+   "speech_seconds": 16.04,
+   "chars_per_min": 254,
+   "start_s": 35.54
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/005.wav",
+   "source_sha256": "88657cd645c00d06261f97f7ce9d505178c25b82ee1c30e3788a1fcdae6ab35f",
+   "speech_seconds": 19.68,
+   "chars_per_min": 238,
+   "start_s": 53.38
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/006.wav",
+   "source_sha256": "5524b7d9b522070245092d9a75e87fe958d4a579540e32b930ff6960655a1485",
+   "speech_seconds": 21.3,
+   "chars_per_min": 245,
+   "start_s": 74.06
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/007.wav",
+   "source_sha256": "2ce3771543fdb649fd657c19d25b049977d6a40c363a4fa2154b0559dc557ff6",
+   "speech_seconds": 19.7,
+   "chars_per_min": 250,
+   "start_s": 96.36
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/008.wav",
+   "source_sha256": "e19a2f210f7eca5a1939b6623445ca8ec4795b7b3f8f89a2bb1c0b448f58ef0c",
+   "speech_seconds": 6.96,
+   "chars_per_min": 241,
+   "start_s": 116.76
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/009.wav",
+   "source_sha256": "19bd0a65048beb448e34fad6207b958c6848576d3eed243b726bf353715d269f",
+   "speech_seconds": 22.52,
+   "chars_per_min": 269,
+   "start_s": 124.72
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/010.wav",
+   "source_sha256": "faa79ae0ce6e928b48611b18c2c04ec9f3a2357aa49a2dfff76a51377cdf7e79",
+   "speech_seconds": 24.34,
+   "chars_per_min": 234,
+   "start_s": 148.24
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/011.wav",
+   "source_sha256": "93c9f6c7df7cf22a0f278a750cf5c84386e0c890433cf9360b063a7c6f863d5e",
+   "speech_seconds": 6.86,
+   "chars_per_min": 227,
+   "start_s": 173.28
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/012.wav",
+   "source_sha256": "66f783f3bf9b2d3b82ba82c248b2e0815ae2c85f6bd3ce7521bc51c3dbebff34",
+   "speech_seconds": 14.04,
+   "chars_per_min": 256,
+   "start_s": 181.14
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/013.wav",
+   "source_sha256": "2a5cd1013d468cf59e455506a7cd14a7ef35f38f1f87605050b243bdbf58771a",
+   "speech_seconds": 22.28,
+   "chars_per_min": 242,
+   "start_s": 196.18
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/014.wav",
+   "source_sha256": "b8511fa3a322ae062b2be82156d871522307fecf6fd34c72111dd4292c3529d2",
+   "speech_seconds": 7.42,
+   "chars_per_min": 226,
+   "start_s": 219.46
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/015.wav",
+   "source_sha256": "af5dbcd38eaff92ccca798ac4934d70c4474c711912fa635b6947f45e2d3ca7b",
+   "speech_seconds": 15.12,
+   "chars_per_min": 238,
+   "start_s": 227.88
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/016.wav",
+   "source_sha256": "1b25bdf8adce073882968e87e7184526734567c0ee766497ac1bf2fd79c7088b",
+   "speech_seconds": 10.08,
+   "chars_per_min": 274,
+   "start_s": 244.0
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/017.wav",
+   "source_sha256": "6d193db5ae74de9ecfbe431ad1e9ea38cb04e382ee25ad8d7c5f5daf470e6869",
+   "speech_seconds": 15.64,
+   "chars_per_min": 242,
+   "start_s": 255.08
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/018.wav",
+   "source_sha256": "9131731a01d608824ca5324761f223b314342c8edf3c6bb72abb26ca38e29446",
+   "speech_seconds": 8.76,
+   "chars_per_min": 295,
+   "start_s": 271.42
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/019.wav",
+   "source_sha256": "d4e176ccf5514fdf89c488a8d8fd286a4bcd78647365094e7ccafce68468a4c2",
+   "speech_seconds": 20.64,
+   "chars_per_min": 291,
+   "start_s": 281.18
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/020.wav",
+   "source_sha256": "66b1e772835d11b49482db1e3928c4ae0cb36d43ba297d97227ab6b9d97032ae",
+   "speech_seconds": 19.86,
+   "chars_per_min": 278,
+   "start_s": 302.82
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/021.wav",
+   "source_sha256": "da87f2b5b9f671a336b9eded1ea957a6b5986f1f277eddc813dad306e031a627",
+   "speech_seconds": 12.6,
+   "chars_per_min": 252,
+   "start_s": 323.38
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/022.wav",
+   "source_sha256": "19b58216c3f0e9f2137f133b939a134b171d1447e215bf99aa09f4b9f7313136",
+   "speech_seconds": 17.84,
+   "chars_per_min": 276,
+   "start_s": 336.98
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/023.wav",
+   "source_sha256": "6f1759c4f34aa9bf0e210c15f91e3307ca718d3668ce4cc834592d7da34335e4",
+   "speech_seconds": 23.18,
+   "chars_per_min": 251,
+   "start_s": 355.82
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/024.wav",
+   "source_sha256": "39a4a1aa5f4e70fc000eee44a9ef84fcfcb6ae79183022ac79f2b9acbc06e7e9",
+   "speech_seconds": 14.26,
+   "chars_per_min": 257,
+   "start_s": 380.0
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/025.wav",
+   "source_sha256": "6a38fbd12f804e7414d1a0e1d81cb9dd3c7179a9498d7fad32e85a8a9e155e3b",
+   "speech_seconds": 15.1,
+   "chars_per_min": 258,
+   "start_s": 395.26
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/026.wav",
+   "source_sha256": "9c7293c636725aacad0a4df5932aad5e515ac877c832c1b1dcff71694d48519a",
+   "speech_seconds": 10.92,
+   "chars_per_min": 258,
+   "start_s": 411.36
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/027.wav",
+   "source_sha256": "3a0c6f55e6fab2f8bd60f7a4131df0b35ede9b83c5c23f74d23cea497b92242d",
+   "speech_seconds": 17.7,
+   "chars_per_min": 251,
+   "start_s": 423.28
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/028.wav",
+   "source_sha256": "1ab7d6d6cf3e3cede8d92626eefb0d66c64c316242536474bd5d43793196c9b6",
+   "speech_seconds": 14.14,
+   "chars_per_min": 259,
+   "start_s": 441.68
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/029.wav",
+   "source_sha256": "d87e0499eb92d3d01f8eab7f9dd51ac3cd941d4b218a46b68d1f44f77235fbc5",
+   "speech_seconds": 23.6,
+   "chars_per_min": 259,
+   "start_s": 456.82
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/030.wav",
+   "source_sha256": "0410981dc34302c7158d184178b9e5562c586d357599950cbcaece84ed460289",
+   "speech_seconds": 6.68,
+   "chars_per_min": 251,
+   "start_s": 481.12
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/031.wav",
+   "source_sha256": "c9131d434dc90ea985e9006467d993c7f74dd55e86e797b2460ef96d82d44628",
+   "speech_seconds": 13.6,
+   "chars_per_min": 256,
+   "start_s": 488.8
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/032.wav",
+   "source_sha256": "52ee365748689a5dc4e98e29f5e099ba310f62e03e140bd69b22383c22edc1fa",
+   "speech_seconds": 17.46,
+   "chars_per_min": 258,
+   "start_s": 503.4
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/033.wav",
+   "source_sha256": "6d02752f76a423cf23a5668e43e5b487b6b8513ff806beb7ab7e30f8bb4c7165",
+   "speech_seconds": 14.78,
+   "chars_per_min": 268,
+   "start_s": 521.56
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/034.wav",
+   "source_sha256": "1c524f32bbc184ced426b18b080418cb70d093b00f6f01b764e949be7b028a22",
+   "speech_seconds": 3.34,
+   "chars_per_min": 216,
+   "start_s": 539.14
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/035.wav",
+   "source_sha256": "4e768245a5740dd952de6374f7866d512574e31491f541b2d4130d86d40b7119",
+   "speech_seconds": 1.18,
+   "chars_per_min": 254,
+   "start_s": 544.68
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/036.wav",
+   "source_sha256": "7473d28929cf8031e603cb0b126bcdef325e08e2077401f9ee837e179039dcfa",
+   "speech_seconds": 6.78,
+   "chars_per_min": 239,
+   "start_s": 548.06
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/037.wav",
+   "source_sha256": "e670ac2c93dbba66858625cff1dc8981028e5eb754dcb8fe6894c9331bffe939",
+   "speech_seconds": 5.18,
+   "chars_per_min": 220,
+   "start_s": 558.59
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/038.wav",
+   "source_sha256": "3715581ef49eadb0ab9194a108bbe4d632ddb369c99c421bd74c5e96842997d3",
+   "speech_seconds": 9.92,
+   "chars_per_min": 212,
+   "start_s": 567.52
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/039.wav",
+   "source_sha256": "ec7bbdc553a3006a3009abcc1fd6e506bab617e2c5fcc85df667ac7d882055ad",
+   "speech_seconds": 6.58,
+   "chars_per_min": 182,
+   "start_s": 581.19
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/040.wav",
+   "source_sha256": "ef05857871d1f58c6d9ca7f4c82711a578ddd9f38dd8c8c4158a8ab6b1abf9ea",
+   "speech_seconds": 7.18,
+   "chars_per_min": 209,
+   "start_s": 591.52
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/041.wav",
+   "source_sha256": "7e5916736afb3d0f8447c373661ec5d141958ea7447e2e0f6559da88ce79d1cf",
+   "speech_seconds": 8.94,
+   "chars_per_min": 215,
+   "start_s": 602.45
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/042.wav",
+   "source_sha256": "96171e51f3c02ae4ff2913f0051560edd56b51c30b5008351adf2259a4d0650c",
+   "speech_seconds": 4.36,
+   "chars_per_min": 165,
+   "start_s": 615.14
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/043.wav",
+   "source_sha256": "b0e822ba0fed1dffac8c1b866af5b7fbffb300f4dcad8e52a731d5071f1f14d9",
+   "speech_seconds": 10.28,
+   "chars_per_min": 263,
+   "start_s": 623.25
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/044.wav",
+   "source_sha256": "e4d72cd0bbe89a69b3e1dd00b7c66f49633f0d69ada09ff06f53c271b18dc459",
+   "speech_seconds": 9.4,
+   "chars_per_min": 223,
+   "start_s": 637.28
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/045.wav",
+   "source_sha256": "694481bdb429ccc1ae21772edf1dd0d0453b986c7e338f67559d3e7eaa691e81",
+   "speech_seconds": 5.76,
+   "chars_per_min": 188,
+   "start_s": 650.43
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/046.wav",
+   "source_sha256": "7d6fcda412e7da7733220be9232a32b88f2f917ceffd4c7ee791e36590843f1e",
+   "speech_seconds": 7.32,
+   "chars_per_min": 230,
+   "start_s": 659.94
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/047.wav",
+   "source_sha256": "ee398199db9b232a965d984d3824d73fc980f6406fe77bcb1f0ac1310f67e228",
+   "speech_seconds": 5.02,
+   "chars_per_min": 215,
+   "start_s": 671.01
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/048.wav",
+   "source_sha256": "690ca6970fc6cb59f8274565d8fc12e63bec2848a3a82e2a3151e3615ad9ec81",
+   "speech_seconds": 4.18,
+   "chars_per_min": 215,
+   "start_s": 679.78
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/049.wav",
+   "source_sha256": "3d4c0af56e83ca4e132ba70dc5f6a913ee3459d90a15481436ff7395d244f3a6",
+   "speech_seconds": 1.42,
+   "chars_per_min": 254,
+   "start_s": 687.71
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/050.wav",
+   "source_sha256": "18d5560e694aabac83c226c85970eb786c7a26868aee203ab95c9458666ad718",
+   "speech_seconds": 1.42,
+   "chars_per_min": 254,
+   "start_s": 692.88
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/051.wav",
+   "source_sha256": "72e8fe55eb165d476f116b4b2b030e3b65c029868df9d0fb44cb6841b72d4913",
+   "speech_seconds": 7.48,
+   "chars_per_min": 209,
+   "start_s": 698.05
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/052.wav",
+   "source_sha256": "83e51cb905d5e6b182e61f086b78e2b96a174db90ff340a78f08c29218907168",
+   "speech_seconds": 3.18,
+   "chars_per_min": 226,
+   "start_s": 709.28
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/053.wav",
+   "source_sha256": "23ed57dba17c48bc707834eb69e0ced6d407aa6c9acf4edf10dc1025d6f40aa1",
+   "speech_seconds": 1.86,
+   "chars_per_min": 226,
+   "start_s": 716.21
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/054.wav",
+   "source_sha256": "228d38b3fccc033dd6786326106cf111e1b05716ff137ca7218184a883eee1b4",
+   "speech_seconds": 7.06,
+   "chars_per_min": 212,
+   "start_s": 721.82
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/055.wav",
+   "source_sha256": "77fe6a06f3e67762e870f975103bcf1e7284525d0517ec7848ec750cb68a78bf",
+   "speech_seconds": 6.98,
+   "chars_per_min": 232,
+   "start_s": 732.63
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/056.wav",
+   "source_sha256": "a09758bc385761fc69de0ae3fe244896863c4a91e50b263b8b4b84c492bc8307",
+   "speech_seconds": 7.08,
+   "chars_per_min": 203,
+   "start_s": 743.36
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/057.wav",
+   "source_sha256": "467156e6eab718004580ffd8067ffcab4742b7c602f2191071b8bd9f3edc6d4b",
+   "speech_seconds": 5.66,
+   "chars_per_min": 212,
+   "start_s": 754.19
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/058.wav",
+   "source_sha256": "3e8ce80cbe1fdcba1874ea43043a8b352937ac1525620125dc2abc23ac470b6a",
+   "speech_seconds": 4.72,
+   "chars_per_min": 254,
+   "start_s": 763.6
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/059.wav",
+   "source_sha256": "819e32ce55a66bd95941b446a0399d8654e3711ef113b0b766e1bd1dda196b93",
+   "speech_seconds": 2.08,
+   "chars_per_min": 288,
+   "start_s": 772.07
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/060.wav",
+   "source_sha256": "cd63a18cee50eb00d9baf5f7bb101e026f57983aec8025fdf21e94207b3fc0fa",
+   "speech_seconds": 2.68,
+   "chars_per_min": 112,
+   "start_s": 777.9
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/061.wav",
+   "source_sha256": "00a9cf0e3ecfd084e4e468a24e8df6340563827846451acc107b98fb98549b1c",
+   "speech_seconds": 2.92,
+   "chars_per_min": 185,
+   "start_s": 784.33
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/062.wav",
+   "source_sha256": "d53dced4b5bc1b9304d6f88de82999f46ca7d1bd9b3e5e96a7b18842569f87c8",
+   "speech_seconds": 2.16,
+   "chars_per_min": 139,
+   "start_s": 791.0
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/lecture-history-textile-01/御姐音/segments/063.wav",
+   "source_sha256": "6c734ed818ced7784cb8916850948a774ca61ba4cc8299277f0c33cf613509ae",
+   "speech_seconds": 0.66,
+   "chars_per_min": 182,
+   "start_s": 796.91
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

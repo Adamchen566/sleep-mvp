@@ -1,0 +1,524 @@
+{
+ "content_id": "lecture-history-silkroad-01",
+ "voice": "老教授音",
+ "script_sha256": "acabe49998b5dbe57652659abacd36a6c44d4f1a095871256cb86080ec9346e8",
+ "segments_total": 60,
+ "segments_missing": [],
+ "duration_seconds": 824.6,
+ "duration_minutes": 13.74,
+ "speech_seconds": 684.6,
+ "median_chars_per_min": 234,
+ "part_median_chars_per_min": {
+  "intro/narrate": 256,
+  "body/reveal": 241,
+  "fade/tender": 223,
+  "fade/fade": 220,
+  "body/curious": 277,
+  "intro/plain": 251,
+  "intro/tender": 241,
+  "intro/hook": 258,
+  "body/narrate": 246,
+  "body/tender": 244
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -1.1,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 12.3,
+  "true_peak_dbtp": -4.3
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/lecture-history-silkroad-01/老教授音/master/lecture-history-silkroad-01-老教授音.wav",
+  "sha256": "83ba04c712d5054d0424fab43cceeaaceab96ef211b18e41478c69945f9fc360"
+ },
+ "distribution": {
+  "path": "lectures/audio/lecture-history-silkroad-01/老教授音/master/lecture-history-silkroad-01-老教授音.mp3",
+  "sha256": "1083b818a2b096bd64f0a064812fa69a05c1beaa891945eb863c2b28e8f91861",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/001.wav",
+   "source_sha256": "04175f96c9cb0bba80bbf0f8603f22d1eb56030797d624358bcfc563e8c8f474",
+   "speech_seconds": 6.68,
+   "chars_per_min": 251,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/002.wav",
+   "source_sha256": "d4caed26a41d037d5f90838942ccce9ce1eb7a575058ed062c27a4f78dfbbdf2",
+   "speech_seconds": 11.62,
+   "chars_per_min": 258,
+   "start_s": 9.18
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/003.wav",
+   "source_sha256": "9edf33beab239669b96601d38ef7096dfd52e091318533e7f6aec40102984f8a",
+   "speech_seconds": 12.72,
+   "chars_per_min": 241,
+   "start_s": 22.2
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/004.wav",
+   "source_sha256": "b562c577fce74a489c8e6a923e6ac29d77f6ad9101de80c802432a69a9faba24",
+   "speech_seconds": 16.42,
+   "chars_per_min": 256,
+   "start_s": 36.22
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/005.wav",
+   "source_sha256": "71822ff2d79c0337f2de5a16fcd0ec89c638f0675b2e7732006e0a493a8122ff",
+   "speech_seconds": 21.06,
+   "chars_per_min": 282,
+   "start_s": 54.44
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/006.wav",
+   "source_sha256": "9f119621da1e55cb206e260642de79be0c5a8028c75552f58026d0e3899ca4b2",
+   "speech_seconds": 7.58,
+   "chars_per_min": 206,
+   "start_s": 76.2
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/007.wav",
+   "source_sha256": "48e65c262f6c14501e9e57a4422440f353001270d63cb3a28959ca2f1aea094f",
+   "speech_seconds": 25.08,
+   "chars_per_min": 246,
+   "start_s": 84.78
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/008.wav",
+   "source_sha256": "8b9f5073a01519df8f395e8dcc6202fc00940318eb497715d05859301661ccb0",
+   "speech_seconds": 8.4,
+   "chars_per_min": 221,
+   "start_s": 110.56
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/009.wav",
+   "source_sha256": "f785fbf4b58e84d1e6348da4216ad2343eafbd6e5fde875d0ac1a12ec49e837f",
+   "speech_seconds": 17.8,
+   "chars_per_min": 246,
+   "start_s": 119.96
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/010.wav",
+   "source_sha256": "53ff60d20edc1d6beea3f7abd0fc3fa729798713b1e1c581ad16fd5ca63ea678",
+   "speech_seconds": 19.74,
+   "chars_per_min": 246,
+   "start_s": 138.76
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/011.wav",
+   "source_sha256": "7312c4ec5c26e6d8d39fbd59b4f02b5e6ed4bb6f3140cc2976e65268a1f18047",
+   "speech_seconds": 16.56,
+   "chars_per_min": 236,
+   "start_s": 159.5
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/012.wav",
+   "source_sha256": "246ccc8782cf763a644d0a68523eff3f8f19532fca18b1ce6a1272564a9a0d66",
+   "speech_seconds": 20.72,
+   "chars_per_min": 246,
+   "start_s": 177.16
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/013.wav",
+   "source_sha256": "05e5aada53f3d0edbef111d738cb3739fb31529bb85a2ec3df531f16caa64ef8",
+   "speech_seconds": 5.94,
+   "chars_per_min": 232,
+   "start_s": 198.58
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/014.wav",
+   "source_sha256": "cf005adc6f541ca73dd5cee8287ef28d9dae77e81e5531cb38a2767c5e0094a6",
+   "speech_seconds": 23.28,
+   "chars_per_min": 250,
+   "start_s": 205.52
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/015.wav",
+   "source_sha256": "c62c74344feee71698ac647c6459f8495f874cb5095fbdc987b64e02c97b002f",
+   "speech_seconds": 15.76,
+   "chars_per_min": 221,
+   "start_s": 229.8
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/016.wav",
+   "source_sha256": "4f20d779e5d885e12931f520940923d513ebd83e7e949a48aaca32287cd613e9",
+   "speech_seconds": 16.98,
+   "chars_per_min": 258,
+   "start_s": 246.56
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/017.wav",
+   "source_sha256": "1978aad2c11e56dce60ac691848f802c346079f522f892ea00481d4e9ff8ef4d",
+   "speech_seconds": 21.64,
+   "chars_per_min": 255,
+   "start_s": 264.54
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/018.wav",
+   "source_sha256": "f84e2147eb4e7d34982ec998dfa630d5d7337500a1f037ecbe8a48d06c14f2c9",
+   "speech_seconds": 12.78,
+   "chars_per_min": 244,
+   "start_s": 286.88
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/019.wav",
+   "source_sha256": "2821e25d86455a9a21f4f4fa01e0af81edf791938e53465eeacb15b45610e1d6",
+   "speech_seconds": 22.54,
+   "chars_per_min": 264,
+   "start_s": 300.66
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/020.wav",
+   "source_sha256": "f68279e8b95ed28ca5594cd48a82f2a9b2d53adb4e1853c24a3c833aa5a4e2c6",
+   "speech_seconds": 15.76,
+   "chars_per_min": 244,
+   "start_s": 324.2
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/021.wav",
+   "source_sha256": "7df4566410ae6dd7b3e3c4aa14a1914e2c7be7954dffa33c67e172ef5a83fea6",
+   "speech_seconds": 21.18,
+   "chars_per_min": 249,
+   "start_s": 341.26
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/022.wav",
+   "source_sha256": "e113038624dbc00b6adf228b3a6040ea9d1da78c87611a3414775f1db65577cf",
+   "speech_seconds": 22.58,
+   "chars_per_min": 236,
+   "start_s": 363.44
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/023.wav",
+   "source_sha256": "107dfd16dc6b20b2689f40fd42064a816e3c8e583d07c8b908e73d5fb615660e",
+   "speech_seconds": 22.46,
+   "chars_per_min": 270,
+   "start_s": 387.02
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/024.wav",
+   "source_sha256": "6dd1a825953567d3b194f281db9c51ae7ef6f934f0cd606dd7c9c3208d0df17f",
+   "speech_seconds": 24.0,
+   "chars_per_min": 255,
+   "start_s": 410.48
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/025.wav",
+   "source_sha256": "082ce3e4dceb74cf4a4c4825b0c8f1d5a72217ad22c48bd28d8cc961845b48c6",
+   "speech_seconds": 19.14,
+   "chars_per_min": 257,
+   "start_s": 435.48
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/026.wav",
+   "source_sha256": "ada92af42757d0501fb0ced869e2636d1af3eb3d23b55b4876712e193bd91949",
+   "speech_seconds": 16.24,
+   "chars_per_min": 262,
+   "start_s": 455.32
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/027.wav",
+   "source_sha256": "b8657b804c8a7008a72ba315f7e49be0fa19055e0f2977e8cd1649df30985d65",
+   "speech_seconds": 23.52,
+   "chars_per_min": 245,
+   "start_s": 472.56
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/028.wav",
+   "source_sha256": "98be5566b3da99e580a972499fcd7e7344426b861c2bcd0d90bb35b4944b05f1",
+   "speech_seconds": 8.76,
+   "chars_per_min": 247,
+   "start_s": 496.78
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/029.wav",
+   "source_sha256": "efb82c02f246fd01905d1c0a95d684b6a079181d6db5ec88f048c59320a8d37e",
+   "speech_seconds": 9.96,
+   "chars_per_min": 235,
+   "start_s": 506.54
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/030.wav",
+   "source_sha256": "52940f87bad1da9e22908133224cf76a350ce1f10cb9df4b1904a5978d787e1d",
+   "speech_seconds": 22.3,
+   "chars_per_min": 277,
+   "start_s": 517.5
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/031.wav",
+   "source_sha256": "28de589b9380dfcee2f233d6403868552d68d7d3c850dced43e673b702ab89fd",
+   "speech_seconds": 6.76,
+   "chars_per_min": 240,
+   "start_s": 540.5
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/032.wav",
+   "source_sha256": "9fb617916fa83b324d6629b4e048b7e91a75fa53d933efe5abbfece2061587aa",
+   "speech_seconds": 5.94,
+   "chars_per_min": 232,
+   "start_s": 550.06
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/033.wav",
+   "source_sha256": "c9edc87165c46231aaa2ce68a199a1d2195e6b726562cdf75f9e14a5627f812a",
+   "speech_seconds": 9.24,
+   "chars_per_min": 214,
+   "start_s": 558.2
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/034.wav",
+   "source_sha256": "125fdda2396a59775a2fdb064e6607d224ea97fd67e69fd84464c9411822abdc",
+   "speech_seconds": 5.9,
+   "chars_per_min": 214,
+   "start_s": 569.64
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/035.wav",
+   "source_sha256": "5d534980d08ae2a5dec3ac702b68e3a996fb56364070d18ef565368c243d69cd",
+   "speech_seconds": 15.74,
+   "chars_per_min": 229,
+   "start_s": 579.29
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/036.wav",
+   "source_sha256": "6b4843f0761ee483b3eb7ddd7a618d66f027c22866d52b30b057fadd63b981d8",
+   "speech_seconds": 2.04,
+   "chars_per_min": 206,
+   "start_s": 598.78
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/037.wav",
+   "source_sha256": "4ced3a1dc08bbcbd083a725d5398772301d6994ea6c381482043c1bf6e0a0057",
+   "speech_seconds": 13.12,
+   "chars_per_min": 238,
+   "start_s": 604.57
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/038.wav",
+   "source_sha256": "027f444850913d95f5cf101d4f24c945bb233c29d31832e117285b77a1a090ba",
+   "speech_seconds": 4.04,
+   "chars_per_min": 223,
+   "start_s": 621.44
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/039.wav",
+   "source_sha256": "919bb330ec9db5076d482d55bc21bb8682522ad8ac4f384d4217ef72704abfb7",
+   "speech_seconds": 7.68,
+   "chars_per_min": 211,
+   "start_s": 629.23
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/040.wav",
+   "source_sha256": "3accdd6c3a9a1165359a92723942931dc6bbfca2e65585977c225fe01ef1e992",
+   "speech_seconds": 9.24,
+   "chars_per_min": 234,
+   "start_s": 640.66
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/041.wav",
+   "source_sha256": "224254ffccca8061b41a4ca2c548014eda194ca6187ffe97b7f992e0dfa1932f",
+   "speech_seconds": 7.52,
+   "chars_per_min": 215,
+   "start_s": 653.65
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/042.wav",
+   "source_sha256": "72ff2782f382fad79afd94062da3c712932d843784f9aafed496bfa6aa183e98",
+   "speech_seconds": 9.86,
+   "chars_per_min": 213,
+   "start_s": 664.92
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/043.wav",
+   "source_sha256": "1b2fabb401830b6fd3f3460369bca8915ba4d9f672606cd397ae8ebd1f424303",
+   "speech_seconds": 4.06,
+   "chars_per_min": 236,
+   "start_s": 678.53
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/044.wav",
+   "source_sha256": "a9780987b51a64183fb669693ffc4f52ec51b7831b3dd890cb0ba19b44dca212",
+   "speech_seconds": 11.54,
+   "chars_per_min": 198,
+   "start_s": 686.34
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/045.wav",
+   "source_sha256": "a073d6594d02ec5390b978274c414e93cc04b69db5cdd76b7f2350a6f72301ed",
+   "speech_seconds": 9.24,
+   "chars_per_min": 221,
+   "start_s": 701.63
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/046.wav",
+   "source_sha256": "fa6c86e5c172f461a635da8c4b62b907c491df81d25b1f76d0651915c0f65675",
+   "speech_seconds": 3.26,
+   "chars_per_min": 221,
+   "start_s": 714.62
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/047.wav",
+   "source_sha256": "b24cf98fbfc9f26aa1cc51c901af1c6ad675d6303584b05ee9ef313e20b2f0bc",
+   "speech_seconds": 3.28,
+   "chars_per_min": 220,
+   "start_s": 721.63
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/048.wav",
+   "source_sha256": "1c51a55cffbd4871ed042a86df3f81073a8e688c15f8a5b5a6779ba51103d457",
+   "speech_seconds": 3.86,
+   "chars_per_min": 218,
+   "start_s": 728.66
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/049.wav",
+   "source_sha256": "6d2afb2ae063079c7ffb7b569f86c75264305b7705a2fdc411781e939305426c",
+   "speech_seconds": 4.28,
+   "chars_per_min": 210,
+   "start_s": 736.27
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/050.wav",
+   "source_sha256": "e062b8a17d08d8fd4573ff621f0d8240c091e1d058a273d93fb545d18324de08",
+   "speech_seconds": 3.2,
+   "chars_per_min": 244,
+   "start_s": 744.3
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/051.wav",
+   "source_sha256": "b098077adfeea90af7044e26d114eb7ed53a9ea828e336a80df78db52d1d349f",
+   "speech_seconds": 2.34,
+   "chars_per_min": 179,
+   "start_s": 751.25
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/052.wav",
+   "source_sha256": "27127d65a015fbf8de9ad4b0ed77f6042dd0395e85b50a841f108447a373508c",
+   "speech_seconds": 4.46,
+   "chars_per_min": 215,
+   "start_s": 757.34
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/053.wav",
+   "source_sha256": "b89e27af3363897d943d195ffb2d5bf055e754092a77d7fcd2b752926677017b",
+   "speech_seconds": 3.04,
+   "chars_per_min": 217,
+   "start_s": 765.55
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/054.wav",
+   "source_sha256": "0ba77b650387e3a9a44de32c03f5ab5eb61a7bcc47f3a15d47c0ae6caf1e637b",
+   "speech_seconds": 6.56,
+   "chars_per_min": 220,
+   "start_s": 772.34
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/055.wav",
+   "source_sha256": "0613f35b586795a315a0e15c298842e7ef3ed7e856a2396e7dae4f34a5d3fcef",
+   "speech_seconds": 5.96,
+   "chars_per_min": 181,
+   "start_s": 782.65
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/056.wav",
+   "source_sha256": "b3e0545c58f68ba2fcd443092c05da632dd605f557a1c2468908abe5af5292f1",
+   "speech_seconds": 5.16,
+   "chars_per_min": 221,
+   "start_s": 792.36
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/057.wav",
+   "source_sha256": "e5631928c72d67a81e3bde346d119bd14134259b32ee88873787d8cfb643f02c",
+   "speech_seconds": 2.48,
+   "chars_per_min": 194,
+   "start_s": 801.27
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/058.wav",
+   "source_sha256": "dc7312d9a393e4f7aaf0743fc6dd9ff8decdf821212fdaea745e3ff82cf32c0e",
+   "speech_seconds": 3.4,
+   "chars_per_min": 176,
+   "start_s": 807.5
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/059.wav",
+   "source_sha256": "1018b52455b055e8a6f3520da5d92c95230668113c7e3465699f47ef29c0f1e5",
+   "speech_seconds": 1.46,
+   "chars_per_min": 205,
+   "start_s": 814.65
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/lecture-history-silkroad-01/老教授音/segments/060.wav",
+   "source_sha256": "9c5e9ff525dfb032139ecb8965d6fb5112d2742de5280ebeaa00fb1a56821093",
+   "speech_seconds": 0.76,
+   "chars_per_min": 158,
+   "start_s": 819.86
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

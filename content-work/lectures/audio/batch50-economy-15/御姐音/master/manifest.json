@@ -1,0 +1,347 @@
+{
+ "content_id": "batch50-economy-15",
+ "voice": "御姐音",
+ "script_sha256": "06f7ce96dc1b95a3f20893836c86a3380f9b146e0222b5bdfcffd498c27d5504",
+ "segments_total": 38,
+ "segments_missing": [],
+ "duration_seconds": 720.3,
+ "duration_minutes": 12.01,
+ "speech_seconds": 654.0,
+ "median_chars_per_min": 254,
+ "part_median_chars_per_min": {
+  "intro/narrate": 260,
+  "body/reveal": 270,
+  "fade/tender": 249,
+  "fade/fade": 240,
+  "body/curious": 284,
+  "intro/plain": 296,
+  "body/narrate": 252,
+  "intro/hook": 255,
+  "body/tender": 270
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -8.5,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 5.0,
+  "true_peak_dbtp": -11.7
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-economy-15/御姐音/master/batch50-economy-15-御姐音.wav",
+  "sha256": "0a513074fc2e20550c5570daf263433805aa0203001c7153f4e120625e8eaf3b"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-economy-15/御姐音/master/batch50-economy-15-御姐音.mp3",
+  "sha256": "12a353eabe02a8a4487bf5c924cbe1256e4e45efaf4ccbb1bbdae104387b05c5",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/001.wav",
+   "source_sha256": "2f7f929cc5098d269df95406e5ffc4cc3c128aa906ba057d859d74d6bc31ff5c",
+   "speech_seconds": 5.18,
+   "chars_per_min": 255,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/002.wav",
+   "source_sha256": "75aea8f3aca1a440363f5fe3c8ad37f9f5fc3f2b423e7acf4961cf02905127c0",
+   "speech_seconds": 16.8,
+   "chars_per_min": 296,
+   "start_s": 8.08
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/003.wav",
+   "source_sha256": "0cc2d33a116e3d2d189b772a8b88b67e7f8c775e390b64491f169490cc5d3f92",
+   "speech_seconds": 24.74,
+   "chars_per_min": 259,
+   "start_s": 25.88
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/004.wav",
+   "source_sha256": "5626c3661a37e9b03a9cc00794bbd710536eba9bf29f9183ef8c49d10df38252",
+   "speech_seconds": 18.98,
+   "chars_per_min": 262,
+   "start_s": 51.62
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/005.wav",
+   "source_sha256": "503413ea5dd2641ffa2aafc6123eef31d0e152403046a442de935262f3af5e57",
+   "speech_seconds": 20.0,
+   "chars_per_min": 246,
+   "start_s": 72.4
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/006.wav",
+   "source_sha256": "76aa200ca3b81b89b4567ae1778abab48b4c5d305c4e5a74d3f9d3e0675d6a40",
+   "speech_seconds": 24.3,
+   "chars_per_min": 252,
+   "start_s": 93.7
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/007.wav",
+   "source_sha256": "2fbf057793dffdb90b28dfda3cf247b1209cea1e57f6bc898010d78c2efaf11c",
+   "speech_seconds": 19.68,
+   "chars_per_min": 256,
+   "start_s": 119.0
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/008.wav",
+   "source_sha256": "c32b042b4b970b7168c0906d732d9bd9dfa12fdfcd3e47421ea3bcd29d5f59b9",
+   "speech_seconds": 22.78,
+   "chars_per_min": 242,
+   "start_s": 139.68
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/009.wav",
+   "source_sha256": "5f0d230fc65bc4a294acb4ffbde8c1d790dc43ad0fee8cb318232c2db6ba0dbe",
+   "speech_seconds": 4.8,
+   "chars_per_min": 250,
+   "start_s": 163.16
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/010.wav",
+   "source_sha256": "27c1c3f61226d80210f4961fd160c7c180d775dec8d4b722d67727833e4e5802",
+   "speech_seconds": 19.8,
+   "chars_per_min": 273,
+   "start_s": 168.96
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/011.wav",
+   "source_sha256": "d54e79055c0a1e632532beba67bb6b293027ef5d46eabef4c4422c8a00d9252e",
+   "speech_seconds": 22.48,
+   "chars_per_min": 283,
+   "start_s": 189.76
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/012.wav",
+   "source_sha256": "4960ee2c1ed2dbe88e7eacc80027552761d5fffd2d86c0d3dccc3fd7eb30944e",
+   "speech_seconds": 21.9,
+   "chars_per_min": 258,
+   "start_s": 213.54
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/013.wav",
+   "source_sha256": "e7141af98ae57614773f165c103d2593302148fd25987dc568b9e8eeebe757ef",
+   "speech_seconds": 19.06,
+   "chars_per_min": 277,
+   "start_s": 236.44
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/014.wav",
+   "source_sha256": "19d11a92733e47757e736f537edf12baaa64aac1d21f442e86f7211bcc68e896",
+   "speech_seconds": 6.6,
+   "chars_per_min": 273,
+   "start_s": 256.2
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/015.wav",
+   "source_sha256": "8bab6303dd523eaaf4bc571fa6cf4721c9e3f8ccb9214fe06eb2c566e60ecc4d",
+   "speech_seconds": 23.1,
+   "chars_per_min": 260,
+   "start_s": 263.8
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/016.wav",
+   "source_sha256": "8c9d8df7803e68e6844901a1152598b93ad15b395f66a509ab4ace9b552e36d6",
+   "speech_seconds": 6.04,
+   "chars_per_min": 228,
+   "start_s": 287.6
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/017.wav",
+   "source_sha256": "0adf275ce41f346f8ae37f05360f9f819e90d6f629772395d60dc7d8ab024a03",
+   "speech_seconds": 19.4,
+   "chars_per_min": 309,
+   "start_s": 294.64
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/018.wav",
+   "source_sha256": "9ca8551a09776c669344956ad8e00fb0103713ab03f5584027c5e5dcd2a63609",
+   "speech_seconds": 4.06,
+   "chars_per_min": 251,
+   "start_s": 314.74
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/019.wav",
+   "source_sha256": "83341729305e45bb48904db8bab99742d7d6d6dd3b7eba042294c7db882bed81",
+   "speech_seconds": 23.28,
+   "chars_per_min": 255,
+   "start_s": 319.8
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/020.wav",
+   "source_sha256": "9b72ea7a61224756390043bf1534423f525fd29989ecb67a7dbe9c824ed0154e",
+   "speech_seconds": 23.28,
+   "chars_per_min": 263,
+   "start_s": 344.08
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/021.wav",
+   "source_sha256": "f1133c9b79028edc67d23969cafd70e1550141367c7bbd008773eea11fd59837",
+   "speech_seconds": 21.36,
+   "chars_per_min": 270,
+   "start_s": 368.66
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/022.wav",
+   "source_sha256": "8a50c0a1212905090f9e3ee754a83cf9aa59561c4eed107c4dfdc8d53c620b4c",
+   "speech_seconds": 23.34,
+   "chars_per_min": 262,
+   "start_s": 391.12
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/023.wav",
+   "source_sha256": "164617872b6d9ee46c8973b0eff585adc8f7aafc0d21c9d45343032552738e35",
+   "speech_seconds": 20.92,
+   "chars_per_min": 258,
+   "start_s": 415.46
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/024.wav",
+   "source_sha256": "467b9d7e6523cb2da85876d2a404d0ecce96fdc3259bfbfe3feb2cf7c2122295",
+   "speech_seconds": 19.98,
+   "chars_per_min": 294,
+   "start_s": 437.38
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/025.wav",
+   "source_sha256": "b244205793f518d67a59c9c35f5a7058edacda160c65396749f947388fc8b84b",
+   "speech_seconds": 4.54,
+   "chars_per_min": 238,
+   "start_s": 458.06
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/026.wav",
+   "source_sha256": "680158bc1c37bac6e65668281e82420f53f263b752859d3b0fcdde83fcf08c3c",
+   "speech_seconds": 21.7,
+   "chars_per_min": 243,
+   "start_s": 463.6
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/027.wav",
+   "source_sha256": "412a1e555a1b910dcab66d37631a9ac79bea61aeb207de04d88d6ebfb623902c",
+   "speech_seconds": 6.42,
+   "chars_per_min": 243,
+   "start_s": 486.0
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/028.wav",
+   "source_sha256": "25822497ce23d73b7937fa5a8c0257c180291fc19e45d212c1167a95973db35f",
+   "speech_seconds": 26.46,
+   "chars_per_min": 238,
+   "start_s": 493.42
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/029.wav",
+   "source_sha256": "05b92fc77db96367b2257959bd0680973bceed1c75ada1dfcc28be5e8920c32a",
+   "speech_seconds": 16.18,
+   "chars_per_min": 245,
+   "start_s": 522.68
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/030.wav",
+   "source_sha256": "d13db422387ee083afffed27657cefd58b1d24c21bae409ffe8375547fc797f4",
+   "speech_seconds": 16.36,
+   "chars_per_min": 253,
+   "start_s": 541.06
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/031.wav",
+   "source_sha256": "61bd9530d02dbe59b8edaedd0ab5ebf55b149644eb2f8266258b82f490c08ee2",
+   "speech_seconds": 15.7,
+   "chars_per_min": 241,
+   "start_s": 559.62
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/032.wav",
+   "source_sha256": "97f36ad341230729ac4a65e925b1bf786c13e70f6df64d7214e7e8938ccd4356",
+   "speech_seconds": 16.34,
+   "chars_per_min": 246,
+   "start_s": 579.07
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/033.wav",
+   "source_sha256": "3e2ee82cd72577b81c996cdc8a0683d97a49b226b7accc4bb8aec1c5f9bf7423",
+   "speech_seconds": 17.42,
+   "chars_per_min": 255,
+   "start_s": 599.16
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/034.wav",
+   "source_sha256": "686f13c67095df0fcb0374aa45fe6040969307e37d84f4e3afb836ae1ba74fd8",
+   "speech_seconds": 15.58,
+   "chars_per_min": 223,
+   "start_s": 620.33
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/035.wav",
+   "source_sha256": "ea9774f38c052077ec402332e3f602d34b5179487cb4f16bb9e6b4cf172da877",
+   "speech_seconds": 21.22,
+   "chars_per_min": 238,
+   "start_s": 639.66
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/036.wav",
+   "source_sha256": "dabeae9eca5e982ac70c865a5b42f5eac0b544a53c7e1b3c528593c3602a0d2b",
+   "speech_seconds": 14.96,
+   "chars_per_min": 241,
+   "start_s": 664.63
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/037.wav",
+   "source_sha256": "34fdac93ce6f7a283724d9e6f8122f6328c531e8c00e36700f4af79647cb15a5",
+   "speech_seconds": 14.1,
+   "chars_per_min": 230,
+   "start_s": 683.34
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-economy-15/御姐音/segments/038.wav",
+   "source_sha256": "3869dab8e852ce5b6bf84ed60d953d5d771b5b6d45b1aa62f7af21b14bc5aba3",
+   "speech_seconds": 15.12,
+   "chars_per_min": 226,
+   "start_s": 701.19
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

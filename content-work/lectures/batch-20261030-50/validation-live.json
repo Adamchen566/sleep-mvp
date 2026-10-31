@@ -1,15 +1,10 @@
 {
-  "finished_fields": 21,
-  "short_scripts": 21,
+  "finished_fields": 25,
+  "short_scripts": 25,
   "completed_long_scripts": 10,
-  "scripts": 31,
-  "han_chars_total": 163675,
-  "missing_fields": [
-    "technology",
-    "transport",
-    "aerospace",
-    "journey"
-  ],
+  "scripts": 35,
+  "han_chars_total": 174832,
+  "missing_fields": [],
   "failed": [],
   "rows": [
     {
@@ -199,6 +194,34 @@
       "field": "agriculture",
       "target_minutes": 15,
       "han_chars": 2796,
+      "issues": []
+    },
+    {
+      "id": "batch50-technology-15",
+      "field": "technology",
+      "target_minutes": 15,
+      "han_chars": 2804,
+      "issues": []
+    },
+    {
+      "id": "batch50-transport-15",
+      "field": "transport",
+      "target_minutes": 15,
+      "han_chars": 2790,
+      "issues": []
+    },
+    {
+      "id": "batch50-aerospace-15-v2",
+      "field": "aerospace",
+      "target_minutes": 15,
+      "han_chars": 2798,
+      "issues": []
+    },
+    {
+      "id": "batch50-journey-15",
+      "field": "journey",
+      "target_minutes": 15,
+      "han_chars": 2765,
       "issues": []
     },
     {

@@ -1,0 +1,518 @@
+{
+ "content_id": "story-mystery-snow-watch-01",
+ "voice": "御姐音",
+ "script_sha256": "c1cbc5c41f56a6019b0d7715bdb8cd308952b59dd07f835b2a012d31f8b2ae38",
+ "segments_total": 59,
+ "segments_missing": [],
+ "duration_seconds": 677.4,
+ "duration_minutes": 11.29,
+ "speech_seconds": 558.5,
+ "median_chars_per_min": 240,
+ "part_median_chars_per_min": {
+  "intro/narrate": 238,
+  "body/reveal": 224,
+  "fade/tender": 228,
+  "fade/fade": 234,
+  "body/curious": 258,
+  "intro/plain": 269,
+  "intro/tense": 248,
+  "body/narrate": 240,
+  "intro/hook": 250,
+  "body/tense": 255,
+  "body/elder": 247,
+  "body/chat": 230
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -8.2,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 5.5,
+  "true_peak_dbtp": -11.7
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/story-mystery-snow-watch-01/御姐音/master/story-mystery-snow-watch-01-御姐音.wav",
+  "sha256": "d9e47fa7b4561355879976e84330305700839bc0002abdadfab83f3c08d8c81e"
+ },
+ "distribution": {
+  "path": "lectures/audio/story-mystery-snow-watch-01/御姐音/master/story-mystery-snow-watch-01-御姐音.mp3",
+  "sha256": "893bbc2bccd93282fbee09ac3bc9f51735b1a9c838e1e7eb4a595fde3aef5582",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/001.wav",
+   "source_sha256": "f7f49a6f6694b7a29d9ec46dbd4ef51003ce14869ef36c6c40c3e7cf6764bf81",
+   "speech_seconds": 5.28,
+   "chars_per_min": 250,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/002.wav",
+   "source_sha256": "fe33f6df1608d6f8cb40c3d481c9fe68f47fd0393057fe6dd9e7aa30ed3ce3a5",
+   "speech_seconds": 8.24,
+   "chars_per_min": 269,
+   "start_s": 8.18
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/003.wav",
+   "source_sha256": "076121dc85d0014d0d379e527693968ef9137774d44096ff98b554fdbc92ea18",
+   "speech_seconds": 14.58,
+   "chars_per_min": 226,
+   "start_s": 17.42
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/004.wav",
+   "source_sha256": "a87e65cc6e179497c63de4f8f5b518fdeefd1e02172ba449702567b5f5d9d328",
+   "speech_seconds": 6.28,
+   "chars_per_min": 248,
+   "start_s": 33.0
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/005.wav",
+   "source_sha256": "73b37a29bdf93558a3df36bd95231cc4a0d823544f5fe43b1821f29fe6357b55",
+   "speech_seconds": 8.18,
+   "chars_per_min": 249,
+   "start_s": 40.58
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/006.wav",
+   "source_sha256": "64e55805fd80f9d75405a621f217daca446a39e65eb2fa71c5992dda2d5094e3",
+   "speech_seconds": 4.46,
+   "chars_per_min": 283,
+   "start_s": 50.56
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/007.wav",
+   "source_sha256": "52f81d58272c18ed005ad47da8cb5254d2510240e0196ea7f49fb547db1004bf",
+   "speech_seconds": 11.24,
+   "chars_per_min": 240,
+   "start_s": 56.02
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/008.wav",
+   "source_sha256": "675e17d6b41c05a0887c615d2ff1abd235aba7f928f45f41d5a396d6aba1e10e",
+   "speech_seconds": 3.62,
+   "chars_per_min": 215,
+   "start_s": 68.26
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/009.wav",
+   "source_sha256": "5f27f0bacf114433fb9248f8d0ceb3cd7791fd2bad3cec87f0b1e0a8a1c69b84",
+   "speech_seconds": 15.72,
+   "chars_per_min": 240,
+   "start_s": 72.88
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/010.wav",
+   "source_sha256": "c8d8e0c541879745ce8761c9f1e0c48448cd80d0c41596f132e8938e2d59cfde",
+   "speech_seconds": 12.16,
+   "chars_per_min": 242,
+   "start_s": 89.6
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/011.wav",
+   "source_sha256": "eef21abbe072ac112b785dba81484b43ffb90681188b35f606bdda4d55245537",
+   "speech_seconds": 8.54,
+   "chars_per_min": 204,
+   "start_s": 102.76
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/012.wav",
+   "source_sha256": "bd18f3caf39de2cf5fca64bfa7ba00db80af24a3dc781e21ff256a210088600f",
+   "speech_seconds": 13.84,
+   "chars_per_min": 264,
+   "start_s": 112.3
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/013.wav",
+   "source_sha256": "6dda9de2494a4785f96c2bff862143edfc8870f12517c17035f41a9ae1e8c95c",
+   "speech_seconds": 11.2,
+   "chars_per_min": 246,
+   "start_s": 127.44
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/014.wav",
+   "source_sha256": "dbb2c51f4c1dea2ca0c00df6f0b2cc9b09acea4d27478bb135bbb24906f7a320",
+   "speech_seconds": 3.22,
+   "chars_per_min": 205,
+   "start_s": 139.64
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/015.wav",
+   "source_sha256": "63f87a57357789c61ad2177583e1a70289c287edaa0b5f0532956882214b9278",
+   "speech_seconds": 21.2,
+   "chars_per_min": 249,
+   "start_s": 143.66
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/016.wav",
+   "source_sha256": "5b2b125a5fabdcfa44de2fa26b26c81f794db397b2b0de93355fc38f5bfbe6b8",
+   "speech_seconds": 13.86,
+   "chars_per_min": 229,
+   "start_s": 165.86
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/017.wav",
+   "source_sha256": "e86c5a3315dfd581d6331fbbbdf9daf902a85a356f3a0b18aeb7a387dcffbb83",
+   "speech_seconds": 10.08,
+   "chars_per_min": 250,
+   "start_s": 180.72
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/018.wav",
+   "source_sha256": "9ef48e6051ad14ee53f826bdc876977c45f087491c98345ac353648233533653",
+   "speech_seconds": 10.18,
+   "chars_per_min": 236,
+   "start_s": 191.8
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/019.wav",
+   "source_sha256": "8305441bd4dae17fa9cd63751ed193fa5b8896d561807dd011191d32a1ae0250",
+   "speech_seconds": 11.42,
+   "chars_per_min": 236,
+   "start_s": 202.98
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/020.wav",
+   "source_sha256": "d7f1cd952dbadbd761e7c7cfde1632230a2f0cbb8b15286b2fea42f32072d2b9",
+   "speech_seconds": 7.38,
+   "chars_per_min": 236,
+   "start_s": 215.4
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/021.wav",
+   "source_sha256": "57c325c73ac0e84b892f238d6bbf9787e08b9dcfeac4b8653296b41e8e15f33d",
+   "speech_seconds": 14.58,
+   "chars_per_min": 255,
+   "start_s": 223.78
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/022.wav",
+   "source_sha256": "b7974a69b04c9dda67652ecc0d359478a9ac67e800770c8551968c78176bdabd",
+   "speech_seconds": 5.64,
+   "chars_per_min": 245,
+   "start_s": 239.36
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/023.wav",
+   "source_sha256": "0c8de15a738bf22118bd5fa8c32339fe36a39bbdab14b81edf7e81e2ac7edb48",
+   "speech_seconds": 6.32,
+   "chars_per_min": 247,
+   "start_s": 246.0
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/024.wav",
+   "source_sha256": "cb36320ed6098234fd3fe5d0d7c0e1c31760a5b5f3521dc5937b7c76b6cfa8cf",
+   "speech_seconds": 9.34,
+   "chars_per_min": 238,
+   "start_s": 253.32
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/025.wav",
+   "source_sha256": "cb963260b22a1b42cf9f4120ebdc83fab7bfebbd8a1618ffa25b2de4de764e7f",
+   "speech_seconds": 13.4,
+   "chars_per_min": 246,
+   "start_s": 263.66
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/026.wav",
+   "source_sha256": "d1072381c006cd8f324f10bd39652b5e86617ae920a2dba7d53756929965b933",
+   "speech_seconds": 4.66,
+   "chars_per_min": 245,
+   "start_s": 278.06
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/027.wav",
+   "source_sha256": "c9db1c79baf55851ab29966f6abf6a7b3a331f47debc6ca07f5342d325e5c9ea",
+   "speech_seconds": 13.18,
+   "chars_per_min": 246,
+   "start_s": 283.72
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/028.wav",
+   "source_sha256": "54a76792e561c84b19b8f241583f91f04249ad0b73274e6557b495ddc5e7ceca",
+   "speech_seconds": 5.42,
+   "chars_per_min": 232,
+   "start_s": 298.2
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/029.wav",
+   "source_sha256": "ef2e29a477cda3b9332f23223278630a5ec3fb7cea526adffcdf56f6a9fceb54",
+   "speech_seconds": 10.46,
+   "chars_per_min": 247,
+   "start_s": 304.62
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/030.wav",
+   "source_sha256": "4459398f72be088ef75fc64af19cb64bc37738b4341b4ab7691d6e70abaf677f",
+   "speech_seconds": 12.46,
+   "chars_per_min": 236,
+   "start_s": 316.08
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/031.wav",
+   "source_sha256": "f20cdfd772b8fe317e28cb90979510c57f562f3c3e22a53b865f15720f282f9d",
+   "speech_seconds": 3.32,
+   "chars_per_min": 235,
+   "start_s": 329.54
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/032.wav",
+   "source_sha256": "ec45fdf6ef3353a04c2e5daffcb1f71a32a8708d87bf97dce9f11b42dc5d71bf",
+   "speech_seconds": 12.82,
+   "chars_per_min": 257,
+   "start_s": 333.86
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/033.wav",
+   "source_sha256": "fc0fc21400d01c2d8a28eb3f754a5532d52193dd22a8b26d5dd99fe781edd4a9",
+   "speech_seconds": 15.94,
+   "chars_per_min": 233,
+   "start_s": 347.68
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/034.wav",
+   "source_sha256": "c7b1efc63b3efba041581e356cc0896501be93fbdbedf5bf8d8bce14b4d3bbe8",
+   "speech_seconds": 12.3,
+   "chars_per_min": 249,
+   "start_s": 364.62
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/035.wav",
+   "source_sha256": "cddacd58440d4a9016577f927b11030e31e92a46056aabc4ac4ae76d3ddcece5",
+   "speech_seconds": 2.88,
+   "chars_per_min": 229,
+   "start_s": 377.92
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/036.wav",
+   "source_sha256": "6a334b69e532bfd7c3a843a63fafa42ae8887d1e69148d17932500709a151bd9",
+   "speech_seconds": 23.44,
+   "chars_per_min": 243,
+   "start_s": 381.6
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/037.wav",
+   "source_sha256": "4ed128a8293343746154a0fa0c5c3478c7f617aa4e288b78abe527199e240e3c",
+   "speech_seconds": 13.18,
+   "chars_per_min": 223,
+   "start_s": 406.04
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/038.wav",
+   "source_sha256": "7cd980a38d5fd0fe8b43096f09c7a910dc480d2ebb6705fd596e6612d4204029",
+   "speech_seconds": 10.7,
+   "chars_per_min": 224,
+   "start_s": 420.22
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/039.wav",
+   "source_sha256": "041a806c74b1b7213feb1cc77e3dac66b1632cb2dbf63c5ab49a33ad41591518",
+   "speech_seconds": 8.74,
+   "chars_per_min": 240,
+   "start_s": 433.72
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/040.wav",
+   "source_sha256": "a15bc294c5ca06f73830cc6616a4b1510479cafa8bc76e4fb7a85a5ac0dc7666",
+   "speech_seconds": 10.5,
+   "chars_per_min": 217,
+   "start_s": 444.66
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/041.wav",
+   "source_sha256": "705c9b4e4e0ee6b34a6acde0100806d5dfcc296105b52cd3ed71f2e5e308ba84",
+   "speech_seconds": 12.38,
+   "chars_per_min": 233,
+   "start_s": 457.36
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/042.wav",
+   "source_sha256": "8a501869967e39e3d7439312978af74223763c7bac8a0e698110a10ebee6ab67",
+   "speech_seconds": 9.3,
+   "chars_per_min": 245,
+   "start_s": 473.49
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/043.wav",
+   "source_sha256": "e5797fed84ca4d9cfd8fc40c73e42640e7230e94ddf3bef3f098a877bc91ea90",
+   "speech_seconds": 3.76,
+   "chars_per_min": 255,
+   "start_s": 486.54
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/044.wav",
+   "source_sha256": "829a898a94bf1cd4d05abd1573dc83d3867b757d0bfd0fce1ab7d85267cca07c",
+   "speech_seconds": 13.82,
+   "chars_per_min": 234,
+   "start_s": 494.05
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/045.wav",
+   "source_sha256": "e20a5cc1e9628249a8fb980251415fb929c83cd6efc53d918e6cae4fd7f12262",
+   "speech_seconds": 8.2,
+   "chars_per_min": 256,
+   "start_s": 511.62
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/046.wav",
+   "source_sha256": "c6ed31892d3bb89c33354488550edac59a57a02ddc25576a961a4a95f78aed2c",
+   "speech_seconds": 10.44,
+   "chars_per_min": 230,
+   "start_s": 523.57
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/047.wav",
+   "source_sha256": "e2b415f7ce9215c0b7f92b9b81cce8071181dd0b747acfbc1d3a1fc472670f70",
+   "speech_seconds": 10.22,
+   "chars_per_min": 223,
+   "start_s": 537.76
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/048.wav",
+   "source_sha256": "e4aa5c1afc8456470f05e6a262377244dca746b463dc7a7bd92189e1393b9b5d",
+   "speech_seconds": 7.1,
+   "chars_per_min": 228,
+   "start_s": 551.73
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/049.wav",
+   "source_sha256": "2a190c2b77cc425f4fa8f8ddd2986b915aeb175f8532e2ca8b444b026f28612c",
+   "speech_seconds": 10.76,
+   "chars_per_min": 223,
+   "start_s": 562.58
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/050.wav",
+   "source_sha256": "1fd9009d433c6edbf72403e328d594e6375f0fff45cc218f17b5b92cd54c1880",
+   "speech_seconds": 9.26,
+   "chars_per_min": 201,
+   "start_s": 577.09
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/051.wav",
+   "source_sha256": "5da02dece7c81d7da348df35f3c31ee7857e7d7e9a5510cabcdd43e0e1fb99aa",
+   "speech_seconds": 6.14,
+   "chars_per_min": 264,
+   "start_s": 590.1
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/052.wav",
+   "source_sha256": "aaabf5882d710a1ffe6e0abbdb87b7c47dec64af43b6a60ea8fac5c7e0c8ebb3",
+   "speech_seconds": 3.38,
+   "chars_per_min": 231,
+   "start_s": 599.99
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/053.wav",
+   "source_sha256": "b251958075c4f7567276f2e7dafb16d5726bd1a128a6d5163f44700f8e3e9c97",
+   "speech_seconds": 19.52,
+   "chars_per_min": 252,
+   "start_s": 607.12
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/054.wav",
+   "source_sha256": "44ce24381eed7fb3afec86860a5a251d9b219cc3f7da3f08e1e5c5fbb5cef129",
+   "speech_seconds": 10.24,
+   "chars_per_min": 234,
+   "start_s": 630.39
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/055.wav",
+   "source_sha256": "5aca57a430b179e3e2e2554b69a49bb644a54fda9ec2a85d9743e4280ef34e93",
+   "speech_seconds": 1.52,
+   "chars_per_min": 276,
+   "start_s": 644.38
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/056.wav",
+   "source_sha256": "7a75ac4db9baf9c7fe4987b029d5bb5ada484c35d7824b510e1bbfab96666ad5",
+   "speech_seconds": 1.72,
+   "chars_per_min": 244,
+   "start_s": 649.65
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/057.wav",
+   "source_sha256": "8a7f2e048cb7da5a508c226b8a512a02337a1bdedce4a2dd688330a049b935a6",
+   "speech_seconds": 3.06,
+   "chars_per_min": 216,
+   "start_s": 655.12
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/058.wav",
+   "source_sha256": "a77689a77fc0a61cb036e8a0cd354919c6e7940a3e9548a3b7ac80721c052160",
+   "speech_seconds": 7.14,
+   "chars_per_min": 235,
+   "start_s": 661.93
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/story-mystery-snow-watch-01/御姐音/segments/059.wav",
+   "source_sha256": "38b9601203b62cb5d2256142cb290bf42eecce067b862dc5f7ba05b81bf51a1b",
+   "speech_seconds": 0.6,
+   "chars_per_min": 200,
+   "start_s": 672.82
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

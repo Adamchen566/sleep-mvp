@@ -1,0 +1,44 @@
+[
+  {
+    "content_id": "batch50-journey-15",
+    "title": "闭馆后的博物馆长廊",
+    "kind": "journey",
+    "field": "journey",
+    "field_label": "Z 慢旅行",
+    "clc": "Z",
+    "clc_name": "特色",
+    "genre": "想象旅行",
+    "series": "慢旅行",
+    "target_minutes": 15,
+    "script_path": "scripts/Z-特色/慢旅行/batch50-journey-15.txt",
+    "review_path": "scripts/Z-特色/慢旅行/batch50-journey-15.review.md",
+    "han_chars": 2765,
+    "estimated_minutes": 14.87,
+    "estimate_note": "净汉字排除三段结构标记，按整体186汉字/分钟粗估；渐弱增加自然停顿，实际时长待合成验证。",
+    "hook_first_sentence": "闭馆后的博物馆里，展柜中的小船都停好了，长廊尽头却还有一只在慢慢移动。",
+    "tags": [
+      "慢旅行",
+      "原创虚构",
+      "博物馆",
+      "长廊",
+      "纸船",
+      "夜间"
+    ],
+    "stimulation": 1,
+    "source_urls": [],
+    "status": "draft_awaiting_editorial_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创虚构，2026-10-31；使用Humanizer-zh审稿并完成作者自检，人工编辑审阅与试听待进行。",
+    "sha256": "d06f89eec9f455325290679360c5cd4295219db330b2571acb9f55bcd205fd2e",
+    "phase_han_chars": {
+      "入场": 193,
+      "主体": 1904,
+      "渐弱": 668
+    },
+    "fade_han_share": 0.2416,
+    "human_reviewer": null,
+    "human_review_date": null
+  }
+]

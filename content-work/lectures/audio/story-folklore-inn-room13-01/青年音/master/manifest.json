@@ -1,0 +1,1473 @@
+{
+ "content_id": "story-folklore-inn-room13-01",
+ "voice": "青年音",
+ "script_sha256": "ff7ee7e2f328f8813f6ce7e25b0e4e92dd765a0e8cb3976d6699b7cf1c239f05",
+ "segments_total": 176,
+ "segments_missing": [],
+ "duration_seconds": 1565.4,
+ "duration_minutes": 26.09,
+ "speech_seconds": 1206.4,
+ "median_chars_per_min": 240,
+ "part_median_chars_per_min": {
+  "body/letter": 241,
+  "intro/narrate": 251,
+  "body/reveal": 185,
+  "fade/tender": 146,
+  "fade/fade": 225,
+  "body/curious": 246,
+  "intro/plain": 286,
+  "intro/tender": 300,
+  "intro/hook": 263,
+  "body/narrate": 257,
+  "body/tense": 231,
+  "body/tender": 243,
+  "body/elder": 342,
+  "body/chat": 248
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -5.1,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 6.5,
+  "true_peak_dbtp": -7.5
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/story-folklore-inn-room13-01/青年音/master/story-folklore-inn-room13-01-青年音.wav",
+  "sha256": "ed0119afc54b1a701f8cf3d7df7a35883683a145540b939c8bac5a2faf2793f6"
+ },
+ "distribution": {
+  "path": "lectures/audio/story-folklore-inn-room13-01/青年音/master/story-folklore-inn-room13-01-青年音.mp3",
+  "sha256": "18e74184a600267d51c92fc4c70410d7c4146fc667ce4ba9fcc59533c1d8b7e6",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [
+  {
+   "id": "091",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/091.wav",
+   "source_sha256": "e1c490062b8d2da2d5ef9a98e0fd9fdbeb632dd8b08ca247d5277301c772a49c",
+   "speech_seconds": 4.1,
+   "chars_per_min": 176,
+   "start_s": 865.32,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 248
+  }
+ ],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/001.wav",
+   "source_sha256": "fea0be4d348a65e4288d16e97e4dbbde385fcce8206d802fd5669ebd93e907ca",
+   "speech_seconds": 7.08,
+   "chars_per_min": 263,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/002.wav",
+   "source_sha256": "4576a932fee9e1188d9fbef0f374357757f0f0f7511d2f985690325eb261ea35",
+   "speech_seconds": 9.86,
+   "chars_per_min": 286,
+   "start_s": 9.98
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/003.wav",
+   "source_sha256": "5732c6161c4bd44efa631437e029c9b28d3582d870e7c3ef8a0434e5b5cd52dd",
+   "speech_seconds": 11.74,
+   "chars_per_min": 261,
+   "start_s": 20.84
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/004.wav",
+   "source_sha256": "53d8f6584c6e9bc9dafcecdc0ffc6e35c824be9800c689a23b0e20c43feb446a",
+   "speech_seconds": 7.22,
+   "chars_per_min": 241,
+   "start_s": 33.58
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/005.wav",
+   "source_sha256": "eaf2167c73cf3128a456737da30eceaad16424605c9f13e11d196a481e9d94af",
+   "speech_seconds": 3.2,
+   "chars_per_min": 300,
+   "start_s": 41.8
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/006.wav",
+   "source_sha256": "b62cdf62c5a3053cadba25f61f360a2501e05b64c021dd6423ffe4324fc58ea2",
+   "speech_seconds": 3.94,
+   "chars_per_min": 259,
+   "start_s": 46.8
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/007.wav",
+   "source_sha256": "3dc50e8c1d07071a4f51d209ac7d2b068c1287eb3e84911ad4a1a94cc70a0de1",
+   "speech_seconds": 8.62,
+   "chars_per_min": 258,
+   "start_s": 51.74
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/008.wav",
+   "source_sha256": "7f44476cd2d873f98c844b8ba0699d884f2d9f6747b7883e9a874e9b49895d1f",
+   "speech_seconds": 23.44,
+   "chars_per_min": 264,
+   "start_s": 61.36
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/009.wav",
+   "source_sha256": "b74f9abe530ef3479b741ad0ec23b40b21635bc642df28dc627abad6a8ae0982",
+   "speech_seconds": 24.04,
+   "chars_per_min": 255,
+   "start_s": 85.8
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/010.wav",
+   "source_sha256": "c0270ace503113fde58a9179c5c58b4c63a187322a91b37aa1346a413e1d8a3c",
+   "speech_seconds": 5.86,
+   "chars_per_min": 235,
+   "start_s": 110.54
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/011.wav",
+   "source_sha256": "4754ead674918100514331e242aac075ae2299ecde1c6b196cbef7483c28b3d9",
+   "speech_seconds": 7.74,
+   "chars_per_min": 217,
+   "start_s": 117.4
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/012.wav",
+   "source_sha256": "dc1c4f70b232910ac2fd97184aba04e496408509fff82b0b00dd42d37c41b8f0",
+   "speech_seconds": 17.04,
+   "chars_per_min": 264,
+   "start_s": 126.14
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/013.wav",
+   "source_sha256": "7526285996f03bf874f4061fedc6f58c7a6332b33e94dc7cfbb14d395ea1466f",
+   "speech_seconds": 7.78,
+   "chars_per_min": 239,
+   "start_s": 144.18
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/014.wav",
+   "source_sha256": "c576c4416cc1b75ba2e67e09f765f76b4547168bfd254d4ddae40c8573b95e59",
+   "speech_seconds": 9.16,
+   "chars_per_min": 255,
+   "start_s": 153.86
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/015.wav",
+   "source_sha256": "cf210a8376c1ef9c62ff8c718f465cc6069f21eec99e5c0c374a0eac2d361e7c",
+   "speech_seconds": 13.52,
+   "chars_per_min": 257,
+   "start_s": 164.02
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/016.wav",
+   "source_sha256": "fb031b5053d9a596d09fcba72383eca88aadae8a81a6140774a1dd55e6d8a46f",
+   "speech_seconds": 3.74,
+   "chars_per_min": 273,
+   "start_s": 178.54
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/017.wav",
+   "source_sha256": "6a2a2a8275a914ab9da3bf6c3bd3714faeeb177334ed6fd7a00c173be32e299a",
+   "speech_seconds": 12.56,
+   "chars_per_min": 258,
+   "start_s": 183.28
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/018.wav",
+   "source_sha256": "13d1708bc2f6f4106fb2d3ba6454e8df9ab7d58c2c1caac076d033b0dda6f92d",
+   "speech_seconds": 3.14,
+   "chars_per_min": 229,
+   "start_s": 196.84
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/019.wav",
+   "source_sha256": "d89eb15f2e4e1317bfb55226bf18f1f03ce27bfabf5be8742512d3692564a6f1",
+   "speech_seconds": 14.1,
+   "chars_per_min": 226,
+   "start_s": 200.98
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/020.wav",
+   "source_sha256": "573bc62e11cf831a12f3219322873491db9a16c7610a44ce5f0461907c7d74a5",
+   "speech_seconds": 4.24,
+   "chars_per_min": 269,
+   "start_s": 216.08
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/021.wav",
+   "source_sha256": "60bbd7e369b297ba454dcf009f9436e3499aca1c0025f41227efaefb6e06c15c",
+   "speech_seconds": 13.7,
+   "chars_per_min": 241,
+   "start_s": 221.32
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/022.wav",
+   "source_sha256": "08f67e0d91294385a3b19096ca64eea8995bdffeb3c726e421e029fabffeef6d",
+   "speech_seconds": 3.62,
+   "chars_per_min": 282,
+   "start_s": 236.92
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/023.wav",
+   "source_sha256": "e6ac344b2ea5bef509ef9667616a1f6331080b7a9d67e7d79b40ebeb43f9ec2d",
+   "speech_seconds": 13.42,
+   "chars_per_min": 246,
+   "start_s": 241.54
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/024.wav",
+   "source_sha256": "dec097cc6797d81ac6b5444d3b46d947e02deaa8817a18c25529dd3440b92b56",
+   "speech_seconds": 18.56,
+   "chars_per_min": 272,
+   "start_s": 255.96
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/025.wav",
+   "source_sha256": "6ec85e659111c311b6f261505b4cc7493fe1275ecb4ab95b0a620017d9dd7854",
+   "speech_seconds": 5.14,
+   "chars_per_min": 245,
+   "start_s": 275.52
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/026.wav",
+   "source_sha256": "8b04793a8d81e67191332e2bb2ada6cfda2998ab62b6b2ba0e27460f5715c3f9",
+   "speech_seconds": 0.84,
+   "chars_per_min": 214,
+   "start_s": 281.66
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/027.wav",
+   "source_sha256": "115ed70c42a8f83b17d8fafeeb0a85074536d464064271ed0dff75061c1eb364",
+   "speech_seconds": 4.72,
+   "chars_per_min": 229,
+   "start_s": 283.3
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/028.wav",
+   "source_sha256": "e26f5b79ec5d22c7abc473563162de784b9905b1cb84818662a507896998d17a",
+   "speech_seconds": 2.98,
+   "chars_per_min": 242,
+   "start_s": 289.02
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/029.wav",
+   "source_sha256": "ce492d0a39c14c70914082568beb032c93d184aa8d4db44624b29e2549e5fda2",
+   "speech_seconds": 11.14,
+   "chars_per_min": 242,
+   "start_s": 293.0
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/030.wav",
+   "source_sha256": "826c3f60b64bbc8c729c58dda69348479542ce9473b2f6ef3ed29304aec76174",
+   "speech_seconds": 4.94,
+   "chars_per_min": 243,
+   "start_s": 305.14
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/031.wav",
+   "source_sha256": "6a5b32c4e9634be29fba6bde2933a42fbe04826a028a9d1e72d6f26a90765036",
+   "speech_seconds": 9.8,
+   "chars_per_min": 239,
+   "start_s": 311.38
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/032.wav",
+   "source_sha256": "59a948ced9c4532f095f677ec4eb4744077334a068db04ebb960cb2ccd125e73",
+   "speech_seconds": 3.58,
+   "chars_per_min": 251,
+   "start_s": 322.48
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/033.wav",
+   "source_sha256": "92e4b1a5a2b3c4144bebbff7f83678d3c1ff44865177e75c375d70dec6858cfd",
+   "speech_seconds": 20.16,
+   "chars_per_min": 283,
+   "start_s": 327.06
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/034.wav",
+   "source_sha256": "1d99bc71b84aa2209c93242f3c0defd948a990c64e43db0c8d1cccb03caee5e1",
+   "speech_seconds": 6.98,
+   "chars_per_min": 258,
+   "start_s": 347.92
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/035.wav",
+   "source_sha256": "bf638a1c97a0c855e9a8579b9150c5129bd38549e947db6754540cd060da76e7",
+   "speech_seconds": 9.58,
+   "chars_per_min": 251,
+   "start_s": 355.9
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/036.wav",
+   "source_sha256": "bb00e5611f92b01adf55ad8cc2bd9333e3341f4f9a929727853eb16aaba5495c",
+   "speech_seconds": 11.9,
+   "chars_per_min": 242,
+   "start_s": 366.48
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/037.wav",
+   "source_sha256": "09b2fb21ffcfa9dae7e5ce493f584c27106347f46270f6123529b24785d5c683",
+   "speech_seconds": 0.8,
+   "chars_per_min": 225,
+   "start_s": 379.38
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/038.wav",
+   "source_sha256": "fa7268c45ba6967e7fef13c85eac4bffcd3db918d9ab20eee8a3c4a0276df89c",
+   "speech_seconds": 6.46,
+   "chars_per_min": 260,
+   "start_s": 380.98
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/039.wav",
+   "source_sha256": "8bd698f843c13fcc787f55ad8554830cb695bcb57b382599318292d031743dfa",
+   "speech_seconds": 3.38,
+   "chars_per_min": 302,
+   "start_s": 388.44
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/040.wav",
+   "source_sha256": "c66f8d6dfef0812b9b38194711ffdfd2bdc4e940610281c17f7e93d6dc46d49a",
+   "speech_seconds": 0.64,
+   "chars_per_min": 188,
+   "start_s": 392.82
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/041.wav",
+   "source_sha256": "1d9967661ba3d28b1bd0219ae6c6a938f9b1ab2686298b5b5aa9384043cf10f9",
+   "speech_seconds": 4.48,
+   "chars_per_min": 214,
+   "start_s": 394.26
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/042.wav",
+   "source_sha256": "b42a4764c4e4220d709c970adb088408d794a5f8b9f1485807487fb4d32ffa2f",
+   "speech_seconds": 8.26,
+   "chars_per_min": 225,
+   "start_s": 399.74
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/043.wav",
+   "source_sha256": "c8cb4133c6e8edd867e05a67fd8e95216fc3a46fceb09d8ffba93c3d00cb1966",
+   "speech_seconds": 2.3,
+   "chars_per_min": 287,
+   "start_s": 409.0
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/044.wav",
+   "source_sha256": "fa33a7f5df191024a5c72a33390b1233a76e6bc930f9b7920ed1083d93a27681",
+   "speech_seconds": 0.66,
+   "chars_per_min": 182,
+   "start_s": 412.1
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/045.wav",
+   "source_sha256": "880e165fed6e11d0b46a3941778f7cd55738b3b6e6bca405382b954cc143fd4b",
+   "speech_seconds": 10.92,
+   "chars_per_min": 220,
+   "start_s": 413.56
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/046.wav",
+   "source_sha256": "8dab721061c20af8d01ecb2d982d86f2524927c66ffd633b5d3e8664143e37f8",
+   "speech_seconds": 3.68,
+   "chars_per_min": 293,
+   "start_s": 425.48
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/047.wav",
+   "source_sha256": "a186fcc56e63c5ff874bf19746c1f1fdb8ccd4a8686ee578a7eeb5f416e834d9",
+   "speech_seconds": 2.82,
+   "chars_per_min": 255,
+   "start_s": 430.16
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/048.wav",
+   "source_sha256": "bfdadc342d19267649d7fbdfc3870e0fd8d12addf31b80303a151c1f4c52a5f5",
+   "speech_seconds": 15.32,
+   "chars_per_min": 231,
+   "start_s": 433.98
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/049.wav",
+   "source_sha256": "ee138eed73b6a634d559b686e229bd13019de9fa2aa0822d9c4fb9805b2f1dde",
+   "speech_seconds": 9.42,
+   "chars_per_min": 255,
+   "start_s": 450.3
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/050.wav",
+   "source_sha256": "9c90b1086756e645c169f6b7079a451d1ccafee3857177938a0d96b30a58cdae",
+   "speech_seconds": 4.08,
+   "chars_per_min": 235,
+   "start_s": 460.72
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/051.wav",
+   "source_sha256": "60a2474f9201c701cbdde6eda357156e0466457408db386014705c806a5b6b0b",
+   "speech_seconds": 12.62,
+   "chars_per_min": 242,
+   "start_s": 465.8
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/052.wav",
+   "source_sha256": "a564c4f991746ce897530eb1bc3e06a64bdeff3c887531cc12a30bf53a538e4b",
+   "speech_seconds": 4.4,
+   "chars_per_min": 245,
+   "start_s": 479.72
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/053.wav",
+   "source_sha256": "9aab5c40a8adc368191060ff481cd9685a1333278a202198fce526aa7f9e6d42",
+   "speech_seconds": 0.82,
+   "chars_per_min": 146,
+   "start_s": 485.12
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/054.wav",
+   "source_sha256": "fe80a70fdcc9419ea7d3ba2256dc76f74e12c9a4bfe32fcbe3a34a00a369967d",
+   "speech_seconds": 0.96,
+   "chars_per_min": 313,
+   "start_s": 486.74
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/055.wav",
+   "source_sha256": "4bddedc8e1da147eabd7b7c6268a0ab9c39e69252e598b9e3b8f0a66351222d7",
+   "speech_seconds": 8.66,
+   "chars_per_min": 201,
+   "start_s": 488.5
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/056.wav",
+   "source_sha256": "269cfe67fa1e843610374d9f17c1cad8e4bc792acb4f5fa7f6d1a125b533eb3b",
+   "speech_seconds": 2.02,
+   "chars_per_min": 267,
+   "start_s": 498.16
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/057.wav",
+   "source_sha256": "abb65a9e05d772445219f5571e4be76a481db932444dfb4e78598cd4bc476224",
+   "speech_seconds": 15.12,
+   "chars_per_min": 262,
+   "start_s": 500.98
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/058.wav",
+   "source_sha256": "8e90519f663a9199dda6383d5a40c7881a432b51558f41e80e1209a9ec3e239b",
+   "speech_seconds": 6.28,
+   "chars_per_min": 220,
+   "start_s": 517.1
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/059.wav",
+   "source_sha256": "76fab94b00338492d59dda879c57d5c581ce9e75c819344c17a36e8a860326ac",
+   "speech_seconds": 2.54,
+   "chars_per_min": 260,
+   "start_s": 524.68
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/060.wav",
+   "source_sha256": "51fe81b8326bdf9a6d4d96139743f5cb0b429fd4c230aea9902c44c26993ad03",
+   "speech_seconds": 12.92,
+   "chars_per_min": 204,
+   "start_s": 528.02
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/061.wav",
+   "source_sha256": "d7528dfe9a0378a7d5e03186cf47bd4806896e39a40bf5e0631491cc4f1df228",
+   "speech_seconds": 2.0,
+   "chars_per_min": 240,
+   "start_s": 541.94
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/062.wav",
+   "source_sha256": "2b41deb73ed74dd4841f1f3ebd884f7bda77e3a4d85160cebfee55efe29e9721",
+   "speech_seconds": 13.58,
+   "chars_per_min": 247,
+   "start_s": 544.74
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/063.wav",
+   "source_sha256": "419fcb2bb58e0be2218fec4a0d2c55d6a4afcdd2e9dde2891b07e3a22e242700",
+   "speech_seconds": 17.0,
+   "chars_per_min": 275,
+   "start_s": 559.32
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/064.wav",
+   "source_sha256": "ad291739463d5069268bdb09e869e8da5545965b1af8ac877eb487692c6bc870",
+   "speech_seconds": 17.04,
+   "chars_per_min": 254,
+   "start_s": 577.32
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/065.wav",
+   "source_sha256": "c929d677c51c895f5a5ed0f220e59da79d3ff8f272b10a142f78ab940b56082e",
+   "speech_seconds": 5.42,
+   "chars_per_min": 188,
+   "start_s": 595.36
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/066.wav",
+   "source_sha256": "b1715d4c1994fc0a8d4c46b25ce95556c3c9dbce02045010be90329bdc3f02ea",
+   "speech_seconds": 6.54,
+   "chars_per_min": 239,
+   "start_s": 601.78
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/067.wav",
+   "source_sha256": "52ecb5a7fcbe181e6860a1fd5ca20500a325c2f289f9720fe295b0d09b3aa150",
+   "speech_seconds": 1.26,
+   "chars_per_min": 238,
+   "start_s": 609.32
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/068.wav",
+   "source_sha256": "25da00e62c7db1f3da40329be3901b0e8de43df8285d40b0e21f5c99b7b07ede",
+   "speech_seconds": 6.6,
+   "chars_per_min": 273,
+   "start_s": 611.38
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/069.wav",
+   "source_sha256": "a799214a4b3d71c7e1b538821d577dcf380cc5fbdb7e5d68b6b284fbac41e215",
+   "speech_seconds": 6.38,
+   "chars_per_min": 254,
+   "start_s": 618.98
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/070.wav",
+   "source_sha256": "63903c4e9b2a5694e9caa68aa266ce8ed45b3fb5519a76195946968a14bcd0cd",
+   "speech_seconds": 12.22,
+   "chars_per_min": 255,
+   "start_s": 626.36
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/071.wav",
+   "source_sha256": "11c1e81ed143fb734b76f88ae22f30a2710e8d688ed2b8f16dc03fcf1a943553",
+   "speech_seconds": 7.68,
+   "chars_per_min": 258,
+   "start_s": 639.58
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/072.wav",
+   "source_sha256": "247a3d7fd3a98d5c9d3e7393b11c679abf3a43d75792168981c39322be574f41",
+   "speech_seconds": 16.06,
+   "chars_per_min": 258,
+   "start_s": 648.26
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/073.wav",
+   "source_sha256": "6249b967ce5f33806054ff8c3497a454bba6f754a44bb0067a1e0b03db67ae7e",
+   "speech_seconds": 0.64,
+   "chars_per_min": 188,
+   "start_s": 665.32
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/074.wav",
+   "source_sha256": "55cb291b4fb66e3d2d1465f0f9c243da57d59cf5c4b2ac6f9db7f5c668f8a31e",
+   "speech_seconds": 5.5,
+   "chars_per_min": 185,
+   "start_s": 666.76
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/075.wav",
+   "source_sha256": "d344778173858511c5512c3aad698614c984f4617500b56ee14e0ca10e0fd371",
+   "speech_seconds": 1.96,
+   "chars_per_min": 214,
+   "start_s": 673.36
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/076.wav",
+   "source_sha256": "8be560d5db45401722eb5be6b30a0b7ae851a60503d20af199f75efe6de71560",
+   "speech_seconds": 14.28,
+   "chars_per_min": 261,
+   "start_s": 676.12
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/077.wav",
+   "source_sha256": "6e779e8da951954cfb1be21943c8cac8cbda03fa14f0e56425da0abbaeee3a68",
+   "speech_seconds": 19.58,
+   "chars_per_min": 248,
+   "start_s": 691.4
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/078.wav",
+   "source_sha256": "d6cc4d549693388a5bb528ed828e30023e854fc4dc5082d02e9e671178284597",
+   "speech_seconds": 16.12,
+   "chars_per_min": 220,
+   "start_s": 711.98
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/079.wav",
+   "source_sha256": "a2c084a5b99df2abca740fb87ee4f960de25e17a95c7068b71bf8a9ac249c952",
+   "speech_seconds": 3.92,
+   "chars_per_min": 245,
+   "start_s": 729.1
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/080.wav",
+   "source_sha256": "c74dbf0624f317aad002f8d81d487b9547dc5e538199158edc94f00dfb2c44ab",
+   "speech_seconds": 5.16,
+   "chars_per_min": 256,
+   "start_s": 734.02
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/081.wav",
+   "source_sha256": "52e32fcf183dd5a9489e167e2e9faf346b30e62f0a017fb3f451907ee224dd4e",
+   "speech_seconds": 12.3,
+   "chars_per_min": 273,
+   "start_s": 740.18
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/082.wav",
+   "source_sha256": "073cf151d5f8b04b14f6007aae8c16bf5839a647015d4feeda4db84e7868e12b",
+   "speech_seconds": 13.0,
+   "chars_per_min": 272,
+   "start_s": 753.18
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/083.wav",
+   "source_sha256": "6786dbbace060f49ed3b3eb8da058a35f7481cf38c3660724f247190065d12a3",
+   "speech_seconds": 16.54,
+   "chars_per_min": 261,
+   "start_s": 767.18
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/084.wav",
+   "source_sha256": "9047e2dbac1fe59405161982d0ab5feb7ba3d748baf996475432be66ab8ce78b",
+   "speech_seconds": 18.0,
+   "chars_per_min": 267,
+   "start_s": 784.72
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/085.wav",
+   "source_sha256": "a20786d9faf03519e1092f87a2604a9635620840134f32ff3672d3caf7db32f2",
+   "speech_seconds": 13.2,
+   "chars_per_min": 223,
+   "start_s": 803.72
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/086.wav",
+   "source_sha256": "0b5fa1ad99abef900b8956f97c6725200578051b6d577eae8c4d2311605f6dc0",
+   "speech_seconds": 9.7,
+   "chars_per_min": 260,
+   "start_s": 817.92
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/087.wav",
+   "source_sha256": "4142d9fece643dffa313bb6abcda4f866dd54046603082d5a049683fef69fa14",
+   "speech_seconds": 3.62,
+   "chars_per_min": 265,
+   "start_s": 828.62
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/088.wav",
+   "source_sha256": "3fb62410c82b4ffcf7447473b1b2d92d68e892a6240c31f82c7ddd01ac272a7e",
+   "speech_seconds": 16.1,
+   "chars_per_min": 246,
+   "start_s": 833.24
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/089.wav",
+   "source_sha256": "11c6b4941abdbd63f3239869e8291d9e9caf5debcca89c862c5eb2b6b721f315",
+   "speech_seconds": 4.0,
+   "chars_per_min": 255,
+   "start_s": 850.34
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/090.wav",
+   "source_sha256": "2497bdd67b29373f0ab051c96cf7669707542c0e26fc3a315e4d70008b468e6e",
+   "speech_seconds": 8.68,
+   "chars_per_min": 242,
+   "start_s": 855.64
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/091.wav",
+   "source_sha256": "e1c490062b8d2da2d5ef9a98e0fd9fdbeb632dd8b08ca247d5277301c772a49c",
+   "speech_seconds": 4.1,
+   "chars_per_min": 176,
+   "start_s": 865.32,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 248
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/092.wav",
+   "source_sha256": "1b69d45c6091e7a66e0f1ca1ccb0567280e00713088851fad62073de0e908764",
+   "speech_seconds": 4.72,
+   "chars_per_min": 229,
+   "start_s": 870.42
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/093.wav",
+   "source_sha256": "37fddac1a33b664f759386daa7019ffc7ff9f6cb0cbb90933d6873d42c771189",
+   "speech_seconds": 4.6,
+   "chars_per_min": 261,
+   "start_s": 876.14
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/094.wav",
+   "source_sha256": "daee754eb365ccb7e53366172d36bf42bd449a2c89bb62dc5dacae21481a8f29",
+   "speech_seconds": 3.5,
+   "chars_per_min": 171,
+   "start_s": 881.74
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/095.wav",
+   "source_sha256": "26d753fa64642f3c5f6cc0f1a36487805f61890d22bab92ca0194450b8798890",
+   "speech_seconds": 4.74,
+   "chars_per_min": 278,
+   "start_s": 886.04
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/096.wav",
+   "source_sha256": "d5415de253184f919de7be37a1899996eaec2f7df9511664a08f9f2ba5b493bf",
+   "speech_seconds": 3.86,
+   "chars_per_min": 342,
+   "start_s": 891.78
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/097.wav",
+   "source_sha256": "8b4388c30a894ff768d548d46bb097c7466ae15e360986976b03540ca2cde66a",
+   "speech_seconds": 2.1,
+   "chars_per_min": 257,
+   "start_s": 896.64
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/098.wav",
+   "source_sha256": "4b43d7633e9ba3ff5c599d094fdeb2ced97f8c3de767d8c34f3f26a9db9dbe0b",
+   "speech_seconds": 11.32,
+   "chars_per_min": 244,
+   "start_s": 899.54
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/099.wav",
+   "source_sha256": "1884fe606a77b6f60638fbd52e5f80afaa64cde85342fe9eb653706a7151809b",
+   "speech_seconds": 2.3,
+   "chars_per_min": 287,
+   "start_s": 911.86
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/100.wav",
+   "source_sha256": "eae5c8d011b1afa6a07757041c755075f0bdefd05ba995c8dd542db64d299de2",
+   "speech_seconds": 3.22,
+   "chars_per_min": 298,
+   "start_s": 914.96
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/101.wav",
+   "source_sha256": "ba291abf2e87d3648837a91b6329ba309aa0bbce42bd9cab1fb1566a5290f6f6",
+   "speech_seconds": 1.7,
+   "chars_per_min": 247,
+   "start_s": 919.18
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/102.wav",
+   "source_sha256": "527ae043fc34957865634a2bcd5b3e21b6d15617e0792efad7127dac542b7957",
+   "speech_seconds": 4.42,
+   "chars_per_min": 258,
+   "start_s": 921.68
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/103.wav",
+   "source_sha256": "4cf2f21d1ab991ff3eabf42578e8c853b087cd50a23601561534211e3769e700",
+   "speech_seconds": 20.6,
+   "chars_per_min": 253,
+   "start_s": 927.1
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/104.wav",
+   "source_sha256": "b9b1a2a6fedbff0dd231f24de8ff8dc8a5274a82a8e08896e992c8b1effc554d",
+   "speech_seconds": 2.92,
+   "chars_per_min": 288,
+   "start_s": 949.6
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/105.wav",
+   "source_sha256": "707342170636cc2bd31cbd0c5e7b6e15b9830548cc2ffe1c5b987c3f21da8f7f",
+   "speech_seconds": 1.66,
+   "chars_per_min": 217,
+   "start_s": 953.52
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/106.wav",
+   "source_sha256": "e0a11d0266af2717cfa1eaf0fbf306a3f555797dfd4fa4002035b46e2b7def4b",
+   "speech_seconds": 5.04,
+   "chars_per_min": 238,
+   "start_s": 955.98
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/107.wav",
+   "source_sha256": "272e028dd64f65de0b4e9fa759d0634f0471e9eee99ad2601580db54bd597db7",
+   "speech_seconds": 19.94,
+   "chars_per_min": 262,
+   "start_s": 962.02
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/108.wav",
+   "source_sha256": "bdec9431ce343f026daf02eb225c05cc941063bfec08b6cba4c529e12ac77a51",
+   "speech_seconds": 12.28,
+   "chars_per_min": 269,
+   "start_s": 982.96
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/109.wav",
+   "source_sha256": "f44b2b974a4f339fef69acfb063ee017e686f0de8ee4f1e05c8e0d0ebe95a769",
+   "speech_seconds": 18.68,
+   "chars_per_min": 267,
+   "start_s": 996.24
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/110.wav",
+   "source_sha256": "9f811a8cc8a73c7b21a777eefce887c6d5133e075f6c8b9634f654fbda88fd92",
+   "speech_seconds": 2.6,
+   "chars_per_min": 300,
+   "start_s": 1015.92
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/111.wav",
+   "source_sha256": "8a0678310e45d1f9c5b5c610932653b6fbe0fc2928ff69a58642bc12898874c5",
+   "speech_seconds": 2.72,
+   "chars_per_min": 243,
+   "start_s": 1021.32
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/112.wav",
+   "source_sha256": "1c73d5bad179679ab3807558acfe1004cc6a24afdff9d4be9e05a641eac67cad",
+   "speech_seconds": 5.76,
+   "chars_per_min": 146,
+   "start_s": 1026.24
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/113.wav",
+   "source_sha256": "e012fbcd7bf9009fe6bbcebeb806e0913ff2ab7352545779c47b28f67cce67ab",
+   "speech_seconds": 11.02,
+   "chars_per_min": 240,
+   "start_s": 1034.2
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/114.wav",
+   "source_sha256": "d6514f03ed8513c39bd834f499e20fe3b83a990c38c215abde42bd7b71b52426",
+   "speech_seconds": 2.16,
+   "chars_per_min": 167,
+   "start_s": 1048.97
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/115.wav",
+   "source_sha256": "4357166cd3e95542b68b5c3706a72b2d6950474b3dd172fc6ac4273a2832681a",
+   "speech_seconds": 3.76,
+   "chars_per_min": 191,
+   "start_s": 1054.88
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/116.wav",
+   "source_sha256": "d23729af106877f10d863b9d808ac3b805c41d0bb4994904094aba1083ce69ab",
+   "speech_seconds": 8.3,
+   "chars_per_min": 231,
+   "start_s": 1062.39
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/117.wav",
+   "source_sha256": "e2a7e2789dd963cc8af0d1f4493fffe962708897d55a39f8c8eecc721a561525",
+   "speech_seconds": 1.94,
+   "chars_per_min": 155,
+   "start_s": 1074.44
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/118.wav",
+   "source_sha256": "7f17fb25a53105aa9ebe12624ae6ff35f80cb72add235a189abe10abb007ffed",
+   "speech_seconds": 8.36,
+   "chars_per_min": 215,
+   "start_s": 1080.13
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/119.wav",
+   "source_sha256": "c46a1d90b1f088a48d1aa5506bfea78b59914b2fe0f748a8fe62a5faee96adf9",
+   "speech_seconds": 0.74,
+   "chars_per_min": 81,
+   "start_s": 1092.24
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/120.wav",
+   "source_sha256": "d09495e1be300ac823f18897fbbe9f9f2ed2836a9c7fc22f3dcf9ed1fdc03f7d",
+   "speech_seconds": 1.42,
+   "chars_per_min": 42,
+   "start_s": 1096.73
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/121.wav",
+   "source_sha256": "6f735432b1522f61d6d9bdf24fc2a6bc6dd29985703cb59cc54e0768ac917cc8",
+   "speech_seconds": 5.28,
+   "chars_per_min": 193,
+   "start_s": 1101.9
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/122.wav",
+   "source_sha256": "df5593c838f002ae7c451e3683cbb8a4f9fcc44afcef42c3f48e502255f4d543",
+   "speech_seconds": 8.86,
+   "chars_per_min": 244,
+   "start_s": 1110.93
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/123.wav",
+   "source_sha256": "519cb940a0581d5abd1c0ab601fb640639848ca265fd3cc06a15be50ba4f8d93",
+   "speech_seconds": 5.96,
+   "chars_per_min": 242,
+   "start_s": 1123.54
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/124.wav",
+   "source_sha256": "facbb66695d5815169f4eff18052bdd2da40eff427280838df523d00e68c20d8",
+   "speech_seconds": 0.62,
+   "chars_per_min": 194,
+   "start_s": 1133.25
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/125.wav",
+   "source_sha256": "c9831dc6266593bea33673616c7a05b76f1a290b1508e72c77ff94536204f0a9",
+   "speech_seconds": 10.92,
+   "chars_per_min": 269,
+   "start_s": 1137.62
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/126.wav",
+   "source_sha256": "1eae3f94d5bcfbbe4fadcfc3008d4e70812f327ff810f759a17259774bb100eb",
+   "speech_seconds": 3.24,
+   "chars_per_min": 204,
+   "start_s": 1152.29
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/127.wav",
+   "source_sha256": "e70f48d76ec87b7b1daba4a5d7679949afce1475a9c80e4b73e6a7fd67404c7f",
+   "speech_seconds": 4.62,
+   "chars_per_min": 208,
+   "start_s": 1159.28
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/128.wav",
+   "source_sha256": "3db4213b2af19763dc3e1f24430b55de0ab07cc65cbb55dc191b67cb72ab85d4",
+   "speech_seconds": 6.08,
+   "chars_per_min": 247,
+   "start_s": 1167.65
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/129.wav",
+   "source_sha256": "d44a0c3619c6ceef637864138630b6879503d2d3ce8d40d30eb33cb9f0809f57",
+   "speech_seconds": 11.88,
+   "chars_per_min": 237,
+   "start_s": 1177.48
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/130.wav",
+   "source_sha256": "121b567d0b7b3c1643cad4fb756b223291f77eaf25bb86c0b21e5cf14ff631e2",
+   "speech_seconds": 1.26,
+   "chars_per_min": 48,
+   "start_s": 1193.11
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/131.wav",
+   "source_sha256": "b5a7fc952240cfa248ef734b036cb5845181ce18af36c18fbcb31ee9b7d8718c",
+   "speech_seconds": 0.62,
+   "chars_per_min": 97,
+   "start_s": 1198.12
+  },
+  {
+   "id": "132",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/132.wav",
+   "source_sha256": "80551ba45f5946e8b8d009387ef9dcb66022111b44f90b835b0f8b1ec33cc4a8",
+   "speech_seconds": 1.8,
+   "chars_per_min": 133,
+   "start_s": 1202.49
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/133.wav",
+   "source_sha256": "6556859411027812662af0cd9f1de6ecd6cc761fa7ccdc7da5cc5053eab7e649",
+   "speech_seconds": 6.4,
+   "chars_per_min": 216,
+   "start_s": 1208.04
+  },
+  {
+   "id": "134",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/134.wav",
+   "source_sha256": "c808a9677d10e9e18e2fdf0e203733732ad23236c8142c60013047e33d5fe84c",
+   "speech_seconds": 5.66,
+   "chars_per_min": 265,
+   "start_s": 1218.19
+  },
+  {
+   "id": "135",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/135.wav",
+   "source_sha256": "2c4eb96f352b2408e7424dedd2a72a2aa44183bbcc0b505abfc4732e5198f6a5",
+   "speech_seconds": 8.54,
+   "chars_per_min": 225,
+   "start_s": 1227.6
+  },
+  {
+   "id": "136",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/136.wav",
+   "source_sha256": "86e596770595eb7b2af62bbcf56369ed73ccbbb54dd9cd85a20d1220a6152997",
+   "speech_seconds": 6.6,
+   "chars_per_min": 245,
+   "start_s": 1239.89
+  },
+  {
+   "id": "137",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/137.wav",
+   "source_sha256": "dfd3fcd51c2155b0207d50863e8566d089e5f4e97c1d9547a5b7be2be3914311",
+   "speech_seconds": 6.76,
+   "chars_per_min": 240,
+   "start_s": 1250.24
+  },
+  {
+   "id": "138",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/138.wav",
+   "source_sha256": "3014fc7cbcef94f612c1f45c349b101a814a6aaad52eb036cef26d34912441d6",
+   "speech_seconds": 6.84,
+   "chars_per_min": 263,
+   "start_s": 1260.75
+  },
+  {
+   "id": "139",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/139.wav",
+   "source_sha256": "1be18425a28e40b94020b68f5b50b1bc54a763002ffe98b34c02a0cf65ec91c7",
+   "speech_seconds": 7.74,
+   "chars_per_min": 233,
+   "start_s": 1271.34
+  },
+  {
+   "id": "140",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/140.wav",
+   "source_sha256": "11e9f35331eab71ceb3009afa4f63ff7a59e61ddf14e60840411baccef8e07e1",
+   "speech_seconds": 2.6,
+   "chars_per_min": 185,
+   "start_s": 1282.83
+  },
+  {
+   "id": "141",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/141.wav",
+   "source_sha256": "1b12a8570f56b8474a37b951a8acc7a026fb091261aedc5d25b2cbd5891a8a08",
+   "speech_seconds": 8.0,
+   "chars_per_min": 202,
+   "start_s": 1289.18
+  },
+  {
+   "id": "142",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/142.wav",
+   "source_sha256": "c561ac3ffa62258e770b18cf0d0d825c2196a7efa5193cfbf6ac06ecd3228af0",
+   "speech_seconds": 11.16,
+   "chars_per_min": 226,
+   "start_s": 1300.93
+  },
+  {
+   "id": "143",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/143.wav",
+   "source_sha256": "c13e80fd852a9b3199aa8fed2b5957501c384eab8e4e83ebe58f4ad1b479f62f",
+   "speech_seconds": 5.1,
+   "chars_per_min": 235,
+   "start_s": 1315.84
+  },
+  {
+   "id": "144",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/144.wav",
+   "source_sha256": "ee096363741a68accfb06cc241f3ef6435a4e07470e8fc828abee4b0db68eacb",
+   "speech_seconds": 9.64,
+   "chars_per_min": 249,
+   "start_s": 1324.69
+  },
+  {
+   "id": "145",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/145.wav",
+   "source_sha256": "ace96863d05a93a126f2cbb9e5ea2f44562c7b8907091e0e60a704021415a700",
+   "speech_seconds": 5.2,
+   "chars_per_min": 231,
+   "start_s": 1338.08
+  },
+  {
+   "id": "146",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/146.wav",
+   "source_sha256": "6087842684ebab7325183ef504d0a082ea7c30ce54ca869e618735b5d4745561",
+   "speech_seconds": 5.22,
+   "chars_per_min": 207,
+   "start_s": 1347.03
+  },
+  {
+   "id": "147",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/147.wav",
+   "source_sha256": "ca2a79cdfa5b38a24ee41b712c101fad0bc3218701ba8747b654b8e2e9de21f1",
+   "speech_seconds": 5.0,
+   "chars_per_min": 204,
+   "start_s": 1356.0
+  },
+  {
+   "id": "148",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/148.wav",
+   "source_sha256": "7cd3548f82bb678dfea896d215e02f1efe6fa4dcfa7311ea4ce9476747976922",
+   "speech_seconds": 6.8,
+   "chars_per_min": 194,
+   "start_s": 1364.75
+  },
+  {
+   "id": "149",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/149.wav",
+   "source_sha256": "0dcc27eb978ea41c8fce9bc5bb1a90a010b149987c2854b415cc905a6acc4c0d",
+   "speech_seconds": 3.24,
+   "chars_per_min": 167,
+   "start_s": 1375.3
+  },
+  {
+   "id": "150",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/150.wav",
+   "source_sha256": "e5f4879378e7ec8ba1364bd3a52067f4715639c919e6bc36dd91fb634668febf",
+   "speech_seconds": 10.42,
+   "chars_per_min": 225,
+   "start_s": 1382.29
+  },
+  {
+   "id": "151",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/151.wav",
+   "source_sha256": "55ac5f9d6a89a22db49adaabb8445c1a831c92120a4d386be737c2bd0cfaab12",
+   "speech_seconds": 5.88,
+   "chars_per_min": 214,
+   "start_s": 1396.46
+  },
+  {
+   "id": "152",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/152.wav",
+   "source_sha256": "bf4fd4b5d29ecf636e870f178a522ec41af79a8a93b272c206b21b092fd0df31",
+   "speech_seconds": 2.3,
+   "chars_per_min": 183,
+   "start_s": 1406.09
+  },
+  {
+   "id": "153",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/153.wav",
+   "source_sha256": "0241e7329df798d0f5217a60c981d553962ff382503a10eb2b9fc2c1be62980d",
+   "speech_seconds": 1.78,
+   "chars_per_min": 135,
+   "start_s": 1412.14
+  },
+  {
+   "id": "154",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/154.wav",
+   "source_sha256": "4c9405a81589e7c60006f68cc54fc402d5c121d97432d09cac560f6865c850c4",
+   "speech_seconds": 0.82,
+   "chars_per_min": 146,
+   "start_s": 1417.67
+  },
+  {
+   "id": "155",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/155.wav",
+   "source_sha256": "6cf22a43717ccb0a52f27cbd02bf6ea361a0f9c87e93da0ab5ceaaeb38ba5e18",
+   "speech_seconds": 0.74,
+   "chars_per_min": 81,
+   "start_s": 1422.24
+  },
+  {
+   "id": "156",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/156.wav",
+   "source_sha256": "444c76fea475c38de2feb3cf8eb552c15cdbc23ad1076185c0a76d50c5fa9261",
+   "speech_seconds": 0.94,
+   "chars_per_min": 128,
+   "start_s": 1426.73
+  },
+  {
+   "id": "157",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/157.wav",
+   "source_sha256": "908631314df3794f4d68f8c354c7727263365d4229505703ffae0ec11b1a47d2",
+   "speech_seconds": 7.48,
+   "chars_per_min": 209,
+   "start_s": 1431.42
+  },
+  {
+   "id": "158",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/158.wav",
+   "source_sha256": "7d06d9696cac08236a5bd18f976f04d3a45a422c8755a4287bcc39d55a7e762e",
+   "speech_seconds": 0.6,
+   "chars_per_min": 100,
+   "start_s": 1442.65
+  },
+  {
+   "id": "159",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/159.wav",
+   "source_sha256": "657fca56fa5ab50a9a17ee47c4faee855c2beaf2b7ac379e2fe02f9b8fb65585",
+   "speech_seconds": 1.46,
+   "chars_per_min": 123,
+   "start_s": 1447.0
+  },
+  {
+   "id": "160",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/160.wav",
+   "source_sha256": "3f2a50f6bc0a0728ccb0eafe14ac548f4a93bcf332879f3af5f66dc273d55eb9",
+   "speech_seconds": 0.98,
+   "chars_per_min": 61,
+   "start_s": 1452.21
+  },
+  {
+   "id": "161",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/161.wav",
+   "source_sha256": "1bb5c633d23ff715c58d69e76f4dec31d0f55aa7f3233e9d8858de1ebeda453c",
+   "speech_seconds": 0.96,
+   "chars_per_min": 250,
+   "start_s": 1456.94
+  },
+  {
+   "id": "162",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/162.wav",
+   "source_sha256": "d80bd3fffbab9ad2bd5d791bab49c893301b806dccfccd2628f4592034bd2dd6",
+   "speech_seconds": 7.14,
+   "chars_per_min": 210,
+   "start_s": 1461.65
+  },
+  {
+   "id": "163",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/163.wav",
+   "source_sha256": "a55f743c7329c9f85eed35b5a876795d196cff1e376ac61960e1c408ea858f9e",
+   "speech_seconds": 4.6,
+   "chars_per_min": 170,
+   "start_s": 1472.54
+  },
+  {
+   "id": "164",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/164.wav",
+   "source_sha256": "68cd8baace77a375551b92b8b78271c53f2df486b54f784b587bca34ee92e026",
+   "speech_seconds": 3.84,
+   "chars_per_min": 234,
+   "start_s": 1480.89
+  },
+  {
+   "id": "165",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/165.wav",
+   "source_sha256": "48b7e60d53ff72f2e8118d79da0cd314b4bc06f31d19ea622a7fc01703f8b91c",
+   "speech_seconds": 3.06,
+   "chars_per_min": 216,
+   "start_s": 1488.48
+  },
+  {
+   "id": "166",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/166.wav",
+   "source_sha256": "6c3525fdca59cb5c84aa38181c4d6fb03d79dd0f6ea90e5519ed9a9bf95961bc",
+   "speech_seconds": 2.78,
+   "chars_per_min": 237,
+   "start_s": 1495.29
+  },
+  {
+   "id": "167",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/167.wav",
+   "source_sha256": "fd3ee6b5a8e4092e648e95f3cffb4508edfdee52630403b5167437e202677a92",
+   "speech_seconds": 0.56,
+   "chars_per_min": 214,
+   "start_s": 1501.82
+  },
+  {
+   "id": "168",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/168.wav",
+   "source_sha256": "473d4a579149872708a26df16b4bfb880fd09c69634c657fa2eb760291beda33",
+   "speech_seconds": 0.8,
+   "chars_per_min": 150,
+   "start_s": 1506.13
+  },
+  {
+   "id": "169",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/169.wav",
+   "source_sha256": "1a17c3762d3a3a65506078eac25fda858f3f55bb4aca1848e171e56f6cce8ee8",
+   "speech_seconds": 3.38,
+   "chars_per_min": 178,
+   "start_s": 1510.68
+  },
+  {
+   "id": "170",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/170.wav",
+   "source_sha256": "479bc5e549742aa7c59587443801b0b1e60620414c4a44ddedfe8e97e9fb688e",
+   "speech_seconds": 4.3,
+   "chars_per_min": 140,
+   "start_s": 1517.81
+  },
+  {
+   "id": "171",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/171.wav",
+   "source_sha256": "ae12ac6cc0367850aa0509c37c1da13731c38938b0a6b96263ddb040ec11d18d",
+   "speech_seconds": 3.34,
+   "chars_per_min": 216,
+   "start_s": 1525.86
+  },
+  {
+   "id": "172",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/172.wav",
+   "source_sha256": "d23f52972386d049224391f43febc94035b4660e8246c74cc41348f61d7cf18e",
+   "speech_seconds": 3.64,
+   "chars_per_min": 214,
+   "start_s": 1532.95
+  },
+  {
+   "id": "173",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/173.wav",
+   "source_sha256": "3cba88ad56b97996dbd74d73558a9e86d475a005c612eba1fc60b4f269eb16c5",
+   "speech_seconds": 1.54,
+   "chars_per_min": 234,
+   "start_s": 1540.34
+  },
+  {
+   "id": "174",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/174.wav",
+   "source_sha256": "86f49de337fa3f68e805c1712fc7246eb587e1c61f46fb50640c11331d42113c",
+   "speech_seconds": 4.06,
+   "chars_per_min": 207,
+   "start_s": 1545.63
+  },
+  {
+   "id": "175",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/175.wav",
+   "source_sha256": "885aaaf27d7268924aec98eb6616eb05d96f11dfebc937128e572afe418a7c41",
+   "speech_seconds": 3.5,
+   "chars_per_min": 154,
+   "start_s": 1553.44
+  },
+  {
+   "id": "176",
+   "file": "lectures/audio/story-folklore-inn-room13-01/青年音/segments/176.wav",
+   "source_sha256": "7e49cf19a734e0a437dc3b3cb723bf27892f38f2f90aa33b9fa039b66a98e5a5",
+   "speech_seconds": 0.7,
+   "chars_per_min": 171,
+   "start_s": 1560.69
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

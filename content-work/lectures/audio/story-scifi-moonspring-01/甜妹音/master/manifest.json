@@ -1,33 +1,41 @@
 {
  "content_id": "story-scifi-moonspring-01",
  "voice": "甜妹音",
- "script_sha256": "f1633b35dc87a252c6d163cb85e0ce5ebb5afc3d5a3b418e38c0d52080a4724a",
- "segments_total": 55,
+ "script_sha256": "7ac8a717f774d30c37ef83edd2a4efab278a72e6e61c9c0a8a0cc6edbcf6c663",
+ "segments_total": 56,
  "segments_missing": [],
- "duration_seconds": 729.7,
- "duration_minutes": 12.16,
- "speech_seconds": 569.7,
- "median_chars_per_min": 235,
+ "duration_seconds": 682.1,
+ "duration_minutes": 11.37,
+ "speech_seconds": 573.3,
+ "median_chars_per_min": 234,
  "part_median_chars_per_min": {
-  "body": 234,
-  "intro": 246,
-  "fade": 237
+  "intro/narrate": 226,
+  "body/tender": 253,
+  "fade/tender": 238,
+  "fade/fade": 233,
+  "body/curious": 262,
+  "intro/plain": 257,
+  "intro/tender": 251,
+  "intro/hook": 246,
+  "body/narrate": 235,
+  "body/elder": 236,
+  "body/chat": 221
  },
  "target_lufs": -27.0,
- "applied_gain_db": -7.6,
+ "applied_gain_db": -6.8,
  "loudness": {
   "integrated_lufs": -27.0,
-  "lra_lu": 5.9,
-  "true_peak_dbtp": -11.2
+  "lra_lu": 5.1,
+  "true_peak_dbtp": -7.7
  },
  "warnings": [],
  "master": {
   "path": "lectures/audio/story-scifi-moonspring-01/甜妹音/master/story-scifi-moonspring-01-甜妹音.wav",
-  "sha256": "32e2f50540011d37e33d8e6d2a33e707344c630ce090b4624ddca2b88dfd545f"
+  "sha256": "86c608d57151ffff55fffd7d938069cc6635cfeeabd786542fbfe074a2d3ce08"
  },
  "distribution": {
   "path": "lectures/audio/story-scifi-moonspring-01/甜妹音/master/story-scifi-moonspring-01-甜妹音.mp3",
-  "sha256": "753635d3aebf567aa424dc3c03626c3850bfa5459288f01e6bf50f4f00c62409",
+  "sha256": "691ff7056a453c4f85ef12aea7662bc1bb99bf56bacac9f1c1cad39005b3b89f",
   "codec": "mp3 128k mono"
  },
  "flagged_segments": [],
@@ -35,387 +43,450 @@
   {
    "id": "001",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/001.wav",
-   "source_sha256": "33fbeb9742007126479d36c32637e8c8b0ce07588c3912c8d1e1592c93f2bb60",
-   "speech_seconds": 8.4,
-   "chars_per_min": 257
+   "source_sha256": "a455ed89f11424858222d93f0d943410cfb8caf186decd01d2a1a7add594bd86",
+   "speech_seconds": 5.6,
+   "chars_per_min": 246,
+   "start_s": 1.5
   },
   {
    "id": "002",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/002.wav",
-   "source_sha256": "9bf3f4c76ab663891c268f083346c5091ffcbc1a488b234ffa50648faaa82b93",
-   "speech_seconds": 6.52,
-   "chars_per_min": 248
+   "source_sha256": "edb0bc626dc629727ae90634405a6bec243661a69eaed872682f0e1ff37f11dc",
+   "speech_seconds": 9.12,
+   "chars_per_min": 257,
+   "start_s": 8.5
   },
   {
    "id": "003",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/003.wav",
-   "source_sha256": "9948a38a6dfb5e6192c8a2bc02ea4443f7dc4e0eb08b13133505a753b03d58a6",
-   "speech_seconds": 6.74,
-   "chars_per_min": 240
+   "source_sha256": "d430a27b59a4974d4128fb6000ba717d23efbe049ef812abbc97027d91022bef",
+   "speech_seconds": 11.24,
+   "chars_per_min": 230,
+   "start_s": 18.62
   },
   {
    "id": "004",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/004.wav",
-   "source_sha256": "a029373d8423e35866c604c5a9e0496c1588147826b8b7fe990b05cb77427587",
-   "speech_seconds": 17.16,
-   "chars_per_min": 245
+   "source_sha256": "2a4d19ef4fbcb050c955cba5af0d1060a22699743995f58e36fd572d126e3f3c",
+   "speech_seconds": 10.56,
+   "chars_per_min": 222,
+   "start_s": 30.86
   },
   {
    "id": "005",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/005.wav",
-   "source_sha256": "9fbce1c24aa6d18469187082cb547557ccfc71caf83d69d44cca447c21000865",
-   "speech_seconds": 5.1,
-   "chars_per_min": 247
+   "source_sha256": "4da10ee630123e4bf84b8640f07cb72e2dcde299d8efa1026704942f6ed4db66",
+   "speech_seconds": 3.82,
+   "chars_per_min": 251,
+   "start_s": 42.42
   },
   {
    "id": "006",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/006.wav",
-   "source_sha256": "ef5b6e97d7a838b87382669af2ef05bef62095cecb8551996e349208b41c7760",
-   "speech_seconds": 18.54,
-   "chars_per_min": 246
+   "source_sha256": "564824362ef4080ad128e98952a48a31d59d013cfe5b080a2f7c0a5410c11067",
+   "speech_seconds": 4.66,
+   "chars_per_min": 270,
+   "start_s": 48.04
   },
   {
    "id": "007",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/007.wav",
-   "source_sha256": "b9dde7ec6f7a22b5b8313fa92354bf7439e235a2a89de800a6067ee3cb4d625b",
-   "speech_seconds": 2.6,
-   "chars_per_min": 231
+   "source_sha256": "473e591e64ae86b0e336320785894a06fe4f1afaac063c29656c574ea557fc00",
+   "speech_seconds": 16.66,
+   "chars_per_min": 252,
+   "start_s": 53.7
   },
   {
    "id": "008",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/008.wav",
-   "source_sha256": "80e695356b2a0663fb9cbe4d134dcd106d444f9ff2171f4a0bce3601109a03e0",
-   "speech_seconds": 18.7,
-   "chars_per_min": 257
+   "source_sha256": "b6b1722194f6f8357e04046f43cce834901be0d2d275b6f888248525bbbff633",
+   "speech_seconds": 2.48,
+   "chars_per_min": 242,
+   "start_s": 71.36
   },
   {
    "id": "009",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/009.wav",
-   "source_sha256": "3431f78200ba79dfca8924cb76b5810b110e8689c70e7c9a4423c179542e9bd0",
-   "speech_seconds": 20.68,
-   "chars_per_min": 244
+   "source_sha256": "74808824840f41eaa213094a7b6f87cc2fdb5a77833342b517aaea8a58d2d4e3",
+   "speech_seconds": 19.2,
+   "chars_per_min": 250,
+   "start_s": 74.64
   },
   {
    "id": "010",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/010.wav",
-   "source_sha256": "1f85e4cc683d69b7f8d6a651f1c866902ecd607b1be126fc4b68367ba4dc5de4",
-   "speech_seconds": 6.32,
-   "chars_per_min": 228
+   "source_sha256": "3c187a66117a9300539a3d08408c8380559c1b75595abb4c301ccec6af002a4a",
+   "speech_seconds": 20.8,
+   "chars_per_min": 242,
+   "start_s": 94.84
   },
   {
    "id": "011",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/011.wav",
-   "source_sha256": "809ce35d3881f1fe4ee3aa1cc5539ae58f12da878842cd497e085732ffc5ef28",
-   "speech_seconds": 7.78,
-   "chars_per_min": 239
+   "source_sha256": "03a464cc86f729c7daf5f65157f6640ce7a91997e566c35af9a119b25d1332a3",
+   "speech_seconds": 6.74,
+   "chars_per_min": 214,
+   "start_s": 116.34
   },
   {
    "id": "012",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/012.wav",
-   "source_sha256": "46873c9314d099699274e92550ec950baa4b71899c5023f52032e096720e0181",
-   "speech_seconds": 19.68,
-   "chars_per_min": 229
+   "source_sha256": "fa70e70b3a5774d9759dd57e7f69f725e362400c1ffff15535b024baa90a9602",
+   "speech_seconds": 7.92,
+   "chars_per_min": 235,
+   "start_s": 124.08
   },
   {
    "id": "013",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/013.wav",
-   "source_sha256": "3b81ffbda5b43923d7048d2dcf0f96d220a6c5a8d563c06e68e9759531660840",
-   "speech_seconds": 13.68,
-   "chars_per_min": 232
+   "source_sha256": "8e9c699f43e553017cfbadafeaf3802eaa3752d9161d68fb03817c4322275102",
+   "speech_seconds": 19.06,
+   "chars_per_min": 236,
+   "start_s": 133.0
   },
   {
    "id": "014",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/014.wav",
-   "source_sha256": "9ab0201b2cf3c1799127f630e36c555d80f356c7021afd05f85ee8ea25d40748",
-   "speech_seconds": 4.04,
-   "chars_per_min": 208
+   "source_sha256": "a9a654ddd1ed499aca304a73114082fdfeb13573d47cee3764e8df9c2b1d74ed",
+   "speech_seconds": 14.9,
+   "chars_per_min": 213,
+   "start_s": 152.76
   },
   {
    "id": "015",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/015.wav",
-   "source_sha256": "9fc9897798602293dbf757093b9fe9ee96f018c311cb462578abc6e640ee5193",
-   "speech_seconds": 21.08,
-   "chars_per_min": 265
+   "source_sha256": "c74af317e930ba2b129004348c28d7d45d857b2625dda8fafbccb7fd7e21ab6d",
+   "speech_seconds": 3.34,
+   "chars_per_min": 251,
+   "start_s": 168.66
   },
   {
    "id": "016",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/016.wav",
-   "source_sha256": "1393444dba02b889e6065725b3833876599583685091d08da4c16cca61c7e125",
-   "speech_seconds": 6.46,
-   "chars_per_min": 214
+   "source_sha256": "043720cad5f27a35d0d039ba57619b250222c90c94a257db454ab89e7940e6c3",
+   "speech_seconds": 23.0,
+   "chars_per_min": 243,
+   "start_s": 173.0
   },
   {
    "id": "017",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/017.wav",
-   "source_sha256": "16154b84366895187d89ba70a0aacf48b3551ff43d968da9b314ac769998933c",
-   "speech_seconds": 16.56,
-   "chars_per_min": 261
+   "source_sha256": "d77368926824a9d6c83e6fca94c5c14027a5b75a0f2891cb3ddec88c35cbfe61",
+   "speech_seconds": 6.32,
+   "chars_per_min": 218,
+   "start_s": 197.0
   },
   {
    "id": "018",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/018.wav",
-   "source_sha256": "07757175883b7e828356cb45e3f3ebcad1807aa58c410b9c72b6a365771369d9",
-   "speech_seconds": 10.62,
-   "chars_per_min": 226
+   "source_sha256": "0dec270d703e04f76164b35ac68b59bfb3bf13b3567c436ed754e3a30ad6350e",
+   "speech_seconds": 16.86,
+   "chars_per_min": 256,
+   "start_s": 204.32
   },
   {
    "id": "019",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/019.wav",
-   "source_sha256": "a31f139c8d190eef2a9bbf88059ac028dd5fac92bfc4038b5274e5b529185534",
-   "speech_seconds": 20.42,
-   "chars_per_min": 212
+   "source_sha256": "f0f4fcdecaf892719dad3f2a2f30c37b0982161fbd0ac6ed870400cf305a951b",
+   "speech_seconds": 10.68,
+   "chars_per_min": 225,
+   "start_s": 222.18
   },
   {
    "id": "020",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/020.wav",
-   "source_sha256": "de5c24bf61844333a5f0b38f0b8ebb1e0cc064a993f03fa64ac1146d9cc9651d",
-   "speech_seconds": 3.66,
-   "chars_per_min": 213
+   "source_sha256": "5d3d3ba58fbae38450cca8f6027fd894aae0e899f54c20a8b65d464a60ac7726",
+   "speech_seconds": 18.42,
+   "chars_per_min": 235,
+   "start_s": 233.86
   },
   {
    "id": "021",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/021.wav",
-   "source_sha256": "a74132638b6d9924070feddd405cdedef1649ddafc11f1725441e37400f259b8",
-   "speech_seconds": 12.82,
-   "chars_per_min": 271
+   "source_sha256": "edc1296ec88fe0701b4b75a7d083b4522bbc048d975bb98cd24e437a9c6f514c",
+   "speech_seconds": 3.6,
+   "chars_per_min": 217,
+   "start_s": 253.28
   },
   {
    "id": "022",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/022.wav",
-   "source_sha256": "1867f3d6fe0a97a130a5ea8a36e5570dbb3668d81f31d920a99bfb4a5e0fffdf",
-   "speech_seconds": 3.04,
-   "chars_per_min": 217
+   "source_sha256": "e57b680e417b559490dd90a9e458250a5355f3be33b75852abfed5ece501f334",
+   "speech_seconds": 13.76,
+   "chars_per_min": 253,
+   "start_s": 257.88
   },
   {
    "id": "023",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/023.wav",
-   "source_sha256": "d1aee3337a6f94c9def1b5045bae3bd8c0acc5b605d099792acc188ebabb6134",
-   "speech_seconds": 9.04,
-   "chars_per_min": 226
+   "source_sha256": "ca230c90232fea145fbbe0df16910f5ac9876760390f3ea80eed1e048a6267e9",
+   "speech_seconds": 2.78,
+   "chars_per_min": 237,
+   "start_s": 272.64
   },
   {
    "id": "024",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/024.wav",
-   "source_sha256": "2fceef9eaec515974f626351847abf5380865ca571c7b545e2281571a3d3e157",
-   "speech_seconds": 11.04,
-   "chars_per_min": 223
+   "source_sha256": "f10dc321f84f1011d90f7cb0d5e1959b0dcf41fee7613ac410df2230b3525497",
+   "speech_seconds": 9.22,
+   "chars_per_min": 221,
+   "start_s": 276.22
   },
   {
    "id": "025",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/025.wav",
-   "source_sha256": "96f7621c40a7aedaf4deef45dc9b35e34d2f59d96d22ae1309b753c44f48d217",
-   "speech_seconds": 9.96,
-   "chars_per_min": 241
+   "source_sha256": "29a6f6eef3dc55d761e7a322206b554e453fcf2ccc00aa7df061858e7e9dbccc",
+   "speech_seconds": 11.6,
+   "chars_per_min": 212,
+   "start_s": 286.44
   },
   {
    "id": "026",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/026.wav",
-   "source_sha256": "5f846dfe32404b9ede17fe1955656f6598e89bae7e77fb163d0e5fde408e7795",
-   "speech_seconds": 2.42,
-   "chars_per_min": 198
+   "source_sha256": "92b31cba1a102d2c6c6efc21ac4c60d9069ac1128281574e187fee5ae7421604",
+   "speech_seconds": 10.98,
+   "chars_per_min": 219,
+   "start_s": 299.04
   },
   {
    "id": "027",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/027.wav",
-   "source_sha256": "a7a7ad3a24612b79358e7f6ab2e496206b359d45f9e52e97cc49f119ed2fc269",
-   "speech_seconds": 18.32,
-   "chars_per_min": 246
+   "source_sha256": "0d625eae653a649a654381076f8fa5df8e71020d14020fce011cde6e77c575b1",
+   "speech_seconds": 2.42,
+   "chars_per_min": 198,
+   "start_s": 311.02
   },
   {
    "id": "028",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/028.wav",
-   "source_sha256": "30b4b5a8d48ec5a6cc4272ff9f6a536ea2a008cb6dff9881ea989836870bcdf1",
-   "speech_seconds": 11.48,
-   "chars_per_min": 251
+   "source_sha256": "69f3bec485a0f5ec8047abfc7b9098d301e43d6e891a0ab6dc29b8533449771f",
+   "speech_seconds": 18.42,
+   "chars_per_min": 244,
+   "start_s": 314.24
   },
   {
    "id": "029",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/029.wav",
-   "source_sha256": "e3e4f3ae5abe5f6714d24d259a85bc5f4c84555e5a8756be6ec2c2e1b6251d25",
-   "speech_seconds": 18.78,
-   "chars_per_min": 243
+   "source_sha256": "600c220502845960d899c8c8a1a3e7d28c150b4176cdea3faa1d6480f20cc016",
+   "speech_seconds": 12.18,
+   "chars_per_min": 236,
+   "start_s": 333.66
   },
   {
    "id": "030",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/030.wav",
-   "source_sha256": "46bf11d3878f3e4887d6806de98dcfe9dc7b42ca3929990a9b9339683c8e5ecf",
-   "speech_seconds": 11.22,
-   "chars_per_min": 230
+   "source_sha256": "945a64fef4d7177177b5fa08d3701c19de04dcbf90e60419543099495887d5a2",
+   "speech_seconds": 20.08,
+   "chars_per_min": 227,
+   "start_s": 346.84
   },
   {
    "id": "031",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/031.wav",
-   "source_sha256": "9e520ad684503e99ab40617709ca18c0446b08a63291e72d001242158b30a09a",
-   "speech_seconds": 4.86,
-   "chars_per_min": 235
+   "source_sha256": "96b15332433a2f292f8f54279b00a607fe50ea62c1d28d83e99780c590ee00b9",
+   "speech_seconds": 12.4,
+   "chars_per_min": 208,
+   "start_s": 367.92
   },
   {
    "id": "032",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/032.wav",
-   "source_sha256": "c650940108aff252d28d5bd5a6b40c8eafcf54bfa2553d666bee70e229dc94e6",
-   "speech_seconds": 2.96,
-   "chars_per_min": 223
+   "source_sha256": "aa17da9f299cbb92ac43ab032a65df33048abb0746645239e0e2d13cf1d3f81e",
+   "speech_seconds": 3.56,
+   "chars_per_min": 253,
+   "start_s": 381.32
   },
   {
    "id": "033",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/033.wav",
-   "source_sha256": "b2b8a49706d24c96a4b45d8e6ca80e360030ba6f05ccfb85ad461c86bdad46c6",
-   "speech_seconds": 16.44,
-   "chars_per_min": 255
+   "source_sha256": "16abc1f1a36623d09072bb179d2ba13338fd17f91d308638e19adf462dd2e8aa",
+   "speech_seconds": 3.18,
+   "chars_per_min": 208,
+   "start_s": 386.18
   },
   {
    "id": "034",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/034.wav",
-   "source_sha256": "10c4d4f01ee8d8c59af70a70cb7eb6e575336a198762d74c8d4e5271f6cbb45c",
-   "speech_seconds": 13.8,
-   "chars_per_min": 230
+   "source_sha256": "6a025cfd1d336f1250eb060b05d937dab8ca745793ae7bdc5c6f522c90a3f98b",
+   "speech_seconds": 16.06,
+   "chars_per_min": 262,
+   "start_s": 390.16
   },
   {
    "id": "035",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/035.wav",
-   "source_sha256": "643ffc44201f9f02774b9cd266ae294ef4424c98ffa2f03f8c8286b1eca76bc0",
-   "speech_seconds": 9.82,
-   "chars_per_min": 220
+   "source_sha256": "2b7e61e88975dd9bd5eb04bb522d98aa2672bfb17171938ac5ac767a8f3e525e",
+   "speech_seconds": 13.8,
+   "chars_per_min": 230,
+   "start_s": 407.22
   },
   {
    "id": "036",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/036.wav",
-   "source_sha256": "c201d3ee57807c81b786862315031b3ea319be007e9a1cb47123f0cf968cc6a6",
-   "speech_seconds": 7.36,
-   "chars_per_min": 188
+   "source_sha256": "c8a71df8cf80b2c1cee7c72e2338ed2870c0f75dd5c234ef54630d4e3eb735d0",
+   "speech_seconds": 9.9,
+   "chars_per_min": 218,
+   "start_s": 422.02
   },
   {
    "id": "037",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/037.wav",
-   "source_sha256": "2c12e8e126d9e12b3183255d02e997702075f9748acad6be81de8be6de84cea7",
-   "speech_seconds": 5.36,
-   "chars_per_min": 246
+   "source_sha256": "d89433cb12e289ba2841a01862988fc8c78838cbec7f8de7d74d7cdebbbc52a5",
+   "speech_seconds": 6.18,
+   "chars_per_min": 223,
+   "start_s": 432.92
   },
   {
    "id": "038",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/038.wav",
-   "source_sha256": "84a06ac5295e46a4469e8675e57d21b27d7d7fdf60c3df2d464bc9f8bc2263c0",
-   "speech_seconds": 9.88,
-   "chars_per_min": 237
+   "source_sha256": "5dc151cb5419457b4aef12c0a0fd8b1914279402a9183d0c827acb2d2cd209e3",
+   "speech_seconds": 5.46,
+   "chars_per_min": 242,
+   "start_s": 441.9
   },
   {
    "id": "039",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/039.wav",
-   "source_sha256": "c8f72c8602dfb03a238120bc3244660edba698e4862a8670247b5e78be210dfe",
-   "speech_seconds": 4.98,
-   "chars_per_min": 265
+   "source_sha256": "10dcaf105849e6adebcb0e96007543b1d8564afde11c47f59ec20b98c99b6d29",
+   "speech_seconds": 9.98,
+   "chars_per_min": 234,
+   "start_s": 449.56
   },
   {
    "id": "040",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/040.wav",
-   "source_sha256": "58420979f85d7afec234a24469a7df2eddec655330ca005732e8a6d4ba9a592d",
-   "speech_seconds": 16.06,
-   "chars_per_min": 254
+   "source_sha256": "21ffce0d779ebc40837d7fb9b83a7d5640bd17d505e797c1a7b0305d0171f454",
+   "speech_seconds": 5.98,
+   "chars_per_min": 221,
+   "start_s": 461.74
   },
   {
    "id": "041",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/041.wav",
-   "source_sha256": "1277713418f06184301c026753cbc3b8e0a8b0c83d4d388b33eb4084b7e09838",
-   "speech_seconds": 15.92,
-   "chars_per_min": 237
+   "source_sha256": "7fafc229fb807f3aadccfd757888a396a8ffd1c63dac46838858b92e598cd7c6",
+   "speech_seconds": 16.32,
+   "chars_per_min": 250,
+   "start_s": 471.47
   },
   {
    "id": "042",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/042.wav",
-   "source_sha256": "b1520aa7d7fd93d82d22417c5704f4a34703f63bc6634c337b7594913301c882",
-   "speech_seconds": 15.2,
-   "chars_per_min": 233
+   "source_sha256": "f005bb64a865a871852f8aa89ea6b2e00213cadcfb51881c4e8cde17eacc64d0",
+   "speech_seconds": 16.14,
+   "chars_per_min": 234,
+   "start_s": 491.54
   },
   {
    "id": "043",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/043.wav",
-   "source_sha256": "5a4b0eb255f3219f3fb1c5f8e4e3f2703db3d4a8db7a6a34d20f5f297fb3f50e",
-   "speech_seconds": 7.12,
-   "chars_per_min": 261
+   "source_sha256": "de00bba3cf1b6a2bc8841dbf5251b3c39da5f45c8a78b4ca45e7d6efa93b11eb",
+   "speech_seconds": 15.62,
+   "chars_per_min": 227,
+   "start_s": 511.43
   },
   {
    "id": "044",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/044.wav",
-   "source_sha256": "9b53235cc2acaefc404fac8fb356a55c3e246e27f3a02e51542d6bcdd8520156",
-   "speech_seconds": 11.12,
-   "chars_per_min": 248
+   "source_sha256": "171297c6581afabfb1a04a162bdc258845695cfe4136fbb712cd035e28de511b",
+   "speech_seconds": 7.68,
+   "chars_per_min": 242,
+   "start_s": 530.8
   },
   {
    "id": "045",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/045.wav",
-   "source_sha256": "abb40971ef8489a374f2f31ed6240902cab70735fb07589872be3a5890c08836",
-   "speech_seconds": 3.3,
-   "chars_per_min": 236
+   "source_sha256": "4f1bf83c6c475922a37536731da0124a3a468545b63d021a1dd558a07a029933",
+   "speech_seconds": 11.76,
+   "chars_per_min": 235,
+   "start_s": 542.23
   },
   {
    "id": "046",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/046.wav",
-   "source_sha256": "613050818dd282e99776fb3dba61dde3368e385cd6e67403480ac8f891cfaecc",
-   "speech_seconds": 9.94,
-   "chars_per_min": 266
+   "source_sha256": "0dfd9dcddb6514b47ef05b758652a7d1853d465f0aad38a30d5c05a025fd818c",
+   "speech_seconds": 3.48,
+   "chars_per_min": 224,
+   "start_s": 557.74
   },
   {
    "id": "047",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/047.wav",
-   "source_sha256": "ffef313f0d7420d75d60874c974d95f19e56f1d6e9929318f749df788caa6b0c",
-   "speech_seconds": 16.94,
-   "chars_per_min": 227
+   "source_sha256": "9b62edea004351e21e6708cc49b1f51148cf2ebeb79f0e1302c9e0105427e5cf",
+   "speech_seconds": 10.04,
+   "chars_per_min": 263,
+   "start_s": 564.97
   },
   {
    "id": "048",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/048.wav",
-   "source_sha256": "e75b8c7af539587ddd0a41acab8bef9b0fae28fab756cb6d642270f3e151312a",
-   "speech_seconds": 2.1,
-   "chars_per_min": 171
+   "source_sha256": "a1e2516eb6f6705b0ece9fdbf7bd2aed267c78a4e63d4b49d103cbdd7e75ee61",
+   "speech_seconds": 17.02,
+   "chars_per_min": 226,
+   "start_s": 578.76
   },
   {
    "id": "049",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/049.wav",
-   "source_sha256": "f87672d4fc8486190b01c2de025cc11a52eacf3f7794d8bfc4afebbae52184f9",
-   "speech_seconds": 7.76,
-   "chars_per_min": 209
+   "source_sha256": "74d470dfa622b700ca1374547a50879558bd4e2ee6e118d10078a8283e7051e6",
+   "speech_seconds": 2.3,
+   "chars_per_min": 157,
+   "start_s": 599.53
   },
   {
    "id": "050",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/050.wav",
-   "source_sha256": "06b153085fd02df3fb0fe386520b2a04f26f4ace71d2444be90ff79b6239d9b7",
-   "speech_seconds": 14.34,
-   "chars_per_min": 238
+   "source_sha256": "f4422642d9e960568cec646025252dd7410ac5c4c83a137a5c4408ed8d37e58b",
+   "speech_seconds": 8.3,
+   "chars_per_min": 195,
+   "start_s": 605.58
   },
   {
    "id": "051",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/051.wav",
-   "source_sha256": "64f34125afaa2abe1ef0c35a01de8c4e24477513b4fecbb008d4c76ac99c60a0",
-   "speech_seconds": 11.8,
-   "chars_per_min": 219
+   "source_sha256": "706b28fa663dc36b13960e27c57dd710f215fe1652256a4163fc5db2bd7e734b",
+   "speech_seconds": 14.26,
+   "chars_per_min": 240,
+   "start_s": 617.63
   },
   {
    "id": "052",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/052.wav",
-   "source_sha256": "3fa8e219f4c43829aa3452699d57e589a980661add6fbf4b312843207a1256dc",
-   "speech_seconds": 1.54,
-   "chars_per_min": 234
+   "source_sha256": "bee03ecedfc85f7cc05788f4f209c728a119ed1e0ef6cba197f450a72e9d9ab6",
+   "speech_seconds": 12.42,
+   "chars_per_min": 208,
+   "start_s": 635.64
   },
   {
    "id": "053",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/053.wav",
-   "source_sha256": "817ffb66a8e14cbd226bf811e29464c97dc4a0629cedd038d6ff0f6b0221aec9",
-   "speech_seconds": 11.32,
-   "chars_per_min": 223
+   "source_sha256": "984e20ca738300a9d8e2423a81e8aa3a11198b0f1a369657bb8cbfa002d25d6c",
+   "speech_seconds": 1.5,
+   "chars_per_min": 240,
+   "start_s": 651.81
   },
   {
    "id": "054",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/054.wav",
-   "source_sha256": "4ac58b50939f7b0db34a8e826ab32f0becde6248d4fe81e5f01affb8052bf6f3",
-   "speech_seconds": 6.3,
-   "chars_per_min": 190
+   "source_sha256": "8697c0b9a8b48ef1eab17bffe30d516d68a68458a2a1b0b7fbc11f57cfcda86d",
+   "speech_seconds": 7.5,
+   "chars_per_min": 248,
+   "start_s": 657.06
   },
   {
    "id": "055",
    "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/055.wav",
-   "source_sha256": "edceee24599ed1814be4e62218cacc54a912298cafc28d3357175deab32360a1",
-   "speech_seconds": 0.6,
-   "chars_per_min": 200
+   "source_sha256": "d96962abac3e56b75e89a856cad677d9abc800eae3bd215159b9f7e62cfb2009",
+   "speech_seconds": 5.44,
+   "chars_per_min": 232,
+   "start_s": 668.31
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/story-scifi-moonspring-01/甜妹音/segments/056.wav",
+   "source_sha256": "a5af4777a7965159fe8b75dca749e1a60d8bad11dca5b108ce475a5aa82cc2fc",
+   "speech_seconds": 0.62,
+   "chars_per_min": 194,
+   "start_s": 677.5
   }
  ],
  "note": "工具测量，不代表人工试听通过"

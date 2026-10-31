@@ -1,0 +1,47 @@
+[
+  {
+    "content_id": "batch50-aerospace-15-v2",
+    "title": "一架滑翔机等待的风",
+    "kind": "lecture",
+    "field": "aerospace",
+    "field_label": "V 航空航天",
+    "clc": "V",
+    "clc_name": "航空航天",
+    "target_minutes": 15,
+    "script_path": "scripts/V-航空航天/batch50-aerospace-15-v2.txt",
+    "facts_path": "scripts/V-航空航天/batch50-aerospace-15-v2.facts.md",
+    "han_chars": 2798,
+    "estimated_minutes": 15.04,
+    "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱增加自然停顿，待TTS实测。",
+    "hook_first_sentence": "地面的风向袋已经动了，那架白色滑翔机却还安静地停在草边。",
+    "tags": [
+      "滑翔机",
+      "空气运动",
+      "飞行原理",
+      "想象机场",
+      "平静"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gliders/",
+      "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/",
+      "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_1.pdf",
+      "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_3.pdf",
+      "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_9.pdf"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创知识讲述与想象机场走访，2026-10-31；五份NASA/FAA原始机构资料已实际打开核对，按humanizer-zh通读；人工航空事实复核与试听待进行。 整合时独立保存为v2，保留原仓库未附旁稿草稿。",
+    "sha256": "76387e2af8ab370383d0f5b74fd671e0d78e46666feaec0017574ff379b925ef",
+    "phase_han_chars": {
+      "入场": 190,
+      "主体": 1896,
+      "渐弱": 712
+    },
+    "fade_han_share": 0.2545,
+    "human_reviewer": null,
+    "human_review_date": null
+  }
+]

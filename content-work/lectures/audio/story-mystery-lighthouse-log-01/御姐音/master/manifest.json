@@ -1,0 +1,1529 @@
+{
+ "content_id": "story-mystery-lighthouse-log-01",
+ "voice": "御姐音",
+ "script_sha256": "458bbfe646c248d476b76b5b22783bd508ca720ca1e89cc8fd0a337de0323bb7",
+ "segments_total": 177,
+ "segments_missing": [],
+ "duration_seconds": 1701.7,
+ "duration_minutes": 28.36,
+ "speech_seconds": 1348.3,
+ "median_chars_per_min": 227,
+ "part_median_chars_per_min": {
+  "body/letter": 222,
+  "body/tense": 224,
+  "body/narrate": 238,
+  "fade/tender": 219,
+  "intro/plain": 272,
+  "body/elder": 227,
+  "body/reveal": 242,
+  "body/chat": 236,
+  "intro/tender": 255,
+  "intro/hook": 218,
+  "body/curious": 262,
+  "body/tender": 234,
+  "intro/narrate": 230,
+  "fade/fade": 220
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -8.0,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 6.6,
+  "true_peak_dbtp": -9.8
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/master/story-mystery-lighthouse-log-01-御姐音.wav",
+  "sha256": "1098f6c40bec1ee2c74be2f1d85abfdcc991ab8d2555e8e42f26f4372ed53c52"
+ },
+ "distribution": {
+  "path": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/master/story-mystery-lighthouse-log-01-御姐音.mp3",
+  "sha256": "405c003f1015d158442df0a178ec103829f318351598162892d889cc5a897aab",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [
+  {
+   "id": "028",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/028.wav",
+   "source_sha256": "fe1c80bd2a5dcaae5bb5e0572dcd169b3092b80ae3cdc7614c2e45c8655c453a",
+   "speech_seconds": 4.6,
+   "chars_per_min": 170,
+   "start_s": 344.26,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 236
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/073.wav",
+   "source_sha256": "c82475d95eb631cb8be81b5a5271e864864aabc732ddc4b9f63dbf403b24c7a5",
+   "speech_seconds": 12.58,
+   "chars_per_min": 153,
+   "start_s": 804.7,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 238
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/105.wav",
+   "source_sha256": "c603791b3914fa1358c922f5b6ee177384a58422ac01e51cb31c72cb6b069bcc",
+   "speech_seconds": 7.88,
+   "chars_per_min": 168,
+   "start_s": 1080.08,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 238
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/124.wav",
+   "source_sha256": "39772453a43811b190887904843e8c8411a052cbaaaffb72025b815a92a6747c",
+   "speech_seconds": 7.52,
+   "chars_per_min": 160,
+   "start_s": 1249.62,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 220
+  }
+ ],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/001.wav",
+   "source_sha256": "48f7b3c7a61efa02a024a0c739c9ee37517777b2daeb4758c6e8f0ad4b09dd36",
+   "speech_seconds": 8.0,
+   "chars_per_min": 218,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/002.wav",
+   "source_sha256": "c65bc5b4e9c00e7d7de3af13730dbae0edaeb3d322b5b37dd85b1c5bac9766bb",
+   "speech_seconds": 11.04,
+   "chars_per_min": 272,
+   "start_s": 10.9
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/003.wav",
+   "source_sha256": "3010eeab2dc0e19b2a05a2d03bc973f276a44b8819a24f1f6032b9b142afbeec",
+   "speech_seconds": 14.6,
+   "chars_per_min": 226,
+   "start_s": 22.94
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/004.wav",
+   "source_sha256": "639b7b2133f9dad094e7cb8f57a570e10adb9972eed0350cf3cc07c4a3aa43f1",
+   "speech_seconds": 4.6,
+   "chars_per_min": 235,
+   "start_s": 38.54
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/005.wav",
+   "source_sha256": "819ea5149bccd0fa016a46e17a2289b42d056c07bab99ebf76b0d32f68e51360",
+   "speech_seconds": 8.24,
+   "chars_per_min": 255,
+   "start_s": 44.14
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/006.wav",
+   "source_sha256": "7ba5e8caeab1e45423b9b962625ee68e5df6befbff12c86dd8d92d8f6e5b5ecd",
+   "speech_seconds": 16.5,
+   "chars_per_min": 244,
+   "start_s": 54.18
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/007.wav",
+   "source_sha256": "766b5c9dac21cb495ded3d80fadb6b7013b5434c528abf6ec13a42dc6d361e0d",
+   "speech_seconds": 4.96,
+   "chars_per_min": 254,
+   "start_s": 71.68
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/008.wav",
+   "source_sha256": "694ed1874514579eafdaf0e3103dc38d77c864444558ac0556b8ecddab7c7d91",
+   "speech_seconds": 18.92,
+   "chars_per_min": 273,
+   "start_s": 77.64
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/009.wav",
+   "source_sha256": "9fca82065b9a44dcd268bd065c896f0e0eed3574256319186b3fb48b864aa527",
+   "speech_seconds": 7.76,
+   "chars_per_min": 224,
+   "start_s": 97.26
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/010.wav",
+   "source_sha256": "4a9462adf5699519dd62412ced94e06752151e0baa50aa05127a55a3f221a0d1",
+   "speech_seconds": 16.82,
+   "chars_per_min": 225,
+   "start_s": 106.02
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/011.wav",
+   "source_sha256": "7f872f4bc85b80ed358dba0afcc83556589cb9b82ebbe49fe6c5e0799cebe9db",
+   "speech_seconds": 22.78,
+   "chars_per_min": 266,
+   "start_s": 123.84
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/012.wav",
+   "source_sha256": "c7b7a96a678e249d7ee0bf4be1325788d26ea2ba786b60ebc12b95ebb20b4cf1",
+   "speech_seconds": 2.32,
+   "chars_per_min": 233,
+   "start_s": 147.32
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/013.wav",
+   "source_sha256": "912ccca5730fdadb2854505d95ae79fe8073a8a23796d18ac838597266111b59",
+   "speech_seconds": 14.02,
+   "chars_per_min": 261,
+   "start_s": 150.44
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/014.wav",
+   "source_sha256": "6dce880edb6626c83fc2620ec8956988f995b42290dbf3a63d80fbea05b9fdec",
+   "speech_seconds": 8.56,
+   "chars_per_min": 224,
+   "start_s": 165.46
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/015.wav",
+   "source_sha256": "b2ec4a47a9390a1aa3140648e3a2571e37874cb38286f8ec6f49dcf487261094",
+   "speech_seconds": 19.42,
+   "chars_per_min": 269,
+   "start_s": 175.92
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/016.wav",
+   "source_sha256": "7c1d20a36dee5fda5075a0c90e0fac67f813d1aba389981d5c7baa192b2bd2f1",
+   "speech_seconds": 9.9,
+   "chars_per_min": 218,
+   "start_s": 196.34
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/017.wav",
+   "source_sha256": "dd41c92ebd86a87fb76fbbc64f20c246d7b85d39cdc6a02a805906821e84e2af",
+   "speech_seconds": 4.2,
+   "chars_per_min": 257,
+   "start_s": 208.14
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/018.wav",
+   "source_sha256": "0dc3ec4d0a99e46684eb15cc0a5e7f5f3bdb5b78280ebd4c67fe74dc7c9885f4",
+   "speech_seconds": 19.32,
+   "chars_per_min": 224,
+   "start_s": 213.34
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/019.wav",
+   "source_sha256": "df40030cd8b05915e99402dd8eb3be3e98a6804c0d994828a7b60c9f5edbecdf",
+   "speech_seconds": 24.86,
+   "chars_per_min": 249,
+   "start_s": 233.96
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/020.wav",
+   "source_sha256": "8804ab7b0acfe1e3d42548b126c83ad3ac91cbb02dfce67c7bd616be5811e713",
+   "speech_seconds": 9.82,
+   "chars_per_min": 238,
+   "start_s": 259.52
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/021.wav",
+   "source_sha256": "ae35843c3e1d6906400ad73a0330c99c6a81e2081c7e99ffe08d084726d7564b",
+   "speech_seconds": 18.2,
+   "chars_per_min": 211,
+   "start_s": 270.34
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/022.wav",
+   "source_sha256": "231f8d8de70bcab301c584aa9eb2b97ab4b8c1fd30141a441bc7bf313f5829c7",
+   "speech_seconds": 2.64,
+   "chars_per_min": 182,
+   "start_s": 289.54
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/023.wav",
+   "source_sha256": "adbac5359d26ab59f7cdda9accf9f4bb0e528560963c40ef6ad8320bd56fd206",
+   "speech_seconds": 13.72,
+   "chars_per_min": 210,
+   "start_s": 292.98
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/024.wav",
+   "source_sha256": "49af818a559573b82810fcb8deca90ebf8fd25857b4a71fa79978cf772d44ddd",
+   "speech_seconds": 2.7,
+   "chars_per_min": 222,
+   "start_s": 307.7
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/025.wav",
+   "source_sha256": "0c1fca768a12c337d8ba94daaf9f4114901a5ee20e5c0595ce5eae07b7037be3",
+   "speech_seconds": 24.86,
+   "chars_per_min": 239,
+   "start_s": 311.2
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/026.wav",
+   "source_sha256": "5e19938074735c39b8297dcadfe08722066c1f1ac96d481ea22fa0305d9534df",
+   "speech_seconds": 4.18,
+   "chars_per_min": 244,
+   "start_s": 336.76
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/027.wav",
+   "source_sha256": "42909a8b497d8e1adb495469864a3e86414ced0d5d400923ec970c3352250a81",
+   "speech_seconds": 1.52,
+   "chars_per_min": 276,
+   "start_s": 341.94
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/028.wav",
+   "source_sha256": "fe1c80bd2a5dcaae5bb5e0572dcd169b3092b80ae3cdc7614c2e45c8655c453a",
+   "speech_seconds": 4.6,
+   "chars_per_min": 170,
+   "start_s": 344.26,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 236
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/029.wav",
+   "source_sha256": "94d42aca0dc55b5b2845fdb0b338db86a321589f2d4cce31e095efa428946c79",
+   "speech_seconds": 4.68,
+   "chars_per_min": 205,
+   "start_s": 349.86
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/030.wav",
+   "source_sha256": "70d15de6cc8618fd4ff2505c3270251c120922bc1128f64ef5dcd67fb5fbae50",
+   "speech_seconds": 4.76,
+   "chars_per_min": 214,
+   "start_s": 355.54
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/031.wav",
+   "source_sha256": "e52233ac3d48a87c7766f40efa628ec02d04e403f5bbc9d886dd9cb883e1b6bb",
+   "speech_seconds": 5.3,
+   "chars_per_min": 215,
+   "start_s": 361.3
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/032.wav",
+   "source_sha256": "96b3816267d411cb6fde67f153906f827e14b58dca88ac0bc32fb7697489c309",
+   "speech_seconds": 4.86,
+   "chars_per_min": 210,
+   "start_s": 367.6
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/033.wav",
+   "source_sha256": "56dc2f4f861bbacf3e18f215361beaa80bbd02503f851a49541925a4df54b581",
+   "speech_seconds": 4.32,
+   "chars_per_min": 236,
+   "start_s": 373.46
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/034.wav",
+   "source_sha256": "984c6d2523a0bdccdc51eff88d80261fa656979789b68cc77a78bc867e68ad9c",
+   "speech_seconds": 19.7,
+   "chars_per_min": 247,
+   "start_s": 378.78
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/035.wav",
+   "source_sha256": "d613f8ea6de3b843baef63d19eb6449c035a4fcd82b73402da5e8b11a8f400de",
+   "speech_seconds": 8.3,
+   "chars_per_min": 260,
+   "start_s": 399.48
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/036.wav",
+   "source_sha256": "ec54aa9c6609c81e43d0ea7134aec0ac8d1ca5e97312067cf3d0748c61e5a85d",
+   "speech_seconds": 8.28,
+   "chars_per_min": 246,
+   "start_s": 408.78
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/037.wav",
+   "source_sha256": "dda77821d4cd52426f4ed887da235b61393842c58e5414c7ac2c3f1c9d37846c",
+   "speech_seconds": 8.16,
+   "chars_per_min": 184,
+   "start_s": 418.06
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/038.wav",
+   "source_sha256": "aad2aaedb2a2517a6543e5e1a2d91e01961379cb13fac0a9536021215f07100a",
+   "speech_seconds": 3.32,
+   "chars_per_min": 253,
+   "start_s": 427.22
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/039.wav",
+   "source_sha256": "73e9c948b3b52e2dccae7c2bfd51f2fe4a2a3d22eff7c9bb9d240c1703a66b60",
+   "speech_seconds": 1.62,
+   "chars_per_min": 111,
+   "start_s": 431.54
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/040.wav",
+   "source_sha256": "f700a8bcff4526910f062faf72d9df0b9ca7f7ce214dbcd90f339a1359d8dfb9",
+   "speech_seconds": 1.38,
+   "chars_per_min": 130,
+   "start_s": 433.96
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/041.wav",
+   "source_sha256": "90d49690b8f100da70d013da6a8701077d31507f01b67d88b5f8e0ca3c4ec5bb",
+   "speech_seconds": 3.22,
+   "chars_per_min": 205,
+   "start_s": 436.14
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/042.wav",
+   "source_sha256": "d2e9b341aa7c597aa95a51c618e8758bcc395dd7dcd5bac424379f51caf58a53",
+   "speech_seconds": 3.96,
+   "chars_per_min": 152,
+   "start_s": 440.16
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/043.wav",
+   "source_sha256": "3c829e1e44576135377f7622061bff1db39e8e359469db64ea6cac3010d9836a",
+   "speech_seconds": 15.16,
+   "chars_per_min": 253,
+   "start_s": 444.92
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/044.wav",
+   "source_sha256": "65e87a52aa8ea39fed51657c9abafdeb416a3e55fd6587e5387f509eccbfab42",
+   "speech_seconds": 3.56,
+   "chars_per_min": 253,
+   "start_s": 461.08
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/045.wav",
+   "source_sha256": "fe68e2549074f7a6029e1a9992ba58f09430adf169388971deddf26d9f859b64",
+   "speech_seconds": 20.84,
+   "chars_per_min": 259,
+   "start_s": 465.64
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/046.wav",
+   "source_sha256": "71a1ea2a2e67312450d76d812e3c6329212bb3f56ecd9eafac89f71d6d92df91",
+   "speech_seconds": 4.64,
+   "chars_per_min": 246,
+   "start_s": 487.58
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/047.wav",
+   "source_sha256": "d075614b48d64a00dd8e0b04f326efbe6443ee7d5429761f9afcc11324ccf588",
+   "speech_seconds": 17.62,
+   "chars_per_min": 242,
+   "start_s": 493.22
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/048.wav",
+   "source_sha256": "57ac54091441a9552bd164808e1b27bf13f47ca7c2850d6a03cb4bf5e1cd3053",
+   "speech_seconds": 7.38,
+   "chars_per_min": 228,
+   "start_s": 511.84
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/049.wav",
+   "source_sha256": "9551579eec1ef500c58770589026ee09bbd3fcd85813b5e7fe16b5a0e571dde7",
+   "speech_seconds": 5.66,
+   "chars_per_min": 254,
+   "start_s": 520.22
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/050.wav",
+   "source_sha256": "1d4dc7773259f995392d7ab99f57b9a8f9839aae36fd6a4c72cb2ad708d6b147",
+   "speech_seconds": 10.62,
+   "chars_per_min": 243,
+   "start_s": 526.88
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/051.wav",
+   "source_sha256": "370ea36eaecb586b62144d147958cc9da2a567632d1390ee9e4fe6bc617fb5f0",
+   "speech_seconds": 3.08,
+   "chars_per_min": 214,
+   "start_s": 538.5
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/052.wav",
+   "source_sha256": "c3674b224e02219dbc66503af2b42248ce7a00e984cbc53adf69820a8591983f",
+   "speech_seconds": 10.06,
+   "chars_per_min": 233,
+   "start_s": 542.38
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/053.wav",
+   "source_sha256": "c4e14e11b32170e61723a8cb86531a734af8ab0219c63d35bcb3dc2f7b4e1dd3",
+   "speech_seconds": 0.88,
+   "chars_per_min": 205,
+   "start_s": 553.74
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/054.wav",
+   "source_sha256": "66da453fda9ad59888b5b4367a3ab10f51a055c40b52702e5aa02f4e7765f472",
+   "speech_seconds": 20.96,
+   "chars_per_min": 240,
+   "start_s": 555.42
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/055.wav",
+   "source_sha256": "bead68b40442dc8270ec2500e90672ba346088bdf043116acbcb3769c3f93310",
+   "speech_seconds": 10.36,
+   "chars_per_min": 232,
+   "start_s": 577.38
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/056.wav",
+   "source_sha256": "406e4f160f343a9d9eedb07fdc0b83e21666cf2d6a3c9588ac0f6e54a282b20f",
+   "speech_seconds": 7.4,
+   "chars_per_min": 227,
+   "start_s": 588.74
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/057.wav",
+   "source_sha256": "27717f8e430c6214dd5f2da51efa5daad0b374133a57df76a8a9df0c93c996b0",
+   "speech_seconds": 8.06,
+   "chars_per_min": 253,
+   "start_s": 597.14
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/058.wav",
+   "source_sha256": "afb7adcf0fe586b3958afa6a491bda2a52e12765fed84cfc46d87605c5db3a04",
+   "speech_seconds": 5.08,
+   "chars_per_min": 236,
+   "start_s": 606.2
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/059.wav",
+   "source_sha256": "77ce77437e752b41ed35c47b48687e915406b22cd6737d6ebc70782512d7cf88",
+   "speech_seconds": 7.72,
+   "chars_per_min": 210,
+   "start_s": 612.28
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/060.wav",
+   "source_sha256": "81b89933cbdeeb6ede3d89f2034ee98a1851d0e9a36050218129fd40ab16f54a",
+   "speech_seconds": 3.78,
+   "chars_per_min": 270,
+   "start_s": 621.0
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/061.wav",
+   "source_sha256": "43bc79612e087c05080d8d3d6dd311b92373d9faa90a55fc4a3c198a7992608d",
+   "speech_seconds": 6.6,
+   "chars_per_min": 200,
+   "start_s": 625.78
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/062.wav",
+   "source_sha256": "100173858362bc4aa3121c661b35b5bf5f6237f10d813270bda9792138a5a4d1",
+   "speech_seconds": 21.46,
+   "chars_per_min": 240,
+   "start_s": 633.38
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/063.wav",
+   "source_sha256": "b910c339c5b84c57ef5cf52913e2766ae13438890f4c456a0c52c065208a2d5c",
+   "speech_seconds": 10.94,
+   "chars_per_min": 236,
+   "start_s": 655.84
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/064.wav",
+   "source_sha256": "13c8fdaec5d3049b5ff815c16a20b976b737d74e19ad684d7bccf2b6694fd106",
+   "speech_seconds": 2.46,
+   "chars_per_min": 220,
+   "start_s": 667.78
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/065.wav",
+   "source_sha256": "79e590423374520254a45ad1aded180f5991b21a7fa9528a98800e5c26e3505b",
+   "speech_seconds": 24.98,
+   "chars_per_min": 223,
+   "start_s": 671.04
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/066.wav",
+   "source_sha256": "0cd386fd18248b394ec291053f6a7b7cbc100fecf41f053329e14a2a232269fa",
+   "speech_seconds": 19.08,
+   "chars_per_min": 252,
+   "start_s": 697.02
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/067.wav",
+   "source_sha256": "c16c3831a9630659cea753cf5bf054345917e29b6010f3465f31735a4b6bda07",
+   "speech_seconds": 12.76,
+   "chars_per_min": 230,
+   "start_s": 717.1
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/068.wav",
+   "source_sha256": "cd9ebb869a4a7230b00c09aa803d10710d9a2103d0cf100cb50535d97b582579",
+   "speech_seconds": 4.54,
+   "chars_per_min": 251,
+   "start_s": 730.86
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/069.wav",
+   "source_sha256": "0efe77ca43d4cc03580203c0f8646d2d223b7fdfa5cc8a35a9e1f43f97e54056",
+   "speech_seconds": 14.78,
+   "chars_per_min": 264,
+   "start_s": 736.4
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/070.wav",
+   "source_sha256": "1f16689daa983383571830b3112cdb3d5d3e95e974f3ab95f1cc79239f7255d7",
+   "speech_seconds": 21.06,
+   "chars_per_min": 236,
+   "start_s": 752.18
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/071.wav",
+   "source_sha256": "b7ac298a781f58396a4089c7b54e201b10fea3f9bc7db645870dcc1894f8a6b5",
+   "speech_seconds": 10.16,
+   "chars_per_min": 242,
+   "start_s": 774.54
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/072.wav",
+   "source_sha256": "c3c5ca24d357068d6d1d202b215b08f13c3b6db7c2046e53cc37054d4da2377d",
+   "speech_seconds": 17.9,
+   "chars_per_min": 231,
+   "start_s": 785.8
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/073.wav",
+   "source_sha256": "c82475d95eb631cb8be81b5a5271e864864aabc732ddc4b9f63dbf403b24c7a5",
+   "speech_seconds": 12.58,
+   "chars_per_min": 153,
+   "start_s": 804.7,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 238
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/074.wav",
+   "source_sha256": "c9a00a51d82a6f3f051a665691d8bc3e4317cf16b58f06d49dbe25c3cf864f86",
+   "speech_seconds": 5.88,
+   "chars_per_min": 255,
+   "start_s": 818.28
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/075.wav",
+   "source_sha256": "1d59e3ee551be8c077dae05aa10de3a4128743c7782040b56c4cb4599211b80e",
+   "speech_seconds": 9.98,
+   "chars_per_min": 246,
+   "start_s": 825.16
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/076.wav",
+   "source_sha256": "6ed196c876027d1ad28177717c360ad7251174254c85efddeeb0e41ab45d60a6",
+   "speech_seconds": 1.72,
+   "chars_per_min": 279,
+   "start_s": 836.14
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/077.wav",
+   "source_sha256": "f9947f6b27f193af202047756c29df0400e20a186559ce5839bc599ea604441d",
+   "speech_seconds": 5.08,
+   "chars_per_min": 201,
+   "start_s": 838.66
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/078.wav",
+   "source_sha256": "55345e9abbd9d5e96c13e2adf0551e01d4877d3224335ca268cd38eb10d2b8ed",
+   "speech_seconds": 5.94,
+   "chars_per_min": 212,
+   "start_s": 844.74
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/079.wav",
+   "source_sha256": "7d28b4cda44504d3b42318e5378121222317c2e31d624b6d6e4818354db0979a",
+   "speech_seconds": 4.6,
+   "chars_per_min": 222,
+   "start_s": 851.68
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/080.wav",
+   "source_sha256": "4caaeec34d649bca87a7564db8b5a4dc066f874fb2813c7590f86041788b61c2",
+   "speech_seconds": 2.62,
+   "chars_per_min": 252,
+   "start_s": 858.18
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/081.wav",
+   "source_sha256": "9de9fb67076e209a17983e68b61aefe6fea5800a99daddb7e24f3794196de4bf",
+   "speech_seconds": 3.92,
+   "chars_per_min": 214,
+   "start_s": 861.6
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/082.wav",
+   "source_sha256": "94fa7e66a87098861b4918cce3d32b06bd9a4bd52d36fbcbefc62525f1e3fd1f",
+   "speech_seconds": 10.52,
+   "chars_per_min": 245,
+   "start_s": 866.52
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/083.wav",
+   "source_sha256": "a4a6fba408c66dfd91f982329a9dfc416438d7f830192cbd760f80a1d53ad346",
+   "speech_seconds": 14.98,
+   "chars_per_min": 244,
+   "start_s": 878.04
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/084.wav",
+   "source_sha256": "bd1023c6209e15dbce2757da8f38184b807ea3f5cc3f43c07c1dfa61b52d59f0",
+   "speech_seconds": 20.16,
+   "chars_per_min": 235,
+   "start_s": 893.72
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/085.wav",
+   "source_sha256": "9c8ac63f56ec33d9967c8c5d6af02bc615ed4aecfed644e93f549fa15037c47b",
+   "speech_seconds": 20.58,
+   "chars_per_min": 230,
+   "start_s": 914.88
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/086.wav",
+   "source_sha256": "6767afbcd48a52d75cbb482797ee6cd9d6ca45769c8140239158c32597bd5c02",
+   "speech_seconds": 9.88,
+   "chars_per_min": 267,
+   "start_s": 936.56
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/087.wav",
+   "source_sha256": "b0fee9a99288f194b921a7ac8633409cd4ca552beb1f7cbc1738c6d1bb6ec34d",
+   "speech_seconds": 17.32,
+   "chars_per_min": 239,
+   "start_s": 947.44
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/088.wav",
+   "source_sha256": "222cbfa98df33ee21a10ab5f54a1ba1d382b46efc62bce93121057d27d1fc707",
+   "speech_seconds": 10.7,
+   "chars_per_min": 219,
+   "start_s": 965.76
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/089.wav",
+   "source_sha256": "d950b4b9f472f74a68c05f34f1935bb27859e3055858eab466c531f80a67b04a",
+   "speech_seconds": 11.42,
+   "chars_per_min": 247,
+   "start_s": 977.46
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/090.wav",
+   "source_sha256": "d0500017d86348a74a194fe1f0b0a6a1f1feb6ecb233b1849812facdafc96a87",
+   "speech_seconds": 2.76,
+   "chars_per_min": 239,
+   "start_s": 989.88
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/091.wav",
+   "source_sha256": "3c6602499939e15e94e643f35ad0b6d96fa4bbf3f7d22065926713e4fbe1de43",
+   "speech_seconds": 0.8,
+   "chars_per_min": 150,
+   "start_s": 993.44
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/092.wav",
+   "source_sha256": "2b079a02b5025f24f389298ce4c4c18fa37ec5e7bd8e664923eb87326ef3be31",
+   "speech_seconds": 4.58,
+   "chars_per_min": 249,
+   "start_s": 995.04
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/093.wav",
+   "source_sha256": "ac6faa34b06989abd8ea60bdaec7ced19696dee0f62b15607687c2fd450c291d",
+   "speech_seconds": 2.62,
+   "chars_per_min": 206,
+   "start_s": 1000.62
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/094.wav",
+   "source_sha256": "cd9ddddfc015422c032d4a637722e4ea638af69b203f1d03a5af853f45244ca5",
+   "speech_seconds": 4.72,
+   "chars_per_min": 267,
+   "start_s": 1004.04
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/095.wav",
+   "source_sha256": "da18d08a037778ac5fab8d7313b4563d5755e637a63a3a656130fed1879c7f7e",
+   "speech_seconds": 3.24,
+   "chars_per_min": 278,
+   "start_s": 1009.76
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/096.wav",
+   "source_sha256": "182477e6754b03f274b7057851ab470406442699ac2d5675e8374c83551a75aa",
+   "speech_seconds": 3.56,
+   "chars_per_min": 236,
+   "start_s": 1014.0
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/097.wav",
+   "source_sha256": "d5e8b30985adb59a0c0dceab73fb6459b33aa50d771c0eb654e400029f91528d",
+   "speech_seconds": 6.52,
+   "chars_per_min": 294,
+   "start_s": 1018.56
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/098.wav",
+   "source_sha256": "bf2c563859731b686601cfbfa1c04f9c652f756d4f0b807b6ae88f094e154745",
+   "speech_seconds": 5.36,
+   "chars_per_min": 257,
+   "start_s": 1026.08
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/099.wav",
+   "source_sha256": "9b2cecea4586c792a66c1dd748b0041584e08d080c1e9d97ade50426238d2165",
+   "speech_seconds": 3.66,
+   "chars_per_min": 246,
+   "start_s": 1032.44
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/100.wav",
+   "source_sha256": "7e0bedc22f07f4369db0f2d6438778a6551c80573ed16d99e55d544ded072ceb",
+   "speech_seconds": 7.28,
+   "chars_per_min": 231,
+   "start_s": 1037.1
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/101.wav",
+   "source_sha256": "61f6ad773514c44afc001e117fc5273c68561c6fa022c1cc6c3b1a6e5727ecc8",
+   "speech_seconds": 12.88,
+   "chars_per_min": 238,
+   "start_s": 1045.38
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/102.wav",
+   "source_sha256": "648faa1da4ac046a2aedda2d9ce7a787fe9253a2a1a3f6d784038aeb5a5a6b2e",
+   "speech_seconds": 2.26,
+   "chars_per_min": 186,
+   "start_s": 1059.26
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/103.wav",
+   "source_sha256": "c59000d29f3e04d8ae55a25d9acf042c7ef9277834a12283cbe9749f7e276d34",
+   "speech_seconds": 12.72,
+   "chars_per_min": 217,
+   "start_s": 1062.32
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/104.wav",
+   "source_sha256": "569c694fceda027716d3519128cabce7e38c7a073dff3664a394b09d503efd67",
+   "speech_seconds": 3.04,
+   "chars_per_min": 237,
+   "start_s": 1076.04
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/105.wav",
+   "source_sha256": "c603791b3914fa1358c922f5b6ee177384a58422ac01e51cb31c72cb6b069bcc",
+   "speech_seconds": 7.88,
+   "chars_per_min": 168,
+   "start_s": 1080.08,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 238
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/106.wav",
+   "source_sha256": "03fa8981c3c07fff1285d0f4e0b033cd6f98cf255c25ee65c90f8bc50933a275",
+   "speech_seconds": 2.04,
+   "chars_per_min": 88,
+   "start_s": 1088.96
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/107.wav",
+   "source_sha256": "e17c7893a3c54770908f305e1db2fc746e853f07b26e1a9738a10882f9277169",
+   "speech_seconds": 5.04,
+   "chars_per_min": 214,
+   "start_s": 1091.8
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/108.wav",
+   "source_sha256": "5465611449247c53de12a8f6d91ef5512738023a521ef749e247c68ae470d610",
+   "speech_seconds": 6.98,
+   "chars_per_min": 189,
+   "start_s": 1097.84
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/109.wav",
+   "source_sha256": "d3eb612924af1dc4e9e7fefbdda36701219d0c199ac7d8cc0a3e10040441556f",
+   "speech_seconds": 2.76,
+   "chars_per_min": 217,
+   "start_s": 1106.12
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/110.wav",
+   "source_sha256": "b571ff5b34efdc6250e89fdb6a4a93f04d52ea048033ad158fd0eccabeac8281",
+   "speech_seconds": 11.34,
+   "chars_per_min": 217,
+   "start_s": 1109.68
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/111.wav",
+   "source_sha256": "21db05a7fbcf6720cc82d1db5a9d523d31c9f3b4f2c6b30529c80f95ae5c2d97",
+   "speech_seconds": 10.1,
+   "chars_per_min": 250,
+   "start_s": 1122.02
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/112.wav",
+   "source_sha256": "c661382a06f79682a533260554599e1cbe3db79fb495396e88296b9807413c3e",
+   "speech_seconds": 2.78,
+   "chars_per_min": 237,
+   "start_s": 1133.12
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/113.wav",
+   "source_sha256": "f1baf518ec6ff89bdcd0e60024e5f13396a440c0a028fa3d990b032af022bda2",
+   "speech_seconds": 3.12,
+   "chars_per_min": 154,
+   "start_s": 1136.7
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/114.wav",
+   "source_sha256": "b65ec444a2e40983c05bf30e412e263c0a72228a5a18f815d945038bf503bb80",
+   "speech_seconds": 2.06,
+   "chars_per_min": 175,
+   "start_s": 1142.62
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/115.wav",
+   "source_sha256": "d640038add4cbd1d728a88e6dc5b35d0b38986777353827a1ad6e77df8201546",
+   "speech_seconds": 10.12,
+   "chars_per_min": 219,
+   "start_s": 1146.88
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/116.wav",
+   "source_sha256": "75c2dda5cb1d2c85a29de5048a95dfdcb967539926c99a1e1488191934d9cd52",
+   "speech_seconds": 7.92,
+   "chars_per_min": 258,
+   "start_s": 1159.2
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/117.wav",
+   "source_sha256": "bfc0483853f23e98cb98f3590188cac10ffae1dd56c5d8965126a61f38fc6799",
+   "speech_seconds": 5.52,
+   "chars_per_min": 207,
+   "start_s": 1170.87
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/118.wav",
+   "source_sha256": "b1e25b7da9ada6b2c9b148f617afdc90f2748840172e73739fbeabdf7c7979ce",
+   "speech_seconds": 9.3,
+   "chars_per_min": 232,
+   "start_s": 1180.14
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/119.wav",
+   "source_sha256": "979dc2d8582f7d18c7a50ea41c36909dff0d8ff26204798ed6c59b546ea4bdf7",
+   "speech_seconds": 3.22,
+   "chars_per_min": 242,
+   "start_s": 1193.19
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/120.wav",
+   "source_sha256": "007ab942a14e0742004b768e12b82a15023299d28ece89138ae7f8bf29f3d6c5",
+   "speech_seconds": 16.18,
+   "chars_per_min": 230,
+   "start_s": 1200.16
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/121.wav",
+   "source_sha256": "ad92fa6a39b2bb4831435e4fbfd702a0459a2d1554a5eedc2b068e7ea9c5b55c",
+   "speech_seconds": 8.14,
+   "chars_per_min": 243,
+   "start_s": 1220.09
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/122.wav",
+   "source_sha256": "54315d87d6ad5f67d346e2a486c0f13519b7c78e6bb2aadc027a06bdec2d571f",
+   "speech_seconds": 4.62,
+   "chars_per_min": 130,
+   "start_s": 1231.98
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/123.wav",
+   "source_sha256": "aa8fe622bd325980b33b67a423732f2ca5ca8b626f337b006185c7c81c244a4b",
+   "speech_seconds": 5.52,
+   "chars_per_min": 228,
+   "start_s": 1240.35
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/124.wav",
+   "source_sha256": "39772453a43811b190887904843e8c8411a052cbaaaffb72025b815a92a6747c",
+   "speech_seconds": 7.52,
+   "chars_per_min": 160,
+   "start_s": 1249.62,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 220
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/125.wav",
+   "source_sha256": "72835bc34fe336c8f779c470b1b9d6cce40ff4afcfb7422413bc542f6448c642",
+   "speech_seconds": 3.16,
+   "chars_per_min": 247,
+   "start_s": 1260.89
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/126.wav",
+   "source_sha256": "324727dbfc30110010ab89c45a2e9ea44a96febffd45dace5563122af0fa5231",
+   "speech_seconds": 3.0,
+   "chars_per_min": 200,
+   "start_s": 1267.8
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/127.wav",
+   "source_sha256": "760c821ac8c3257733cb0db81efdd52034c1f61e1f8ee7c00fcf82aefea1cbf3",
+   "speech_seconds": 7.24,
+   "chars_per_min": 215,
+   "start_s": 1274.55
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/128.wav",
+   "source_sha256": "20a555251bfcd584c8313bf5e916062a632403e45b42bf393e0c9ae2fd853dc8",
+   "speech_seconds": 3.22,
+   "chars_per_min": 205,
+   "start_s": 1285.54
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/129.wav",
+   "source_sha256": "1d65a3ab921f3d1a3c5918afd06d2b2a87e939068f6c74fda3556355291b033b",
+   "speech_seconds": 5.74,
+   "chars_per_min": 199,
+   "start_s": 1292.51
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/130.wav",
+   "source_sha256": "01622249e915eff4bdb98bfc0b2ca1d159bfb2e5e7adece10e8a85e605334fec",
+   "speech_seconds": 5.68,
+   "chars_per_min": 211,
+   "start_s": 1302.0
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/131.wav",
+   "source_sha256": "8ad1d4c34c27103560607f57b7476234a0de5eb18f4f10456585c2430c2b5fbd",
+   "speech_seconds": 5.82,
+   "chars_per_min": 227,
+   "start_s": 1311.43
+  },
+  {
+   "id": "132",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/132.wav",
+   "source_sha256": "c517af894aa9b8eb71e6c8aed82dd65a66ed1b627e296bfa7c0f026f0abcd653",
+   "speech_seconds": 8.8,
+   "chars_per_min": 205,
+   "start_s": 1321.0
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/133.wav",
+   "source_sha256": "f57e702854338d80ce534dff0aa7ad8a3342a3b774cdf165ed3ea60b62ff6f7a",
+   "speech_seconds": 8.36,
+   "chars_per_min": 222,
+   "start_s": 1333.55
+  },
+  {
+   "id": "134",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/134.wav",
+   "source_sha256": "2dfc7946c47d455ded830ee3ec0411588d1c2e575782c9c09793f127b41fd801",
+   "speech_seconds": 7.72,
+   "chars_per_min": 218,
+   "start_s": 1345.66
+  },
+  {
+   "id": "135",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/135.wav",
+   "source_sha256": "918282e4c31ede70c8fb63d89309b4a9458747abe0d7bcade67494c5dc8d6f4f",
+   "speech_seconds": 2.04,
+   "chars_per_min": 147,
+   "start_s": 1357.13
+  },
+  {
+   "id": "136",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/136.wav",
+   "source_sha256": "714479e17bf5b6bd1227c7f6b70a41d3a5ed7df0768eaedcadb722248421d150",
+   "speech_seconds": 5.1,
+   "chars_per_min": 212,
+   "start_s": 1362.92
+  },
+  {
+   "id": "137",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/137.wav",
+   "source_sha256": "f061c4ea98e35d55685369bd1436be10b2b5a79d6000118481f598787e204c58",
+   "speech_seconds": 1.38,
+   "chars_per_min": 261,
+   "start_s": 1371.77
+  },
+  {
+   "id": "138",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/138.wav",
+   "source_sha256": "8d985d6efa83afee5f73b1d417c730be3870b2cbce104ddc487d68dd43291618",
+   "speech_seconds": 11.08,
+   "chars_per_min": 184,
+   "start_s": 1376.9
+  },
+  {
+   "id": "139",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/139.wav",
+   "source_sha256": "a1254701d3873d9808779bf3ec1688b11f0d10f58bbcd67243d76b5cf7b912b1",
+   "speech_seconds": 1.8,
+   "chars_per_min": 167,
+   "start_s": 1391.73
+  },
+  {
+   "id": "140",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/140.wav",
+   "source_sha256": "ad1e443d68300556605622590f4baa6ff3ff6fc65b90e80d0cc6356a14a6bec4",
+   "speech_seconds": 1.32,
+   "chars_per_min": 227,
+   "start_s": 1397.28
+  },
+  {
+   "id": "141",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/141.wav",
+   "source_sha256": "cbc7d61b45fa63d393630acb3a6a73cfe3f7cd4df98aa47b7ea41e3e084edd24",
+   "speech_seconds": 3.48,
+   "chars_per_min": 172,
+   "start_s": 1402.35
+  },
+  {
+   "id": "142",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/142.wav",
+   "source_sha256": "78f53565a78043d1dce2ba34438970b9aaec10358a93071226ac7e527a23b308",
+   "speech_seconds": 4.18,
+   "chars_per_min": 172,
+   "start_s": 1409.58
+  },
+  {
+   "id": "143",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/143.wav",
+   "source_sha256": "56cee22efffa9480023885e5773e499ac7a2d17a8d6e2772cfa255e9606c912e",
+   "speech_seconds": 10.26,
+   "chars_per_min": 228,
+   "start_s": 1417.51
+  },
+  {
+   "id": "144",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/144.wav",
+   "source_sha256": "ce9e66c9154e8930913ed4a665d7b0bad62a1ae8ab00d42ef14dc840569e8238",
+   "speech_seconds": 17.22,
+   "chars_per_min": 237,
+   "start_s": 1431.52
+  },
+  {
+   "id": "145",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/145.wav",
+   "source_sha256": "cfcbca6187e6bc3069ef072fc57e8f9df6dfb2b12d714a3a3178700d6b13a2b8",
+   "speech_seconds": 10.78,
+   "chars_per_min": 223,
+   "start_s": 1452.49
+  },
+  {
+   "id": "146",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/146.wav",
+   "source_sha256": "9d85b440600c4c8ef6ca99bf2b18fa5f1994a2a8d77583f09910f9982081882e",
+   "speech_seconds": 5.38,
+   "chars_per_min": 223,
+   "start_s": 1467.02
+  },
+  {
+   "id": "147",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/147.wav",
+   "source_sha256": "6d34bc5b5b91cc9ea6d756450f857a401e2f22742023468f808bd50d57d7cd9f",
+   "speech_seconds": 1.44,
+   "chars_per_min": 292,
+   "start_s": 1476.15
+  },
+  {
+   "id": "148",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/148.wav",
+   "source_sha256": "2897e7607ebbaa7399c44ab8a3032cfa11bdbee73d7f3f972121796dc3c1efa9",
+   "speech_seconds": 5.4,
+   "chars_per_min": 211,
+   "start_s": 1481.34
+  },
+  {
+   "id": "149",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/149.wav",
+   "source_sha256": "be4149c1f05fd39188269e7b270d0c96add90dc43cce4621b7b760d53e1ebe96",
+   "speech_seconds": 4.72,
+   "chars_per_min": 229,
+   "start_s": 1490.49
+  },
+  {
+   "id": "150",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/150.wav",
+   "source_sha256": "cacea0365eaaf2cb463250253d4e62dcb60302271e1f62c4ebcedc46ba89909c",
+   "speech_seconds": 5.3,
+   "chars_per_min": 215,
+   "start_s": 1498.96
+  },
+  {
+   "id": "151",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/151.wav",
+   "source_sha256": "b19d40c391ec696662e6d1b84d517f9ee2c44d246aaa5c270376296dd33171a9",
+   "speech_seconds": 5.2,
+   "chars_per_min": 196,
+   "start_s": 1508.01
+  },
+  {
+   "id": "152",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/152.wav",
+   "source_sha256": "1f95f66786c797bdedb47d7015a3695967aab094f57c982baeac59da0b0c330f",
+   "speech_seconds": 9.16,
+   "chars_per_min": 203,
+   "start_s": 1516.96
+  },
+  {
+   "id": "153",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/153.wav",
+   "source_sha256": "8615d530d2fb35f67696a143ea7f0ca9b3363f8c498d177fea802d1f6fb5bca8",
+   "speech_seconds": 3.32,
+   "chars_per_min": 217,
+   "start_s": 1529.87
+  },
+  {
+   "id": "154",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/154.wav",
+   "source_sha256": "c00213977b9147a42224c87fa6c53d2031666dfb5c830befa4cf9c1c99f57cea",
+   "speech_seconds": 2.88,
+   "chars_per_min": 188,
+   "start_s": 1536.94
+  },
+  {
+   "id": "155",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/155.wav",
+   "source_sha256": "fa77994cae29f1dda86f17c5a290a972fb965da12d6b7283726bd17fc4c644aa",
+   "speech_seconds": 2.3,
+   "chars_per_min": 235,
+   "start_s": 1543.57
+  },
+  {
+   "id": "156",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/156.wav",
+   "source_sha256": "13c7bae5a730ae698d7d92a55aa57577f4f6ab2590f6e80d34071b1ed99c0273",
+   "speech_seconds": 0.86,
+   "chars_per_min": 209,
+   "start_s": 1549.62
+  },
+  {
+   "id": "157",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/157.wav",
+   "source_sha256": "8d02bf46cf576a7506d49ac1959d67adc0b0303c341780463a8b21ebdceba1ff",
+   "speech_seconds": 0.8,
+   "chars_per_min": 225,
+   "start_s": 1554.23
+  },
+  {
+   "id": "158",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/158.wav",
+   "source_sha256": "992e3e98801edc1ee03e896dd7b71ccad17d71aa8590ff90e054ddafd2c018d5",
+   "speech_seconds": 6.22,
+   "chars_per_min": 222,
+   "start_s": 1558.78
+  },
+  {
+   "id": "159",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/159.wav",
+   "source_sha256": "0d860f010723958fb42a1e7b37d9b948aee614ff21a44cf16471d479d2997250",
+   "speech_seconds": 6.32,
+   "chars_per_min": 218,
+   "start_s": 1568.75
+  },
+  {
+   "id": "160",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/160.wav",
+   "source_sha256": "a9374d4cedde358667752e5b491876fc023436c2d950f71bcc58d69063d62401",
+   "speech_seconds": 0.8,
+   "chars_per_min": 225,
+   "start_s": 1578.82
+  },
+  {
+   "id": "161",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/161.wav",
+   "source_sha256": "6e33311f75306c796eaf2b02b05d4f26b884c3e9e0ffc80a0737f4233cddddcf",
+   "speech_seconds": 0.72,
+   "chars_per_min": 250,
+   "start_s": 1583.37
+  },
+  {
+   "id": "162",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/162.wav",
+   "source_sha256": "84ff363fa018cfc76bd22f2af2aebbf495964e6ee291b45ff0417c715df87186",
+   "speech_seconds": 1.02,
+   "chars_per_min": 235,
+   "start_s": 1587.84
+  },
+  {
+   "id": "163",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/163.wav",
+   "source_sha256": "d045b59cafee74b884e8caa790fd2a7151eb5309180de39af0d230ffb7478b7b",
+   "speech_seconds": 1.02,
+   "chars_per_min": 235,
+   "start_s": 1592.61
+  },
+  {
+   "id": "164",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/164.wav",
+   "source_sha256": "86672256cd447b3997b8c3ec6f4637fddcf8a1fb628e5a1a1256b70ce962ef78",
+   "speech_seconds": 11.58,
+   "chars_per_min": 238,
+   "start_s": 1597.38
+  },
+  {
+   "id": "165",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/165.wav",
+   "source_sha256": "e8d64d84b2828305dde7b50665083eac7d037d5902d51b64cc83de1c62ee3817",
+   "speech_seconds": 2.6,
+   "chars_per_min": 208,
+   "start_s": 1612.71
+  },
+  {
+   "id": "166",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/166.wav",
+   "source_sha256": "c7d4cd4ad31c449d0c967177f8d856a95ca24ccd783c26ca3c26a128b1dfa899",
+   "speech_seconds": 1.18,
+   "chars_per_min": 254,
+   "start_s": 1619.06
+  },
+  {
+   "id": "167",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/167.wav",
+   "source_sha256": "3204b4017a768028e935db0d82d46edb09d165c8e06c406c453ba71a60ea1f39",
+   "speech_seconds": 2.88,
+   "chars_per_min": 208,
+   "start_s": 1623.99
+  },
+  {
+   "id": "168",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/168.wav",
+   "source_sha256": "a362bb308d88a2ca4e66adbc52b448c7107644c01560170077f6ecd6f5e45bc0",
+   "speech_seconds": 12.76,
+   "chars_per_min": 221,
+   "start_s": 1630.62
+  },
+  {
+   "id": "169",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/169.wav",
+   "source_sha256": "d48099c66eb10e727ea56ddee6a1a6fb0e27fd378204d927c5b93a36e6dbd703",
+   "speech_seconds": 7.28,
+   "chars_per_min": 214,
+   "start_s": 1647.13
+  },
+  {
+   "id": "170",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/170.wav",
+   "source_sha256": "fc34c78a8b05ff9da15be1ba94497fffee7b3c307b81209da8c7b26b119ab7f3",
+   "speech_seconds": 1.98,
+   "chars_per_min": 152,
+   "start_s": 1658.16
+  },
+  {
+   "id": "171",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/171.wav",
+   "source_sha256": "a7e2122229ac0b1ae86a7615999583c4ce8c01b8f45ceec386171ee589ed581b",
+   "speech_seconds": 1.76,
+   "chars_per_min": 136,
+   "start_s": 1663.89
+  },
+  {
+   "id": "172",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/172.wav",
+   "source_sha256": "35413e7001a9214a1e8f3074db18f8a6b54774f55dbe5e71a3c5a43de46d0bd1",
+   "speech_seconds": 1.78,
+   "chars_per_min": 135,
+   "start_s": 1669.4
+  },
+  {
+   "id": "173",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/173.wav",
+   "source_sha256": "0c1665b4ab35e029f01838a7d532b3923a120b06db7733b0988255a19c72617f",
+   "speech_seconds": 1.2,
+   "chars_per_min": 200,
+   "start_s": 1674.93
+  },
+  {
+   "id": "174",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/174.wav",
+   "source_sha256": "50ccf31f7216b71dbda3cac1e024c052a9df81377c845a9a7dcdf479969ba6f1",
+   "speech_seconds": 2.06,
+   "chars_per_min": 146,
+   "start_s": 1679.88
+  },
+  {
+   "id": "175",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/175.wav",
+   "source_sha256": "84ba724666a189fafb17c2811e29d968f4fc8519f97808657020d20bd9b5e10a",
+   "speech_seconds": 1.3,
+   "chars_per_min": 323,
+   "start_s": 1685.69
+  },
+  {
+   "id": "176",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/176.wav",
+   "source_sha256": "2e0f37da604c2f0bd557e5ff9d2640994b84a454940d26cdfa97bbc3c5a44525",
+   "speech_seconds": 2.52,
+   "chars_per_min": 214,
+   "start_s": 1690.74
+  },
+  {
+   "id": "177",
+   "file": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/segments/177.wav",
+   "source_sha256": "9e278007ae66c9dac300a7d380424f2786da690946577164bfcda797f8009289",
+   "speech_seconds": 0.66,
+   "chars_per_min": 182,
+   "start_s": 1697.01
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

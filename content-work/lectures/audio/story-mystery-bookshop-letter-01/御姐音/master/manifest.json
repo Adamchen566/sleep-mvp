@@ -1,0 +1,592 @@
+{
+ "content_id": "story-mystery-bookshop-letter-01",
+ "voice": "御姐音",
+ "script_sha256": "dcb65ccfae95e777482eb89c584f218ceec8c4977699316e0afb5f40ce153571",
+ "segments_total": 68,
+ "segments_missing": [],
+ "duration_seconds": 697.9,
+ "duration_minutes": 11.63,
+ "speech_seconds": 564.3,
+ "median_chars_per_min": 235,
+ "part_median_chars_per_min": {
+  "intro/hook": 249,
+  "body/narrate": 247,
+  "body/letter": 215,
+  "body/tender": 242,
+  "body/curious": 258,
+  "fade/fade": 217,
+  "body/young": 217,
+  "intro/curious": 257,
+  "fade/tender": 240,
+  "intro/tender": 251,
+  "intro/narrate": 233,
+  "body/elder": 215,
+  "body/reveal": 236,
+  "intro/plain": 268
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -8.0,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 5.9,
+  "true_peak_dbtp": -11.3
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/master/story-mystery-bookshop-letter-01-御姐音.wav",
+  "sha256": "7dad85e1a53a7c0ad2b4abc2e820661f35a9a9173e264c97bd5af6e270767490"
+ },
+ "distribution": {
+  "path": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/master/story-mystery-bookshop-letter-01-御姐音.mp3",
+  "sha256": "1d43acd6239d8a7dfd96ed2beee2748ef93f5476313152786e13d33270f964d6",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/001.wav",
+   "source_sha256": "ffd13db840ac9ec1b5c185763cbddaf0f7f7ebcf94917eef3bd54c1bee63e894",
+   "speech_seconds": 6.76,
+   "chars_per_min": 249,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/002.wav",
+   "source_sha256": "ba7a95cbac56befbfd5319ba77f7b471e12db622ae7cd77297f40857ef4cd464",
+   "speech_seconds": 8.28,
+   "chars_per_min": 268,
+   "start_s": 9.66
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/003.wav",
+   "source_sha256": "4fcfb60c8c36a56ecf5fa5d8bc3a5bc985f0e003246fcc12daa2119156050a9b",
+   "speech_seconds": 14.18,
+   "chars_per_min": 233,
+   "start_s": 18.94
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/004.wav",
+   "source_sha256": "7fdae2256c760b8f858934630ec0be14a67df49971636da98f19768231650236",
+   "speech_seconds": 6.08,
+   "chars_per_min": 257,
+   "start_s": 34.32
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/005.wav",
+   "source_sha256": "384749f27fbbbabeec24862d4635936ba74b8dcfc49ec398c675afcf23ac1e7a",
+   "speech_seconds": 9.58,
+   "chars_per_min": 251,
+   "start_s": 41.9
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/006.wav",
+   "source_sha256": "74481289c8082c857e71b1518f4a18a91db9ffdeb738e50a55140339c9393480",
+   "speech_seconds": 5.58,
+   "chars_per_min": 247,
+   "start_s": 53.28
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/007.wav",
+   "source_sha256": "1431de106ad6c12159f8745e6acdc5424529191f8a573a01bb2f3602627367f1",
+   "speech_seconds": 12.48,
+   "chars_per_min": 250,
+   "start_s": 59.86
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/008.wav",
+   "source_sha256": "836a648cd1b33f6ace7658fe3fcf6f64effe3164a3353df25464a9660752a8b5",
+   "speech_seconds": 14.04,
+   "chars_per_min": 252,
+   "start_s": 73.24
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/009.wav",
+   "source_sha256": "e01a3f98010d4f7f7d5aa283168712b7a2be49cdf862717d131d336a2ace22c0",
+   "speech_seconds": 5.28,
+   "chars_per_min": 250,
+   "start_s": 88.58
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/010.wav",
+   "source_sha256": "441984b0897f8cf4489cd98fa46479c13bc2369ea7aad628b8f5611b0f96de24",
+   "speech_seconds": 5.74,
+   "chars_per_min": 261,
+   "start_s": 94.56
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/011.wav",
+   "source_sha256": "45818d6de8840febfd2841b3df24e47b40c2653827cb3ce85650fdd5849f75be",
+   "speech_seconds": 9.66,
+   "chars_per_min": 236,
+   "start_s": 101.6
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/012.wav",
+   "source_sha256": "fae45a85e7b285bc239113eb536bbe353b648c74cb661572515f2f539c44520a",
+   "speech_seconds": 3.6,
+   "chars_per_min": 217,
+   "start_s": 112.26
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/013.wav",
+   "source_sha256": "83bdbcfc5eaf71ecb453b7d89b543ecefbe392f77207aa78d7bf86e3b38840da",
+   "speech_seconds": 10.24,
+   "chars_per_min": 211,
+   "start_s": 116.66
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/014.wav",
+   "source_sha256": "fc2362f7900d98c0a8d1dc5ea03ff70623c90af4c8aa702db99951ef01f376bb",
+   "speech_seconds": 1.68,
+   "chars_per_min": 250,
+   "start_s": 127.7
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/015.wav",
+   "source_sha256": "030f993043937024f789815bf55763d32f773f77a54c2eaa69c4a306143c377d",
+   "speech_seconds": 9.48,
+   "chars_per_min": 215,
+   "start_s": 130.28
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/016.wav",
+   "source_sha256": "bae1b5a6806404939afefdfb68015a291bad57400a6c777a99718d2ad65d8585",
+   "speech_seconds": 9.18,
+   "chars_per_min": 248,
+   "start_s": 141.66
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/017.wav",
+   "source_sha256": "27c4f31cb0ef1fd12f6e0d06ccf09cc6b36ae09e9cccccc8558b921e6f35b278",
+   "speech_seconds": 11.96,
+   "chars_per_min": 251,
+   "start_s": 151.84
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/018.wav",
+   "source_sha256": "91cc72c01d29981914c02a4dd19c49b7bdb0c9daa7cd2281c27ad40d1c0e7f47",
+   "speech_seconds": 7.74,
+   "chars_per_min": 256,
+   "start_s": 164.9
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/019.wav",
+   "source_sha256": "c7c60ded8eb15d5f4157d457dada6727777a45113df50f688eb6125f77fc5a21",
+   "speech_seconds": 11.1,
+   "chars_per_min": 238,
+   "start_s": 173.54
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/020.wav",
+   "source_sha256": "9907cfc1f4aa003e5db1428fa5b778ced44c797dacfdca1653dbdabe54e1d476",
+   "speech_seconds": 12.14,
+   "chars_per_min": 257,
+   "start_s": 185.64
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/021.wav",
+   "source_sha256": "aecd7cd0ffd89f117a4f807fb9541772ff180c10d997bd21447daeb7811b491c",
+   "speech_seconds": 10.42,
+   "chars_per_min": 236,
+   "start_s": 199.18
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/022.wav",
+   "source_sha256": "69382413b09a7ec63b456f8ca7a246a1c975af2d582bfac34fd9b1d6c16f31e8",
+   "speech_seconds": 7.22,
+   "chars_per_min": 233,
+   "start_s": 210.5
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/023.wav",
+   "source_sha256": "4f4f1247dd0306d46e47d828097bba72c9a074624dd4154aae653f2716706e8f",
+   "speech_seconds": 17.14,
+   "chars_per_min": 270,
+   "start_s": 218.62
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/024.wav",
+   "source_sha256": "7193ac27ed447a1e5a648e23dbe843f3a70bda4be52f78cdcbc0efde565a6dba",
+   "speech_seconds": 2.32,
+   "chars_per_min": 284,
+   "start_s": 236.96
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/025.wav",
+   "source_sha256": "20e4a47f8f0008fb31a928ee0976e36df3b2ea8aa24a8423217cd401ab75aee3",
+   "speech_seconds": 5.62,
+   "chars_per_min": 203,
+   "start_s": 239.78
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/026.wav",
+   "source_sha256": "79a740e09469bb4e0cb2fc1e1d5c9d74706690bfccd1faa79055e9cdf394a47b",
+   "speech_seconds": 6.38,
+   "chars_per_min": 226,
+   "start_s": 246.4
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/027.wav",
+   "source_sha256": "5a6509d8e04ed68efb33d898e8d5b3e200040305f3fc7df0e63088d427258510",
+   "speech_seconds": 15.88,
+   "chars_per_min": 253,
+   "start_s": 253.58
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/028.wav",
+   "source_sha256": "6e00937efe18fda4a980d227b8697fdfb4d814fa4616345ee4eb7cebce198910",
+   "speech_seconds": 7.8,
+   "chars_per_min": 215,
+   "start_s": 270.46
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/029.wav",
+   "source_sha256": "916cd00838c200768dfce8143982c7eb906fa7cce4dc21116c27241370102c1e",
+   "speech_seconds": 7.12,
+   "chars_per_min": 228,
+   "start_s": 279.16
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/030.wav",
+   "source_sha256": "01973f2e555447d80112beca5267aa49c44d8e226c81edc8455a3c909806a3f4",
+   "speech_seconds": 2.2,
+   "chars_per_min": 245,
+   "start_s": 287.18
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/031.wav",
+   "source_sha256": "5223b4b981d15848543066cd678d82d1283b4d231566933ea96f6b4077898d05",
+   "speech_seconds": 13.26,
+   "chars_per_min": 231,
+   "start_s": 289.98
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/032.wav",
+   "source_sha256": "803aed6d0218ac232c5811b62d289483f06f202f87955169d457c1bdd761fb53",
+   "speech_seconds": 11.76,
+   "chars_per_min": 255,
+   "start_s": 304.24
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/033.wav",
+   "source_sha256": "fe017c68bc6344b400295fdb06703dcfb3e80dc42752b6231e36d38626018dc3",
+   "speech_seconds": 1.84,
+   "chars_per_min": 261,
+   "start_s": 317.0
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/034.wav",
+   "source_sha256": "19ccdea17aad73665ff74ebaa68d003ffa8749edeeb76c15b0179c19e4969850",
+   "speech_seconds": 5.82,
+   "chars_per_min": 227,
+   "start_s": 319.64
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/035.wav",
+   "source_sha256": "7d3893cc621ba518770062cfc18988935e7b0398175117ea31bd5d0c5360351d",
+   "speech_seconds": 14.26,
+   "chars_per_min": 257,
+   "start_s": 326.36
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/036.wav",
+   "source_sha256": "6aabf8ce38393868f6aef6b3815580dc1f429ce62c495df8237de28f10f481c6",
+   "speech_seconds": 15.86,
+   "chars_per_min": 235,
+   "start_s": 341.62
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/037.wav",
+   "source_sha256": "8cb2e69b9a462dfe0b10b45ee0ea38a3c349f421b5b40ba80810c67fc651a545",
+   "speech_seconds": 12.04,
+   "chars_per_min": 249,
+   "start_s": 358.68
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/038.wav",
+   "source_sha256": "5d4bac6ef849bfd1e99647bfc3797a8ae82d780c5c09fae5796e473eb7a3ccd0",
+   "speech_seconds": 2.46,
+   "chars_per_min": 244,
+   "start_s": 371.82
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/039.wav",
+   "source_sha256": "658d18df19468a3859dfd8827632fff77153737f5ac3ee54d04676a21c84d4fc",
+   "speech_seconds": 13.68,
+   "chars_per_min": 250,
+   "start_s": 375.08
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/040.wav",
+   "source_sha256": "4b212dc9de1fdb80b6a83eaafb31695f643ddbe24083c3ddeac7124122dd3e8f",
+   "speech_seconds": 10.76,
+   "chars_per_min": 229,
+   "start_s": 390.16
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/041.wav",
+   "source_sha256": "571d4e07af6a6b731645abfaa87e4f08f07a0356bed2d15b3f055687a5af63b2",
+   "speech_seconds": 12.66,
+   "chars_per_min": 242,
+   "start_s": 402.32
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/042.wav",
+   "source_sha256": "383b549405911214dac8a83639af9a11e40351a6c9326d3dbe718118597eba59",
+   "speech_seconds": 7.66,
+   "chars_per_min": 227,
+   "start_s": 415.98
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/043.wav",
+   "source_sha256": "ea4d2472fafe9394da8d503ea5a3f302794b819b415bca140b5aa768d109ff80",
+   "speech_seconds": 2.92,
+   "chars_per_min": 226,
+   "start_s": 424.74
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/044.wav",
+   "source_sha256": "d01feb01f1e6b4cf4e9cfd43803d090a904393d9c0bd5274fd41006744e65d24",
+   "speech_seconds": 3.52,
+   "chars_per_min": 273,
+   "start_s": 428.36
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/045.wav",
+   "source_sha256": "5357e3ca5713555ffa09dc25b6ee241a92ba05c212c4d2f2b2c07661bacd6b7e",
+   "speech_seconds": 2.68,
+   "chars_per_min": 201,
+   "start_s": 432.58
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/046.wav",
+   "source_sha256": "ccf5055a2c64aa49331803d2112641cc407b99003055e141e88a8887b285ceab",
+   "speech_seconds": 9.3,
+   "chars_per_min": 239,
+   "start_s": 438.06
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/047.wav",
+   "source_sha256": "4f9b0d3112ec6465f9c30b17c36dc14e2334ad251f8a96c58f98a883e0c459a4",
+   "speech_seconds": 7.0,
+   "chars_per_min": 240,
+   "start_s": 449.56
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/048.wav",
+   "source_sha256": "36302c0068f44007efe5e5ec80639183f723b2c994c78f08504056c0f70e73e4",
+   "speech_seconds": 12.18,
+   "chars_per_min": 207,
+   "start_s": 458.96
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/049.wav",
+   "source_sha256": "1bae01b356285500a0dc0bd91d618c45a344a1d40d6f6ed26d871900a73ae9de",
+   "speech_seconds": 10.52,
+   "chars_per_min": 217,
+   "start_s": 474.89
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/050.wav",
+   "source_sha256": "b86ae13feabb370d3d18b42500d204d2c4465793c127ff4cb3a5222324a53635",
+   "speech_seconds": 6.88,
+   "chars_per_min": 253,
+   "start_s": 489.16
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/051.wav",
+   "source_sha256": "0b594cd7a641a5aeb4b38ce58d8a283e1774589adf966c44c06dda94fa674fc1",
+   "speech_seconds": 12.7,
+   "chars_per_min": 208,
+   "start_s": 499.79
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/052.wav",
+   "source_sha256": "f85db34ff09ee7b0001afa44c6b81bf10e5bd3405f35d93be854763673443a9e",
+   "speech_seconds": 2.68,
+   "chars_per_min": 179,
+   "start_s": 516.24
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/053.wav",
+   "source_sha256": "8d63df389a1acbe49e4d246ab1614d1476fd3efa039bc7107ad9a258d366ad77",
+   "speech_seconds": 14.14,
+   "chars_per_min": 238,
+   "start_s": 522.67
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/054.wav",
+   "source_sha256": "4e06dd220d7574bfb748d861cbc178a6af604cf51aa1bd13902c757fbe496a46",
+   "speech_seconds": 12.74,
+   "chars_per_min": 235,
+   "start_s": 540.56
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/055.wav",
+   "source_sha256": "bc9d7f282eaa5674131ea9d7e98ad90649603a40d659e856ccf2857ff88a46c9",
+   "speech_seconds": 10.34,
+   "chars_per_min": 226,
+   "start_s": 557.05
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/056.wav",
+   "source_sha256": "d04aa262f8a1d4f218cdaca3c17e703dc6daa84afae282ebeca1af0104a021fe",
+   "speech_seconds": 10.8,
+   "chars_per_min": 217,
+   "start_s": 571.14
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/057.wav",
+   "source_sha256": "af8f4d27b89eac67965179e2c725de1a710a8566dc37de8364dbecb6605b6573",
+   "speech_seconds": 12.62,
+   "chars_per_min": 223,
+   "start_s": 585.69
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/058.wav",
+   "source_sha256": "b67eb9496ebcf055c1705f2829472c392977115a3fda51d834e4ed53e4748404",
+   "speech_seconds": 12.82,
+   "chars_per_min": 215,
+   "start_s": 602.06
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/059.wav",
+   "source_sha256": "ab0f2d1273a3792c53edb8307042ac77f1dae05df0d9283d06fdd7d02d4bfd7e",
+   "speech_seconds": 2.76,
+   "chars_per_min": 196,
+   "start_s": 618.63
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/060.wav",
+   "source_sha256": "5085ec1c8676f0f40796a5ae6d800ff8d57c347d8ac38a1a61e2622218dce89c",
+   "speech_seconds": 5.22,
+   "chars_per_min": 195,
+   "start_s": 625.14
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/061.wav",
+   "source_sha256": "0191148337c81fc40a0426eaa95ceb828f49537b16c2b0883951b57550b383c8",
+   "speech_seconds": 10.02,
+   "chars_per_min": 228,
+   "start_s": 634.11
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/062.wav",
+   "source_sha256": "e18863b723ee891ce9aac393d895cffa68ac0a198e0aad6719572c588da7f87c",
+   "speech_seconds": 7.42,
+   "chars_per_min": 202,
+   "start_s": 647.88
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/063.wav",
+   "source_sha256": "705232e62c55a226c1b6654fdad9b79976f0abf8e3808d1ad2a212475e4c3d25",
+   "speech_seconds": 1.7,
+   "chars_per_min": 212,
+   "start_s": 659.05
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/064.wav",
+   "source_sha256": "a2d1f888cb2e3c254a4a79309809da08e5c0f73fd17f5a0f1b822f15a75b4c37",
+   "speech_seconds": 2.2,
+   "chars_per_min": 164,
+   "start_s": 664.5
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/065.wav",
+   "source_sha256": "d8a717c0a50810dc35d5a81b69b245dec1380a32c14dc1988999d4620bf1dd44",
+   "speech_seconds": 4.14,
+   "chars_per_min": 217,
+   "start_s": 670.45
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/066.wav",
+   "source_sha256": "889829110035d42ca4cdcd05734bd6e2dd5692551d18570a1eb2db106094c0fe",
+   "speech_seconds": 4.0,
+   "chars_per_min": 210,
+   "start_s": 678.34
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/067.wav",
+   "source_sha256": "b3139cfcc06bec75333fbccab9ebaff59b2307b9a4fbfe48f074e30ae32fe52c",
+   "speech_seconds": 3.36,
+   "chars_per_min": 196,
+   "start_s": 686.09
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/segments/068.wav",
+   "source_sha256": "ac9a187e847853a1efb03d34e79504b4238572baeed506048102d46474c66d21",
+   "speech_seconds": 0.66,
+   "chars_per_min": 182,
+   "start_s": 693.2
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

@@ -1,7 +1,7 @@
 {
  "content_id": "dialogue-interview-lighthouse-01",
  "script_path": "lectures/scripts/U-交通/dialogue-interview-lighthouse-01.txt",
- "script_sha256": "3728729ab39a9b8f6150e0675665af8395c1700d744bedadc9f7ba3d39339b30",
+ "script_sha256": "287bb4548753c7c6a26766ed6ce0180694d65fa888b6b90b9c14b7e8e23a5da0",
  "max_chars": 120,
  "parts_from": "markers",
  "head_silence_s": 1.5,
@@ -15,496 +15,571 @@
    "id": "001",
    "paragraph": 1,
    "part": "intro",
-   "text": "这里是眠屿的深夜对谈。本期节目由人工智能撰写，今晚的主持人和嘉宾，都是人工智能扮演的虚构角色，声音也由人工智能合成。",
-   "han_chars": 53,
+   "text": "老林守了很多年灯塔，后来回到岸上，反而嫌夜里少了一种声音。",
+   "han_chars": 26,
    "speaker": "主持",
-   "pause_after_s": 2.5
+   "pause_after_s": 1.4,
+   "mood": "hook"
   },
   {
    "id": "002",
    "paragraph": 2,
    "part": "intro",
-   "text": "晚上好。你可以把灯关掉，侧过身子，找一个舒服的姿势。今晚请来的客人，是一位守了很多年灯塔的人。我们就叫他老林吧。他守过的那座灯塔，在一个很小的海岛上，我们叫它白礁灯塔。",
-   "han_chars": 74,
+   "text": "本期节目由人工智能撰写，对谈角色均为虚构，由人工智能扮演，声音也由人工智能合成。",
+   "han_chars": 36,
    "speaker": "主持",
-   "pause_after_s": 2.5
+   "pause_after_s": 1.0,
+   "mood": "plain"
   },
   {
    "id": "003",
    "paragraph": 3,
    "part": "intro",
-   "text": "老林，晚上好。",
-   "han_chars": 5,
+   "text": "这里是眠屿的深夜对谈。今晚和我们聊天的老林，曾住在白礁灯塔旁的小屋里。岛很小，走一圈用不了一刻钟。他记得岛上的菜地，也记得床边一整夜的浪声。",
+   "han_chars": 63,
    "speaker": "主持",
-   "pause_after_s": 1.1
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "004",
    "paragraph": 4,
    "part": "intro",
-   "text": "晚上好。这么晚了，还有人愿意听我讲讲灯塔上的事，挺好的。",
-   "han_chars": 24,
-   "speaker": "嘉宾",
-   "pause_after_s": 1.1
+   "text": "你可以靠好枕头，听他慢慢说。老林，晚上好。",
+   "han_chars": 17,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "tender"
   },
   {
    "id": "005",
    "paragraph": 5,
-   "part": "body",
-   "text": "您还记得第一次上岛的情景吗？",
-   "han_chars": 13,
-   "speaker": "主持",
-   "pause_after_s": 1.1
+   "part": "intro",
+   "text": "晚上好。在岛上住久了，耳朵也认地方。回到岸上，没有浪拍着礁石，躺下总觉得少点什么。",
+   "han_chars": 35,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "006",
    "paragraph": 6,
-   "part": "body",
-   "text": "记得，怎么会不记得。那天坐的是一条小补给船，在海上晃了好几个钟头。快到的时候，先看见的不是岛，是灯塔。白色的塔身，立在一块黑色的礁石上，像一根插在海里的蜡烛。",
-   "han_chars": 69,
-   "speaker": "嘉宾",
-   "pause_after_s": 2.5
+   "part": "intro",
+   "text": "那我们先回到您第一次上岛的时候。",
+   "han_chars": 15,
+   "speaker": "主持",
+   "pause_after_s": 1.8,
+   "mood": "chat"
   },
   {
    "id": "007",
    "paragraph": 7,
    "part": "body",
-   "text": "上了岛，才发现岛真的很小。慢慢走一圈，用不了一刻钟。岛上有一排小平房，一个存雨水的池子，一小块种菜的地。剩下的，就是石头和风。",
-   "han_chars": 54,
-   "speaker": "嘉宾",
-   "pause_after_s": 1.1
+   "text": "您还记得第一次上岛的情景吗？",
+   "han_chars": 13,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
   },
   {
    "id": "008",
    "paragraph": 8,
    "part": "body",
-   "text": "一开始，会不会觉得孤单？",
-   "han_chars": 10,
-   "speaker": "主持",
-   "pause_after_s": 1.1
+   "text": "记得，怎么会不记得。那天坐的是一条小补给船，在海上晃了好几个钟头。快到的时候，先看见的不是岛，是灯塔。白色的塔身，立在一块黑色的礁石上，像一根插在海里的蜡烛。",
+   "han_chars": 69,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "curious"
   },
   {
    "id": "009",
    "paragraph": 9,
    "part": "body",
-   "text": "头几个月有一点。晚上躺下，耳朵里全是浪的声音，一下一下，拍在礁石上。后来就习惯了。再后来，回到岸上住几天，反而睡不踏实，总觉得少了点什么。",
-   "han_chars": 59,
+   "text": "上了岛，才发现岛真的很小。慢慢走一圈，用不了一刻钟。岛上有一排小平房，一个存雨水的池子，一小块种菜的地。剩下的，就是石头和风。",
+   "han_chars": 54,
    "speaker": "嘉宾",
-   "pause_after_s": 1.1
+   "pause_after_s": 0.9,
+   "mood": "reveal"
   },
   {
    "id": "010",
    "paragraph": 10,
    "part": "body",
-   "text": "守灯塔，每天具体要做些什么呢？",
-   "han_chars": 13,
+   "text": "一开始，会不会觉得孤单？",
+   "han_chars": 10,
    "speaker": "主持",
-   "pause_after_s": 1.1
+   "pause_after_s": 0.9,
+   "mood": "curious"
   },
   {
    "id": "011",
    "paragraph": 11,
    "part": "body",
-   "text": "说起来，都是很小的事情。",
-   "han_chars": 10,
+   "text": "头几个月有一点。晚上躺下，耳朵里全是浪的声音，一下一下，拍在礁石上。后来就习惯了。再后来，回到岸上住几天，反而睡不踏实，总觉得少了点什么。",
+   "han_chars": 59,
    "speaker": "嘉宾",
-   "pause_after_s": 2.5
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "012",
    "paragraph": 12,
    "part": "body",
-   "text": "傍晚，太阳快落的时候，要上塔点灯。塔里是一圈一圈的旋梯，一级一级往上走。到了顶上，是灯室，四面都是玻璃。",
-   "han_chars": 44,
-   "speaker": "嘉宾",
-   "pause_after_s": 2.5
+   "text": "守灯塔，每天具体要做些什么呢？",
+   "han_chars": 13,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
   },
   {
    "id": "013",
    "paragraph": 13,
    "part": "body",
-   "text": "灯的外面，罩着一个很大的透镜。一层一层的玻璃环，套在一起，像一只切开的洋葱。灯光本身不算特别亮，经过这些玻璃环一收拢，就能照得很远很远。",
-   "han_chars": 60,
+   "text": "说起来，都是很小的事情。",
+   "han_chars": 10,
    "speaker": "嘉宾",
-   "pause_after_s": 2.5
+   "pause_after_s": 0.8,
+   "mood": "chat"
   },
   {
    "id": "014",
    "paragraph": 14,
    "part": "body",
-   "text": "带我的老师傅说，更早的时候，灯是要靠机械转的。下面有一套装置，靠重锤一点一点往下坠，带着透镜慢慢转。重锤坠到底，就得有人去把它摇上来。所以那时候守塔，夜里隔一段时间，就得起来一次。",
-   "han_chars": 79,
+   "text": "傍晚，太阳快落的时候，要上塔点灯。塔里是一圈一圈的旋梯，一级一级往上走。到了顶上，是灯室，四面都是玻璃。",
+   "han_chars": 44,
    "speaker": "嘉宾",
-   "pause_after_s": 1.1
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "015",
    "paragraph": 15,
    "part": "body",
-   "text": "那一整晚，都睡不了一个完整的觉。",
-   "han_chars": 14,
-   "speaker": "主持",
-   "pause_after_s": 1.1
+   "text": "灯的外面，罩着一个很大的透镜。一层一层的玻璃环，套在一起，像一只切开的洋葱。灯光本身不算特别亮，经过这些玻璃环一收拢，就能照得很远很远。",
+   "han_chars": 60,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "016",
    "paragraph": 16,
    "part": "body",
-   "text": "老师傅们就是这么过来的。到我上岛的时候，透镜已经换成电机带着转了，可夜里还是要起来看几次。起来，上塔，看一眼灯，看一眼海，再下来接着睡。",
-   "han_chars": 59,
+   "text": "带我的老师傅说，更早的时候，灯是要靠机械转的。下面有一套装置，靠重锤一点一点往下坠，带着透镜慢慢转。重锤坠到底，就得有人去把它摇上来。所以那时候守塔，夜里隔一段时间，就得起来一次。",
+   "han_chars": 79,
    "speaker": "嘉宾",
-   "pause_after_s": 2.5
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "017",
    "paragraph": 17,
    "part": "body",
-   "text": "白天要擦玻璃。海边的盐气重，玻璃上很快就蒙上一层白白的东西，不擦，光就透不出去。我们用软布，一块一块地擦，擦到能照见人影。",
-   "han_chars": 53,
-   "speaker": "嘉宾",
-   "pause_after_s": 2.5
+   "text": "那一整晚，都睡不了一个完整的觉。",
+   "han_chars": 14,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "018",
    "paragraph": 18,
    "part": "body",
-   "text": "还要记日志。几点点灯，几点熄灯，风从哪边来，浪有多高，看见了几条船。一天一页，写得整整齐齐。",
-   "han_chars": 38,
+   "text": "老师傅们就是这么过来的。到我上岛的时候，透镜已经换成电机带着转了，可夜里还是要起来看几次。起来，上塔，看一眼灯，看一眼海，再下来接着睡。",
+   "han_chars": 59,
    "speaker": "嘉宾",
-   "pause_after_s": 1.1
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "019",
    "paragraph": 19,
    "part": "body",
-   "text": "日志上，都写些什么样的事？",
-   "han_chars": 11,
-   "speaker": "主持",
-   "pause_after_s": 1.1
+   "text": "白天要擦玻璃。海边的盐气重，玻璃上很快就蒙上一层白白的东西，不擦，光就透不出去。我们用软布，一块一块地擦，擦到能照见人影。",
+   "han_chars": 53,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "020",
    "paragraph": 20,
    "part": "body",
-   "text": "大多数日子，都是差不多的几行字。风向，天气，灯一切正常。",
-   "han_chars": 23,
+   "text": "还要记日志。几点点灯，几点熄灯，风从哪边来，浪有多高，看见了几条船。一天一页，写得整整齐齐。",
+   "han_chars": 38,
    "speaker": "嘉宾",
-   "pause_after_s": 2.5
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "021",
    "paragraph": 21,
    "part": "body",
-   "text": "偶尔也有不一样的。比如哪天来了一群候鸟，在岛上歇了两天才走。比如哪天海上起了大雾，什么都看不见，我们就拉响雾笛，隔一会儿响一声，一直响到雾散。",
-   "han_chars": 63,
-   "speaker": "嘉宾",
-   "pause_after_s": 2.5
+   "text": "日志上，都写些什么样的事？",
+   "han_chars": 11,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
   },
   {
    "id": "022",
    "paragraph": 22,
    "part": "body",
-   "text": "还有一次，半夜里，一条渔船从很远的地方开过来，冲着灯塔闪了三下灯。我也不知道他们是什么意思，大概是打个招呼吧。我在日志上记了一笔：渔船一艘，闪灯三次。",
-   "han_chars": 66,
+   "text": "大多数日子，都是差不多的几行字。风向，天气，灯一切正常。",
+   "han_chars": 23,
    "speaker": "嘉宾",
-   "pause_after_s": 1.1
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "023",
    "paragraph": 23,
    "part": "body",
-   "text": "岛上的日子，吃的用的，都从哪里来？",
-   "han_chars": 14,
-   "speaker": "主持",
-   "pause_after_s": 1.1
+   "text": "偶尔也有不一样的。比如哪天来了一群候鸟，在岛上歇了两天才走。比如哪天海上起了大雾，什么都看不见，我们就拉响雾笛，隔一会儿响一声，一直响到雾散。",
+   "han_chars": 63,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "024",
    "paragraph": 24,
    "part": "body",
-   "text": "靠补给船。隔一段时间来一趟，送淡水，送米面，送蔬菜，还有家里寄来的信。",
-   "han_chars": 29,
+   "text": "还有一次，半夜里，一条渔船从很远的地方开过来，冲着灯塔闪了三下灯。我也不知道他们是什么意思，大概是打个招呼吧。我在日志上记了一笔：渔船一艘，闪灯三次。",
+   "han_chars": 66,
    "speaker": "嘉宾",
-   "pause_after_s": 2.5
+   "pause_after_s": 0.9,
+   "mood": "letter"
   },
   {
    "id": "025",
    "paragraph": 25,
    "part": "body",
-   "text": "船来的那天，是岛上最热闹的一天。大家早早地站在码头上等，远远看见船影，就开始挥手。卸完东西，船上的人坐下来喝口茶，说说岸上的新鲜事，然后又开走了。",
-   "han_chars": 64,
-   "speaker": "嘉宾",
-   "pause_after_s": 2.5
+   "text": "岛上的日子，吃的用的，都从哪里来？",
+   "han_chars": 14,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
   },
   {
    "id": "026",
    "paragraph": 26,
    "part": "body",
-   "text": "平时，我们自己在地里种点青菜、葱、萝卜。风大，菜长得矮矮的，可是很甜。",
-   "han_chars": 28,
+   "text": "靠补给船。隔一段时间来一趟，送淡水，送米面，送蔬菜，还有家里寄来的信。",
+   "han_chars": 29,
    "speaker": "嘉宾",
-   "pause_after_s": 1.1
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "027",
    "paragraph": 27,
    "part": "body",
-   "text": "没有船来的那些日子，空下来的时候，您会做些什么？",
-   "han_chars": 21,
-   "speaker": "主持",
-   "pause_after_s": 1.1
+   "text": "船来的那天，是岛上最热闹的一天。大家早早地站在码头上等，远远看见船影，就开始挥手。卸完东西，船上的人坐下来喝口茶，说说岸上的新鲜事，然后又开走了。",
+   "han_chars": 64,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "028",
    "paragraph": 28,
    "part": "body",
-   "text": "看书。每次休假回岸上，我都背一包书回来，慢慢地读。一本书，能读上好几个月。",
-   "han_chars": 31,
+   "text": "平时，我们自己在地里种点青菜、葱、萝卜。风大，菜长得矮矮的，可是很甜。",
+   "han_chars": 28,
    "speaker": "嘉宾",
-   "pause_after_s": 2.5
+   "pause_after_s": 0.9,
+   "mood": "curious"
   },
   {
    "id": "029",
    "paragraph": 29,
    "part": "body",
-   "text": "有时候也什么都不做，就坐在门口的石头上，看海。海每天都不一样。晴天的时候是蓝的，阴天的时候是灰的，傍晚的时候，会一点一点变成金色，再变成紫色，最后变成黑的。",
-   "han_chars": 68,
-   "speaker": "嘉宾",
-   "pause_after_s": 1.1
+   "text": "没有船来的那些日子，空下来的时候，您会做些什么？",
+   "han_chars": 21,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
   },
   {
    "id": "030",
    "paragraph": 30,
    "part": "body",
-   "text": "现在的灯塔，还需要人守吗？",
-   "han_chars": 11,
-   "speaker": "主持",
-   "pause_after_s": 1.1
+   "text": "看书。每次休假回岸上，我都背一包书回来，慢慢地读。一本书，能读上好几个月。",
+   "han_chars": 31,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "031",
    "paragraph": 31,
    "part": "body",
-   "text": "不少灯塔，已经改成自动的了。到了时间自己亮，到了时间自己灭，有什么问题，岸上就能看到。也还有一些，仍然有人在守。",
-   "han_chars": 48,
+   "text": "有时候也什么都不做，就坐在门口的石头上，看海。海每天都不一样。晴天的时候是蓝的，阴天的时候是灰的，傍晚的时候，会一点一点变成金色，再变成紫色，最后变成黑的。",
+   "han_chars": 68,
    "speaker": "嘉宾",
-   "pause_after_s": 2.5
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "032",
    "paragraph": 32,
    "part": "body",
-   "text": "我离开白礁的时候，把钥匙和那一摞日志，交给了下一个人。",
-   "han_chars": 24,
-   "speaker": "嘉宾",
-   "pause_after_s": 1.1
+   "text": "现在的灯塔，还需要人守吗？",
+   "han_chars": 11,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
   },
   {
    "id": "033",
    "paragraph": 33,
    "part": "body",
-   "text": "在岛上的最后一个晚上，您做了什么？",
-   "han_chars": 15,
-   "speaker": "主持",
-   "pause_after_s": 1.1
+   "text": "不少灯塔，已经改成自动的了。到了时间自己亮，到了时间自己灭，有什么问题，岸上就能看到。也还有一些，仍然有人在守。",
+   "han_chars": 48,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "034",
    "paragraph": 34,
    "part": "body",
-   "text": "跟平常一样。傍晚上塔，点灯。然后在塔顶多站了一会儿。",
-   "han_chars": 22,
+   "text": "我离开白礁的时候，把钥匙和那一摞日志，交给了下一个人。",
+   "han_chars": 24,
    "speaker": "嘉宾",
-   "pause_after_s": 2.5
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "035",
    "paragraph": 35,
    "part": "body",
-   "text": "天黑透了，灯转起来，光扫过海面，一圈，又一圈。远处有几点渔火，天上有很多星星。我就想，这束光，以后还会一直这样转下去，只是看着它的人，换了。",
-   "han_chars": 58,
-   "speaker": "嘉宾",
-   "pause_after_s": 1.1
+   "text": "在岛上的最后一个晚上，您做了什么？",
+   "han_chars": 15,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
   },
   {
    "id": "036",
    "paragraph": 36,
-   "part": "fade",
-   "text": "谢谢您，老林。时间不早了。最后，能请您再讲讲，灯塔上的夜晚是什么样子的吗？就当是，讲给今晚还没睡着的人听。",
-   "han_chars": 45,
-   "speaker": "主持",
-   "pause_after_s": 1.65
+   "part": "body",
+   "text": "跟平常一样。傍晚上塔，点灯。然后在塔顶多站了一会儿。",
+   "han_chars": 22,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
   },
   {
    "id": "037",
    "paragraph": 37,
-   "part": "fade",
-   "text": "好。",
-   "han_chars": 1,
+   "part": "body",
+   "text": "天黑透了，灯转起来，光扫过海面，一圈，又一圈。远处有几点渔火，天上有很多星星。我就想，这束光，以后还会一直这样转下去，只是看着它的人，换了。",
+   "han_chars": 58,
    "speaker": "嘉宾",
-   "pause_after_s": 3.75
+   "pause_after_s": 0.9,
+   "mood": "chat"
   },
   {
    "id": "038",
    "paragraph": 38,
    "part": "fade",
-   "text": "夜里的灯塔，很安静。",
-   "han_chars": 8,
-   "speaker": "嘉宾",
-   "pause_after_s": 3.75
+   "text": "谢谢您，老林。时间不早了。最后，能请您再讲讲，灯塔上的夜晚是什么样子的吗？就当是，讲给今晚还没睡着的人听。",
+   "han_chars": 45,
+   "speaker": "主持",
+   "pause_after_s": 2.2,
+   "mood": "tender"
   },
   {
    "id": "039",
    "paragraph": 39,
    "part": "fade",
-   "text": "风不大的时候，能听见浪。一下，又一下，拍在礁石上，又慢慢退回去。",
-   "han_chars": 26,
+   "text": "好。",
+   "han_chars": 1,
    "speaker": "嘉宾",
-   "pause_after_s": 3.75
+   "pause_after_s": 2.2,
+   "mood": "tender"
   },
   {
    "id": "040",
    "paragraph": 40,
    "part": "fade",
-   "text": "灯在头顶上慢慢地转。光扫出去，又转回来。扫出去，又转回来。",
-   "han_chars": 24,
+   "text": "夜里的灯塔，很安静。",
+   "han_chars": 8,
    "speaker": "嘉宾",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "041",
    "paragraph": 41,
    "part": "fade",
-   "text": "小屋里，炉子上烧着一壶水。水快开了，发出很轻很轻的声音。",
-   "han_chars": 24,
+   "text": "风不大的时候，能听见浪。一下，又一下，拍在礁石上，又慢慢退回去。",
+   "han_chars": 26,
    "speaker": "嘉宾",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "042",
    "paragraph": 42,
    "part": "fade",
-   "text": "床是窄窄的木板床，被子有一点潮，可是很厚。盖在身上，沉沉的，暖暖的。",
-   "han_chars": 28,
+   "text": "灯在头顶上慢慢地转。光扫出去，又转回来。扫出去，又转回来。",
+   "han_chars": 24,
    "speaker": "嘉宾",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "043",
    "paragraph": 43,
    "part": "fade",
-   "text": "屋檐下挂着一盏小马灯，风一吹，轻轻地晃。晃过来，又晃过去。",
+   "text": "小屋里，炉子上烧着一壶水。水快开了，发出很轻很轻的声音。",
    "han_chars": 24,
    "speaker": "嘉宾",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "044",
    "paragraph": 44,
    "part": "fade",
-   "text": "门口的石头，白天被太阳晒得暖暖的，到了夜里，还留着一点点温度。",
-   "han_chars": 27,
+   "text": "床是窄窄的木板床，被子有一点潮，可是很厚。盖在身上，沉沉的，暖暖的。",
+   "han_chars": 28,
    "speaker": "嘉宾",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "045",
    "paragraph": 45,
    "part": "fade",
-   "text": "岛上的人都睡了。菜地里的青菜，也安安静静地睡了。",
-   "han_chars": 21,
+   "text": "屋檐下挂着一盏小马灯，风一吹，轻轻地晃。晃过来，又晃过去。",
+   "han_chars": 24,
    "speaker": "嘉宾",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "046",
    "paragraph": 46,
    "part": "fade",
-   "text": "窗外，海是黑的，天也是黑的。只有那一束光，一圈一圈，很耐心地转着。",
+   "text": "门口的石头，白天被太阳晒得暖暖的，到了夜里，还留着一点点温度。",
    "han_chars": 27,
    "speaker": "嘉宾",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "047",
    "paragraph": 47,
    "part": "fade",
-   "text": "你不用守着它。它自己会转，一直转到天亮。",
-   "han_chars": 17,
+   "text": "岛上的人都睡了。菜地里的青菜，也安安静静地睡了。",
+   "han_chars": 21,
    "speaker": "嘉宾",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "048",
    "paragraph": 48,
    "part": "fade",
-   "text": "你只要躺着，听着浪声。",
-   "han_chars": 9,
+   "text": "窗外，海是黑的，天也是黑的。只有那一束光，一圈一圈，很耐心地转着。",
+   "han_chars": 27,
    "speaker": "嘉宾",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "049",
    "paragraph": 49,
    "part": "fade",
-   "text": "慢慢地，睡吧。",
-   "han_chars": 5,
+   "text": "你不用守着它。它自己会转，一直转到天亮。",
+   "han_chars": 17,
    "speaker": "嘉宾",
-   "pause_after_s": 1.65
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "050",
    "paragraph": 50,
    "part": "fade",
-   "text": "谢谢老林。",
-   "han_chars": 4,
-   "speaker": "主持",
-   "pause_after_s": 3.75
+   "text": "你只要躺着，听着浪声。",
+   "han_chars": 9,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "051",
    "paragraph": 51,
    "part": "fade",
-   "text": "也谢谢你，陪我们听完了今晚的对谈。",
-   "han_chars": 15,
-   "speaker": "主持",
-   "pause_after_s": 3.75
+   "text": "慢慢地，睡吧。",
+   "han_chars": 5,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.65,
+   "mood": "fade"
   },
   {
    "id": "052",
    "paragraph": 52,
    "part": "fade",
-   "text": "灯还亮着，浪还在响。",
-   "han_chars": 8,
+   "text": "谢谢老林。",
+   "han_chars": 4,
    "speaker": "主持",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "053",
    "paragraph": 53,
    "part": "fade",
-   "text": "你可以闭上眼睛了。",
-   "han_chars": 8,
+   "text": "今晚就陪老林坐到这里。",
+   "han_chars": 10,
    "speaker": "主持",
-   "pause_after_s": 3.75
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "054",
    "paragraph": 54,
    "part": "fade",
-   "text": "晚安。",
-   "han_chars": 2,
+   "text": "灯还亮着，浪还在响。",
+   "han_chars": 8,
    "speaker": "主持",
-   "pause_after_s": 1.65
+   "pause_after_s": 3.75,
+   "mood": "fade"
   },
   {
    "id": "055",
    "paragraph": 55,
    "part": "fade",
+   "text": "你可以闭上眼睛了。",
+   "han_chars": 8,
+   "speaker": "主持",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "056",
+   "paragraph": 56,
+   "part": "fade",
+   "text": "晚安。",
+   "han_chars": 2,
+   "speaker": "主持",
+   "pause_after_s": 1.65,
+   "mood": "fade"
+  },
+  {
+   "id": "057",
+   "paragraph": 57,
+   "part": "fade",
    "text": "晚安。",
    "han_chars": 2,
    "speaker": "嘉宾",
-   "pause_after_s": 0.0
+   "pause_after_s": 0.0,
+   "mood": "fade"
   }
  ],
  "voice": "甜妹音+老教授音",

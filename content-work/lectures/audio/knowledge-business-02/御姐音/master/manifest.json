@@ -1,0 +1,145 @@
+{
+ "content_id": "knowledge-business-02",
+ "voice": "御姐音",
+ "script_sha256": "597e5054741193aab1cb7f4dd61e2d3ebf4c4e9b549a8c29ac59f91434ed73bb",
+ "segments_total": 13,
+ "segments_missing": [],
+ "duration_seconds": 287.1,
+ "duration_minutes": 4.79,
+ "speech_seconds": 263.9,
+ "median_chars_per_min": 274,
+ "part_median_chars_per_min": {
+  "body/hook": 255,
+  "fade/tender": 294,
+  "fade/fade": 270,
+  "body/curious": 293,
+  "intro/plain": 274,
+  "body/narrate": 261,
+  "body/tender": 296
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -8.4,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 4.5,
+  "true_peak_dbtp": -11.4
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/knowledge-business-02/御姐音/master/knowledge-business-02-御姐音.wav",
+  "sha256": "703c40d19e9d90c14f82ac0a30ec8da63029b0b02249809c37ff7fbb6a00aa5a"
+ },
+ "distribution": {
+  "path": "lectures/audio/knowledge-business-02/御姐音/master/knowledge-business-02-御姐音.mp3",
+  "sha256": "436f7d754fc53b1f62a939bb224f481af1866524c497e7a200195860e3511d91",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/knowledge-business-02/御姐音/segments/001.wav",
+   "source_sha256": "9f361356cd06d8260766b050f53759495c23014e023ec0ba4a53f69cfd2e8e65",
+   "speech_seconds": 4.16,
+   "chars_per_min": 274,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/knowledge-business-02/御姐音/segments/002.wav",
+   "source_sha256": "54dc667a6a21d2db8d65ed52d2f0606a7be554da3cee650d1896df732cd6c98c",
+   "speech_seconds": 22.12,
+   "chars_per_min": 255,
+   "start_s": 7.46
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/knowledge-business-02/御姐音/segments/003.wav",
+   "source_sha256": "4bb9180b039059f966229a06c0573eb29d4f57e969c187a3159a77e2cc1d18bb",
+   "speech_seconds": 20.06,
+   "chars_per_min": 278,
+   "start_s": 30.98
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/knowledge-business-02/御姐音/segments/004.wav",
+   "source_sha256": "deda6c20d9e8a31e029698c9b9664166050ecde721948ec268e24187744d2e73",
+   "speech_seconds": 18.72,
+   "chars_per_min": 250,
+   "start_s": 52.04
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/knowledge-business-02/御姐音/segments/005.wav",
+   "source_sha256": "9541fa0a96cd58415d693dfad5cd0af4054e0e09b0c8754b55811dca68be64ea",
+   "speech_seconds": 23.58,
+   "chars_per_min": 262,
+   "start_s": 71.76
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/knowledge-business-02/御姐音/segments/006.wav",
+   "source_sha256": "e389ad6c5adfb13c9b10245b3734e283ab037090fcbcf2aaab1bc2bc234a2289",
+   "speech_seconds": 21.1,
+   "chars_per_min": 296,
+   "start_s": 96.34
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/knowledge-business-02/御姐音/segments/007.wav",
+   "source_sha256": "8c8f4c626c11ba621bbc66d5edc937020a0a164012f94873a3d838afd47db630",
+   "speech_seconds": 19.04,
+   "chars_per_min": 296,
+   "start_s": 118.74
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/knowledge-business-02/御姐音/segments/008.wav",
+   "source_sha256": "21d87e4b9ef55d15a37dbc4149463b821bbf1c73300f3ae3cd0b0396628389cc",
+   "speech_seconds": 26.2,
+   "chars_per_min": 250,
+   "start_s": 138.78
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/knowledge-business-02/御姐音/segments/009.wav",
+   "source_sha256": "659f257d18a108d102448e185b8f7eef880fb962a5234801ba1cae15ae240161",
+   "speech_seconds": 21.34,
+   "chars_per_min": 261,
+   "start_s": 165.98
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/knowledge-business-02/御姐音/segments/010.wav",
+   "source_sha256": "141b6b173d4ee01480322612a6f8d6bce9b27d3d329d488623e733afc1207d0d",
+   "speech_seconds": 22.14,
+   "chars_per_min": 290,
+   "start_s": 188.32
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/knowledge-business-02/御姐音/segments/011.wav",
+   "source_sha256": "37677c3386dfe29706ad84005627e227314194b7f0b04c3effd86b07d7357a2c",
+   "speech_seconds": 22.12,
+   "chars_per_min": 277,
+   "start_s": 213.26
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/knowledge-business-02/御姐音/segments/012.wav",
+   "source_sha256": "027aed164c9ef4c3c09e8cc099179879b324aadea5e3a24804ce07140d1364f1",
+   "speech_seconds": 20.2,
+   "chars_per_min": 312,
+   "start_s": 237.58
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/knowledge-business-02/御姐音/segments/013.wav",
+   "source_sha256": "548e6571664e24e73a108e744a56dd24101175a90d9037daa1b7563e6f63e7bc",
+   "speech_seconds": 23.12,
+   "chars_per_min": 270,
+   "start_s": 259.98
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

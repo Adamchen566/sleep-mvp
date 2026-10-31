@@ -1,0 +1,768 @@
+{
+ "content_id": "story-healing-snow-bakery-01",
+ "script_path": "lectures/scripts/I-文学/治愈/story-healing-snow-bakery-01.txt",
+ "script_sha256": "ea909ad0263fb17661700e7ba74cd38633e9c4648dfc62069846bb5fb4750a7d",
+ "max_chars": 120,
+ "parts_from": "markers",
+ "head_silence_s": 1.5,
+ "tail_silence_s": 4.0,
+ "segments": [
+  {
+   "id": "001",
+   "paragraph": 1,
+   "part": "intro",
+   "text": "雪天里，一个来取面包的小女孩，给这家面包房送回了一只面包。",
+   "han_chars": 26,
+   "pause_after_s": 1.4,
+   "mood": "hook"
+  },
+  {
+   "id": "002",
+   "paragraph": 2,
+   "part": "intro",
+   "text": "本期内容由人工智能撰写，并由合成语音朗读。你将听到一个原创虚构故事，《雪天里的面包房》。",
+   "han_chars": 38,
+   "pause_after_s": 1.0,
+   "mood": "plain"
+  },
+  {
+   "id": "003",
+   "paragraph": 3,
+   "part": "intro",
+   "text": "那时候，店里的烤炉已经关了。最后一盘圆面包搁在木架上，隔一会儿，外皮便发出一点细微的响声。阿棠摘下手套，挂在炉旁，窗外的雪刚好盖住石砖的缝。",
+   "han_chars": 62,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "004",
+   "paragraph": 4,
+   "part": "intro",
+   "text": "弟弟小川坐在窗边，正和一只站不稳的纸袋较劲。",
+   "han_chars": 20,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "005",
+   "paragraph": 5,
+   "part": "intro",
+   "text": "他把袋口撑开，放到桌上。手一松，袋子便歪了。他又拿起来，低头看看袋底。",
+   "han_chars": 29,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "006",
+   "paragraph": 6,
+   "part": "intro",
+   "text": "“这儿没折好。”阿棠擦着手，从旁边经过。",
+   "han_chars": 15,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "007",
+   "paragraph": 7,
+   "part": "intro",
+   "text": "小川顺着她指的地方压了一下。纸袋终于站住了。",
+   "han_chars": 20,
+   "pause_after_s": 1.1,
+   "mood": "reveal"
+  },
+  {
+   "id": "008",
+   "paragraph": 8,
+   "part": "intro",
+   "text": "他把它摆在最前面，伸手拿下一只。",
+   "han_chars": 14,
+   "pause_after_s": 1.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "009",
+   "paragraph": 9,
+   "part": "body",
+   "text": "今天是小川的休息日。他来陪姐姐收店，领到的活儿，就是把这些纸袋折好，等邻居们来取预留的面包。",
+   "han_chars": 41,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "010",
+   "paragraph": 10,
+   "part": "body",
+   "text": "阿棠把刮板洗净，靠在架上，又将揉面盆擦干，倒扣进橱柜。木台上的面粉，用刷子归到一起，再拿湿布擦掉。布擦过的地方，露出木头原来的颜色。",
+   "han_chars": 57,
+   "pause_after_s": 1.1,
+   "mood": "reveal"
+  },
+  {
+   "id": "011",
+   "paragraph": 11,
+   "part": "body",
+   "text": "架上的面包还热着。等它们放凉一点，纸袋也就该折好了。",
+   "han_chars": 23,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "012",
+   "paragraph": 12,
+   "part": "body",
+   "text": "小川把袋底压平，两边撑开，一只只挨着摆。折到后来，他不用低头看，也能摸到该压的那道边。",
+   "han_chars": 37,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "013",
+   "paragraph": 13,
+   "part": "body",
+   "text": "阿棠将预订单放在柜台上。单子上剩下几户熟悉的名字，有的写着圆面包，有的写着切片面包，还有的只画了一个圈。",
+   "han_chars": 47,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "014",
+   "paragraph": 14,
+   "part": "body",
+   "text": "画圈的意思是，按平常的来。阿棠知道这些邻居的习惯，装一只早餐吃的面包，再放一小块当天的点心。",
+   "han_chars": 41,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "015",
+   "paragraph": 15,
+   "part": "body",
+   "text": "“给楼上的那袋，口子留松一点。”她说，“还温着呢。”",
+   "han_chars": 18,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "016",
+   "paragraph": 16,
+   "part": "body",
+   "text": "小川把刚折好的第一只纸袋拿过来。袋子站得稳，装东西正好。他在袋边画了一片小叶子，叶柄短短的，稍稍弯着。",
+   "han_chars": 45,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "017",
+   "paragraph": 17,
+   "part": "body",
+   "text": "阿棠把面包装进去。那片叶子便贴在暖乎乎的袋子上。",
+   "han_chars": 22,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "018",
+   "paragraph": 18,
+   "part": "body",
+   "text": "许伯先来了。",
+   "han_chars": 5,
+   "pause_after_s": 0.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "019",
+   "paragraph": 19,
+   "part": "body",
+   "text": "他住在街角，进门后，把伞靠进伞架，在地垫上蹭了蹭鞋底。阿棠还没问，他已经解开围巾，朝窗下的小桌看了一眼。",
+   "han_chars": 45,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "020",
+   "paragraph": 20,
+   "part": "body",
+   "text": "“坐会儿吧。”阿棠说。",
+   "han_chars": 7,
+   "pause_after_s": 0.8,
+   "mood": "chat"
+  },
+  {
+   "id": "021",
+   "paragraph": 21,
+   "part": "body",
+   "text": "许伯接过面包，隔着纸袋托了托。",
+   "han_chars": 13,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "022",
+   "paragraph": 22,
+   "part": "body",
+   "text": "“这个温度，捧回家正好。”",
+   "han_chars": 9,
+   "pause_after_s": 0.8,
+   "mood": "chat"
+  },
+  {
+   "id": "023",
+   "paragraph": 23,
+   "part": "body",
+   "text": "他说完，也没急着走。小川给他倒了一杯温水，放在软木杯垫上。他便挨着窗坐下，面包搁在手边，伞留在门口慢慢滴水。",
+   "han_chars": 47,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "024",
+   "paragraph": 24,
+   "part": "body",
+   "text": "从这里看出去，街上的人都走得不快。有人撑着伞，伞沿积了一圈薄雪。鞋子踩过门前，留下浅浅的印子，过一阵，边缘又让新雪盖住了。",
+   "han_chars": 53,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "025",
+   "paragraph": 25,
+   "part": "body",
+   "text": "许伯看了一会儿窗外，又转过来看小川折袋子。",
+   "han_chars": 19,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "026",
+   "paragraph": 26,
+   "part": "body",
+   "text": "“先把底边对齐。”他说，“后面就省事。”",
+   "han_chars": 13,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "027",
+   "paragraph": 27,
+   "part": "body",
+   "text": "小川将手里的袋子翻过来，重新压了一遍。",
+   "han_chars": 17,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "028",
+   "paragraph": 28,
+   "part": "body",
+   "text": "许伯捧着杯子，看他把袋口撑好，才点点头。他没伸手帮忙，就坐在那里陪着。小川折好一只，放到桌边，许伯的目光也跟着落过去。",
+   "han_chars": 51,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "029",
+   "paragraph": 29,
+   "part": "body",
+   "text": "阿棠在柜台后收拾。屋里偶尔响起纸袋展开的声音，细细的一阵，很快又停了。",
+   "han_chars": 31,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "030",
+   "paragraph": 30,
+   "part": "body",
+   "text": "许伯喝完水，把杯子送回去，重新围好围巾。他拎起面包，往门外走。门合上时，带进来一点凉气，散到柜台边，就感觉不到了。",
+   "han_chars": 48,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "031",
+   "paragraph": 31,
+   "part": "body",
+   "text": "过了一会儿，楼上的母女来了。",
+   "han_chars": 12,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "032",
+   "paragraph": 32,
+   "part": "body",
+   "text": "小女孩先看见纸袋上的叶子。她双手接过，转了半圈，又转回来，伸出手指，在叶柄旁边比了比。",
+   "han_chars": 37,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "033",
+   "paragraph": 33,
+   "part": "body",
+   "text": "“我也画过这个。”她说，“我的这里，总画得太长。”",
+   "han_chars": 17,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "034",
+   "paragraph": 34,
+   "part": "body",
+   "text": "小川低头看看自己的叶子，又看看她的手指，从柜台下找出一张空白纸。",
+   "han_chars": 29,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "035",
+   "paragraph": 35,
+   "part": "body",
+   "text": "“你画一个看看。”",
+   "han_chars": 6,
+   "pause_after_s": 0.8,
+   "mood": "chat"
+  },
+  {
+   "id": "036",
+   "paragraph": 36,
+   "part": "body",
+   "text": "女孩把面包交给妈妈，趴到窗边的小桌上。小川将折好的袋子往旁边挪了挪，空出一块地方。",
+   "han_chars": 37,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "037",
+   "paragraph": 37,
+   "part": "body",
+   "text": "她画得很认真。先画叶子，再添上短短的叶柄。这回没有画长。她抬头看了一眼架上的圆面包，又低下头，在叶子旁边画了一个圆，添了几道弯弯的纹路。",
+   "han_chars": 60,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "038",
+   "paragraph": 38,
+   "part": "body",
+   "text": "画完，她把纸转过来，朝着柜台。",
+   "han_chars": 12,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "039",
+   "paragraph": 39,
+   "part": "body",
+   "text": "“这个给你们。”",
+   "han_chars": 5,
+   "pause_after_s": 0.8,
+   "mood": "chat"
+  },
+  {
+   "id": "040",
+   "paragraph": 40,
+   "part": "body",
+   "text": "阿棠擦干手，接过那张纸。纸上并排放着一片叶子，一只圆面包，都没有涂颜色。",
+   "han_chars": 31,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "041",
+   "paragraph": 41,
+   "part": "body",
+   "text": "原来，小女孩送回来的面包，是画在纸上的。",
+   "han_chars": 17,
+   "pause_after_s": 1.1,
+   "mood": "reveal"
+  },
+  {
+   "id": "042",
+   "paragraph": 42,
+   "part": "body",
+   "text": "阿棠把画贴到柜台里侧，低下头就能看见。她用指腹抹平纸角，又轻轻按了一下。",
+   "han_chars": 32,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "043",
+   "paragraph": 43,
+   "part": "body",
+   "text": "女孩一直看着，等纸贴牢了，才牵住妈妈的手。母女俩提着那袋温面包，慢慢上楼。脚步声经过转角，便听不见了。",
+   "han_chars": 44,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "044",
+   "paragraph": 44,
+   "part": "body",
+   "text": "小川回到窗边，把剩下的纸袋折好。阿棠照着单子，将预留的面包一袋袋交出去。最后一袋，由隔壁邻居顺路取走。",
+   "han_chars": 45,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "045",
+   "paragraph": 45,
+   "part": "body",
+   "text": "单子上没有要等的人了。",
+   "han_chars": 10,
+   "pause_after_s": 0.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "046",
+   "paragraph": 46,
+   "part": "body",
+   "text": "阿棠做完最后一个记号，把单子夹进本子，合上封面。小川把门上的木牌翻过去，让“休息”两个字朝着街道。他收好伞架下的水，铺平地垫，又把窗帘拉上一半。",
+   "han_chars": 62,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "047",
+   "paragraph": 47,
+   "part": "body",
+   "text": "街灯还能照进来，落在长椅靠窗的那一头。",
+   "han_chars": 17,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "048",
+   "paragraph": 48,
+   "part": "body",
+   "text": "架上留着姐弟俩自己的晚餐。阿棠拿下一只圆面包，其余的收妥。刀刃切过外皮，发出细碎的响声，里面柔软的切面便露出来了。",
+   "han_chars": 51,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "049",
+   "paragraph": 49,
+   "part": "body",
+   "text": "小川端来温牛奶，把桌上多余的纸袋收回柜台。阿棠在盘子中间放好黄油和果酱，两个人面对面坐下。",
+   "han_chars": 41,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "050",
+   "paragraph": 50,
+   "part": "body",
+   "text": "她给面包抹上一点黄油，手里的刀还没放下，小川便将自己那片掰开，分了一半到她盘子里。",
+   "han_chars": 37,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "051",
+   "paragraph": 51,
+   "part": "body",
+   "text": "“折袋子也挺费力气。”他说。",
+   "han_chars": 10,
+   "pause_after_s": 0.8,
+   "mood": "chat"
+  },
+  {
+   "id": "052",
+   "paragraph": 52,
+   "part": "body",
+   "text": "阿棠抬眼看他。",
+   "han_chars": 6,
+   "pause_after_s": 0.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "053",
+   "paragraph": 53,
+   "part": "body",
+   "text": "柜台后面，那摞纸袋摆得整整齐齐。第一只站不稳的袋子，已经跟着小女孩上楼了。",
+   "han_chars": 33,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "054",
+   "paragraph": 54,
+   "part": "body",
+   "text": "阿棠点点头，把他分来的面包留在盘里。",
+   "han_chars": 16,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "055",
+   "paragraph": 55,
+   "part": "body",
+   "text": "他们慢慢吃完，洗好杯盘。小川擦净桌面，留下两杯温水。阿棠将那张画从柜台取下来，放到桌角，压平。",
+   "han_chars": 40,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "056",
+   "paragraph": 56,
+   "part": "body",
+   "text": "围裙挂回墙上，系带松松垂着。",
+   "han_chars": 12,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "057",
+   "paragraph": 57,
+   "part": "body",
+   "text": "阿棠和小川坐到窗下的长椅上。烤炉早已关好，工具各归各处，门上的木牌也翻了过去。今天的活儿，到这里就做完了。",
+   "han_chars": 47,
+   "pause_after_s": 2.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "058",
+   "paragraph": 58,
+   "part": "fade",
+   "text": "长椅上的垫子很厚。",
+   "han_chars": 8,
+   "pause_after_s": 2.2,
+   "mood": "tender"
+  },
+  {
+   "id": "059",
+   "paragraph": 59,
+   "part": "fade",
+   "text": "阿棠坐下时，身子往下沉了一点。她挪了挪后背，让软垫托住腰，把手放在膝上。刚才一直抬着、伸着的胳膊，终于垂下来。",
+   "han_chars": 47,
+   "pause_after_s": 2.2,
+   "mood": "tender"
+  },
+  {
+   "id": "060",
+   "paragraph": 60,
+   "part": "fade",
+   "text": "小川也靠好，双脚往里收了收。",
+   "han_chars": 12,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "061",
+   "paragraph": 61,
+   "part": "fade",
+   "text": "窗帘垂在他们身旁。布料的边角贴着椅背，一动不动。靠近窗玻璃的地方凉一些，肩背贴着的垫子，却一直暖着。",
+   "han_chars": 44,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "062",
+   "paragraph": 62,
+   "part": "fade",
+   "text": "雪还在落。",
+   "han_chars": 4,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "063",
+   "paragraph": 63,
+   "part": "fade",
+   "text": "街灯底下，看得见一小片一小片的白。有的飘到门前，有的从玻璃旁边掠过去，再往远处，就看不清了。",
+   "han_chars": 40,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "064",
+   "paragraph": 64,
+   "part": "fade",
+   "text": "阿棠端起水杯，喝了一口。水温正好。她把杯子放回软木垫上，手指松开，手心还留着杯子的温度。",
+   "han_chars": 38,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "065",
+   "paragraph": 65,
+   "part": "fade",
+   "text": "小川没有再说话。",
+   "han_chars": 7,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "066",
+   "paragraph": 66,
+   "part": "fade",
+   "text": "纸袋都收到了柜台后，不用再折。木架上的托盘也放好了，空下来的架格间，露出后墙的暖色。",
+   "han_chars": 37,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "067",
+   "paragraph": 67,
+   "part": "fade",
+   "text": "桌角放着那张画。",
+   "han_chars": 7,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "068",
+   "paragraph": 68,
+   "part": "fade",
+   "text": "叶柄短短的，旁边的圆面包画得有一点歪。没有涂颜色，纸上留着大片的白。灯光落下来，那片白便泛起浅浅的黄。",
+   "han_chars": 45,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "069",
+   "paragraph": 69,
+   "part": "fade",
+   "text": "阿棠看了一会儿，将目光移回窗边。",
+   "han_chars": 14,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "070",
+   "paragraph": 70,
+   "part": "fade",
+   "text": "玻璃上隐约映着他们坐下来的影子。再往旁边，是墙上的围裙，解开的带子，和收拾干净的木台。",
+   "han_chars": 38,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "071",
+   "paragraph": 71,
+   "part": "fade",
+   "text": "门前传来脚步声。",
+   "han_chars": 7,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "072",
+   "paragraph": 72,
+   "part": "fade",
+   "text": "走近一点，又慢慢远了。",
+   "han_chars": 9,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "073",
+   "paragraph": 73,
+   "part": "fade",
+   "text": "没有人推门。休息的木牌贴着玻璃，门缝合得很好。伞架下面干了，地垫铺得平平的。",
+   "han_chars": 33,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "074",
+   "paragraph": 74,
+   "part": "fade",
+   "text": "屋里还留着一点淡淡的麦香。",
+   "han_chars": 12,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "075",
+   "paragraph": 75,
+   "part": "fade",
+   "text": "坐久了，便不大留意了。只觉得空气暖，椅垫软，水杯就在伸手能碰到的地方。",
+   "han_chars": 30,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "076",
+   "paragraph": 76,
+   "part": "fade",
+   "text": "小川往后靠了靠。阿棠也把肩膀放下来。",
+   "han_chars": 16,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "077",
+   "paragraph": 77,
+   "part": "fade",
+   "text": "他们隔着半幅窗帘，看灯光里的雪。",
+   "han_chars": 14,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "078",
+   "paragraph": 78,
+   "part": "fade",
+   "text": "石砖的缝已经找不到了。门前留下的鞋印，也只剩下一点浅浅的轮廓。细雪落进去，慢慢铺平。",
+   "han_chars": 37,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "079",
+   "paragraph": 79,
+   "part": "fade",
+   "text": "桌上的画没有卷角。",
+   "han_chars": 8,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "080",
+   "paragraph": 80,
+   "part": "fade",
+   "text": "杯盘洗净了，围裙挂好了。",
+   "han_chars": 10,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "081",
+   "paragraph": 81,
+   "part": "fade",
+   "text": "那摞纸袋安安稳稳地放着，手边再没有需要折起的东西。",
+   "han_chars": 23,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "082",
+   "paragraph": 82,
+   "part": "fade",
+   "text": "窗外还在下雪。",
+   "han_chars": 6,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "083",
+   "paragraph": 83,
+   "part": "fade",
+   "text": "他们在暖和的屋里，坐着歇一会儿。",
+   "han_chars": 14,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "084",
+   "paragraph": 84,
+   "part": "fade",
+   "text": "晚安。",
+   "han_chars": 2,
+   "pause_after_s": 0.0,
+   "mood": "fade"
+  }
+ ],
+ "voice": "老奶奶音"
+}

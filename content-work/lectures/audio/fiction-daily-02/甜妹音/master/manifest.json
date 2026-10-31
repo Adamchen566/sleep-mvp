@@ -1,0 +1,169 @@
+{
+ "content_id": "fiction-daily-02",
+ "voice": "甜妹音",
+ "script_sha256": "f17a88817ffe7d4998702d0c6ca74fba6a4ed880156e9029d1b93d72fd712d8c",
+ "segments_total": 16,
+ "segments_missing": [],
+ "duration_seconds": 286.5,
+ "duration_minutes": 4.78,
+ "speech_seconds": 261.1,
+ "median_chars_per_min": 248,
+ "part_median_chars_per_min": {
+  "body/plain": 236,
+  "body/hook": 265,
+  "fade/tender": 238,
+  "fade/fade": 233,
+  "body/curious": 265,
+  "body/narrate": 250,
+  "body/tender": 239
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -6.7,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 3.8,
+  "true_peak_dbtp": -11.1
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/fiction-daily-02/甜妹音/master/fiction-daily-02-甜妹音.wav",
+  "sha256": "60d7011d3d53247d1a8fec2450d810d5e0c829c3e2eb794eeaae933c5ebd7cce"
+ },
+ "distribution": {
+  "path": "lectures/audio/fiction-daily-02/甜妹音/master/fiction-daily-02-甜妹音.mp3",
+  "sha256": "ff4ff500d162f404892e50f2de598582e559374e8c170a3dfbb6e10f34d27d32",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/fiction-daily-02/甜妹音/segments/001.wav",
+   "source_sha256": "2e02096eb760324593fb8a7c245a58da91b265ae1b4c3bcaf9637e988f05fbbc",
+   "speech_seconds": 6.12,
+   "chars_per_min": 265,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/fiction-daily-02/甜妹音/segments/002.wav",
+   "source_sha256": "0525cb5489fa07dbafc8c2d6174404fc7a1f3e382bcc7c89d078afb0efc5e4ba",
+   "speech_seconds": 8.66,
+   "chars_per_min": 236,
+   "start_s": 9.02
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/fiction-daily-02/甜妹音/segments/003.wav",
+   "source_sha256": "cbe0e19c37028dea91964ee031ee684665d09c00409b8f083a8d09d7642a600b",
+   "speech_seconds": 12.02,
+   "chars_per_min": 240,
+   "start_s": 18.68
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/fiction-daily-02/甜妹音/segments/004.wav",
+   "source_sha256": "4812605c44199ee35fed2d13709b9ccb811e974be1dba94fc059de05c550a086",
+   "speech_seconds": 16.82,
+   "chars_per_min": 239,
+   "start_s": 31.7
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/fiction-daily-02/甜妹音/segments/005.wav",
+   "source_sha256": "d4df5822d734ce0c9fc33eb5d286b3ea0e8109660477fc50687d08de641f6287",
+   "speech_seconds": 17.16,
+   "chars_per_min": 255,
+   "start_s": 49.82
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/fiction-daily-02/甜妹音/segments/006.wav",
+   "source_sha256": "a1da1f96fc5158f2d788a3e1771f54b90155130379f36d87a7815d7961965122",
+   "speech_seconds": 16.34,
+   "chars_per_min": 250,
+   "start_s": 67.98
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/fiction-daily-02/甜妹音/segments/007.wav",
+   "source_sha256": "519b6fb107de5a766fd5d77e9fecb81521de487131ea339483f04b8034c67eb8",
+   "speech_seconds": 15.92,
+   "chars_per_min": 275,
+   "start_s": 85.32
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/fiction-daily-02/甜妹音/segments/008.wav",
+   "source_sha256": "95c9f524dec459bd62b72e3c2353db93ec8b7f144a7256ae653a9d93b9bbda31",
+   "speech_seconds": 16.58,
+   "chars_per_min": 261,
+   "start_s": 102.24
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/fiction-daily-02/甜妹音/segments/009.wav",
+   "source_sha256": "bdfeaeaa4ac8e0a5a0c706e4d5ac6aebb507405a99ce2f35676b25f1431e6145",
+   "speech_seconds": 19.22,
+   "chars_per_min": 259,
+   "start_s": 119.82
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/fiction-daily-02/甜妹音/segments/010.wav",
+   "source_sha256": "ed9c373f026545016158b922a62cc9e0cafc2a1270d94c72bf6216e0450093bb",
+   "speech_seconds": 17.88,
+   "chars_per_min": 232,
+   "start_s": 140.04
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/fiction-daily-02/甜妹音/segments/011.wav",
+   "source_sha256": "d3183b534137c69e5a3bca17659be5c48576dabcbe4dd32b87ecdd82dc59ac69",
+   "speech_seconds": 16.74,
+   "chars_per_min": 265,
+   "start_s": 158.92
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/fiction-daily-02/甜妹音/segments/012.wav",
+   "source_sha256": "bb5d965fa4cbf2803ac7feb9f8ffc39646e21cf4e7765de04f5a9493c96310dc",
+   "speech_seconds": 15.42,
+   "chars_per_min": 245,
+   "start_s": 176.66
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/fiction-daily-02/甜妹音/segments/013.wav",
+   "source_sha256": "18d4f3daf08264f680fffda7ba7ab58dbf0075d7291bba24eea03f8134dda80a",
+   "speech_seconds": 17.82,
+   "chars_per_min": 256,
+   "start_s": 193.08
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/fiction-daily-02/甜妹音/segments/014.wav",
+   "source_sha256": "a9188f4ecfb37cef9d92022b4ec62432f9e84d1b10c3259dcaf608f258ac8393",
+   "speech_seconds": 22.22,
+   "chars_per_min": 246,
+   "start_s": 213.7
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/fiction-daily-02/甜妹音/segments/015.wav",
+   "source_sha256": "bd03e63b302b9d36031b1c8b86e3baa809bfbf85232ac2a9d8e837ad644e6def",
+   "speech_seconds": 21.66,
+   "chars_per_min": 230,
+   "start_s": 238.12
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/fiction-daily-02/甜妹音/segments/016.wav",
+   "source_sha256": "9a23b8f29ef5e11e42050d805d2084758a40f2e3603f428635d799d1859fc77d",
+   "speech_seconds": 20.56,
+   "chars_per_min": 233,
+   "start_s": 261.98
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

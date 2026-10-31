@@ -1,0 +1,178 @@
+{
+ "content_id": "fiction-daily-01",
+ "voice": "老奶奶音",
+ "script_sha256": "ae36dfce9a2c617daaf85a1d77ba3a86547e69b24423c7b2c259c86dbd9b13dc",
+ "segments_total": 15,
+ "segments_missing": [],
+ "duration_seconds": 419.7,
+ "duration_minutes": 6.99,
+ "speech_seconds": 395.5,
+ "median_chars_per_min": 157,
+ "part_median_chars_per_min": {
+  "body/plain": 157,
+  "body/hook": 105,
+  "body/reveal": 147,
+  "fade/tender": 167,
+  "fade/fade": 176,
+  "body/curious": 157,
+  "body/narrate": 154
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -3.5,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 11.6,
+  "true_peak_dbtp": -6.8
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/fiction-daily-01/老奶奶音/master/fiction-daily-01-老奶奶音.wav",
+  "sha256": "01f9a4449ef00dd438211035cf8e0665a01b33fcfe32bdc31cb7686a540dfd7e"
+ },
+ "distribution": {
+  "path": "lectures/audio/fiction-daily-01/老奶奶音/master/fiction-daily-01-老奶奶音.mp3",
+  "sha256": "11a8e3e51a12d161def055fb50b05196c6592360f4cdaea4bddb4b0bb7ef9ceb",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [
+  {
+   "id": "012",
+   "file": "lectures/audio/fiction-daily-01/老奶奶音/segments/012.wav",
+   "source_sha256": "96bbbae70dd64c246c4efaee60d413bbd3444b3ca837af404d8461b18c6122ab",
+   "speech_seconds": 25.26,
+   "chars_per_min": 200,
+   "start_s": 299.48,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 154
+  }
+ ],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/fiction-daily-01/老奶奶音/segments/001.wav",
+   "source_sha256": "4f4a565fff169347d72c27049ce042524ef3dbcaa963f05cbd8123e495a517e9",
+   "speech_seconds": 14.86,
+   "chars_per_min": 105,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/fiction-daily-01/老奶奶音/segments/002.wav",
+   "source_sha256": "b542b5f4cb1dcf0243970356dd0f9fe35a459b09e2763342644097f41b249374",
+   "speech_seconds": 14.16,
+   "chars_per_min": 157,
+   "start_s": 17.76
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/fiction-daily-01/老奶奶音/segments/003.wav",
+   "source_sha256": "20180a4880846d63f678fbe0287da9dfbbb6e25237a0a80400aa6c3c7c64bf55",
+   "speech_seconds": 18.14,
+   "chars_per_min": 159,
+   "start_s": 32.92
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/fiction-daily-01/老奶奶音/segments/004.wav",
+   "source_sha256": "ec7fb024b5618d706b29a15d8aabbf76edfd0bb142d5af5294a15b746d685b40",
+   "speech_seconds": 26.8,
+   "chars_per_min": 157,
+   "start_s": 52.06
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/fiction-daily-01/老奶奶音/segments/005.wav",
+   "source_sha256": "ab5220f556c03008fbe681f6f90989158a2138bd75a8af9be7e29b1655156aa6",
+   "speech_seconds": 32.76,
+   "chars_per_min": 147,
+   "start_s": 79.86
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/fiction-daily-01/老奶奶音/segments/006.wav",
+   "source_sha256": "9935a722b7183b889ad4056bae272b79d01d371747167c2502febd6a09e87488",
+   "speech_seconds": 28.16,
+   "chars_per_min": 147,
+   "start_s": 113.72
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/fiction-daily-01/老奶奶音/segments/007.wav",
+   "source_sha256": "cb13724061f1bb769d3e8beb946466467d70556b15fb94b41cbbba721bb9affd",
+   "speech_seconds": 31.28,
+   "chars_per_min": 155,
+   "start_s": 142.88
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/fiction-daily-01/老奶奶音/segments/008.wav",
+   "source_sha256": "d5199f1fac909f16ec2e3cc3d6108bf762a78a5485eae94b31086a4526776e1f",
+   "speech_seconds": 29.18,
+   "chars_per_min": 154,
+   "start_s": 175.16
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/fiction-daily-01/老奶奶音/segments/009.wav",
+   "source_sha256": "7be847ba32f16ffe45ecc8782bbc7148a4f6e79d8ee513bdc587fc4f710dd873",
+   "speech_seconds": 33.64,
+   "chars_per_min": 134,
+   "start_s": 205.34
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/fiction-daily-01/老奶奶音/segments/010.wav",
+   "source_sha256": "14c9b0705276f8d5dd6c136da1456833b48667014beb4a1c4ec890b1af74a794",
+   "speech_seconds": 28.26,
+   "chars_per_min": 161,
+   "start_s": 239.98
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/fiction-daily-01/老奶奶音/segments/011.wav",
+   "source_sha256": "079fc87bb23eeec298286bd85040aa38fd36d0d863a3997f5991f28ca947e147",
+   "speech_seconds": 29.24,
+   "chars_per_min": 146,
+   "start_s": 269.24
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/fiction-daily-01/老奶奶音/segments/012.wav",
+   "source_sha256": "96bbbae70dd64c246c4efaee60d413bbd3444b3ca837af404d8461b18c6122ab",
+   "speech_seconds": 25.26,
+   "chars_per_min": 200,
+   "start_s": 299.48,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 154
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/fiction-daily-01/老奶奶音/segments/013.wav",
+   "source_sha256": "224ee974440c92eb5b05c608d08baf191bb7c5345caf85430d9549bf9fd50328",
+   "speech_seconds": 28.32,
+   "chars_per_min": 159,
+   "start_s": 327.54
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/fiction-daily-01/老奶奶音/segments/014.wav",
+   "source_sha256": "57ef5bd6a630b0a5187f2f5d60b7512e5074bffe4c112ba1333d24069af90801",
+   "speech_seconds": 30.18,
+   "chars_per_min": 175,
+   "start_s": 358.06
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/fiction-daily-01/老奶奶音/segments/015.wav",
+   "source_sha256": "26365e15ed0b287f52505de26f495204e6a31726aa036892113a0b479d84c228",
+   "speech_seconds": 25.24,
+   "chars_per_min": 176,
+   "start_s": 390.44
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

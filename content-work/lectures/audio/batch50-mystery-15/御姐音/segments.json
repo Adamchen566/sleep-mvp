@@ -1,0 +1,462 @@
+{
+ "content_id": "batch50-mystery-15",
+ "script_path": "lectures/scripts/I-文学/悬疑/batch50-mystery-15.txt",
+ "script_sha256": "1ed81acc19f4a783e2e85fc7695e943d17794f0ecdbd8b5310fc65ef05df342f",
+ "max_chars": 120,
+ "parts_from": "markers",
+ "head_silence_s": 1.5,
+ "tail_silence_s": 4.0,
+ "segments": [
+  {
+   "id": "001",
+   "paragraph": 1,
+   "part": "intro",
+   "text": "那只重新回到座位上的蓝布袋里，少了一只木头燕子，却多了一块叠好的花手帕。",
+   "han_chars": 33,
+   "pause_after_s": 1.4,
+   "mood": "hook"
+  },
+  {
+   "id": "002",
+   "paragraph": 2,
+   "part": "intro",
+   "text": "本篇由人工智能撰写，播放时使用人工智能合成语音。这是一个原创虚构的温和悬疑故事，人物、列车和沿途车站都是虚构的，讲的是夜车上一次拿错布袋的小事。",
+   "han_chars": 66,
+   "pause_after_s": 1.0,
+   "mood": "plain"
+  },
+  {
+   "id": "003",
+   "paragraph": 3,
+   "part": "intro",
+   "text": "阿穗坐在靠窗的位置，把花手帕放回袋口，没有急着站起来。列车正经过平缓的田野，窗外偶尔有屋顶的暗影，车厢里的阅读灯亮着柔和的黄光。",
+   "han_chars": 58,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "004",
+   "paragraph": 4,
+   "part": "intro",
+   "text": "她原本带着一只木头燕子去看望外婆。燕子是她在木工课上做的，翅膀不太对称，尾巴上还留着一道浅浅的铅笔线。为了不碰坏尖尖的尾羽，她把它包在旧围巾里，装进蓝布袋。",
+   "han_chars": 71,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "005",
+   "paragraph": 5,
+   "part": "intro",
+   "text": "刚才去接热水时，袋子放在车厢尽头的小桌上。回来以后，她发现里面也有围巾，颜色差不多，摸上去却软得多。围巾旁边是手帕，还有一个用棉线扎着的扁纸盒。",
+   "han_chars": 64,
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "006",
+   "paragraph": 6,
+   "part": "intro",
+   "text": "她没有打开纸盒。那是别人的东西。她只把袋口合拢，找来经过身边的乘务员，小声说明了缘由。",
+   "han_chars": 38,
+   "pause_after_s": 1.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "007",
+   "paragraph": 7,
+   "part": "body",
+   "text": "乘务员把袋子放在灯下。袋面上有一小片白色树叶，是用棉线绣的。阿穗记得，自己的袋子也有同样的树叶。那是春天参加手作活动时发的布袋，大家照着纸样，自己往上面绣花。",
+   "han_chars": 71,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "008",
+   "paragraph": 8,
+   "part": "body",
+   "text": "“也许车上还有一片叶子。”乘务员笑着说。",
+   "han_chars": 16,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "009",
+   "paragraph": 9,
+   "part": "body",
+   "text": "他们没有挨个叫醒乘客，只看了看车厢里仍亮着的阅读灯。斜对面的老人正在看一张折起的报纸，过道那头有人靠着椅背打盹。再往前，一位穿米色开衫的阿姨，正低头翻找座位旁的东西。",
+   "han_chars": 76,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "010",
+   "paragraph": 10,
+   "part": "body",
+   "text": "乘务员先问阿穗能否说出袋里原有的东西。阿穗说，围巾有一截没织完的流苏，底下还垫着一张画稿，画的是燕子最初的样子。画稿折成了窄条，背面写着给外婆几个字。她说得很轻，说完才发觉，自己的拇指一直抵着袋口那片树叶。",
+   "han_chars": 93,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "011",
+   "paragraph": 11,
+   "part": "body",
+   "text": "她看见乘务员手里的袋子，先低头看了自己的袋口，随即轻轻拍了一下手背。",
+   "han_chars": 31,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "012",
+   "paragraph": 12,
+   "part": "body",
+   "text": "“我像是也拿错了。我还在想，家里什么时候换了一条这么厚的围巾。”",
+   "han_chars": 27,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "013",
+   "paragraph": 13,
+   "part": "body",
+   "text": "阿姨姓林，刚才也在小桌旁接过热水。小桌不宽，袋子先后放在同一个角落。她接好水，顺手提起靠外的那只，回到座位才发现纸盒不见了。",
+   "han_chars": 55,
+   "pause_after_s": 1.1,
+   "mood": "reveal"
+  },
+  {
+   "id": "014",
+   "paragraph": 14,
+   "part": "body",
+   "text": "阿穗听见纸盒，已经放下心来。林姨却没有马上递过袋子，而是把它放在腿上，说里头有个小木件，自己怕碰到，不知道应该从哪里拿。",
+   "han_chars": 53,
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "015",
+   "paragraph": 15,
+   "part": "body",
+   "text": "阿穗揭开围巾的一角。木头燕子安安稳稳地躺在里头，圆圆的头朝着袋底，尾羽没有损坏。她原先留下的铅笔线，还贴着尾巴的边缘。",
+   "han_chars": 53,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "016",
+   "paragraph": 16,
+   "part": "body",
+   "text": "两人把布袋并排放在空座上。远看几乎相同，近看就有区别。林姨的叶子是圆头的，阿穗绣的叶子尖一些；林姨把提手缝短了一截，接缝藏在背面；阿穗则在袋口缝了一粒不起眼的木扣。",
+   "han_chars": 74,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "017",
+   "paragraph": 17,
+   "part": "body",
+   "text": "原来林姨也参加过那次手作活动，不过去的是隔壁社区。布料和纸样从同一间工坊送来，所以连蓝色深浅都一样。",
+   "han_chars": 46,
+   "pause_after_s": 1.1,
+   "mood": "reveal"
+  },
+  {
+   "id": "018",
+   "paragraph": 18,
+   "part": "body",
+   "text": "林姨还记得活动那天，自己忘记带眼镜，绣到叶柄才发现，背面留了一团松线。工坊的人替她把线团拆开，让她重新绕好线。阿穗的叶子则绣得太靠近袋口，后来缝木扣时，只好把扣子往旁边挪一点。她们说着各自袋子的来历，袋子便不再只是看起来相同的蓝布了。",
+   "han_chars": 106,
+   "pause_after_s": 1.1,
+   "mood": "reveal"
+  },
+  {
+   "id": "019",
+   "paragraph": 19,
+   "part": "body",
+   "text": "“怪不得认不出来。”阿穗说，“我一直在看树叶，没看提手。”",
+   "han_chars": 21,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "020",
+   "paragraph": 20,
+   "part": "body",
+   "text": "她们交换布袋，请乘务员帮忙确认桌上没有遗漏的物品。热水杯早已各自带回，桌面只留着一点水迹。乘务员用布擦干，走回过道，夜车上这件小小的失物就算找到了。",
+   "han_chars": 67,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "021",
+   "paragraph": 21,
+   "part": "body",
+   "text": "林姨解开自己的纸盒，拿出一块边角齐整的方巾，原来是给妹妹做的杯垫。布面绣着淡淡的草叶，底下缝了软衬。刚才露在外面的花手帕，则是用来垫纸盒，免得盒角磨坏围巾。",
+   "han_chars": 70,
+   "pause_after_s": 1.1,
+   "mood": "reveal"
+  },
+  {
+   "id": "022",
+   "paragraph": 22,
+   "part": "body",
+   "text": "阿穗把燕子托在掌心，让她看木头上不太整齐的纹路。林姨没有说它像商店里的成品。她看了一会儿，指着燕子微微抬起的翅膀说，这个样子，搁在窗台上正好。",
+   "han_chars": 64,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "023",
+   "paragraph": 23,
+   "part": "body",
+   "text": "外婆家的窗台很宽，放着浅口花盆，也常放着晒过的棉线。阿穗原本还在犹豫，要不要把那道铅笔线擦得更干净。林姨说，先带到窗边看看也好。木头有它自己的颜色，未必每一道痕迹都需要抹掉。",
+   "han_chars": 78,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "024",
+   "paragraph": 24,
+   "part": "body",
+   "text": "阿穗说，木工课上可以照着图样做盒子，她却选了燕子。外婆曾在信里提到，春天有燕子从窗前飞过，她伸手去关窗，看见翅膀的影子正好落在掌心。阿穗不会做会飞的东西，就把木片磨圆，试着留下一个抬翅膀的样子。",
+   "han_chars": 87,
+   "pause_after_s": 0.7,
+   "mood": "tense"
+  },
+  {
+   "id": "025",
+   "paragraph": 24,
+   "part": "body",
+   "text": "她试过把它立在桌上，站不稳，最后加了一个浅浅的木座。",
+   "han_chars": 23,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "026",
+   "paragraph": 25,
+   "part": "body",
+   "text": "林姨的杯垫也改过。最初她在角上缝了小穗子，妹妹说，杯子落下时容易碰着。她便拆去穗子，把布边包进里面。纸盒底下还放着拆下的棉线，准备带回去，另做一个系在剪刀上的小结。阿穗听着，把燕子转了个方向，让底座稳稳贴着围巾。",
+   "han_chars": 94,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "027",
+   "paragraph": 26,
+   "part": "body",
+   "text": "她们把东西重新收好，这次都把袋子放在身边。阿穗扣住袋口的小木扣，又顺着提手摸到自己缝过的线头。林姨将短提手转向外侧，让背面的接缝露出来，免得下回又只认树叶。",
+   "han_chars": 71,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "028",
+   "paragraph": 27,
+   "part": "body",
+   "text": "乘务员折返时，顺便带来了刚才放在小桌边的空托盘。阿穗借着托盘，把画稿重新折好。纸张的折缝有些发白，她沿着原来的痕迹收拢，没有再折出新的角。林姨把纸盒上的棉线绕回凹下去的盒边，打好结，轻轻一提，盒盖便贴住了。",
+   "han_chars": 92,
+   "pause_after_s": 0.7,
+   "mood": "reveal"
+  },
+  {
+   "id": "029",
+   "paragraph": 27,
+   "part": "body",
+   "text": "空托盘还回去时，上面干干净净，只有灯光落在浅浅的边沿。她们向乘务员道了谢，声音在座椅间低低地停下来。",
+   "han_chars": 45,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "030",
+   "paragraph": 28,
+   "part": "body",
+   "text": "窗外经过一处小站。站台上有人提着保温壶慢慢走，屋檐下的长椅空着，灯光落在浅色的地砖上。车门没有打开，列车平稳地向前，站台很快退到窗框后面。",
+   "han_chars": 62,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "031",
+   "paragraph": 29,
+   "part": "body",
+   "text": "林姨带了一只小水杯，杯盖旋紧时，手指要稍稍扶着杯身。阿穗替她把折起的报纸挪到小桌里面，留出放杯子的地方。报纸上方的边角有点卷，她用手掌轻轻压平，随后收回了手。",
+   "han_chars": 71,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "032",
+   "paragraph": 30,
+   "part": "body",
+   "text": "她们不再讲布袋的事。林姨将开衫搭在膝头，阿穗也坐回自己的位置。隔着过道，两片白叶子各自停在熟悉的手边。",
+   "han_chars": 46,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "033",
+   "paragraph": 31,
+   "part": "body",
+   "text": "阿穗想起刚上车时，她把燕子包得很紧，生怕一路上磕碰。现在她略略松开围巾，让柔软的织物托住燕子的身体，尾羽旁边留出空隙。收拾好以后，她靠上椅背，看着窗玻璃上映出的半盏灯。",
+   "han_chars": 75,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "034",
+   "paragraph": 32,
+   "part": "body",
+   "text": "杯子里的热气渐渐淡了。车厢另一头有人合上书，轻轻放进座椅背后的网兜。林姨也折好报纸，把花手帕铺在纸盒上，手掌在盒盖轻轻按了一下。",
+   "han_chars": 58,
+   "pause_after_s": 2.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "035",
+   "paragraph": 33,
+   "part": "fade",
+   "text": "蓝布袋靠着椅脚，袋底很平。木头燕子躺在围巾里，翅膀旁边都是松软的线圈。浅浅的铅笔痕藏在布边下，已经不用再拿出来看。",
+   "han_chars": 51,
+   "pause_after_s": 2.2,
+   "mood": "tender"
+  },
+  {
+   "id": "036",
+   "paragraph": 34,
+   "part": "fade",
+   "text": "阅读灯照着座位前面的小桌。杯子的影子淡淡地落在桌上，轮廓随着车厢的轻晃，缓缓挪开，又缓缓回来。",
+   "han_chars": 42,
+   "pause_after_s": 2.2,
+   "mood": "tender"
+  },
+  {
+   "id": "037",
+   "paragraph": 35,
+   "part": "fade",
+   "text": "窗玻璃很凉，离开玻璃的地方很暖。阿穗的衣袖松松垂着，手指停在布袋的提手旁边。棉布洗过以后柔软，没有硬的折角。",
+   "han_chars": 48,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "038",
+   "paragraph": 36,
+   "part": "fade",
+   "text": "过道安静下来。报纸收好了，纸盒也收好了。那块花手帕盖着盒面，布上的小花朝上，边缘铺得平平的。",
+   "han_chars": 40,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "039",
+   "paragraph": 37,
+   "part": "fade",
+   "text": "小桌下面的空隙里，只看得见柔和的暗影。鞋尖停在椅脚旁边，脚下的地面有细细的纹路。围巾的一角垂到袋外，随着晃动，轻轻擦过蓝布，又停住了。",
+   "han_chars": 59,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "040",
+   "paragraph": 38,
+   "part": "fade",
+   "text": "车轮的声音均匀地经过脚下。座椅轻轻承接着身体，靠背上的布有细细的纹理。灯光照到那里，便不再往后延伸。",
+   "han_chars": 45,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "041",
+   "paragraph": 39,
+   "part": "fade",
+   "text": "外面的田野融在夜色里，树影低低地靠着远处。没有哪一棵需要认清，也没有哪一盏灯需要追着看。窗框把夜色留在窗外，里面仍是柔和的亮。",
+   "han_chars": 57,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "042",
+   "paragraph": 40,
+   "part": "fade",
+   "text": "杯盖下的水已经温了。小桌擦得干净，手放上去，能碰到平缓的边缘。袖口搭着手背，随着呼吸，稍稍起伏。",
+   "han_chars": 41,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "043",
+   "paragraph": 41,
+   "part": "fade",
+   "text": "那片白叶子留在蓝布上。叶尖的线收在布后，叶柄静静贴着袋面。提手落下来，遮住它的一小部分，也很合适。",
+   "han_chars": 43,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "044",
+   "paragraph": 42,
+   "part": "fade",
+   "text": "围巾带着熟悉的棉线气味。木头躺在里面，不必托着，不必翻动。所有边角都有柔软的布照顾，所有东西都有了安稳的位置。",
+   "han_chars": 49,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "045",
+   "paragraph": 43,
+   "part": "fade",
+   "text": "窗上的倒影浅了些。小桌和杯沿浮在深深的夜色上，彼此挨得很近。灯罩遮住了最亮的地方，只留下漫开的光，照着衣襟，也照着安放好的手。",
+   "han_chars": 56,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "046",
+   "paragraph": 44,
+   "part": "fade",
+   "text": "椅旁的蓝布轻轻凹下去，留下木头底座平稳的形状。围巾垂着的那一角不再晃了，细小的流苏贴在袋面上。手指松开提手，掌心空着，也很暖。",
+   "han_chars": 56,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "047",
+   "paragraph": 45,
+   "part": "fade",
+   "text": "灯下的小桌，椅旁的布袋，杯边淡淡的影子，都随着车厢缓缓轻晃。晃动很轻，声音也轻。",
+   "han_chars": 34,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "048",
+   "paragraph": 46,
+   "part": "fade",
+   "text": "夜车继续向前。阅读灯的光停在原处，温温地落在衣袖上。远处的树影慢慢连在一起，像铺开的深色布。",
+   "han_chars": 41,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "049",
+   "paragraph": 47,
+   "part": "fade",
+   "text": "手掌放松下来，肩头也贴住椅背。布袋安静，窗外安静。那只小燕子收着木头的翅膀，在柔软的围巾里歇着。",
+   "han_chars": 42,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "050",
+   "paragraph": 48,
+   "part": "fade",
+   "text": "晚安。",
+   "han_chars": 2,
+   "pause_after_s": 0.0,
+   "mood": "fade"
+  }
+ ],
+ "voice": "御姐音"
+}

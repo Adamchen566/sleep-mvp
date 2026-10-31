@@ -1,0 +1,1605 @@
+{
+ "content_id": "story-mystery-lighthouse-log-01",
+ "script_path": "lectures/scripts/I-文学/悬疑/story-mystery-lighthouse-log-01.txt",
+ "script_sha256": "458bbfe646c248d476b76b5b22783bd508ca720ca1e89cc8fd0a337de0323bb7",
+ "max_chars": 120,
+ "parts_from": "markers",
+ "head_silence_s": 1.5,
+ "tail_silence_s": 4.0,
+ "segments": [
+  {
+   "id": "001",
+   "paragraph": 1,
+   "part": "intro",
+   "text": "守塔人的旧日志里，几乎每天都画着三个点、一个圈，旁边却写着：周，咳嗽。",
+   "han_chars": 29,
+   "pause_after_s": 1.4,
+   "mood": "hook"
+  },
+  {
+   "id": "002",
+   "paragraph": 2,
+   "part": "intro",
+   "text": "本期内容由人工智能撰写，并由合成语音朗读。这是原创虚构故事，《灯塔守护人的航海日志》，人物、小岛和灯塔都是想象中的。",
+   "han_chars": 50,
+   "pause_after_s": 1.0,
+   "mood": "plain"
+  },
+  {
+   "id": "003",
+   "paragraph": 3,
+   "part": "intro",
+   "text": "林岚刚来接班。前任陈伯把小屋打扫干净，留下钥匙和一本厚日志。风向、海况都记得清楚，只有末尾这一行，既像记号，又像在惦记一个人。",
+   "han_chars": 55,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "004",
+   "paragraph": 4,
+   "part": "intro",
+   "text": "朝海的窗台上，还放着一盏擦得很亮的马灯。",
+   "han_chars": 18,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "005",
+   "paragraph": 5,
+   "part": "intro",
+   "text": "你可以靠好枕头，听林岚把这些日子慢慢翻过去。岛上的灯有人照看，你不用陪着守夜。",
+   "han_chars": 35,
+   "pause_after_s": 1.8,
+   "mood": "tender"
+  },
+  {
+   "id": "006",
+   "paragraph": 6,
+   "part": "body",
+   "text": "这座岛叫鹭屿。岛不大，绕着走一圈，用不了一个小时。岛上没有村子，只有一座灯塔，一间守塔人住的石头小屋，一片被海风吹得歪向一边的松树，还有很多很多的海鸟。",
+   "han_chars": 67,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "007",
+   "paragraph": 7,
+   "part": "body",
+   "text": "林岚是在一个秋天的早晨，坐着补给船来到鹭屿的。",
+   "han_chars": 21,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "008",
+   "paragraph": 8,
+   "part": "body",
+   "text": "船从镇上的码头出发，在海上走了大半个小时。那天的海很温和，船头一起一伏，溅起细细的水花。林岚坐在船尾，看着镇子慢慢变小，变成一排矮矮的房子，变成一条细细的线，最后只剩下远处一点模模糊糊的影子。",
+   "han_chars": 86,
+   "pause_after_s": 0.7,
+   "mood": "tense"
+  },
+  {
+   "id": "009",
+   "paragraph": 8,
+   "part": "body",
+   "text": "前面，鹭屿越来越近，灯塔越来越高，白色的塔身在阳光下亮得有点晃眼。",
+   "han_chars": 29,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "010",
+   "paragraph": 9,
+   "part": "body",
+   "text": "开船的人叫阿海，皮肤晒得黑黑的，话不多，笑起来很爽朗。他帮林岚把行李搬上码头，指着坡上的小屋说：\"那就是你的家了。陈伯昨天刚走，屋里他都收拾好了。\"",
+   "han_chars": 63,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "011",
+   "paragraph": 10,
+   "part": "body",
+   "text": "陈伯是上一任守塔人，在这座岛上守了很多年。现在的灯塔，大部分事情机器都能做，可是总还需要有人看着：擦拭灯罩，检查电池和线路，记录每天的风向、海况和能见度，遇到大风大雾，还要多留一份心。陈伯年纪大了，要搬到对岸的镇上，和女儿一起住。",
+   "han_chars": 101,
+   "pause_after_s": 0.7,
+   "mood": "curious"
+  },
+  {
+   "id": "012",
+   "paragraph": 10,
+   "part": "body",
+   "text": "接替他的人，就是林岚。",
+   "han_chars": 9,
+   "pause_after_s": 0.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "013",
+   "paragraph": 11,
+   "part": "body",
+   "text": "小屋比林岚想的还要整洁。木桌擦得发亮，炉子里的灰掏得干干净净，窗台上放着一盆小小的仙人掌。桌子正中间，压着一串钥匙，和一本很厚的旧本子。",
+   "han_chars": 61,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "014",
+   "paragraph": 12,
+   "part": "body",
+   "text": "本子的封面是深绿色的布，边角磨得发白。封面上，用毛笔写着四个字：航海日志。",
+   "han_chars": 32,
+   "pause_after_s": 1.9,
+   "mood": "letter"
+  },
+  {
+   "id": "015",
+   "paragraph": 13,
+   "part": "body",
+   "text": "林岚笑了一下。她听阿海说过，陈伯年轻的时候在远洋货船上做过水手，后来上了岸，当了守塔人，可是写日志的习惯一直没改，而且总是坚持管它叫\"航海日志\"。他说，守灯塔，也算是在海上，只不过船停下来了，不再走了。",
+   "han_chars": 87,
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "016",
+   "paragraph": 14,
+   "part": "body",
+   "text": "钥匙下面还压着一张小纸条，字写得工工整整：\"灯的事情，都写在本子里了。慢慢看，不着急。\"",
+   "han_chars": 36,
+   "pause_after_s": 1.9,
+   "mood": "letter"
+  },
+  {
+   "id": "017",
+   "paragraph": 15,
+   "part": "body",
+   "text": "第一天傍晚，林岚拿着钥匙，打开了灯塔的门。",
+   "han_chars": 18,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "018",
+   "paragraph": 16,
+   "part": "body",
+   "text": "塔里很凉，有一股淡淡的铁锈和机油的味道。一道旋转的铁楼梯，贴着白色的墙壁，一圈一圈地往上绕。她扶着栏杆，一级一级地往上爬。脚步声在塔里回响，咚，咚，咚，慢慢地，越来越高。",
+   "han_chars": 72,
+   "pause_after_s": 1.3,
+   "mood": "tense"
+  },
+  {
+   "id": "019",
+   "paragraph": 17,
+   "part": "body",
+   "text": "爬到最上面，是一间小小的圆形灯室。四面都是玻璃，玻璃外面是一圈窄窄的铁栏杆走廊。灯室正中间，立着灯塔的灯。灯外面罩着一层厚厚的透镜，透镜由一圈一圈的玻璃环组成，像一只巨大的、透明的蜂巢。白天，阳光照在上面，会折出一道一道细细的彩虹。",
+   "han_chars": 103,
+   "pause_after_s": 0.7,
+   "mood": "narrate"
+  },
+  {
+   "id": "020",
+   "paragraph": 17,
+   "part": "body",
+   "text": "到了晚上，灯一亮，那些玻璃环就把光收拢起来，变成一束很亮很远的光，一直送到海平线那边去。",
+   "han_chars": 39,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "021",
+   "paragraph": 18,
+   "part": "body",
+   "text": "林岚站在灯室里，看着外面。海很大，天也很大。远处有一两只渔船，正慢慢地往港口走。太阳沉下去了，海面上留下一条长长的、金色的光带，一点一点地变暗，变淡。",
+   "han_chars": 64,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "022",
+   "paragraph": 19,
+   "part": "body",
+   "text": "然后，身边的灯亮了。",
+   "han_chars": 8,
+   "pause_after_s": 0.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "023",
+   "paragraph": 20,
+   "part": "body",
+   "text": "光从她身边转过去，扫过海面，扫过远处的礁石，又转回来。一圈，又一圈，不紧不慢。林岚在那里站了很久，才慢慢走下楼梯。",
+   "han_chars": 48,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "024",
+   "paragraph": 21,
+   "part": "body",
+   "text": "头几天，林岚过得很规律。",
+   "han_chars": 10,
+   "pause_after_s": 0.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "025",
+   "paragraph": 22,
+   "part": "body",
+   "text": "早上，她沿着灯塔里旋转的楼梯，一级一级爬上去，用软布把灯罩擦干净。中午，她记下风和海浪的情况，检查一遍设备。下午，她在岛上走一走，看看海鸟，捡几块被海水磨圆的小石头。到了晚上，灯塔的灯亮起来，一圈一圈地转，把光送到很远的海面上。",
+   "han_chars": 99,
+   "pause_after_s": 0.7,
+   "mood": "narrate"
+  },
+  {
+   "id": "026",
+   "paragraph": 22,
+   "part": "body",
+   "text": "她就坐在小屋的桌边，翻陈伯的航海日志。",
+   "han_chars": 17,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "027",
+   "paragraph": 23,
+   "part": "body",
+   "text": "日志写得很平常。",
+   "han_chars": 7,
+   "pause_after_s": 0.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "028",
+   "paragraph": 24,
+   "part": "body",
+   "text": "\"东北风，三级。海面平静。能见度好。\"",
+   "han_chars": 13,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "029",
+   "paragraph": 25,
+   "part": "body",
+   "text": "\"下午有雨。傍晚停。灯罩上有盐，擦了两遍。\"",
+   "han_chars": 16,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "030",
+   "paragraph": 26,
+   "part": "body",
+   "text": "\"海鸟又在窗台上落了一只，赶不走，随它去。\"",
+   "han_chars": 17,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "031",
+   "paragraph": 27,
+   "part": "body",
+   "text": "\"今天风停了。海像一面镜子。煮了一锅鱼汤，太咸。\"",
+   "han_chars": 19,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "032",
+   "paragraph": 28,
+   "part": "body",
+   "text": "\"补给船晚到半天。阿海说，镇上的桂花开了。\"",
+   "han_chars": 17,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "033",
+   "paragraph": 29,
+   "part": "body",
+   "text": "\"夜里起来看了一回灯。灯好好的。星星很多。\"",
+   "han_chars": 17,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "034",
+   "paragraph": 30,
+   "part": "body",
+   "text": "林岚很喜欢这些句子。它们不像是写给别人看的报告，倒像一个人在海边，慢慢地，跟自己聊天。读着读着，她好像能看见陈伯坐在这张桌子边，戴着老花镜，一笔一笔地写，写完了，再抬头看一眼窗外的海。",
+   "han_chars": 81,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "035",
+   "paragraph": 31,
+   "part": "body",
+   "text": "一页一页，一天一天，都是这样简简单单的句子。可是看着看着，林岚发现了一件奇怪的事。",
+   "han_chars": 36,
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "036",
+   "paragraph": 32,
+   "part": "body",
+   "text": "几乎每一天的最后一行，都画着三个小小的圆点。圆点后面，常常还跟着一个小圆圈。",
+   "han_chars": 34,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "037",
+   "paragraph": 33,
+   "part": "body",
+   "text": "三个点，一个圈。三个点，一个圈。一页翻过去，还是三个点，一个圈。",
+   "han_chars": 25,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "038",
+   "paragraph": 34,
+   "part": "body",
+   "text": "有些日子，圆圈旁边还写着几个字。",
+   "han_chars": 14,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "039",
+   "paragraph": 35,
+   "part": "body",
+   "text": "\"周，晚了。\"",
+   "han_chars": 3,
+   "pause_after_s": 0.8,
+   "mood": "chat"
+  },
+  {
+   "id": "040",
+   "paragraph": 36,
+   "part": "body",
+   "text": "\"周，咳嗽。\"",
+   "han_chars": 3,
+   "pause_after_s": 0.8,
+   "mood": "chat"
+  },
+  {
+   "id": "041",
+   "paragraph": 37,
+   "part": "body",
+   "text": "\"周，今日无，明日托阿海去看。\"",
+   "han_chars": 11,
+   "pause_after_s": 0.8,
+   "mood": "chat"
+  },
+  {
+   "id": "042",
+   "paragraph": 38,
+   "part": "body",
+   "text": "再翻几页，又写着：\"周，好了。\"",
+   "han_chars": 10,
+   "pause_after_s": 0.8,
+   "mood": "letter"
+  },
+  {
+   "id": "043",
+   "paragraph": 39,
+   "part": "body",
+   "text": "林岚把这几行看了好几遍。周是谁？三个点和一个圈，又是什么意思？日志里关于天气和灯的部分，全都写得清清楚楚，唯独这一小行，像是只写给自己看的暗号。",
+   "han_chars": 64,
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "044",
+   "paragraph": 40,
+   "part": "body",
+   "text": "第二件奇怪的事，是窗台上的那盏灯。",
+   "han_chars": 15,
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "045",
+   "paragraph": 41,
+   "part": "body",
+   "text": "小屋里早就通了电，晚上开一盏台灯就够亮了。可是朝着海的那扇窗户上，放着一盏老式的马灯。玻璃灯罩擦得很亮，灯里的油是满的，灯芯修剪得整整齐齐。马灯旁边，靠着一块巴掌大的小木板，木板的一边，被手摸得很光滑。",
+   "han_chars": 90,
+   "pause_after_s": 1.1,
+   "mood": "reveal"
+  },
+  {
+   "id": "046",
+   "paragraph": 42,
+   "part": "body",
+   "text": "这盏马灯，显然一直有人在用，而且用得很仔细。",
+   "han_chars": 19,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "047",
+   "paragraph": 43,
+   "part": "body",
+   "text": "林岚站在窗边往外看。这扇窗正对着的方向，隔着一片海，是另一座更小的岛，叫青螺岛。白天能看见岛上有一片绿绿的树，还有一间矮矮的房子。到了晚上，那里就只剩下一片黑。",
+   "han_chars": 71,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "048",
+   "paragraph": 44,
+   "part": "body",
+   "text": "周末，阿海又开着补给船来了，带来了新鲜的蔬菜、一袋米，还有几封信。",
+   "han_chars": 28,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "049",
+   "paragraph": 45,
+   "part": "body",
+   "text": "林岚一边帮他搬东西，一边随口问：\"阿海，青螺岛上有人住吗？\"",
+   "han_chars": 24,
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "050",
+   "paragraph": 46,
+   "part": "body",
+   "text": "\"有啊，\"阿海说，\"住着一个老爷子，姓周，一个人。种了一片橘子树，还养了几箱蜜蜂。脾气倔，叫他搬到镇上，他不肯。\"",
+   "han_chars": 43,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "051",
+   "paragraph": 47,
+   "part": "body",
+   "text": "周。林岚心里轻轻动了一下。",
+   "han_chars": 11,
+   "pause_after_s": 0.8,
+   "mood": "tender"
+  },
+  {
+   "id": "052",
+   "paragraph": 48,
+   "part": "body",
+   "text": "阿海把最后一袋米放下，擦了擦汗，又笑着说：\"说起来，镇上的小孩都说，你们鹭屿的灯塔会眨眼睛。\"",
+   "han_chars": 39,
+   "pause_after_s": 1.3,
+   "mood": "tender"
+  },
+  {
+   "id": "053",
+   "paragraph": 49,
+   "part": "body",
+   "text": "\"眨眼睛？\"",
+   "han_chars": 3,
+   "pause_after_s": 0.8,
+   "mood": "young"
+  },
+  {
+   "id": "054",
+   "paragraph": 50,
+   "part": "body",
+   "text": "\"每天晚上，差不多九点钟，从镇上的海边往这边看，灯塔底下会有一点小小的光，一闪，一闪，一闪，暗三下。小孩子们说，那是灯塔在跟星星打招呼。\"阿海挠挠头，\"我也看见过几回，不过陈伯在的时候，我从来没问过他。\"",
+   "han_chars": 84,
+   "pause_after_s": 1.0,
+   "mood": "elder"
+  },
+  {
+   "id": "055",
+   "paragraph": 51,
+   "part": "body",
+   "text": "林岚想了想，说：\"灯塔顶上的主灯，闪光的方式是固定的，船靠它来认这是哪一座灯塔，一点都不能变。\"",
+   "han_chars": 40,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "056",
+   "paragraph": 52,
+   "part": "body",
+   "text": "\"对，\"阿海点点头，\"所以那不是主灯。主灯在上面转着呢，那一点光，在底下。\"",
+   "han_chars": 28,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "057",
+   "paragraph": 53,
+   "part": "body",
+   "text": "在底下。林岚回头看了一眼小屋的窗户。窗台上的那盏马灯，正安安静静地立在那里。",
+   "han_chars": 34,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "058",
+   "paragraph": 54,
+   "part": "body",
+   "text": "那天晚上，林岚把航海日志从头翻到了最后一页。",
+   "han_chars": 20,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "059",
+   "paragraph": 55,
+   "part": "body",
+   "text": "最后一页上，没有天气，也没有海况，只有一行字，墨水比前面的都新：",
+   "han_chars": 27,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "060",
+   "paragraph": 56,
+   "part": "body",
+   "text": "\"雾散的那天，去看第七级台阶。替我问声好。\"",
+   "han_chars": 17,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "061",
+   "paragraph": 57,
+   "part": "body",
+   "text": "林岚合上本子，望着窗外。偏偏从这一天起，海上起了雾。",
+   "han_chars": 22,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "062",
+   "paragraph": 58,
+   "part": "body",
+   "text": "一连好几天，雾都没有散。白茫茫的一片，把鹭屿裹得严严实实。站在小屋门口，连灯塔的塔身都只看得见一半，更不用说对面的青螺岛了。灯塔的灯照常亮着，雾笛也按规定响着，低低的，长长的，一声一声地送到海上。",
+   "han_chars": 86,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "063",
+   "paragraph": 59,
+   "part": "body",
+   "text": "林岚照常擦灯罩，照常记日志。她没有急着去找那第七级台阶。陈伯写的是\"雾散的那天\"，她想，那就等雾散吧。",
+   "han_chars": 43,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "064",
+   "paragraph": 60,
+   "part": "body",
+   "text": "雾天的日子，过得很慢。",
+   "han_chars": 9,
+   "pause_after_s": 0.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "065",
+   "paragraph": 61,
+   "part": "body",
+   "text": "早上醒来，窗外是白的。中午，窗外还是白的。林岚在炉子上煮一锅粥，粥在锅里咕嘟咕嘟地冒着小泡，屋子里慢慢暖和起来。她坐在窗边，一边喝粥，一边听雾笛。雾笛的声音很低，很长，像是一头很大很老的动物，在雾里慢慢地叹一口气。",
+   "han_chars": 93,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "066",
+   "paragraph": 62,
+   "part": "body",
+   "text": "下午，她把小屋里的东西整理了一遍。书架上有几本旧书，书页都黄了，有一本讲海鸟，有一本讲星星，还有一本菜谱，菜谱里夹着一片干了的橘子叶。她把橘子叶拿起来闻了闻，还有一点点淡淡的香味。",
+   "han_chars": 80,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "067",
+   "paragraph": 63,
+   "part": "body",
+   "text": "傍晚，雾里的灯塔亮了。灯光照进雾里，没有办法照得很远，就在白茫茫的雾里，变成一团一团柔和的、发亮的光晕，慢慢地转。",
+   "han_chars": 49,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "068",
+   "paragraph": 64,
+   "part": "body",
+   "text": "等雾的这几天里，她倒是把能想的都想了一遍。",
+   "han_chars": 19,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "069",
+   "paragraph": 65,
+   "part": "body",
+   "text": "三个点，可能是马灯一闪一闪的三下。用那块小木板挡住灯光，再拿开，挡住，再拿开，就能做出三次一明一暗。那么，后面的那个小圆圈呢？圆圈，会不会是对面的回答？",
+   "han_chars": 65,
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "070",
+   "paragraph": 66,
+   "part": "body",
+   "text": "如果是回答，那么\"周，晚了\"，就是回答来得晚了。\"周，咳嗽\"，大概是从回答里，或者从别的消息里，知道老爷子病了。\"周，今日无，明日托阿海去看\"，就是那一天，对面没有回答，陈伯不放心，第二天请阿海开船过去看一看。",
+   "han_chars": 83,
+   "pause_after_s": 1.3,
+   "mood": "tender"
+  },
+  {
+   "id": "071",
+   "paragraph": 67,
+   "part": "body",
+   "text": "想到这里，林岚心里已经明白了大半。可是她还是想等雾散，等那第七级台阶，告诉她剩下的那一小半。",
+   "han_chars": 41,
+   "pause_after_s": 1.1,
+   "mood": "reveal"
+  },
+  {
+   "id": "072",
+   "paragraph": 68,
+   "part": "body",
+   "text": "第五天的下午，风转了方向。雾一点一点地薄了，先是灯塔的塔顶露了出来，然后是坡上的松树，最后，海那边的青螺岛也出现了，绿绿的，安安静静的，好像一直都在那里等着。",
+   "han_chars": 69,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "073",
+   "paragraph": 69,
+   "part": "body",
+   "text": "林岚走出小屋。从小屋到灯塔，有一段石头台阶。她从下往上数：一，二，三，四，五，六，七。",
+   "han_chars": 32,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "074",
+   "paragraph": 70,
+   "part": "body",
+   "text": "第七级台阶的石板，比别的稍微松一点，踩上去，会轻轻晃一下。",
+   "han_chars": 25,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "075",
+   "paragraph": 71,
+   "part": "body",
+   "text": "她蹲下来，把石板抬起来。下面是一个浅浅的坑，坑里放着一只铁皮盒子，用油布包着，一点都没有受潮。",
+   "han_chars": 41,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "076",
+   "paragraph": 72,
+   "part": "body",
+   "text": "盒子里有三样东西。",
+   "han_chars": 8,
+   "pause_after_s": 0.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "077",
+   "paragraph": 73,
+   "part": "body",
+   "text": "一副小小的旧望远镜，铜做的，擦得亮亮的。",
+   "han_chars": 17,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "078",
+   "paragraph": 74,
+   "part": "body",
+   "text": "一叠纸条，用细绳捆着，字迹歪歪扭扭，每一张都很短。",
+   "han_chars": 21,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "079",
+   "paragraph": 75,
+   "part": "body",
+   "text": "还有一封信，信封上写着：\"给下一位守塔人。\"",
+   "han_chars": 17,
+   "pause_after_s": 1.9,
+   "mood": "letter"
+  },
+  {
+   "id": "080",
+   "paragraph": 76,
+   "part": "body",
+   "text": "林岚坐在台阶上，拆开了信。",
+   "han_chars": 11,
+   "pause_after_s": 0.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "081",
+   "paragraph": 77,
+   "part": "body",
+   "text": "\"你好，我是陈守义，大家都叫我陈伯。",
+   "han_chars": 14,
+   "pause_after_s": 1.0,
+   "mood": "elder"
+  },
+  {
+   "id": "082",
+   "paragraph": 78,
+   "part": "body",
+   "text": "你能找到这封信，说明雾已经散了，也说明你已经看过我的日志了。日志里那些点和圈，你大概也猜出来了。",
+   "han_chars": 43,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "083",
+   "paragraph": 79,
+   "part": "body",
+   "text": "对面青螺岛上住着的老周，是我年轻时在船上的老伙计。我们一起在海上漂过很多年。后来我来守灯塔，他也跟着搬到了对面的小岛上，种橘子，养蜜蜂。",
+   "han_chars": 61,
+   "pause_after_s": 0.7,
+   "mood": "narrate"
+  },
+  {
+   "id": "084",
+   "paragraph": 79,
+   "part": "body",
+   "text": "岛上那时候没有信号，打不了电话，我们就约好了一个办法：每天晚上九点，我在窗台上点起马灯，用木板挡三下，意思是'我这边平安'。他看见了，就在他那边点灯，亮很长的一下，不挡，意思是'我也平安'。",
+   "han_chars": 79,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "085",
+   "paragraph": 80,
+   "part": "body",
+   "text": "这么多年，几乎每天晚上都是这样。三个点，是我的灯。一个圈，是他的灯。有时候他回得晚，有时候他生病了，有一回，他整晚都没有回，我一夜没睡着，第二天一早就托阿海去看他。还好，只是灯油用完了。",
+   "han_chars": 79,
+   "pause_after_s": 1.1,
+   "mood": "reveal"
+  },
+  {
+   "id": "086",
+   "paragraph": 81,
+   "part": "body",
+   "text": "现在我搬走了，老周还是不肯走。他那边如今也有了电话，可是我知道，他还是会在九点钟，看一看这边的窗户。",
+   "han_chars": 44,
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "087",
+   "paragraph": 82,
+   "part": "body",
+   "text": "所以，我想请你帮一个忙。如果你愿意，每天晚上九点，点一点马灯，替我跟他说一声平安。如果你不愿意，也没有关系，那就把这封信放回去，也替我跟他说一声，以后不用等了。",
+   "han_chars": 69,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "088",
+   "paragraph": 83,
+   "part": "body",
+   "text": "还有一件事要说清楚：灯塔顶上的灯，是给船看的，一点也不能动。窗台上的小灯，是给老朋友看的。",
+   "han_chars": 39,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "089",
+   "paragraph": 84,
+   "part": "body",
+   "text": "盒子里的望远镜，是老周送给我的。那些纸条，是这些年来，他托阿海捎给我的话。你有空的时候，可以看一看，挺好玩的。",
+   "han_chars": 47,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "090",
+   "paragraph": 85,
+   "part": "body",
+   "text": "祝你在鹭屿，过得安安稳稳。",
+   "han_chars": 11,
+   "pause_after_s": 0.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "091",
+   "paragraph": 86,
+   "part": "body",
+   "text": "陈伯\"",
+   "han_chars": 2,
+   "pause_after_s": 0.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "092",
+   "paragraph": 87,
+   "part": "body",
+   "text": "林岚把信读完，又解开那叠纸条，一张一张地看。",
+   "han_chars": 19,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "093",
+   "paragraph": 88,
+   "part": "body",
+   "text": "\"今年的橘子酸，别嫌弃。\"",
+   "han_chars": 9,
+   "pause_after_s": 0.8,
+   "mood": "chat"
+  },
+  {
+   "id": "094",
+   "paragraph": 89,
+   "part": "body",
+   "text": "\"蜜蜂跑了一箱，又回来了一箱，不知道是不是同一箱。\"",
+   "han_chars": 21,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "095",
+   "paragraph": 90,
+   "part": "body",
+   "text": "\"昨晚你的灯晚了，是不是又在打瞌睡。\"",
+   "han_chars": 15,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "096",
+   "paragraph": 91,
+   "part": "body",
+   "text": "\"风大，别爬塔顶看海，你也不年轻了。\"",
+   "han_chars": 14,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "097",
+   "paragraph": 92,
+   "part": "body",
+   "text": "\"今天有一只海鸥站在我的屋顶上，站了一个下午。我怀疑是从你那边飞过来的。\"",
+   "han_chars": 32,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "098",
+   "paragraph": 93,
+   "part": "body",
+   "text": "\"你送来的鱼干收到了。比去年的咸。你是不是又忘了泡水。\"",
+   "han_chars": 23,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "099",
+   "paragraph": 94,
+   "part": "body",
+   "text": "\"雾太大，看不见你的灯。我知道你点了。\"",
+   "han_chars": 15,
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "100",
+   "paragraph": 95,
+   "part": "body",
+   "text": "林岚一边看，一边忍不住笑出声来。海风吹过来，把纸条吹得轻轻翻动。",
+   "han_chars": 28,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "101",
+   "paragraph": 96,
+   "part": "body",
+   "text": "林岚把纸条收回盒里。日志上的三个点、一个圈，记的是两位老朋友隔海互报平安。那些没写进天气栏的小事，都在这一叠纸里。",
+   "han_chars": 51,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "102",
+   "paragraph": 97,
+   "part": "body",
+   "text": "那天晚上，天很晴。",
+   "han_chars": 7,
+   "pause_after_s": 0.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "103",
+   "paragraph": 98,
+   "part": "body",
+   "text": "八点多，林岚就把马灯点上了。火苗小小的，暖暖的，在玻璃罩里轻轻摇晃。她把那块小木板拿在手里，坐在窗边，等着。",
+   "han_chars": 46,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "104",
+   "paragraph": 99,
+   "part": "body",
+   "text": "墙上的钟，慢慢地走到了九点。",
+   "han_chars": 12,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "105",
+   "paragraph": 100,
+   "part": "body",
+   "text": "她举起木板，挡住灯光，再拿开。挡住，再拿开。挡住，再拿开。",
+   "han_chars": 22,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "106",
+   "paragraph": 101,
+   "part": "body",
+   "text": "一，二，三。",
+   "han_chars": 3,
+   "pause_after_s": 0.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "107",
+   "paragraph": 102,
+   "part": "body",
+   "text": "然后，她拿起那副铜望远镜，望向海的那一边。",
+   "han_chars": 18,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "108",
+   "paragraph": 103,
+   "part": "body",
+   "text": "青螺岛上，黑黑的一片。一秒，两秒，三秒。林岚屏住了呼吸。",
+   "han_chars": 22,
+   "pause_after_s": 1.3,
+   "mood": "tense"
+  },
+  {
+   "id": "109",
+   "paragraph": 104,
+   "part": "body",
+   "text": "一点小小的光，亮了起来。",
+   "han_chars": 10,
+   "pause_after_s": 0.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "110",
+   "paragraph": 105,
+   "part": "body",
+   "text": "它没有闪，也没有挡，就那样稳稳地、长长地亮着，亮了很久很久，像是一个人在黑夜里，安心地点了点头。",
+   "han_chars": 41,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "111",
+   "paragraph": 106,
+   "part": "body",
+   "text": "林岚放下望远镜，翻开航海日志，在今天的最后一行，认认真真地画上了三个小圆点，又画了一个小圆圈。",
+   "han_chars": 42,
+   "pause_after_s": 1.0,
+   "mood": "narrate"
+  },
+  {
+   "id": "112",
+   "paragraph": 107,
+   "part": "body",
+   "text": "然后，她在旁边写了一行字：",
+   "han_chars": 11,
+   "pause_after_s": 0.8,
+   "mood": "narrate"
+  },
+  {
+   "id": "113",
+   "paragraph": 108,
+   "part": "body",
+   "text": "\"周，平安。替陈伯问好。\"",
+   "han_chars": 8,
+   "pause_after_s": 2.8,
+   "mood": "elder"
+  },
+  {
+   "id": "114",
+   "paragraph": 109,
+   "part": "fade",
+   "text": "窗外，海很安静。",
+   "han_chars": 6,
+   "pause_after_s": 2.2,
+   "mood": "tender"
+  },
+  {
+   "id": "115",
+   "paragraph": 110,
+   "part": "fade",
+   "text": "灯塔顶上的灯，还在慢慢地转。一圈，又一圈。光从小屋的屋顶上扫过去，扫到海面上，又转回来。",
+   "han_chars": 37,
+   "pause_after_s": 2.2,
+   "mood": "tender"
+  },
+  {
+   "id": "116",
+   "paragraph": 111,
+   "part": "fade",
+   "text": "林岚把马灯的灯芯调小了一点。火苗变得更小，更柔和，只照亮窗台上的一小块地方。",
+   "han_chars": 34,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "117",
+   "paragraph": 112,
+   "part": "fade",
+   "text": "她给自己倒了一杯热水，捧在手里。杯子暖暖的。",
+   "han_chars": 19,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "118",
+   "paragraph": 113,
+   "part": "fade",
+   "text": "热气从杯口慢慢地升起来，在马灯的光里，变成一缕很淡很淡的白雾，飘一会儿，就不见了。",
+   "han_chars": 36,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "119",
+   "paragraph": 114,
+   "part": "fade",
+   "text": "她小口小口地喝着水，看着窗外。",
+   "han_chars": 13,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "120",
+   "paragraph": 115,
+   "part": "fade",
+   "text": "天上的星星出来了。一颗，两颗，然后是很多很多颗，密密地撒在海的上面。海面上也有星星，是天上的星星落在水里的影子，随着浪轻轻地晃，碎了，又合起来。",
+   "han_chars": 62,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "121",
+   "paragraph": 116,
+   "part": "fade",
+   "text": "浪一层一层地涌上来，碰到岸边的石头，发出很轻的哗啦声，又一层一层地退回去。",
+   "han_chars": 33,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "122",
+   "paragraph": 117,
+   "part": "fade",
+   "text": "哗啦。退回去。哗啦。退回去。",
+   "han_chars": 10,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "123",
+   "paragraph": 118,
+   "part": "fade",
+   "text": "海风从窗缝里钻进来一点点，凉凉的，带着一点咸味。",
+   "han_chars": 21,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "124",
+   "paragraph": 119,
+   "part": "fade",
+   "text": "对面的小岛上，那一点灯光，还亮着。很小，很远，很稳。",
+   "han_chars": 20,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "125",
+   "paragraph": 120,
+   "part": "fade",
+   "text": "过了一会儿，它慢慢地暗了下去。",
+   "han_chars": 13,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "126",
+   "paragraph": 121,
+   "part": "fade",
+   "text": "那边的人，大概也要睡了。",
+   "han_chars": 10,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "127",
+   "paragraph": 122,
+   "part": "fade",
+   "text": "他会吹灭那边的灯，慢慢地走回屋里，在橘子树的香味里，躺下来。",
+   "han_chars": 26,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "128",
+   "paragraph": 123,
+   "part": "fade",
+   "text": "橘子树也睡了。蜜蜂也睡了。",
+   "han_chars": 11,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "129",
+   "paragraph": 124,
+   "part": "fade",
+   "text": "小岛和小岛之间，只剩下一片安静的、黑色的海。",
+   "han_chars": 19,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "130",
+   "paragraph": 125,
+   "part": "fade",
+   "text": "海水轻轻地起伏着，把两座小岛，轻轻地连在一起。",
+   "han_chars": 20,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "131",
+   "paragraph": 126,
+   "part": "fade",
+   "text": "林岚把杯子放在桌上，把日志合起来，放回桌子正中间。",
+   "han_chars": 22,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "132",
+   "paragraph": 127,
+   "part": "fade",
+   "text": "她在小床上躺下，拉好被子。被子是晒过太阳的，软软的，有一点阳光的味道。",
+   "han_chars": 30,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "133",
+   "paragraph": 128,
+   "part": "fade",
+   "text": "屋里很暗，只有马灯的一点微光，和灯塔的光，每隔一会儿，从窗外轻轻地扫过。",
+   "han_chars": 31,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "134",
+   "paragraph": 129,
+   "part": "fade",
+   "text": "光扫过天花板，扫过墙上的钟，扫过书架上那几本旧书，又慢慢地移开。",
+   "han_chars": 28,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "135",
+   "paragraph": 130,
+   "part": "fade",
+   "text": "屋子暗下来。",
+   "han_chars": 5,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "136",
+   "paragraph": 131,
+   "part": "fade",
+   "text": "过了一会儿，光又来了。轻轻地，柔柔地，扫过去。",
+   "han_chars": 18,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "137",
+   "paragraph": 132,
+   "part": "fade",
+   "text": "屋子又暗下来。",
+   "han_chars": 6,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "138",
+   "paragraph": 133,
+   "part": "fade",
+   "text": "亮一下，暗一下。亮一下，暗一下。像是有人在很远的地方，一遍一遍，温柔地说：在呢，在呢。",
+   "han_chars": 34,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "139",
+   "paragraph": 134,
+   "part": "fade",
+   "text": "一圈，又一圈。",
+   "han_chars": 5,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "140",
+   "paragraph": 135,
+   "part": "fade",
+   "text": "海浪还在响。",
+   "han_chars": 5,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "141",
+   "paragraph": 136,
+   "part": "fade",
+   "text": "哗啦。退回去。哗啦。退回去。",
+   "han_chars": 10,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "142",
+   "paragraph": 137,
+   "part": "fade",
+   "text": "很慢，很均匀，像是大海在呼吸。",
+   "han_chars": 12,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "143",
+   "paragraph": 138,
+   "part": "fade",
+   "text": "屋外的松树，被风吹着，发出沙沙的声音。那声音很轻，像是有人在很远的地方，翻着一本很厚的书。",
+   "han_chars": 39,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "144",
+   "paragraph": 139,
+   "part": "fade",
+   "text": "坡下的石头台阶，安安静静地躺在夜色里。第七级台阶下面，铁皮盒子已经被放了回去，用油布包好，又压上了石板。那些纸条，那封信，那副铜望远镜，都在里面，好好地睡着。",
+   "han_chars": 68,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "145",
+   "paragraph": 140,
+   "part": "fade",
+   "text": "岛上的海鸟，也都回到了石缝里。它们把头埋进翅膀下面，挤在一起，一只挨着一只，暖暖的，一动不动。",
+   "han_chars": 40,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "146",
+   "paragraph": 141,
+   "part": "fade",
+   "text": "偶尔有一只，在梦里轻轻地咕了一声，又安静下来。",
+   "han_chars": 20,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "147",
+   "paragraph": 142,
+   "part": "fade",
+   "text": "林岚闭上了眼睛。",
+   "han_chars": 7,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "148",
+   "paragraph": 143,
+   "part": "fade",
+   "text": "她听见浪声。她听见风声。她听见松树沙沙地响。",
+   "han_chars": 19,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "149",
+   "paragraph": 144,
+   "part": "fade",
+   "text": "她还听见，自己的呼吸，一点一点地，慢了下来。",
+   "han_chars": 18,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "150",
+   "paragraph": 145,
+   "part": "fade",
+   "text": "今天的灯，已经点过了。今天的平安，已经说过了。",
+   "han_chars": 19,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "151",
+   "paragraph": 146,
+   "part": "fade",
+   "text": "明天晚上，她还会再点一次。后天晚上，也会。",
+   "han_chars": 17,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "152",
+   "paragraph": 147,
+   "part": "fade",
+   "text": "可是那都是以后的事了。现在，只有这一个晚上。安安静静的，长长的，一个晚上。",
+   "han_chars": 31,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "153",
+   "paragraph": 148,
+   "part": "fade",
+   "text": "你也可以跟着它，慢慢地呼吸。",
+   "han_chars": 12,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "154",
+   "paragraph": 149,
+   "part": "fade",
+   "text": "吸气的时候，浪涌上来。",
+   "han_chars": 9,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "155",
+   "paragraph": 150,
+   "part": "fade",
+   "text": "呼气的时候，浪退回去。",
+   "han_chars": 9,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "156",
+   "paragraph": 151,
+   "part": "fade",
+   "text": "涌上来。",
+   "han_chars": 3,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "157",
+   "paragraph": 152,
+   "part": "fade",
+   "text": "退回去。",
+   "han_chars": 3,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "158",
+   "paragraph": 153,
+   "part": "fade",
+   "text": "吸气的时候，胸口轻轻地鼓起来，像潮水慢慢地漫上沙滩。",
+   "han_chars": 23,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "159",
+   "paragraph": 154,
+   "part": "fade",
+   "text": "呼气的时候，身体轻轻地沉下去，像潮水慢慢地退回大海。",
+   "han_chars": 23,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "160",
+   "paragraph": 155,
+   "part": "fade",
+   "text": "漫上来。",
+   "han_chars": 3,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "161",
+   "paragraph": 156,
+   "part": "fade",
+   "text": "退回去。",
+   "han_chars": 3,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "162",
+   "paragraph": 157,
+   "part": "fade",
+   "text": "再漫上来。",
+   "han_chars": 4,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "163",
+   "paragraph": 158,
+   "part": "fade",
+   "text": "再退回去。",
+   "han_chars": 4,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "164",
+   "paragraph": 159,
+   "part": "fade",
+   "text": "你的手很沉，脚很沉，整个人都很沉，暖暖地陷在被子里，像一只停在港湾里的小船，被海水轻轻地托着，轻轻地摇着。",
+   "han_chars": 46,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "165",
+   "paragraph": 160,
+   "part": "fade",
+   "text": "不用划桨，也不用掌舵。",
+   "han_chars": 9,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "166",
+   "paragraph": 161,
+   "part": "fade",
+   "text": "海会托着你。",
+   "han_chars": 5,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "167",
+   "paragraph": 162,
+   "part": "fade",
+   "text": "鹭屿睡了。青螺岛也睡了。",
+   "han_chars": 10,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "168",
+   "paragraph": 163,
+   "part": "fade",
+   "text": "岛上的松树睡了。石缝里的海鸟睡了。窗台上的马灯，火苗也越来越小，越来越暗，最后，只剩下灯芯上一点点暖暖的红。",
+   "han_chars": 47,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "169",
+   "paragraph": 164,
+   "part": "fade",
+   "text": "只有灯塔，还在安安静静地亮着，替所有在海上的人，守着这一夜。",
+   "han_chars": 26,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "170",
+   "paragraph": 165,
+   "part": "fade",
+   "text": "一圈，又一圈。",
+   "han_chars": 5,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "171",
+   "paragraph": 166,
+   "part": "fade",
+   "text": "很慢，很稳。",
+   "han_chars": 4,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "172",
+   "paragraph": 167,
+   "part": "fade",
+   "text": "风轻轻的。",
+   "han_chars": 4,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "173",
+   "paragraph": 168,
+   "part": "fade",
+   "text": "浪轻轻的。",
+   "han_chars": 4,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "174",
+   "paragraph": 169,
+   "part": "fade",
+   "text": "光，也轻轻的。",
+   "han_chars": 5,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "175",
+   "paragraph": 170,
+   "part": "fade",
+   "text": "你什么也不用守。",
+   "han_chars": 7,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "176",
+   "paragraph": 171,
+   "part": "fade",
+   "text": "你只需要，慢慢地，睡着。",
+   "han_chars": 9,
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "177",
+   "paragraph": 172,
+   "part": "fade",
+   "text": "晚安。",
+   "han_chars": 2,
+   "pause_after_s": 0.0,
+   "mood": "fade"
+  }
+ ],
+ "voice": "御姐音"
+}

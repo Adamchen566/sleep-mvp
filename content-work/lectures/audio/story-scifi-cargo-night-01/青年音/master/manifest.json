@@ -1,0 +1,502 @@
+{
+ "content_id": "story-scifi-cargo-night-01",
+ "voice": "青年音",
+ "script_sha256": "47760209297b7812c4b6e6a3a1481c4d04d86b3ec641e0549a26f66b1a3f3220",
+ "segments_total": 57,
+ "segments_missing": [],
+ "duration_seconds": 655.7,
+ "duration_minutes": 10.93,
+ "speech_seconds": 533.0,
+ "median_chars_per_min": 251,
+ "part_median_chars_per_min": {
+  "body/letter": 232,
+  "intro/narrate": 250,
+  "intro/curious": 247,
+  "body/reveal": 264,
+  "fade/tender": 241,
+  "fade/fade": 239,
+  "body/curious": 284,
+  "intro/plain": 272,
+  "intro/tender": 258,
+  "intro/hook": 282,
+  "body/narrate": 269,
+  "body/tender": 233
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -5.2,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 4.9,
+  "true_peak_dbtp": -7.5
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/story-scifi-cargo-night-01/青年音/master/story-scifi-cargo-night-01-青年音.wav",
+  "sha256": "dfc32e0c1bdc8b55791ded6cac57a6d6f652ec969a1e5571ee62dfd524c247ff"
+ },
+ "distribution": {
+  "path": "lectures/audio/story-scifi-cargo-night-01/青年音/master/story-scifi-cargo-night-01-青年音.mp3",
+  "sha256": "dcad7855aae2206b7caf04f820c8b64998635626d4226541c25d1b9a720549de",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/001.wav",
+   "source_sha256": "afea2cdbed80719130962ceee8a726c02c3629aaf738514f77cd966b42a026f9",
+   "speech_seconds": 6.8,
+   "chars_per_min": 282,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/002.wav",
+   "source_sha256": "061f774da23e3aee95461b97b917e04221d7fc93083398a8b28a3c339499fe0c",
+   "speech_seconds": 10.58,
+   "chars_per_min": 272,
+   "start_s": 9.7
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/003.wav",
+   "source_sha256": "7dd49338233ed64855715020086e365bf9304c7a88c1e111dadf1d18ee9e1a69",
+   "speech_seconds": 11.54,
+   "chars_per_min": 250,
+   "start_s": 21.28
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/004.wav",
+   "source_sha256": "41115c35bfd5901aa614ba47ebf977689d004db8b84ea8b874a1e242b4abbec8",
+   "speech_seconds": 7.54,
+   "chars_per_min": 247,
+   "start_s": 34.02
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/005.wav",
+   "source_sha256": "c552742af559b4065c8187e73be4ff15be2d642ceb9f8f265be8bb37a7cda9e1",
+   "speech_seconds": 6.98,
+   "chars_per_min": 258,
+   "start_s": 42.96
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/006.wav",
+   "source_sha256": "5b6f18e2c46b35b039ee07a87ef7136e394f306849e6a2d52a5ce53052e38914",
+   "speech_seconds": 4.26,
+   "chars_per_min": 254,
+   "start_s": 51.74
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/007.wav",
+   "source_sha256": "81b11e0a333643631a18b272abcd70a41b331acfcf8aea713002882b6a69ac0b",
+   "speech_seconds": 11.96,
+   "chars_per_min": 251,
+   "start_s": 56.9
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/008.wav",
+   "source_sha256": "b2518d77873cb625a054a9033dafee517299ed82cd53d1702eae32063dbf49a6",
+   "speech_seconds": 12.5,
+   "chars_per_min": 274,
+   "start_s": 69.86
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/009.wav",
+   "source_sha256": "7d43dde38ca809d9d8f40c1ff3080012073b3710f4df6803cbd25a1c993feff4",
+   "speech_seconds": 15.7,
+   "chars_per_min": 279,
+   "start_s": 83.56
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/010.wav",
+   "source_sha256": "cc27abcc38a082dcd498765cbd7e3ff1142e7bf38cd6c368ec790fc2f5587fa7",
+   "speech_seconds": 11.62,
+   "chars_per_min": 279,
+   "start_s": 100.26
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/011.wav",
+   "source_sha256": "1bb846e9a21844da1b616eeda9cb6a083bcd9e6e1e3ab2e0d9dfb1fa68ea6a51",
+   "speech_seconds": 4.94,
+   "chars_per_min": 279,
+   "start_s": 112.98
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/012.wav",
+   "source_sha256": "6fd034406422a415b8b024a10d0184991ef6c0293967e896738e349d7b102f12",
+   "speech_seconds": 13.06,
+   "chars_per_min": 248,
+   "start_s": 118.72
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/013.wav",
+   "source_sha256": "e7a94fb2a7e46634b36f92c15dd830dac3f1561e77c24b4b6af2ef66d52042f5",
+   "speech_seconds": 12.66,
+   "chars_per_min": 275,
+   "start_s": 132.78
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/014.wav",
+   "source_sha256": "c515b493b808c82507491898bb13d65bd3b5964dfcac19fb7c53a38c8c28e61d",
+   "speech_seconds": 13.38,
+   "chars_per_min": 300,
+   "start_s": 146.44
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/015.wav",
+   "source_sha256": "274f8e7ad8220f1d3e70a7db97152977fb32a5db84529fe1bbc9b80997a41db2",
+   "speech_seconds": 11.46,
+   "chars_per_min": 267,
+   "start_s": 160.82
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/016.wav",
+   "source_sha256": "400a8f132fab40659a31933852ecc15882a0862cc511b4633548af7ef597924c",
+   "speech_seconds": 11.22,
+   "chars_per_min": 235,
+   "start_s": 173.18
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/017.wav",
+   "source_sha256": "484929736f70510736cf16c22883b08a1237385049ac4a5c85dd9c8339e53409",
+   "speech_seconds": 19.7,
+   "chars_per_min": 268,
+   "start_s": 185.5
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/018.wav",
+   "source_sha256": "f90058557f387af662434ee154d6fc592fd4f0b5ad2284833dc7cf10f3cf652c",
+   "speech_seconds": 11.2,
+   "chars_per_min": 284,
+   "start_s": 206.3
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/019.wav",
+   "source_sha256": "5ada3aebb84e9f05a93b6069e7a18c7647d95c43c4bf77db9e2b573cfca83c55",
+   "speech_seconds": 15.44,
+   "chars_per_min": 272,
+   "start_s": 218.5
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/020.wav",
+   "source_sha256": "d97783fa2b4c9f577af77d23a733858fe7e2e75b50e36833da202308876f47e4",
+   "speech_seconds": 3.46,
+   "chars_per_min": 295,
+   "start_s": 235.34
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/021.wav",
+   "source_sha256": "dd2e4e3641fc6a3177d21dd038f336a99a4639b80654a50ab7d59731fba4a8a5",
+   "speech_seconds": 13.42,
+   "chars_per_min": 264,
+   "start_s": 239.5
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/022.wav",
+   "source_sha256": "e42ec356afa6977ef949b8afaf4b8549d56973414ebaf1cd2dc60e6208055321",
+   "speech_seconds": 5.7,
+   "chars_per_min": 232,
+   "start_s": 254.02
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/023.wav",
+   "source_sha256": "1e4be135253f2face5dff31bb12632ad9d52babcb7088f8e5194d75a743c957b",
+   "speech_seconds": 8.72,
+   "chars_per_min": 220,
+   "start_s": 261.62
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/024.wav",
+   "source_sha256": "23c2dc5f25976bd931840a2f950b5412a9b330daf9505e1e9ec806dfa7f2ff90",
+   "speech_seconds": 3.12,
+   "chars_per_min": 288,
+   "start_s": 271.54
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/025.wav",
+   "source_sha256": "f02be88a92aeb081293159cb12d7b9442d14f907a79b882a9d7b48f533a2dc80",
+   "speech_seconds": 13.62,
+   "chars_per_min": 242,
+   "start_s": 275.46
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/026.wav",
+   "source_sha256": "127560e6393fa84cdf45ef57c25afcd1910a3517a7503f5046d8dcaaf926e1a1",
+   "speech_seconds": 11.68,
+   "chars_per_min": 241,
+   "start_s": 290.08
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/027.wav",
+   "source_sha256": "12cd0ab4b5e1eb93a201a3ed591b801cb1902ba83200a907b6c1d4f21651dcb2",
+   "speech_seconds": 6.86,
+   "chars_per_min": 219,
+   "start_s": 302.76
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/028.wav",
+   "source_sha256": "bb6914cc5397f434cd708822b9ffed6b85b8d3c19c54b6c893073ed3aa65ac9a",
+   "speech_seconds": 13.08,
+   "chars_per_min": 229,
+   "start_s": 310.72
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/029.wav",
+   "source_sha256": "315af8b38abb05abf6b8673277f514a36f689e5098b37c2f8cdf1cb4fb70cfde",
+   "speech_seconds": 13.78,
+   "chars_per_min": 270,
+   "start_s": 324.9
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/030.wav",
+   "source_sha256": "99347229f200ab361a4b7b4ec278d497b02202820dff24df67b67d1db58b8294",
+   "speech_seconds": 3.38,
+   "chars_per_min": 231,
+   "start_s": 339.48
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/031.wav",
+   "source_sha256": "8585669432c3d30f5a5e8c27194a8b1050d2eee9706e319f54f5cb644ac8899a",
+   "speech_seconds": 20.18,
+   "chars_per_min": 244,
+   "start_s": 344.06
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/032.wav",
+   "source_sha256": "a0f9af7fbe35d8fcccc5de130783536916224f9b7b176a3f06d0edbd8e13b8d5",
+   "speech_seconds": 11.06,
+   "chars_per_min": 293,
+   "start_s": 365.24
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/033.wav",
+   "source_sha256": "faa24b15315b0feef584626dc90e9cf8851a968d7b7419c7c1f48926308ce8d5",
+   "speech_seconds": 13.06,
+   "chars_per_min": 266,
+   "start_s": 377.3
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/034.wav",
+   "source_sha256": "45218cda4d6e01370ab62940d23d302a3cf001093531e193b075f65944f68427",
+   "speech_seconds": 12.28,
+   "chars_per_min": 264,
+   "start_s": 391.36
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/035.wav",
+   "source_sha256": "b7af46642d08d7cabc92c87f3b809b571f95a8319a3861c7b54f8e41396b39e0",
+   "speech_seconds": 10.64,
+   "chars_per_min": 231,
+   "start_s": 405.04
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/036.wav",
+   "source_sha256": "7ef3ae697be0f528da6d98e8b46ab9119eb1ab78d5980ccb269963dbeb9121cc",
+   "speech_seconds": 9.34,
+   "chars_per_min": 251,
+   "start_s": 417.88
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/037.wav",
+   "source_sha256": "3828077a2f915f849b1b23ca0a01a264bea6032a7b51c62a2658d55469344cda",
+   "speech_seconds": 11.04,
+   "chars_per_min": 239,
+   "start_s": 429.62
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/038.wav",
+   "source_sha256": "60d02928c020c89cc2450bbfad658e80532f5a9b0e4239e9b212f5ec2c851c1a",
+   "speech_seconds": 2.78,
+   "chars_per_min": 281,
+   "start_s": 444.41
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/039.wav",
+   "source_sha256": "c3145675d04b18d774fe40743dd6626d886dc427d63faa8649daf2e9ba8ef586",
+   "speech_seconds": 8.54,
+   "chars_per_min": 253,
+   "start_s": 450.94
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/040.wav",
+   "source_sha256": "2e8d173acf229a6cadca856fdb3fb3bd783d088d098893969776bdacdcb2082a",
+   "speech_seconds": 8.4,
+   "chars_per_min": 243,
+   "start_s": 463.23
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/041.wav",
+   "source_sha256": "af42047436d7508928697aaaee23be71fd779d0176787ea1330acd4f76bb6416",
+   "speech_seconds": 2.76,
+   "chars_per_min": 261,
+   "start_s": 475.38
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/042.wav",
+   "source_sha256": "41aed8ea960d519318d61a6c58f7c0437078184545967226430cd971d19dfa5c",
+   "speech_seconds": 16.94,
+   "chars_per_min": 262,
+   "start_s": 481.89
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/043.wav",
+   "source_sha256": "9816adab74790198311049914d13cef674c8ebd570833f0c40fe3da0904dcb61",
+   "speech_seconds": 12.58,
+   "chars_per_min": 219,
+   "start_s": 502.58
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/044.wav",
+   "source_sha256": "ba922895e72f5d2ca5f966d4f83d12c27fba848514b96fd3ef038aa253491f42",
+   "speech_seconds": 8.58,
+   "chars_per_min": 231,
+   "start_s": 518.91
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/045.wav",
+   "source_sha256": "36fbbfce2bf00110c7349cbb81fa874a4c5ebb1f6050d41c76ce19e6e2dd0707",
+   "speech_seconds": 8.74,
+   "chars_per_min": 268,
+   "start_s": 531.24
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/046.wav",
+   "source_sha256": "467d0c0b12c6577f2f0a766db373af2c074ba159ca67ffe9c8eea3141285555f",
+   "speech_seconds": 10.96,
+   "chars_per_min": 224,
+   "start_s": 543.73
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/047.wav",
+   "source_sha256": "010ff13ac96d30ed660bfd5395b3356c42bbf0acb36f7a98281425eaa951dcbf",
+   "speech_seconds": 3.66,
+   "chars_per_min": 213,
+   "start_s": 558.44
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/048.wav",
+   "source_sha256": "f22e082168f157030e15004ca5bf3b36e68a8d603401a07d433b2fbe0c0aed97",
+   "speech_seconds": 9.3,
+   "chars_per_min": 213,
+   "start_s": 565.85
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/049.wav",
+   "source_sha256": "b2942277a600bacdf8bc69b5edaa55ee3447b8c58632c46ac4f7f7e48f8a1bdd",
+   "speech_seconds": 10.48,
+   "chars_per_min": 235,
+   "start_s": 578.9
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/050.wav",
+   "source_sha256": "357c093f7063b3d83939ae4863bfeda8ce5cd8cffed19608f745e797d768f0ac",
+   "speech_seconds": 2.6,
+   "chars_per_min": 208,
+   "start_s": 593.13
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/051.wav",
+   "source_sha256": "c4cee61df31510e00b8219782207ed06e495e4e516a6fb1b8f45a9b4dd2bffe6",
+   "speech_seconds": 9.54,
+   "chars_per_min": 208,
+   "start_s": 599.48
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/052.wav",
+   "source_sha256": "f735e0ed6184387c9c5fbdd8c15407e6422e4d6b0a94850eeeaea4ea02773ac5",
+   "speech_seconds": 4.8,
+   "chars_per_min": 262,
+   "start_s": 612.77
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/053.wav",
+   "source_sha256": "26cda47b6f70c22ef04e74c442aa97454bc5958dc2e82b211c7d0c6113a8ae29",
+   "speech_seconds": 7.7,
+   "chars_per_min": 234,
+   "start_s": 621.32
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/054.wav",
+   "source_sha256": "8baba6a13b741d309fb9c725873512b27a810f19e649c5f077f85bf8718a1374",
+   "speech_seconds": 2.24,
+   "chars_per_min": 214,
+   "start_s": 632.77
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/055.wav",
+   "source_sha256": "056b5cc62d754de131d5bf63acebcc38082c4e4cb074e1ed90a6e16f61f91847",
+   "speech_seconds": 1.78,
+   "chars_per_min": 236,
+   "start_s": 638.76
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/056.wav",
+   "source_sha256": "1f91c97eb362d7ac669c3e1cde9939ac13a742cae83106859d110bcae8f6c5b7",
+   "speech_seconds": 2.98,
+   "chars_per_min": 262,
+   "start_s": 644.29
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/story-scifi-cargo-night-01/青年音/segments/057.wav",
+   "source_sha256": "70f1430e74fbe4dc3d75a96de0e9036561818254766eab4af9fb36ca085f4482",
+   "speech_seconds": 0.66,
+   "chars_per_min": 182,
+   "start_s": 651.02
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

@@ -1,0 +1,2030 @@
+{
+ "content_id": "dialogue-life-librarian-canal-01",
+ "script_path": "lectures/scripts/G-文化教育/dialogue-life-librarian-canal-01.txt",
+ "script_sha256": "346f8df7d39f60b841056071a7a71e1658c543443737f7d600d1c7d8636cd294",
+ "max_chars": 120,
+ "parts_from": "markers",
+ "head_silence_s": 1.5,
+ "tail_silence_s": 4.0,
+ "speakers": [
+  "主持",
+  "嘉宾"
+ ],
+ "segments": [
+  {
+   "id": "001",
+   "paragraph": 1,
+   "part": "intro",
+   "text": "周岚每次沿运河出门，都带两本书，一本自己读，另一本却不知道会交到谁手里。",
+   "han_chars": 32,
+   "speaker": "主持",
+   "pause_after_s": 1.4,
+   "mood": "hook"
+  },
+  {
+   "id": "002",
+   "paragraph": 2,
+   "part": "intro",
+   "text": "本期节目由人工智能撰写，对谈角色均为虚构，由人工智能扮演，声音也由人工智能合成。",
+   "han_chars": 36,
+   "speaker": "主持",
+   "pause_after_s": 1.0,
+   "mood": "plain"
+  },
+  {
+   "id": "003",
+   "paragraph": 3,
+   "part": "intro",
+   "text": "这里是眠屿的深夜对谈。周岚在县城图书馆工作了三十年。退休以后，她翻出小时候看过的地图册，沿着那条用手指划过的蓝线，一段一段地去散步。",
+   "han_chars": 60,
+   "speaker": "主持",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "004",
+   "paragraph": 4,
+   "part": "intro",
+   "text": "今晚分四段，聊她小时候的书、图书馆的日子、沿河的路，还有现在。你可以听到哪里，就在哪里休息。",
+   "han_chars": 39,
+   "speaker": "主持",
+   "pause_after_s": 1.3,
+   "mood": "tender"
+  },
+  {
+   "id": "005",
+   "paragraph": 5,
+   "part": "intro",
+   "text": "周老师，晚上好。",
+   "han_chars": 6,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "006",
+   "paragraph": 6,
+   "part": "intro",
+   "text": "晚上好。叫我周老师，我有点不好意思。我一辈子没当过老师，就是个管书的。",
+   "han_chars": 30,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "007",
+   "paragraph": 7,
+   "part": "intro",
+   "text": "那我们先聊聊，你小时候拿到的第一本书。",
+   "han_chars": 17,
+   "speaker": "主持",
+   "pause_after_s": 1.8,
+   "mood": "chat"
+  },
+  {
+   "id": "008",
+   "paragraph": 8,
+   "part": "body",
+   "text": "第一部分，我们聊聊小时候。你还记得，第一本属于你自己的书吗？",
+   "han_chars": 26,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "009",
+   "paragraph": 9,
+   "part": "body",
+   "text": "记得。说是属于我，其实也不是买的。",
+   "han_chars": 14,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "010",
+   "paragraph": 10,
+   "part": "body",
+   "text": "我小时候住在一个很小的镇子上。镇子中间有一条河，河上有一座石桥。家里没有什么书，大人也没有闲钱买书。",
+   "han_chars": 45,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "011",
+   "paragraph": 11,
+   "part": "body",
+   "text": "有一年冬天，我舅舅从城里回来，带了一个旧帆布包。包里有一本书，封面已经掉了，前面也缺了好几页。他随手放在桌上，就出门找人说话去了。",
+   "han_chars": 57,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "012",
+   "paragraph": 12,
+   "part": "body",
+   "text": "我拿起来翻。没有封面，不知道书名，也不知道是谁写的。我就从缺页后面的那一行开始读。读着读着，天就黑了。",
+   "han_chars": 44,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "013",
+   "paragraph": 13,
+   "part": "body",
+   "text": "后来舅舅走的时候，没有把它带走。那本书，就成了我的第一本书。",
+   "han_chars": 26,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "014",
+   "paragraph": 14,
+   "part": "body",
+   "text": "一本没有开头的书。",
+   "han_chars": 8,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "015",
+   "paragraph": 15,
+   "part": "body",
+   "text": "是啊。很多年以后，我已经在图书馆工作了。有一天整理书架，偶然抽出一本，读了两页，心里一跳。就是它。我这才知道，它的开头是什么样子，书名叫什么。",
+   "han_chars": 60,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.1,
+   "mood": "reveal"
+  },
+  {
+   "id": "016",
+   "paragraph": 16,
+   "part": "body",
+   "text": "那天我坐在书架中间的小凳子上，把缺掉的那几页，从头读了一遍。好像小时候没听完的一句话，终于听完了。",
+   "han_chars": 44,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "reveal"
+  },
+  {
+   "id": "017",
+   "paragraph": 17,
+   "part": "body",
+   "text": "那时候在镇上，还能从哪里找到书？",
+   "han_chars": 14,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "018",
+   "paragraph": 18,
+   "part": "body",
+   "text": "镇上的文化站，有一个小小的借书角。一间屋子，两个书架，一张长桌子。管书的是一位戴眼镜的阿姨，说话很轻。",
+   "han_chars": 44,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "019",
+   "paragraph": 19,
+   "part": "body",
+   "text": "借书要登记，一次只能借一本，七天之内还。我总是三天就读完了，剩下四天，就在家里等。等到第七天，一早就跑过去，站在门口，等她开门。",
+   "han_chars": 54,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.1,
+   "mood": "reveal"
+  },
+  {
+   "id": "020",
+   "paragraph": 20,
+   "part": "body",
+   "text": "书架上的书，我差不多都借过一遍。有的读得懂，有的读不懂。读不懂的，我也读，就当是看字。",
+   "han_chars": 36,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "021",
+   "paragraph": 21,
+   "part": "body",
+   "text": "读不懂也读。",
+   "han_chars": 5,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "022",
+   "paragraph": 22,
+   "part": "body",
+   "text": "小孩子嘛，不知道什么叫读懂。字一个一个排在那里，像一条小路，我就沿着它往前走，走到哪里算哪里。",
+   "han_chars": 41,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "023",
+   "paragraph": 23,
+   "part": "body",
+   "text": "夏天的时候，我喜欢拿着书，坐到河边的石阶上去读。脚泡在水里，凉凉的。河上偶尔有船经过，船上的人摇着橹，吱呀，吱呀。读累了，就抬头看一会儿船，再低下头接着读。",
+   "han_chars": 66,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "024",
+   "paragraph": 24,
+   "part": "body",
+   "text": "那时候我还不知道，后来我会沿着另一条河，走那么远的路。",
+   "han_chars": 24,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "025",
+   "paragraph": 25,
+   "part": "body",
+   "text": "家里人支持你读书吗？",
+   "han_chars": 9,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "026",
+   "paragraph": 26,
+   "part": "body",
+   "text": "不反对，也谈不上支持。我母亲总说，晚上读书费灯油。后来家里通了电，她又说，费电。可是她每次这么说，都没有真的把灯关掉。",
+   "han_chars": 50,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "027",
+   "paragraph": 27,
+   "part": "body",
+   "text": "有时候我读到很晚，她会起来，往我手边放一碗热水，什么也不说，又回去睡了。",
+   "han_chars": 31,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "028",
+   "paragraph": 28,
+   "part": "body",
+   "text": "现在想起来，那碗热水，大概就是她的支持吧。",
+   "han_chars": 18,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "029",
+   "paragraph": 29,
+   "part": "body",
+   "text": "那是一种很安静的支持。",
+   "han_chars": 10,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "030",
+   "paragraph": 30,
+   "part": "body",
+   "text": "嗯。她不怎么会说话，可是她会做这样的事。",
+   "han_chars": 17,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "031",
+   "paragraph": 31,
+   "part": "body",
+   "text": "小时候读过的书里，有没有哪一本，你一直记到现在？",
+   "han_chars": 21,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "032",
+   "paragraph": 32,
+   "part": "body",
+   "text": "有一本地图册。很旧了，纸都发黄了，每一页都印着彩色的地图。",
+   "han_chars": 25,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "033",
+   "paragraph": 33,
+   "part": "body",
+   "text": "我那时候看不太懂比例尺，就喜欢用手指，沿着地图上那些弯弯曲曲的蓝线，慢慢地划。蓝线是河。一条河从山里出来，穿过平原，最后流进大海。我的手指就跟着它，从这一页，走到那一页。",
+   "han_chars": 74,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "034",
+   "paragraph": 34,
+   "part": "body",
+   "text": "有一条蓝线特别长，从北往南，差不多穿过了大半张地图。我问管书的阿姨，这是什么河。她说，这不是天生的河，是古时候的人，一锹一锹挖出来的。",
+   "han_chars": 58,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "035",
+   "paragraph": 35,
+   "part": "body",
+   "text": "我当时觉得很不可思议。人怎么能挖出这么长的一条河呢？",
+   "han_chars": 24,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "036",
+   "paragraph": 36,
+   "part": "body",
+   "text": "那就是后来你走的那条运河。",
+   "han_chars": 12,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "037",
+   "paragraph": 37,
+   "part": "body",
+   "text": "是。不过那是很多很多年以后的事了。那时候，我只是用手指走过它，在一本旧地图册上。",
+   "han_chars": 35,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "038",
+   "paragraph": 38,
+   "part": "body",
+   "text": "冬天的晚上，你会在哪里读书？",
+   "han_chars": 12,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "039",
+   "paragraph": 39,
+   "part": "body",
+   "text": "在灶台边上。冬天屋里冷，只有灶台那里是暖的。晚饭做完了，灶膛里的火还没有全灭，红红的炭，一闪一闪。",
+   "han_chars": 42,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "040",
+   "paragraph": 40,
+   "part": "body",
+   "text": "我搬一个小板凳，坐在灶台边，把书放在膝盖上。手冷了，就伸到灶口烤一烤，烤暖了，再翻一页。",
+   "han_chars": 37,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "041",
+   "paragraph": 41,
+   "part": "body",
+   "text": "外面有时候下雪。雪落在屋顶的瓦上，一点声音也没有。只有灶膛里的柴，偶尔轻轻地响一下。",
+   "han_chars": 37,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "042",
+   "paragraph": 42,
+   "part": "body",
+   "text": "读到后来，炭也暗了，屋里也暗了。我就把书合上，抱在怀里，摸着黑，去睡觉。",
+   "han_chars": 29,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "043",
+   "paragraph": 43,
+   "part": "body",
+   "text": "从一本没有开头的书，到一条用手指走过的河。第一部分，我们就先聊到这里。",
+   "han_chars": 31,
+   "speaker": "主持",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "044",
+   "paragraph": 44,
+   "part": "body",
+   "text": "第二部分，我们聊聊图书馆。你是怎么去的图书馆？",
+   "han_chars": 20,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "045",
+   "paragraph": 45,
+   "part": "body",
+   "text": "很偶然。我念完书，在县里等着分配工作。有一天听说，县图书馆缺一个人，要能坐得住的。我想，别的我不敢说，坐得住，我是可以的。",
+   "han_chars": 51,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "046",
+   "paragraph": 46,
+   "part": "body",
+   "text": "就这样去了。一去，就是三十年。",
+   "han_chars": 12,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "047",
+   "paragraph": 47,
+   "part": "body",
+   "text": "刚去的时候，图书馆是什么样子？",
+   "han_chars": 13,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "048",
+   "paragraph": 48,
+   "part": "body",
+   "text": "是一栋两层的小楼，在县城老街的尽头。楼前有两棵很大的梧桐树。夏天的时候，叶子把半边窗户都遮住了，阅览室里总是绿莹莹的光。",
+   "han_chars": 54,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "049",
+   "paragraph": 49,
+   "part": "body",
+   "text": "一楼是借书处和报刊阅览室，二楼是书库。书库里很安静，只有一排一排高高的木书架。空气里有一股旧纸和灰尘混在一起的味道。我第一次走进去，就喜欢上了那个味道。",
+   "han_chars": 69,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "050",
+   "paragraph": 50,
+   "part": "body",
+   "text": "每天的工作，都做些什么？",
+   "han_chars": 10,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "051",
+   "paragraph": 51,
+   "part": "body",
+   "text": "早上来了，先开窗通风，扫地，擦桌子。然后把前一天还回来的书，一本一本放回书架上。",
+   "han_chars": 34,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "052",
+   "paragraph": 52,
+   "part": "body",
+   "text": "放书是有讲究的。每本书的书脊上，都贴着一个小标签，写着它的编号。按编号排，一本挨着一本。一本放错了地方，以后就很难找到了。所以放书的时候要很仔细，手指沿着书脊，一本一本地数过去。",
+   "han_chars": 78,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "053",
+   "paragraph": 53,
+   "part": "body",
+   "text": "中午人少，我就修书。有的书被翻得太多，书页松了，就用浆糊一页一页粘回去。有的封面破了，就找一张牛皮纸，重新包一个书皮。",
+   "han_chars": 51,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "054",
+   "paragraph": 54,
+   "part": "body",
+   "text": "修书，听起来是一件很慢的事。",
+   "han_chars": 12,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "055",
+   "paragraph": 55,
+   "part": "body",
+   "text": "很慢。急不得。浆糊要调得不稀不稠，刷的时候，要薄薄的一层。粘好了，要压在几本厚书下面，压上一个晚上。",
+   "han_chars": 42,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "056",
+   "paragraph": 56,
+   "part": "body",
+   "text": "第二天早上掀开来看，书页平平整整的，又可以借出去了。那种感觉，就好像给一个老朋友，把衣服上松掉的扣子，重新缝好了。",
+   "han_chars": 50,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "057",
+   "paragraph": 57,
+   "part": "body",
+   "text": "那时候借书，是怎么登记的？",
+   "han_chars": 11,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "058",
+   "paragraph": 58,
+   "part": "body",
+   "text": "用借书卡。每本书的封底，都有一个小纸袋，纸袋里插着一张卡片。谁借了这本书，就在卡片上写下名字和日期。",
+   "han_chars": 44,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "059",
+   "paragraph": 59,
+   "part": "body",
+   "text": "所以一本书被借了多少次，翻开卡片一看就知道。有的书，卡片上密密麻麻写满了名字，写满了一张，又续上一张。有的书，卡片上一个名字也没有，干干净净的，在书架上一站就是很多年。",
+   "han_chars": 74,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "060",
+   "paragraph": 60,
+   "part": "body",
+   "text": "我有时候会特意去借那些没人借过的书。在卡片上写下第一个名字，好像是去看望一个很久没人来看的老人。",
+   "han_chars": 45,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "061",
+   "paragraph": 61,
+   "part": "body",
+   "text": "那些书好看吗？",
+   "han_chars": 6,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "062",
+   "paragraph": 62,
+   "part": "body",
+   "text": "有的好看，有的不好看。可是读完了，把它放回书架上，我会觉得，它好像比原来站得直了一点。",
+   "han_chars": 37,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "reveal"
+  },
+  {
+   "id": "063",
+   "paragraph": 63,
+   "part": "body",
+   "text": "三十年里，有没有哪位读者，让你印象特别深？",
+   "han_chars": 18,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "064",
+   "paragraph": 64,
+   "part": "body",
+   "text": "有很多。我说两个吧。",
+   "han_chars": 8,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.8,
+   "mood": "chat"
+  },
+  {
+   "id": "065",
+   "paragraph": 65,
+   "part": "body",
+   "text": "一位是个老先生。他每天上午九点准时来，坐在报刊阅览室靠窗的位置，先看报纸，再看杂志。看完了，把报纸叠得整整齐齐，放回架子上，跟我点点头，就走了。",
+   "han_chars": 62,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "066",
+   "paragraph": 66,
+   "part": "body",
+   "text": "他来了十几年，我们说过的话，加起来可能都不到一百句。可是哪天他没来，我心里就会空一下。",
+   "han_chars": 38,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "067",
+   "paragraph": 67,
+   "part": "body",
+   "text": "有一段时间，他真的很久没有来。过了一个多月，他又来了，拄着一根拐杖，坐在老位置上。我给他倒了一杯热水，放在他手边。他抬头看了我一眼，说了一声，谢谢。",
+   "han_chars": 63,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.3,
+   "mood": "tender"
+  },
+  {
+   "id": "068",
+   "paragraph": 68,
+   "part": "body",
+   "text": "那一刻，我忽然想起我母亲，想起她放在我手边的那碗热水。",
+   "han_chars": 24,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "069",
+   "paragraph": 69,
+   "part": "body",
+   "text": "另一位呢？",
+   "han_chars": 4,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "070",
+   "paragraph": 70,
+   "part": "body",
+   "text": "另一位是个小男孩。大概十来岁，每个星期天下午都来，专门借讲星星的书。",
+   "han_chars": 30,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "071",
+   "paragraph": 71,
+   "part": "body",
+   "text": "我们馆里讲天文的书不多，没过多久，他就全借完了。有一天他来还书，很失望地跟我说，阿姨，没有了。",
+   "han_chars": 40,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "072",
+   "paragraph": 72,
+   "part": "body",
+   "text": "我就去翻目录，从别的馆里帮他调书。调来一本，他借一本。就这样调了好几年。",
+   "han_chars": 31,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "073",
+   "paragraph": 73,
+   "part": "body",
+   "text": "后来他考上了大学，走之前特意来了一趟，送给我一张他自己画的星图。那张图，我到现在还夹在一本书里。",
+   "han_chars": 43,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "074",
+   "paragraph": 74,
+   "part": "body",
+   "text": "下雨天，图书馆里人多吗？",
+   "han_chars": 10,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "075",
+   "paragraph": 75,
+   "part": "body",
+   "text": "下雨天，人反而多一点。路上的人没地方去，就进来躲躲雨。",
+   "han_chars": 23,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "076",
+   "paragraph": 76,
+   "part": "body",
+   "text": "进门的时候，大家都在门口跺跺脚，把伞收起来，靠在墙边。墙边很快就靠满了一排伞，有黑的，有花的，伞尖底下，慢慢地聚起一小摊水。",
+   "han_chars": 53,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "077",
+   "paragraph": 77,
+   "part": "body",
+   "text": "有的人本来只是来躲雨的，随手拿起一份报纸，坐下来。看着看着，雨停了，他也没有走。",
+   "han_chars": 34,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "078",
+   "paragraph": 78,
+   "part": "body",
+   "text": "那样的下午，阅览室里特别安静。只有雨打在梧桐叶上的声音，和偶尔翻动纸页的声音。我坐在借书台后面，觉得整座小楼，都像一只停在雨里的船。",
+   "han_chars": 59,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "079",
+   "paragraph": 79,
+   "part": "body",
+   "text": "你会不会羡慕他们？他们可以一直读，而你要一直管。",
+   "han_chars": 21,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "080",
+   "paragraph": 80,
+   "part": "body",
+   "text": "年轻的时候有一点。总觉得书都在我手边，可是我没有时间读完。",
+   "han_chars": 26,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "081",
+   "paragraph": 81,
+   "part": "body",
+   "text": "后来就想通了。书是读不完的，谁也读不完。我能做的，就是让每一本书都待在它该待的地方，等着一个需要它的人。",
+   "han_chars": 46,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "082",
+   "paragraph": 82,
+   "part": "body",
+   "text": "图书馆闭馆以后，我常常一个人在阅览室里多坐一会儿。灯关了一半，屋子里暗暗的，窗外的梧桐叶沙沙地响。一排一排的书，都安安静静地立在那里，好像也在休息。",
+   "han_chars": 66,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "083",
+   "paragraph": 83,
+   "part": "body",
+   "text": "闭馆以后，那间阅览室，是什么样子的？",
+   "han_chars": 15,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "084",
+   "paragraph": 84,
+   "part": "body",
+   "text": "很安静。",
+   "han_chars": 3,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.8,
+   "mood": "chat"
+  },
+  {
+   "id": "085",
+   "paragraph": 85,
+   "part": "body",
+   "text": "读者都走了，椅子一把一把推回桌子底下。桌面上还留着一点白天的温度，用手摸上去，暖暖的。",
+   "han_chars": 38,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "086",
+   "paragraph": 86,
+   "part": "body",
+   "text": "我把窗户关上一半，留一条缝，让风慢慢地吹进来。梧桐叶在窗外轻轻地响。",
+   "han_chars": 30,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "087",
+   "paragraph": 87,
+   "part": "body",
+   "text": "最后一盏灯，我总是最后才关。关之前，我会站在门口，看一眼那一排一排的书。它们都在自己的位置上，一本挨着一本。",
+   "han_chars": 47,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "088",
+   "paragraph": 88,
+   "part": "body",
+   "text": "然后我关灯，锁门，走下台阶。走到梧桐树下面，再回头看一眼。整栋小楼都黑了，只有门口那一盏小灯，还亮着。",
+   "han_chars": 43,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "089",
+   "paragraph": 89,
+   "part": "body",
+   "text": "三十年的图书馆，我们就先停在这间安静的阅览室里。",
+   "han_chars": 22,
+   "speaker": "主持",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "090",
+   "paragraph": 90,
+   "part": "body",
+   "text": "第三部分，我们聊聊那条河。退休以后，为什么想去走运河？",
+   "han_chars": 23,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "091",
+   "paragraph": 91,
+   "part": "body",
+   "text": "退休那天，我把钥匙交给了接班的年轻人，走出图书馆，站在那两棵梧桐树下面，忽然不知道该去哪里。",
+   "han_chars": 41,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "092",
+   "paragraph": 92,
+   "part": "body",
+   "text": "回到家，我收拾旧东西，又翻出了那本旧地图册。翻到那一页，那条长长的蓝线还在。我就想，小时候用手指走过它，现在，能不能用脚去走一走。",
+   "han_chars": 56,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "093",
+   "paragraph": 93,
+   "part": "body",
+   "text": "家里人怎么说？",
+   "han_chars": 6,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "094",
+   "paragraph": 94,
+   "part": "body",
+   "text": "孩子们都担心。说我这个年纪，一个人走那么远，出了事怎么办。",
+   "han_chars": 25,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "095",
+   "paragraph": 95,
+   "part": "body",
+   "text": "我跟他们说，我不是去探险，我是去散步。只不过，这一次散步，散得长一点。",
+   "han_chars": 29,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "096",
+   "paragraph": 96,
+   "part": "body",
+   "text": "我们约好了，每天晚上给他们打个电话，报个平安。他们这才放心。",
+   "han_chars": 26,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "reveal"
+  },
+  {
+   "id": "097",
+   "paragraph": 97,
+   "part": "body",
+   "text": "运河这么长，你是怎么走的？",
+   "han_chars": 11,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "098",
+   "paragraph": 98,
+   "part": "body",
+   "text": "不是一口气走完的。大运河从北到南，很长很长，一口气是走不完的。我就一段一段地走。",
+   "han_chars": 35,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "099",
+   "paragraph": 99,
+   "part": "body",
+   "text": "每次出门，走一个星期，或者十来天。走到一座小城，就住下来，歇几天，再回家。过一阵子，再从上次停下的地方，接着往下走。",
+   "han_chars": 48,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "100",
+   "paragraph": 100,
+   "part": "body",
+   "text": "有的地方，河边修了步道，走起来很舒服。有的地方路断了，就要绕到大路上去，走一段，再拐回来。",
+   "han_chars": 38,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "tender"
+  },
+  {
+   "id": "101",
+   "paragraph": 101,
+   "part": "body",
+   "text": "走之前，你有没有先去读一读这条河的历史？",
+   "han_chars": 18,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "102",
+   "paragraph": 102,
+   "part": "body",
+   "text": "读了。这是我的老本行嘛。我从图书馆借了好几本书，又托以前的同事，帮我找了一些旧的地方志。",
+   "han_chars": 39,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "103",
+   "paragraph": 103,
+   "part": "body",
+   "text": "书上说，这条河不是一个朝代挖成的。早在很久以前，就有人在不同的地方挖过一段一段的河道。到了隋朝，人们把好几段河道连起来，让南北的水路通了。后来到了元朝，又把河道取直，北边一直通到北京，南边到杭州。",
+   "han_chars": 87,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "104",
+   "paragraph": 104,
+   "part": "body",
+   "text": "很长一段时间里，南方的粮食，就是沿着这条河，一船一船运到北方去的。",
+   "han_chars": 29,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "105",
+   "paragraph": 105,
+   "part": "body",
+   "text": "读完这些，再去走，感觉会不一样吗？",
+   "han_chars": 14,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "106",
+   "paragraph": 106,
+   "part": "body",
+   "text": "会不一样。",
+   "han_chars": 4,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.8,
+   "mood": "chat"
+  },
+  {
+   "id": "107",
+   "paragraph": 107,
+   "part": "body",
+   "text": "走在河边，看着很平常的一段水，你会想，一千多年前，也有人站在这里。挖河的人，拉纤的人，撑船的人，在码头上卸货的人。他们说着各自的方言，过着各自的日子。",
+   "han_chars": 64,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "108",
+   "paragraph": 108,
+   "part": "body",
+   "text": "他们早就不在了。可是这条河还在，水还在流。",
+   "han_chars": 18,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.1,
+   "mood": "reveal"
+  },
+  {
+   "id": "109",
+   "paragraph": 109,
+   "part": "body",
+   "text": "我在河边走着，有时候会觉得，好像不是我一个人在走。",
+   "han_chars": 22,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "110",
+   "paragraph": 110,
+   "part": "body",
+   "text": "出门的时候，都带些什么？",
+   "han_chars": 10,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "111",
+   "paragraph": 111,
+   "part": "body",
+   "text": "一个双肩包。几件换洗的衣服，一把伞，一个水壶，一本笔记本。",
+   "han_chars": 24,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "112",
+   "paragraph": 112,
+   "part": "body",
+   "text": "还有两本书。一本是要读的，一本是要送人的。",
+   "han_chars": 18,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "113",
+   "paragraph": 113,
+   "part": "body",
+   "text": "要送人的？",
+   "han_chars": 4,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "114",
+   "paragraph": 114,
+   "part": "body",
+   "text": "是。在图书馆待久了，落下的毛病。我总觉得，一本书读完了，就该让它再去找下一个人。",
+   "han_chars": 34,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "115",
+   "paragraph": 115,
+   "part": "body",
+   "text": "所以每次出门，我都带一本自己读过的书。走到哪里，遇见了合适的人，就送给他。有时候是旅馆的老板，有时候是在河边钓鱼的老人。有一次，是一个坐在码头上写作业的小姑娘。",
+   "han_chars": 71,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "116",
+   "paragraph": 116,
+   "part": "body",
+   "text": "我在扉页上写一行字：这本书从哪里来，现在交给你。等你读完了，再把它交给下一个人。",
+   "han_chars": 35,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "117",
+   "paragraph": 117,
+   "part": "body",
+   "text": "那些书后来去了哪里，你知道吗？",
+   "han_chars": 13,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "118",
+   "paragraph": 118,
+   "part": "body",
+   "text": "不知道，也不想去知道。它们大概还在路上吧，就像我一样。",
+   "han_chars": 23,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "119",
+   "paragraph": 119,
+   "part": "body",
+   "text": "沿着运河走，一路上看到的，是什么样的景色？",
+   "han_chars": 18,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "120",
+   "paragraph": 120,
+   "part": "body",
+   "text": "北边的河，宽，平，两岸是一眼望不到头的田。春天的时候，麦子绿油油的，风一吹，一浪一浪地翻过去。",
+   "han_chars": 39,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "121",
+   "paragraph": 121,
+   "part": "body",
+   "text": "越往南走，水就越多，两边开始有了白墙黑瓦的房子。有的房子，后门就开在河边，有台阶一级一级通到水里。早上，有人蹲在台阶上洗菜，洗衣服。",
+   "han_chars": 57,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "122",
+   "paragraph": 122,
+   "part": "body",
+   "text": "有一些河段，现在还在通船。运沙子的船，运货的船，一条接着一条，慢慢地开过去，船尾拖着长长的水纹。",
+   "han_chars": 41,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "123",
+   "paragraph": 123,
+   "part": "body",
+   "text": "一路上，有没有什么让你停下来看了很久的东西？",
+   "han_chars": 20,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "124",
+   "paragraph": 124,
+   "part": "body",
+   "text": "船闸。",
+   "han_chars": 2,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.8,
+   "mood": "chat"
+  },
+  {
+   "id": "125",
+   "paragraph": 125,
+   "part": "body",
+   "text": "运河有的地方，上游和下游的水面不一样高，船过不去，就要过船闸。我第一次看到，在岸边站了快一个钟头。",
+   "han_chars": 43,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "126",
+   "paragraph": 126,
+   "part": "body",
+   "text": "一条船慢慢地开进一段两头都有闸门的河道里，停稳了。后面的闸门慢慢地关上。然后，水开始一点一点地涨起来，或者一点一点地落下去。船就跟着水，慢慢地升高，或者慢慢地降低。",
+   "han_chars": 73,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "127",
+   "paragraph": 127,
+   "part": "body",
+   "text": "等到里面的水，和前面的水一样高了，前面的闸门再慢慢地打开。船发动起来，开出去，继续往前走。",
+   "han_chars": 39,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "128",
+   "paragraph": 128,
+   "part": "body",
+   "text": "整个过程很慢，很安静。没有人着急。船上的人站在甲板上，抽一根烟，或者跟岸上的人说两句话。",
+   "han_chars": 38,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "129",
+   "paragraph": 129,
+   "part": "body",
+   "text": "我在岸边站着，也跟着等。水没到一样高，船就停在那里；等闸门开了，它才慢慢往前。那天我看了很久，也不觉得耽误。",
+   "han_chars": 46,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "130",
+   "paragraph": 130,
+   "part": "body",
+   "text": "一路上，会不会想起读过的书？",
+   "han_chars": 12,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "131",
+   "paragraph": 131,
+   "part": "body",
+   "text": "常常想起。尤其是诗。",
+   "han_chars": 8,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.8,
+   "mood": "chat"
+  },
+  {
+   "id": "132",
+   "paragraph": 132,
+   "part": "body",
+   "text": "有一次，我走到苏州，正好是深秋。晚上住在河边的一家小旅馆里，半夜醒了，听见远处寺庙里传来钟声。",
+   "han_chars": 41,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "133",
+   "paragraph": 133,
+   "part": "body",
+   "text": "我躺在床上，一下子就想起那两句：\"姑苏城外寒山寺，夜半钟声到客船。\"",
+   "han_chars": 28,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "134",
+   "paragraph": 134,
+   "part": "body",
+   "text": "小时候背这首诗，只觉得句子好听。那天晚上，我才忽然明白，一个人在外面，夜里醒来，听见钟声，是什么样的心情。",
+   "han_chars": 45,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "135",
+   "paragraph": 135,
+   "part": "body",
+   "text": "是什么样的心情呢？",
+   "han_chars": 8,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "136",
+   "paragraph": 136,
+   "part": "body",
+   "text": "有一点孤单，可是又很安心。好像有人在很远的地方，轻轻地告诉你：夜还长，不着急，接着睡吧。",
+   "han_chars": 37,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "137",
+   "paragraph": 137,
+   "part": "body",
+   "text": "走了这么多段，你会把一路上的事情记下来吗？",
+   "han_chars": 19,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "138",
+   "paragraph": 138,
+   "part": "body",
+   "text": "会。每天晚上，在旅馆里，我都会写几行。今天走了多远，路过了哪座桥，遇见了什么人，吃了什么。",
+   "han_chars": 37,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "139",
+   "paragraph": 139,
+   "part": "body",
+   "text": "写得很简单，跟我以前在图书馆里登记借书一样。几点，什么书，借给了谁。",
+   "han_chars": 29,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "140",
+   "paragraph": 140,
+   "part": "body",
+   "text": "有时候翻看这些笔记，我会觉得，我这一辈子，其实一直在做同一件事：替一些东西，记下它们的来处和去处。以前是书，现在，是一条河。",
+   "han_chars": 53,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "141",
+   "paragraph": 141,
+   "part": "body",
+   "text": "有没有哪一天的路，你到现在还记得特别清楚？",
+   "han_chars": 19,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "142",
+   "paragraph": 142,
+   "part": "body",
+   "text": "有一天下雨。",
+   "han_chars": 5,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.8,
+   "mood": "chat"
+  },
+  {
+   "id": "143",
+   "paragraph": 143,
+   "part": "body",
+   "text": "那天早上出门的时候，天就阴着。走到中午，雨下起来了，不大，细细的，落在伞上，沙沙地响。",
+   "han_chars": 35,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "144",
+   "paragraph": 144,
+   "part": "body",
+   "text": "河边一个人也没有。河面上全是小小的雨点，一圈一圈地散开，又被后面的雨点打碎。远处的桥，远处的房子，都变得灰蒙蒙的，像一幅没有画完的画。",
+   "han_chars": 59,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "145",
+   "paragraph": 145,
+   "part": "body",
+   "text": "我就撑着伞，慢慢地走。不赶路，也不着急找地方躲雨。鞋子湿了一点，裤脚也湿了一点，可是心里特别安静。",
+   "han_chars": 42,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "146",
+   "paragraph": 146,
+   "part": "body",
+   "text": "傍晚的时候，雨停了。我走到一座小镇，找了一家小饭馆，要了一碗热汤面。面端上来，热气扑在脸上。我一口一口地吃完，觉得这是我这辈子吃过最好的一碗面。",
+   "han_chars": 63,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "147",
+   "paragraph": 147,
+   "part": "body",
+   "text": "替书记下来处和去处，也替一条河记下来处和去处。第三部分，就聊到这里。",
+   "han_chars": 30,
+   "speaker": "主持",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "148",
+   "paragraph": 148,
+   "part": "body",
+   "text": "第四部分，我们聊聊现在。这条河，你走到哪里了？",
+   "han_chars": 19,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "149",
+   "paragraph": 149,
+   "part": "body",
+   "text": "还没走完，还剩最南边的一段。",
+   "han_chars": 12,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "150",
+   "paragraph": 150,
+   "part": "body",
+   "text": "我不着急。有时候我甚至想，不走完也挺好。留一段在那里，就像小时候那本没有开头的书一样，总有一点念想。",
+   "han_chars": 44,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "151",
+   "paragraph": 151,
+   "part": "body",
+   "text": "现在平时的日子，是怎么过的？",
+   "han_chars": 12,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "152",
+   "paragraph": 152,
+   "part": "body",
+   "text": "很简单。我后来搬到了运河边上的一座小城，租了一个带小院子的房子。",
+   "han_chars": 29,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "153",
+   "paragraph": 153,
+   "part": "body",
+   "text": "早上起来，先去河边走一圈。回来浇浇花，种种菜。院子里有一棵枇杷树，是房东以前种的，每年初夏结一树的果子。我吃不完，就分给邻居。",
+   "han_chars": 54,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "154",
+   "paragraph": 154,
+   "part": "body",
+   "text": "下午读书。不再像年轻的时候那样，想着要读完多少本。现在一本书，我能读很久。读到喜欢的地方，就停下来，看一会儿窗外。",
+   "han_chars": 49,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "155",
+   "paragraph": 155,
+   "part": "body",
+   "text": "一个人住在小城里，会不会想家里人？",
+   "han_chars": 15,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "156",
+   "paragraph": 156,
+   "part": "body",
+   "text": "会想。可是现在跟以前不一样了，想了，就给他们打个电话。",
+   "han_chars": 23,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "curious"
+  },
+  {
+   "id": "157",
+   "paragraph": 157,
+   "part": "body",
+   "text": "有时候我也写信。孩子们笑我，说现在谁还写信。可是我喜欢写。坐在窗边，铺开信纸，把这几天看见的东西，一样一样写下来。院子里的枇杷熟了几颗，河上开过了几条船，小图书馆里修好了一本什么书。",
+   "han_chars": 80,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "158",
+   "paragraph": 158,
+   "part": "body",
+   "text": "写完了，折好，装进信封，贴上邮票，走到街口的邮筒那里，投进去。信落进邮筒，发出很轻的一声。",
+   "han_chars": 37,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "159",
+   "paragraph": 159,
+   "part": "body",
+   "text": "过了几天，孩子们打电话来，说信收到了。他们说，读你的信，就像跟着你在河边又走了一遍。",
+   "han_chars": 36,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "160",
+   "paragraph": 160,
+   "part": "body",
+   "text": "在这座小城里，你还会去图书馆吗？",
+   "han_chars": 14,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "161",
+   "paragraph": 161,
+   "part": "body",
+   "text": "会。小城里有一座小图书馆，比我以前那座还小。我每个星期去两次，有时候借书，有时候就在阅览室里坐一坐。",
+   "han_chars": 44,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "162",
+   "paragraph": 162,
+   "part": "body",
+   "text": "后来，馆里的人知道了我以前是干什么的，就问我，愿不愿意来帮帮忙。我就每个星期二下午，去帮他们修书。",
+   "han_chars": 43,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "163",
+   "paragraph": 163,
+   "part": "body",
+   "text": "还是那样，调浆糊，刷薄薄的一层，压在厚书底下，压一个晚上。",
+   "han_chars": 24,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "164",
+   "paragraph": 164,
+   "part": "body",
+   "text": "又回到了老本行。",
+   "han_chars": 7,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "165",
+   "paragraph": 165,
+   "part": "body",
+   "text": "是啊。兜了一个大圈子，又回来了。",
+   "han_chars": 13,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "166",
+   "paragraph": 166,
+   "part": "body",
+   "text": "不过这一次，我一点也不着急。修好一本，是一本。修不完的，留给下个星期。",
+   "han_chars": 29,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "167",
+   "paragraph": 167,
+   "part": "body",
+   "text": "你说过，书是读不完的。那现在，读书对你来说是什么？",
+   "han_chars": 21,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "168",
+   "paragraph": 168,
+   "part": "body",
+   "text": "是一种陪伴吧。",
+   "han_chars": 6,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.8,
+   "mood": "chat"
+  },
+  {
+   "id": "169",
+   "paragraph": 169,
+   "part": "body",
+   "text": "年轻的时候，读书是为了知道更多的事情。后来，是为了把书照顾好。现在，就是每天晚上，有一本书在床头陪着我。读几页，困了，就合上。",
+   "han_chars": 53,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "170",
+   "paragraph": 170,
+   "part": "body",
+   "text": "我觉得这样就很好了。",
+   "han_chars": 9,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "171",
+   "paragraph": 171,
+   "part": "body",
+   "text": "如果可以对小时候坐在河边读书的那个小姑娘，说一句话，你会说什么？",
+   "han_chars": 29,
+   "speaker": "主持",
+   "pause_after_s": 0.9,
+   "mood": "curious"
+  },
+  {
+   "id": "172",
+   "paragraph": 172,
+   "part": "body",
+   "text": "我会说，慢慢读，不用着急。那条河先留在地图上，等有空了，再去走走。",
+   "han_chars": 27,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.0,
+   "mood": "chat"
+  },
+  {
+   "id": "173",
+   "paragraph": 173,
+   "part": "body",
+   "text": "还有，记得也给你母亲，倒一碗热水。",
+   "han_chars": 14,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.9,
+   "mood": "chat"
+  },
+  {
+   "id": "174",
+   "paragraph": 174,
+   "part": "fade",
+   "text": "谢谢你，周老师。时间不早了。最后，能请你讲一讲，在运河边的小城里，一个普通的夜晚，是什么样子的吗？就讲给今晚还没睡着的人听。",
+   "han_chars": 53,
+   "speaker": "主持",
+   "pause_after_s": 2.2,
+   "mood": "tender"
+  },
+  {
+   "id": "175",
+   "paragraph": 175,
+   "part": "fade",
+   "text": "好。",
+   "han_chars": 1,
+   "speaker": "嘉宾",
+   "pause_after_s": 2.2,
+   "mood": "tender"
+  },
+  {
+   "id": "176",
+   "paragraph": 176,
+   "part": "fade",
+   "text": "天黑以后，小城就安静下来了。",
+   "han_chars": 12,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "177",
+   "paragraph": 177,
+   "part": "fade",
+   "text": "河边的路灯，一盏一盏亮起来。灯光落在水里，被水波轻轻地揉碎，又慢慢地合拢。",
+   "han_chars": 32,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "178",
+   "paragraph": 178,
+   "part": "fade",
+   "text": "偶尔还有一条晚归的船，从河上开过。马达的声音很低，突，突，突，越来越远，最后听不见了。",
+   "han_chars": 35,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "179",
+   "paragraph": 179,
+   "part": "fade",
+   "text": "我在院子里坐一会儿。枇杷树的叶子很大，风一吹，沙沙地响。",
+   "han_chars": 24,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "180",
+   "paragraph": 180,
+   "part": "fade",
+   "text": "隔壁人家的窗户，一扇一扇地暗下去。有一户人家还在洗碗，碗碟碰在一起，叮叮当当，很轻。过了一会儿，水声停了，那扇窗户也暗了。",
+   "han_chars": 52,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "181",
+   "paragraph": 181,
+   "part": "fade",
+   "text": "院子的墙角，有一只小虫在叫。叫几声，停一会儿，又叫几声。",
+   "han_chars": 23,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "182",
+   "paragraph": 182,
+   "part": "fade",
+   "text": "天上的云很薄，月亮从云后面慢慢地移出来，又慢慢地躲进去。院子里的地面，一会儿亮一点，一会儿暗一点。",
+   "han_chars": 43,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "183",
+   "paragraph": 183,
+   "part": "fade",
+   "text": "我坐到有一点凉了，就起身，把椅子搬回屋檐下，进屋。",
+   "han_chars": 21,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "184",
+   "paragraph": 184,
+   "part": "fade",
+   "text": "屋里的台灯亮着，光是暖黄色的。床头放着一本书，书里夹着那张星图。",
+   "han_chars": 28,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "185",
+   "paragraph": 185,
+   "part": "fade",
+   "text": "我烧了一壶水，给自己倒了一碗热水，放在床头。就像很多年以前，我母亲放在我手边的那一碗。",
+   "han_chars": 38,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "186",
+   "paragraph": 186,
+   "part": "fade",
+   "text": "我洗好脸，换上干净的睡衣，靠在床头，读几页书。",
+   "han_chars": 19,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "187",
+   "paragraph": 187,
+   "part": "fade",
+   "text": "读着读着，字就开始有一点模糊了。我就把书合上，放在枕头边。",
+   "han_chars": 25,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "188",
+   "paragraph": 188,
+   "part": "fade",
+   "text": "关了灯，屋里暗下来。窗外，河水在慢慢地流。",
+   "han_chars": 17,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "189",
+   "paragraph": 189,
+   "part": "fade",
+   "text": "它从很远很远的北方流过来。流过田野，流过石桥，流过一座又一座小城，一直流到这里，再继续往南流去。",
+   "han_chars": 42,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "190",
+   "paragraph": 190,
+   "part": "fade",
+   "text": "它流了一千多年，一点也不着急。",
+   "han_chars": 13,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "191",
+   "paragraph": 191,
+   "part": "fade",
+   "text": "我躺在床上，听着它。水声很轻，很均匀，一下，又一下。像有人在很远的地方，慢慢地翻着一本很厚很厚的书。",
+   "han_chars": 42,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "192",
+   "paragraph": 192,
+   "part": "fade",
+   "text": "翻过一页，又翻过一页。",
+   "han_chars": 9,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "193",
+   "paragraph": 193,
+   "part": "fade",
+   "text": "你也不用着急。",
+   "han_chars": 6,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "194",
+   "paragraph": 194,
+   "part": "fade",
+   "text": "今天的路，已经走完了。明天的路，明天再走。",
+   "han_chars": 17,
+   "speaker": "嘉宾",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "195",
+   "paragraph": 195,
+   "part": "fade",
+   "text": "就听着河水的声音，慢慢地，睡吧。",
+   "han_chars": 13,
+   "speaker": "嘉宾",
+   "pause_after_s": 1.65,
+   "mood": "fade"
+  },
+  {
+   "id": "196",
+   "paragraph": 196,
+   "part": "fade",
+   "text": "谢谢周老师。",
+   "han_chars": 5,
+   "speaker": "主持",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "197",
+   "paragraph": 197,
+   "part": "fade",
+   "text": "今晚的对谈，就停在河边这个小院里。",
+   "han_chars": 15,
+   "speaker": "主持",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "198",
+   "paragraph": 198,
+   "part": "fade",
+   "text": "河水还在流，灯已经暗了。",
+   "han_chars": 10,
+   "speaker": "主持",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "199",
+   "paragraph": 199,
+   "part": "fade",
+   "text": "你可以闭上眼睛了。",
+   "han_chars": 8,
+   "speaker": "主持",
+   "pause_after_s": 3.75,
+   "mood": "fade"
+  },
+  {
+   "id": "200",
+   "paragraph": 200,
+   "part": "fade",
+   "text": "晚安。",
+   "han_chars": 2,
+   "speaker": "主持",
+   "pause_after_s": 1.65,
+   "mood": "fade"
+  },
+  {
+   "id": "201",
+   "paragraph": 201,
+   "part": "fade",
+   "text": "晚安。",
+   "han_chars": 2,
+   "speaker": "嘉宾",
+   "pause_after_s": 0.0,
+   "mood": "fade"
+  }
+ ],
+ "voice": "甜妹音+老奶奶音",
+ "voices": {
+  "主持": "甜妹音",
+  "嘉宾": "老奶奶音"
+ }
+}
