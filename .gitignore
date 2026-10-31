@@ -32,3 +32,4 @@ __pycache__/
 keystore.properties
 /releases/promo-*/frames/
 /releases/promo-*/assets/cache/
+/releases/audio-publish/

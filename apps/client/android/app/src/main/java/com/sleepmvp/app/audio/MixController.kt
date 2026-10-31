@@ -3,6 +3,7 @@ package com.sleepmvp.app.audio
 import android.content.Context
 import android.media.AudioFocusRequest
 import android.media.AudioManager
+import android.net.Uri
 import android.os.Build
 import android.os.Handler
 import android.os.Looper
@@ -15,6 +16,7 @@ import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.exoplayer.ExoPlayer
+import java.io.File
 import com.getcapacitor.JSArray
 import com.getcapacitor.JSObject
 import kotlin.math.pow
@@ -37,6 +39,9 @@ class MixController(private val context: Context, private val changed: (JSObject
     private var previewing = false
     private var resumeAfterFocus = false
     private var cancelPending: (() -> Unit)? = null
+    private var loadingPercent = 0
+    private var previewToken = 0
+    private val store = AudioStore(File(context.filesDir, "audio"), { handler.post(it) })
     private val headroom = (10.0.pow(-1.0 / 20.0) / 3).toFloat()
     private val attributes = AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_MUSIC).build()
     private val idlePlayer = player()
@@ -80,6 +85,7 @@ class MixController(private val context: Context, private val changed: (JSObject
     fun snapshot(): JSObject = JSObject().put("status", status).put("revision", revision)
         .put("remainingMs", timer.remaining()).put("durationMs", timer.durationMs)
         .put("previewing", previewing).put("error", error ?: org.json.JSONObject.NULL)
+        .put("progress", if (status == "loading") loadingPercent else org.json.JSONObject.NULL)
         .put("layers", JSArray().apply { layers.forEach { put(JSObject().put("contentId", it.contentId).put("gain", it.gain).put("loop", it.loop)) } })
     fun select(next: List<Layer>, trigger: String, success: (JSObject) -> Unit, failure: (String) -> Unit) {
         if (next.size > 12 || next.map { it.contentId }.distinct().size != next.size || next.any { !it.gain.isFinite() || it.gain !in 0f..1f || !catalog.containsKey(it.contentId) }) {
@@ -93,7 +99,8 @@ class MixController(private val context: Context, private val changed: (JSObject
         val prepared = linkedMapOf<String, ExoPlayer>()
         val ready = mutableSetOf<String>()
         var completed = false
-        status = "loading"; error = null; emit()
+        status = "loading"; error = null; loadingPercent = 0; emit()
+        val keep = if (wasPlaying) "原播放已保留。" else "请点播放重试。"
         fun fail(message: String) {
             if (completed) return
             completed = true; prepared.values.forEach { it.release() }
@@ -117,23 +124,27 @@ class MixController(private val context: Context, private val changed: (JSObject
             } else { resetOnResume = trigger == "manual" || resetOnResume; status = "paused" }
             emit(); success(snapshot())
         }
-        for (layer in next) {
-            val sound = catalog.getValue(layer.contentId)
-            val p = player(); prepared[layer.contentId] = p; p.volume = 0f
-            p.repeatMode = if (layer.loop) Player.REPEAT_MODE_ONE else Player.REPEAT_MODE_OFF
-            p.addListener(object : Player.Listener {
-                override fun onPlaybackStateChanged(playbackState: Int) {
-                    if (playbackState == Player.STATE_READY && !completed) {
-                        ready.add(layer.contentId)
-                        if (ready.size == next.size) commit()
+        fun startPlayers(files: List<File>) {
+            if (completed || id != revision) return
+            next.forEachIndexed { index, layer ->
+                val sound = catalog.getValue(layer.contentId)
+                val p = player(); prepared[layer.contentId] = p; p.volume = 0f
+                p.repeatMode = if (layer.loop) Player.REPEAT_MODE_ONE else Player.REPEAT_MODE_OFF
+                p.addListener(object : Player.Listener {
+                    override fun onPlaybackStateChanged(playbackState: Int) {
+                        if (playbackState == Player.STATE_READY && !completed) {
+                            ready.add(layer.contentId)
+                            if (ready.size == next.size) commit()
+                        }
                     }
-                }
-                override fun onPlayerError(error: PlaybackException) { if (!completed) fail("声音加载失败，原播放已保留。") else if (players[layer.contentId] === p) { this@MixController.error = "声音播放中断，请重试。"; pause() } }
-            })
-            p.setMediaItem(MediaItem.Builder().setUri(sound.uri).setMediaMetadata(MediaMetadata.Builder().setTitle(sound.title).setArtist("眠屿").build()).build())
-            p.prepare()
+                    override fun onPlayerError(error: PlaybackException) { if (!completed) fail("声音加载失败，$keep") else if (players[layer.contentId] === p) { this@MixController.error = "声音播放中断，请重试。"; pause() } }
+                })
+                p.setMediaItem(MediaItem.Builder().setUri(Uri.fromFile(files[index])).setMediaMetadata(MediaMetadata.Builder().setTitle(sound.title).setArtist("眠屿").build()).build())
+                p.prepare()
+            }
+            handler.postDelayed({ if (!completed && id == revision) fail("声音加载超时，$keep") }, 15_000)
         }
-        handler.postDelayed({ if (!completed && id == revision) fail("声音加载超时，原播放已保留。") }, 15_000)
+        store.fetch(next.map { catalog.getValue(it.contentId).uri }, { if (!completed && id == revision && it != loadingPercent) { loadingPercent = it; emit() } }, { if (id == revision) fail("声音下载失败，请检查网络。$keep") }, { startPlayers(it) })
     }
     private fun applyVolumes() { val fade = timer.gain(); for (layer in layers) players[layer.contentId]?.volume = (layer.gain * headroom * 3f / maxOf(3, layers.size) * fade).coerceIn(0f, 1f) }
     fun resume() {
@@ -156,18 +167,22 @@ class MixController(private val context: Context, private val changed: (JSObject
     }
     fun setGain(id: String, gain: Float) { require(gain.isFinite() && gain in 0f..1f); layers.find { it.contentId == id }?.gain = gain; applyVolumes(); emit() }
     fun setTimer(minutes: Int) { require(minutes in listOf(15, 30, 60)); timer.start(minutes * 60_000L); resetOnResume = false; applyVolumes(); emit() }
-    private fun cancelPreview() { previewPlayer?.release(); previewPlayer = null; previewing = false }
+    private fun cancelPreview() { previewToken++; previewPlayer?.release(); previewPlayer = null; previewing = false }
     fun preview(id: String) {
         val sound = catalog[id] ?: throw IllegalArgumentException("样音不可用。")
-        val restore = status == "playing"; pause(); previewing = true
-        if (!requestFocus()) { previewing = false; error = "暂时无法试听，请稍后重试。"; emit(); return }
-        val p = player(); previewPlayer = p
-        p.volume = headroom * 0.7f; p.setMediaItem(MediaItem.fromUri(sound.uri)); p.prepare(); p.play(); emit()
-        handler.postDelayed({ if (previewPlayer === p) { cancelPreview(); if (restore && timer.remaining() > 0) resume() else emit() } }, if (timer.deadlineMs == 0L) 5000 else minOf(5000, timer.remaining()))
+        val restore = status == "playing"; pause(); previewing = true; emit()
+        val token = previewToken
+        store.fetch(listOf(sound.uri), {}, { if (token == previewToken) { previewing = false; error = "试听加载失败，请重试。"; emit() } }) { files ->
+            if (token != previewToken) return@fetch
+            if (!requestFocus()) { previewing = false; error = "暂时无法试听，请稍后重试。"; emit(); return@fetch }
+            val p = player(); previewPlayer = p
+            p.volume = headroom * 0.7f; p.setMediaItem(MediaItem.fromUri(Uri.fromFile(files[0]))); p.prepare(); p.play(); emit()
+            handler.postDelayed({ if (previewPlayer === p) { cancelPreview(); if (restore && timer.remaining() > 0) resume() else emit() } }, if (timer.deadlineMs == 0L) 5000 else minOf(5000, timer.remaining()))
+        }
     }
     fun release() {
         cancelPending?.invoke(); cancelPending = null; handler.removeCallbacksAndMessages(null)
-        cancelPreview(); players.values.forEach { it.release() }; players.clear(); idlePlayer.release()
+        cancelPreview(); players.values.forEach { it.release() }; players.clear(); idlePlayer.release(); store.shutdown()
         if (Build.VERSION.SDK_INT >= 26) focusRequest?.let { audioManager.abandonAudioFocusRequest(it) }
         else { @Suppress("DEPRECATION") audioManager.abandonAudioFocus(focusListener) }
     }

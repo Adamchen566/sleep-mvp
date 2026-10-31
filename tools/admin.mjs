@@ -13,7 +13,8 @@ const usage=`Usage:
   node tools/admin.mjs set-ai-key <username> [daily]   paste the DeepSeek key when asked (default 20/day)
   node tools/admin.mjs set-ai-limit <username> <daily>
   node tools/admin.mjs disable-ai-key <username>
-  node tools/admin.mjs ai-usage [days]                 per-user calls, failures and tokens (default 7 days)`;
+  node tools/admin.mjs ai-usage [days]                 per-user calls, failures and tokens (default 7 days)
+  node tools/admin.mjs delete-user <username>          permanently delete the account and everything it owns`;
 if(command==='init-secret'){
   // Losing this secret only means re-entering each user's key; leaking it together with data/sleep.db exposes all keys.
   if(existsSync(envPath)&&/^AI_KEY_SECRET=.+/m.test(readFileSync(envPath,'utf8'))){console.log('AI_KEY_SECRET already set; not replaced.');process.exit(0);}
@@ -45,6 +46,7 @@ try{
   }
   else if(command==='set-ai-limit'){const target=user();console.log(aiKeys.setLimit(target.id,daily(extra))?'Daily limit updated.':'This user has no key yet.');}
   else if(command==='disable-ai-key'){const target=user();console.log(aiKeys.disable(target.id)?'Key disabled; this user now gets rule-based recommendations.':'This user has no key.');}
+  else if(command==='delete-user'){const target=user();db.prepare('DELETE FROM users WHERE id=?').run(target.id);console.log('Deleted '+target.username+' and the data it owned.');}
   else if(command==='ai-usage'){
     const days=daily(username,7),since=Date.now()-days*86400000;
     const rows=aiKeys.list().map(k=>{const s=db.prepare("SELECT COUNT(*) AS calls,SUM(status='success') AS ok,SUM(status='failed') AS failed,COALESCE(SUM(input_tokens),0) AS input,COALESCE(SUM(output_tokens),0) AS output,(SELECT error_code FROM recommendation_attempts WHERE owner_hash=? AND status='failed' ORDER BY created_at DESC LIMIT 1) AS lastError FROM recommendation_attempts WHERE owner_hash=? AND created_at>=?").get(digest('recommend:'+k.owner_id),digest('recommend:'+k.owner_id),since);

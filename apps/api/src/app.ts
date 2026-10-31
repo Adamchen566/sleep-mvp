@@ -1,4 +1,4 @@
-import Fastify,{type FastifyRequest} from 'fastify';
+import Fastify,{type FastifyReply,type FastifyRequest} from 'fastify';
 import {createReadStream,existsSync,readFileSync} from 'node:fs';
 import {realpath,stat} from 'node:fs/promises';
 import {isAbsolute,relative,resolve} from 'node:path';
@@ -15,7 +15,7 @@ import {aiKeyService} from './aikeys.ts';
 import {ratingService} from './ratings.ts';
 
 const project=fileURLToPath(new URL('../../../',import.meta.url));
-export type AppOptions={databasePath?:string;audioRoot?:string;now?:()=>number;origins?:string[];production?:boolean;recommendation?:RecommendationOptions;aiKeySecret?:string;trustProxy?:string|false};
+export type AppOptions={databasePath?:string;audioRoot?:string;now?:()=>number;origins?:string[];production?:boolean;recommendation?:RecommendationOptions;aiKeySecret?:string;trustProxy?:string|false;releaseRoot?:string;audioPublishRoot?:string};
 const constantEqual=(a:string,b:string)=>{const x=Buffer.from(a),y=Buffer.from(b);return x.length===y.length&&timingSafeEqual(x,y);};
 const cookieToken=(header:string|undefined)=>header?.split(';').map(x=>x.trim()).find(x=>x.startsWith('sleep_session='))?.slice('sleep_session='.length);
 export function createApplication(options:AppOptions={}){
@@ -49,6 +49,16 @@ export function createApplication(options:AppOptions={}){
     if(!(bearer&&session)&&(!request.headers.origin||!origins.has(request.headers.origin)))throw new ApiError(403,'ORIGIN_REJECTED','请求来源无效');
     if(session&&!(bearer&&session)&&!constantEqual(String(request.headers['x-csrf-token']??''),session.csrf))throw new ApiError(403,'CSRF_REJECTED','请重新登录',true);
   });
+  // Range support lets an interrupted download resume instead of starting over.
+  const sendFile=async(request:FastifyRequest,reply:FastifyReply,file:string,type:string)=>{
+    const size=(await stat(file)).size;
+    reply.header('Accept-Ranges','bytes').type(type);
+    if(!request.headers.range){reply.header('Content-Length',size);return reply.send(createReadStream(file));}
+    const match=/^bytes=(\d*)-(\d*)$/.exec(request.headers.range);if(!match||!match[1]&&!match[2]){reply.code(416).header('Content-Range',`bytes */${size}`);return reply.send();}
+    let start=match[1]?Number(match[1]):Math.max(0,size-Number(match[2])),end=match[1]?(match[2]?Math.min(Number(match[2]),size-1):size-1):size-1;
+    if(!Number.isSafeInteger(start)||!Number.isSafeInteger(end)||start<0||start>=size||end<start){reply.code(416).header('Content-Range',`bytes */${size}`);return reply.send();}
+    reply.code(206).header('Content-Range',`bytes ${start}-${end}/${size}`).header('Content-Length',end-start+1);return reply.send(createReadStream(file,{start,end}));
+  };
   app.setErrorHandler((error,request,reply)=>{
     if(error instanceof ApiError){reply.status(error.status).send({code:error.code,message:error.message,requestId:request.id,retryable:error.retryable,...(error.details?{details:error.details}:{})});return;}
     const status=(error as {statusCode?:number}).statusCode;
@@ -87,14 +97,16 @@ export function createApplication(options:AppOptions={}){
   app.get('/v1/jobs/:id',request=>{const job=quota.get(requireSession(request).user.id,(request.params as {id:string}).id);return {id:job.id,kind:job.kind,theme:job.theme,state:job.state,outputId:job.output_id,error:job.error};});
   app.get('/v1/media/:id',async(request,reply)=>{
     const user=requireSession(request).user;const asset=db.prepare('SELECT * FROM private_assets WHERE id=? AND owner_id=?').get((request.params as {id:string}).id,user.id) as {relative_path:string}|undefined;if(!asset)throw new ApiError(404,'NOT_FOUND','音频不存在');
-    const root=await realpath(audioRoot),file=await realpath(resolve(audioRoot,asset.relative_path)),part=relative(root,file);if(part.startsWith('..')||isAbsolute(part))throw new ApiError(404,'NOT_FOUND','音频不存在');const size=(await stat(file)).size;
-    reply.header('Accept-Ranges','bytes').type(file.endsWith('.wav')?'audio/wav':file.endsWith('.ogg')?'audio/ogg':'audio/mpeg');
-    if(!request.headers.range){reply.header('Content-Length',size);return reply.send(createReadStream(file));}
-    const match=/^bytes=(\d*)-(\d*)$/.exec(request.headers.range);if(!match||!match[1]&&!match[2]){reply.code(416).header('Content-Range',`bytes */${size}`);return reply.send();}
-    let start=match[1]?Number(match[1]):Math.max(0,size-Number(match[2])),end=match[1]?(match[2]?Math.min(Number(match[2]),size-1):size-1):size-1;
-    if(!Number.isSafeInteger(start)||!Number.isSafeInteger(end)||start<0||start>=size||end<start){reply.code(416).header('Content-Range',`bytes */${size}`);return reply.send();}
-    reply.code(206).header('Content-Range',`bytes ${start}-${end}/${size}`).header('Content-Length',end-start+1);return reply.send(createReadStream(file,{start,end}));
+    const root=await realpath(audioRoot),file=await realpath(resolve(audioRoot,asset.relative_path)),part=relative(root,file);if(part.startsWith('..')||isAbsolute(part))throw new ApiError(404,'NOT_FOUND','音频不存在');
+    return sendFile(request,reply,file,file.endsWith('.wav')?'audio/wav':file.endsWith('.ogg')?'audio/ogg':'audio/mpeg');
   });
+  // The beta's update check. tools/publish-app.mjs writes latest.json and the APK here, so a release needs no server restart.
+  const releaseRoot=options.releaseRoot??resolve(project,process.env.APP_RELEASE_DIR??'data/app-releases');
+  app.get('/v1/app/latest',()=>{const path=resolve(releaseRoot,'latest.json');if(!existsSync(path))return {versionCode:0,versionName:'',minSupportedCode:0,url:'',sha256:'',bytes:0,notes:''};const release=JSON.parse(readFileSync(path,'utf8')) as {versionCode:number};return {...release,url:`/v1/app/apk/${release.versionCode}`};});
+  app.get('/v1/app/apk/:code',async(request,reply)=>{const code=(request.params as {code:string}).code,file=resolve(releaseRoot,`mianyu-${code}.apk`);if(!/^\d{1,9}$/.test(code)||!existsSync(file))throw new ApiError(404,'NOT_FOUND','安装包不存在');return sendFile(request,reply,file,'application/vnd.android.package-archive');});
+  // Optional: serve the published sounds through this server when no object storage is set up (real-device tests, or as a stopgap).
+  const audioPublishRoot=options.audioPublishRoot??(process.env.AUDIO_PUBLISH_DIR?resolve(project,process.env.AUDIO_PUBLISH_DIR):null);
+  app.get('/v1/audio/:name',async(request,reply)=>{const name=(request.params as {name:string}).name,file=audioPublishRoot&&resolve(audioPublishRoot,name);if(!file||!/^[0-9a-f]{64}\.(wav|mp3)$/.test(name)||!existsSync(file))throw new ApiError(404,'NOT_FOUND','音频不存在');return sendFile(request,reply,file,name.endsWith('.wav')?'audio/wav':'audio/mpeg');});
   app.addHook('onClose',async()=>{db.close();});
   return {app,db,auth,quota,feedback,sync,recommendation,aiKeys,ratings};
 }
