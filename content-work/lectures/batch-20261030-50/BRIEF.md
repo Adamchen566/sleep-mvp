@@ -1,4 +1,4 @@
-> 当前范围已于2026-10-31改为只补齐25类15分钟稿。先读 CURRENT_SCOPE.md；下方50篇双档是旧委托，长稿暂停续写。
+> 2026-10-31用户已恢复长稿续作。25类15分钟稿已完成，本轮补齐60分钟档；以CURRENT_SCOPE.md及C:/Users/Administrator/Documents/Codex/sleep-long-20261031/BRIEF.md为当前分工。
 
 # 本批50篇写作委托
 

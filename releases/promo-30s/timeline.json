@@ -1,22 +1,19 @@
 {
+ "total": 28,
  "voice": [
-  {"key": "l1", "at": 0.6},
-  {"key": "l2", "at": 5.0},
-  {"key": "l3", "at": 7.95},
-  {"key": "l4", "at": 10.4},
-  {"key": "l6", "at": 22.1},
-  {"key": "l7", "at": 26.6}
+  {"key": "l1", "at": 1.6},
+  {"key": "l2", "at": 8.0},
+  {"key": "l7", "at": 22.4}
  ],
- "sink": 4.0,
- "tapMood": 7.35,
- "pinch": [10.9, 12.4],
+ "sink": 4.6,
+ "reveal": [6.2, 7.9],
+ "tapMood": 4.9,
+ "pinch": [9.4, 11.4],
  "pinchId": "nature-rain-01",
  "pinchFrom": 30,
  "pinchTo": 38,
- "tapTimer": 22.25,
- "tapThirty": 23.45,
- "dim": [24.2, 26.1],
- "end": 26.05,
+ "dim": [19.7, 20.4],
+ "end": 21.3,
  "endNote": "旁白与节目声音由 AI 合成",
  "thoughts": [
   [0.25, 34, 164, 24, "明天八点的会"],
@@ -41,25 +38,19 @@
   [3.45, 214, 256, 17, "快睡"]
  ],
  "subs": [
-  {"at": 0.6, "to": 3.4, "text": "又到这个点了，脑子还没下班。", "y": 366, "bare": true, "size": 23},
-  {"at": 5.0, "to": 7.35, "text": "告诉眠屿，今晚怎么了。", "y": 492},
-  {"at": 7.95, "to": 9.75, "text": "它替你配好一组声音。", "y": 486},
-  {"at": 10.4, "to": 12.95, "text": "哪个好听，就把它放大。", "y": 486},
-  {"at": 22.1, "to": 25.9, "text": "定好时间。睡着以后，声音自己会走。", "y": 300}
+  {"at": 1.6, "to": 6.0, "text": "又到这个点了，\n脑子还没下班。", "y": 310, "bare": true, "size": 44, "weight": 700, "line": 62, "in": 0.3, "out": 0.5},
+  {"at": 8.0, "to": 11.3, "text": "让它，先下班。", "y": 170, "bare": true, "size": 42, "weight": 700, "line": 58, "in": 0.5, "out": 0.5}
  ],
  "show": {
-  "from": 13.2,
-  "to": 21.8,
-  "title": "也可以，听人慢慢讲。",
+  "from": 11.9,
+  "to": 21.4,
+  "fadeIn": 1.1,
+  "fadeOut": 0.9,
   "tag": "节目制作中 · 即将上线",
-  "note": "节目由 AI 撰写、合成语音朗读，角色均为虚构",
+  "note": "AI 撰写 · 合成语音朗读 · 故事虚构",
   "items": [
-   {"kind": "睡前慢辩", "voice": "青年音", "title": "纸质书还是电子书", "line": "只有一点点困意。", "rgb": "168 200 232", "at": 14.2, "dur": 1.31,
-    "src": "dialogue-debate-books-01/甜妹音+青年音/segments/054.wav"},
-   {"kind": "深夜对谈", "voice": "老教授音", "title": "守塔人老林", "line": "你只要躺着，听着浪声。", "rgb": "200 184 224", "at": 15.95, "dur": 2.5,
-    "src": "dialogue-interview-lighthouse-01/甜妹音+老教授音/segments/048.wav"},
-   {"kind": "睡前讲堂", "voice": "甜妹音", "title": "丝路上的驿站与商队", "line": "明天的路，明天再走。", "rgb": "167 229 211", "at": 18.9, "dur": 2.22,
-    "src": "lecture-history-silkroad-01/甜妹音/segments/057.wav"}
+   {"kind": "温和悬疑", "voice": "御姐音", "title": "《旧书店里夹着的一封信》", "lines": ["那封夹在旧书里的信，", "没有写收信人的名字，", "只写着：", "给坐在窗边的人。"], "rgb": "226 190 204", "at": 13.3, "dur": 6.71,
+    "src": "story-mystery-bookshop-letter-01/御姐音/segments/001.wav"}
   ]
  }
 }

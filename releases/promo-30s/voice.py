@@ -5,7 +5,7 @@ import numpy as np,soundfile as sf,torch
 from qwen_tts import Qwen3TTSModel
 R=Path(__file__).resolve().parent;OUT=R/'assets'/'voice';OUT.mkdir(parents=True,exist_ok=True)
 V=Path('D:/sleep/sleep-mvp/content-work/lectures/voices/御姐音')
-LINES={'l1':'又到这个点了，脑子还没下班。','l2':'告诉眠屿，今晚怎么了。','l3':'它替你配好一组声音。','l4':'哪个好听，就把它放大。','l6':'定好时间。睡着以后，声音自己会走。','l7':'眠屿。沉下去，慢慢地。'}
+LINES={'l1':'又到这个点了，脑子还没下班。','l2':'让它，先下班。','l7':'眠屿。不用挑，点一下就好。'}
 a=argparse.ArgumentParser();a.add_argument('--cpu',action='store_true');a.add_argument('--only');a=a.parse_args()
 only=set(a.only.split(',')) if a.only else None
 kw=dict(device_map='cpu',dtype=torch.float32) if a.cpu else dict(device_map='cuda:0',dtype=torch.bfloat16,attn_implementation='sdpa')

@@ -8,7 +8,7 @@ import {fileURLToPath} from 'url';
 const R=dirname(fileURLToPath(import.meta.url));
 const {chromium}=createRequire('D:/sleep/video-tools/pw/')('playwright-core');
 const T=JSON.parse(readFileSync(join(R,'timeline.json'),'utf8'));
-const FPS=30,FRAMES=30*FPS,stills=process.argv.slice(2).map(Number),outDir=join(R,stills.length?'stills':'frames');
+const FPS=30,FRAMES=Math.round(T.total*FPS),stills=process.argv.slice(2).map(Number),outDir=join(R,stills.length?'stills':'frames');
 mkdirSync(outDir,{recursive:true});
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--no-proxy-server','--autoplay-policy=no-user-gesture-required','--mute-audio','--hide-scrollbars']});
@@ -18,7 +18,7 @@ page.on('pageerror',e=>console.log('pageerror',e.message));
 await page.route('**/v1/**',r=>r.abort());
 await page.addInitScript({path:join(R,'clock.js')});
 await page.goto('http://127.0.0.1:5191');
-await page.addStyleTag({content:'.toast{display:none!important}'}); // The "AI 暂不可用" toast is true here but not part of the story; the badge still reads 按你的偏好组合.
+await page.addStyleTag({content:'.toast{display:none!important}.mood-row,.adjust-hint,.now-card,.app-header,.hero-title,.bubble-volume{opacity:0!important}.soundscape{transform:translateY(96px)}'}); // A mood film, not a manual: only the bubbles stay. Opacity, so the hidden controls still take touches.
 await page.addScriptTag({path:join(R,'overlay.js')});
 await page.evaluate(t=>__promo.build(t),T);
 const step=(n=1)=>page.evaluate(n=>{for(let i=0;i<n;i++)__clock.step(1000/30);},n);
@@ -38,9 +38,6 @@ await tapAt(await center('button[aria-label="完成组合"]'));await step(30);aw
 // The take. Actions are keyed to seconds in timeline.json.
 const at=s=>Math.round(s*FPS);
 const moodBtn=await center('button.mood:has-text("停不下来")');
-const rings=[];// {x,y,from,to}
-const ring=(x,y,from,to)=>rings.push({x,y,from,to});
-ring(moodBtn[0],moodBtn[1],T.tapMood-.28,T.tapMood+.3);
 let pinch=null,log=[];
 for(let f=0;f<FRAMES;f++){
   const t=f/FPS;
@@ -59,15 +56,8 @@ for(let f=0;f<FRAMES;f++){
     await touch('touchMove',[[pinch.cx-d,pinch.cy-d],[pinch.cx+d,pinch.cy+d]]);pinch.d=d;await wait(6);
   }
   if(pinch&&t>T.pinch[1]&&!pinch.done){await touch('touchEnd',[]);pinch.done=true;await wait(20);}
-  if(f===at(T.tapTimer)-9){const c=await center('.timer-pill');ring(c[0],c[1],T.tapTimer-.28,T.tapTimer+.3);}
-  if(f===at(T.tapTimer)){const c=await center('.timer-pill');await tapAt(c);}
-  if(f===at(T.tapThirty)-9){const c=await center('button[aria-label="30分钟"]');ring(c[0],c[1],T.tapThirty-.28,T.tapThirty+.3);}
-  if(f===at(T.tapThirty)){const c=await center('button[aria-label="30分钟"]');await tapAt(c);}
   await step(1);await wait(4);
-  const touches=[];
-  for(const r of rings){if(t>=r.from&&t<=r.to){const u=(t-r.from)/(r.to-r.from);touches.push({x:r.x,y:r.y,a:Math.min(1,u*5)*Math.min(1,(1-u)*3.5),s:1.12-.2*Math.min(1,u*2)+.25*Math.max(0,u-.5)});}}
-  if(pinch&&t>=T.pinch[0]-.15&&t<=T.pinch[1]+.2){const d=pinch.d??T.pinchFrom,a=Math.min(1,(t-T.pinch[0]+.15)*6)*Math.min(1,(T.pinch[1]+.2-t)*6);touches.push({x:pinch.cx-d,y:pinch.cy-d,a},{x:pinch.cx+d,y:pinch.cy+d,a});}
-  await page.evaluate(([t,touches])=>{__clock.step(0);__promo.render(t,touches);},[t,touches]);
+  await page.evaluate(t=>{__clock.step(0);__promo.render(t,[]);},t);
   log.push(await page.evaluate(()=>[...document.querySelectorAll('[data-id]')].map(e=>[e.dataset.id,+e.querySelector('.bubble-volume').textContent])));
   if(!stills.length||stills.some(s=>Math.round(s*FPS)===f)){
     const {data}=await cdp.send('Page.captureScreenshot',{format:'jpeg',quality:96,clip:{x:0,y:0,width:432,height:768,scale:2.5}});

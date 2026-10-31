@@ -9,8 +9,8 @@ from scipy.signal import resample_poly,lfilter
 R=Path(__file__).resolve().parent;A=R/'assets';C=A/'cache';C.mkdir(parents=True,exist_ok=True)
 APP=Path('D:/sleep/sleep-mvp/apps/client/public/content-test/audio');LECT=Path('D:/sleep/sleep-mvp/content-work/lectures/audio')
 PIANO=Path('D:/sleep/sleep-mvp/content-work/expansion-2026-10-29/assets/distribution/music-piano-01.mp3')
-SR=48000;DUR=30;N=DUR*SR;T=json.loads((R/'timeline.json').read_text(encoding='utf-8'))
-def load(path,start=0,seconds=DUR+2):
+SR=48000;T=json.loads((R/'timeline.json').read_text(encoding='utf-8'));DUR=T['total'];N=int(DUR*SR)
+def load(path,start=0,seconds=32):
  """Decodes to stereo 48 kHz, starting at `start` seconds; shorter files repeat."""
  out=C/f'{Path(path).stem}-{start}.wav'
  if not out.exists():subprocess.run(['ffmpeg','-v','error','-y','-ss',str(start),'-i',str(path),'-t',str(seconds),'-ar',str(SR),'-ac','2',str(out)],check=True)
@@ -28,7 +28,7 @@ LINES={c['key']:A/'voice'/f"{c['key']}.wav" for c in T['voice']}
 SHOW=[LECT/i['src'] for i in T['show']['items']]
 if '--measure' in sys.argv:
  for k,p in LINES.items():print(k,round(len(speech(p))/SR,2))
- for i,p in zip(T['show']['items'],SHOW):print(i['line'],round(len(speech(p))/SR,2))
+ for i,p in zip(T['show']['items'],SHOW):print(''.join(i['lines']),round(len(speech(p))/SR,2))
  sys.exit()
 def curve(points):
  """Piecewise-linear gain over the whole film from (seconds, gain) pairs."""
@@ -47,16 +47,15 @@ ids=sorted({i for f in frames for i,_ in f});bed=np.zeros((N,2),'float32');weigh
 for id_ in ids:
  vols=np.array([next((v for i,v in f if i==id_),0)/100 for f in frames],'float32')
  g=smooth(np.repeat(vols,SR//30)[:N],.06)*weight.get(id_,.35)
- # The rain is what first answers the opening; it fades in before the listener taps, at the level it then keeps.
- if id_=='nature-rain-01':g=np.maximum(g,curve([(0,0),(T['sink']-.1,0),(T['sink']+1.2,.5),(T['tapMood'],.5),(T['tapMood']+.4,0),(DUR,0)]))
+ g=g*curve([(0,0),(T['reveal'][0]-.3,0),(T['reveal'][1],1),(DUR,1)])  # The sounds come up as the night lifts.
  y=load(APP/f'{id_}.mp3');y=y*(.1/max(1e-4,float(np.sqrt((y*y).mean()))))  # -20 dB average at unity, whatever the file's level
  bed+=y[:N]*g[:,None]
 # Ticking clock until the thoughts sink.
 clock=load(APP/'asmr-clock-01.mp3');clock=clock/max(.01,np.abs(clock).max())*.6
-clock=clock[:N]*curve([(0,.3),(.5,1),(T['sink']-.2,1),(T['sink']+.9,0),(DUR,0)])[:,None]
+clock=clock[:N]*curve([(0,.3),(.5,1),(T['reveal'][0],1),(T['reveal'][1]-.5,0),(DUR,0)])[:,None]
 # A quiet CC0 piano under the middle of the film.
 piano=load(PIANO,T.get('pianoFrom',0));piano=piano/max(.01,np.abs(piano).max())*.2
-piano=piano[:N]*curve([(0,0),(T['sink']+.6,0),(T['tapMood']+.5,1),(T['dim'][0]-.3,1),(T['dim'][1]+.2,.42),(DUR-1,.42),(DUR-.1,0),(DUR,0)])[:,None]
+piano=piano[:N]*curve([(0,0),(T['reveal'][0],0),(T['reveal'][1]+.5,1),(T['dim'][0]-.3,1),(T['dim'][1]+.2,.42),(DUR-1,.42),(DUR-.1,0),(DUR,0)])[:,None]
 # Duck under speech; the bed goes when the timer scene says it goes.
 env=np.abs(voice);a=np.exp(-1/(.09*SR));r=np.exp(-1/(.5*SR));e=np.zeros(N,'float32');last=0.
 for i,v in enumerate(env):
@@ -68,7 +67,7 @@ mix*=curve([(0,1),(DUR-.25,1),(DUR,0)])[:,None]
 print('peak before loudness',round(float(np.abs(mix).max()),3))
 raw=C/'mix-raw.wav';sf.write(raw,mix,SR,subtype='FLOAT')
 # Two-pass loudness, linear so the quiet ending stays quiet.
-log=subprocess.run(['ffmpeg','-hide_banner','-i',str(raw),'-af','loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr
+log=subprocess.run(['ffmpeg','-hide_banner','-i',str(raw),'-af','loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json','-f','null','-'],capture_output=True,encoding='utf-8',errors='ignore').stderr
 m=json.loads(log[log.rindex('{'):log.rindex('}')+1])
 subprocess.run(['ffmpeg','-v','error','-y','-i',str(raw),'-af',f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:linear=true,aresample=48000",'-t',str(DUR),'-c:a','pcm_s24le',str(A/'mix.wav')],check=True)
 print('measured',m['input_i'],m['input_tp'],m['input_lra'],'->',m['output_i'],m['output_tp'],m.get('normalization_type'))
