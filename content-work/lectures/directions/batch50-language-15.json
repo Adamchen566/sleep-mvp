@@ -1,0 +1,208 @@
+{
+ "content_id": "batch50-language-15",
+ "script_sha256": "ee68dcaa8b0283a78893dd9d6e40263ebb94c9f37aff8d1836982ece2d74e211",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "纸上那个不会读的林字，先凭左边的木，",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，声音由人工智",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "curious",
+   "text": "想象桌上放着一部字典，旁边的薄纸写着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "把它的左侧看作木，便有了一个入口。接",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "curious",
+   "text": "先看看字的形状。林由并排的木组成，左",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "在按部首和部外笔画检字的办法里，先认",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "想象读者先找到部首表中的木，再翻到木",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "reveal",
+   "text": "原来那张纸没有离开桌边。每翻到一个位",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "009",
+   "mood": "curious",
+   "text": "这个过程也能在数字页面上看见。已经核",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "到了林字的条目，读者就不再只看形状。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "字典不是把每个字随意放进去，等读者靠",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "tender",
+   "text": "古代字书也有自己的安排。许慎在《说文",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "013",
+   "mood": "reveal",
+   "text": "《说文》的部次有它的解释目标，不能把",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "再看故宫博物院介绍的一部《康熙字典》",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "reveal",
+   "text": "这部馆藏本还是朱墨精抄本，字写得端正",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "想象把这样的书页放在眼前。较醒目的字",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "字头下面还可能有不止一种意思。遇到具",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "curious",
+   "text": "部首也不总等于这个字最早怎样造出来。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "如果换一册字典，查找者还可能看见不同",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "tender",
+   "text": "同一个字，还可以从别的入口找到。已经",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "这张桌上的读者只用到了其中一种。他先",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "想象读者又翻回检字表，看一眼刚才经过",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "查找已经完成，桌上的林字也已经得到读",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "024",
+   "mood": "tender",
+   "text": "字典轻轻合拢，纸页在封面里慢慢落平。",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "025",
+   "mood": "tender",
+   "text": "旁边的薄纸已经收好，桌面空出原来的位",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "026",
+   "mood": "fade",
+   "text": "封面有一点自然的弧度，顺着书的厚薄轻"
+  },
+  {
+   "id": "027",
+   "mood": "fade",
+   "text": "衣袖垂到手腕旁，布面贴着身体。坐着的"
+  },
+  {
+   "id": "028",
+   "mood": "fade",
+   "text": "桌边的光慢慢变淡。较亮的地方与较暗的"
+  },
+  {
+   "id": "029",
+   "mood": "fade",
+   "text": "窗旁偶尔有轻微的声音，像空气经过衣角"
+  },
+  {
+   "id": "030",
+   "mood": "fade",
+   "text": "字典的书口朝着桌边，纸层细细地挨着。"
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "现在没有要查的字，也没有待翻的页。身"
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "暗色慢慢铺到桌角，较远的轮廓不再清楚"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "靠着桌面的书角，没有翘起很高。纸边顺"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "铅笔的影子也淡了，桌角的光只留着温和"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "纸已经收好，书已经合好。最后的声音轻"
+  }
+ ]
+}

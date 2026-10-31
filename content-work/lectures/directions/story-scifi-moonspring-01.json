@@ -1,0 +1,327 @@
+{
+ "content_id": "story-scifi-moonspring-01",
+ "script_sha256": "7ac8a717f774d30c37ef83edd2a4efab278a72e6e61c9c0a8a0cc6edbcf6c663",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "月球上的第一个春天，是林小满伸出手，",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "小满住在月球基地，是温室管理员。圆窗",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "今天，她要给温室换个季节。从醒来、洗",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "tender",
+   "text": "你可以在枕头上靠好，听她过完这一天。",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "林小满醒来的时候，舱室里的灯正一点一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "月球基地的灯，会模仿地球上清晨的样子",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "温室里的春天，要开始了。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "小满是基地的温室管理员。她住的这座基",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "她起床，换上柔软的工作服，在小小的洗",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "现在她已经习惯了，走路的时候，会轻轻",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "走廊里很安静。墙上有一扇小小的观景窗",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "窗外，是灰白色的月面，起伏的山脊，长",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "在月球南极，它不会像在地球上那样，从",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "在天边很低很低的地方，挂着地球。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "在月球南极这里看地球，它总是待在差不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "小满对着地球眨了眨眼，算是打过招呼。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "温室在基地的最深处，是一个圆圆的大房",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "一排一排的架子上，种着生菜、小番茄、",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "在温室里，季节是由人来安排的。过去的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "chat",
+   "text": "\"早上好，小满。\"一个温和的声音说。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "说话的是温室的照料机器人，大家叫它\"",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "young",
+   "text": "\"早上好，豆豆。草莓怎么样了？\"",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "024",
+   "mood": "chat",
+   "text": "\"有三棵长出了花苞。\"豆豆说，\"按照",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "小满蹲下来，凑近去看。叶子底下，藏着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "她在控制面板上，慢慢地，把光照时间往",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "春天，就这样开始了。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "上午，小满给每一排架子检查水和养分。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "elder",
+   "text": "\"就像一个小小的地球。\"刚来的时候，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "narrate",
+   "text": "中午，小满在餐厅里吃饭。餐厅不大，只",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "坐在对面的是基地的医生，一位头发花白",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "tender",
+   "text": "小满笑了，又给自己盛了一点番茄汤。",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "下午，有一封从地球来的信。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "034",
+   "mood": "curious",
+   "text": "信是小满的妈妈寄来的。从地球到月球，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "信里说，家里的院子里，玉兰花开了。邻",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "narrate",
+   "text": "小满把信读了两遍。然后，她给妈妈回信",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "chat",
+   "text": "\"我看得见你，\"她写，\"你就在地平线",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "038",
+   "mood": "tender",
+   "text": "傍晚的时候，基地的灯开始慢慢变暗，变",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "039",
+   "mood": "tender",
+   "text": "基地里的\"傍晚\"，是大家约好的。到了",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "040",
+   "mood": "fade",
+   "text": "不过，在回房间之前，很多人喜欢先去休"
+  },
+  {
+   "id": "041",
+   "mood": "fade",
+   "text": "休息舱是基地里最舒服的地方。地上铺着"
+  },
+  {
+   "id": "042",
+   "mood": "fade",
+   "text": "研究月壤的那位科学家，抱着一把旧吉他"
+  },
+  {
+   "id": "043",
+   "mood": "fade",
+   "text": "小满抱着膝盖，坐在垫子上。窗外的月面"
+  },
+  {
+   "id": "044",
+   "mood": "fade",
+   "text": "没有人说话。只有吉他的声音，通风口的"
+  },
+  {
+   "id": "045",
+   "mood": "fade",
+   "text": "过了一会儿，吉他停了。科学家把吉他放"
+  },
+  {
+   "id": "046",
+   "mood": "fade",
+   "text": "睡觉之前，小满又去了一次温室。"
+  },
+  {
+   "id": "047",
+   "mood": "fade",
+   "text": "豆豆已经把架子之间的过道整理干净，停"
+  },
+  {
+   "id": "048",
+   "mood": "fade",
+   "text": "温室的灯光调成了夜间模式，很暗，很柔"
+  },
+  {
+   "id": "049",
+   "mood": "fade",
+   "text": "\"晚安。\"她小声说。"
+  },
+  {
+   "id": "050",
+   "mood": "fade",
+   "text": "回到舱室，小满躺到床上，拉上被子。被"
+  },
+  {
+   "id": "051",
+   "mood": "fade",
+   "text": "床头有一扇很小的窗。窗外，地球依旧低"
+  },
+  {
+   "id": "052",
+   "mood": "fade",
+   "text": "通风口里，传来轻轻的风声。远处，水泵"
+  },
+  {
+   "id": "053",
+   "mood": "fade",
+   "text": "小满闭上眼睛。"
+  },
+  {
+   "id": "054",
+   "mood": "fade",
+   "text": "草莓的花苞还合着，温室的夜灯已经调暗"
+  },
+  {
+   "id": "055",
+   "mood": "fade",
+   "text": "她把手收进被子，听着通风口的轻响，慢"
+  },
+  {
+   "id": "056",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

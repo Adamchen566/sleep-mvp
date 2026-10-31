@@ -1,0 +1,264 @@
+{
+ "content_id": "batch50-agriculture-15",
+ "script_sha256": "44936f2778d3149dd786ee2d3c3a24fa012c1c27be805459eeb716dddfdd75ae",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "同样刚离开枝头的茶叶，有的较早遇到热",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本篇由人工智能撰写，播放时使用人工智",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "可以先想象一张干净的长桌。桌边放着竹",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "这种改变不能只用晒干来解释。茶叶制造",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "红茶的常见基本工序包括萎凋、揉捻、发",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "先停在萎凋这一步。鲜叶摊在合适的地方",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "日本红茶协会的制造说明，既提到摊在架",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "curious",
+   "text": "把视线留在想象中的竹盘上，叶片仍铺得",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "reveal",
+   "text": "接着是揉捻。对这条红茶工艺来说，揉捻",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "010",
+   "mood": "curious",
+   "text": "所以，揉捻不是简单地把叶子搓得好看。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "再往前，是常被称作发酵的阶段。在红茶",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "tender",
+   "text": "这个词听过就好，不必把化学名称记下来",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "我们可以把想象中的红茶放到另一只浅盘",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "旁边那条绿茶的路，受热的安排更早。杀",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "curious",
+   "text": "热也不只有锅炒一种形状。日本农业部门",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "如果把所有茶叶都送进同一口锅，前面那",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "乌龙茶又有自己的节奏。常见流程里，萎",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "广东省农业科学院的技术介绍里，就有乌",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "curious",
+   "text": "白茶的常见传统基本工序，则以萎凋和干",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "工序较少，也不等于制作者什么都不用照",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "curious",
+   "text": "说到揉捻，还有一个不必背数字的小观察",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "这项观察有它自己的原料与试验条件，不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "干燥也值得单独停一停。回到红茶的说明",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "成了干茶，还可能继续做整理。日本农业",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "这些例子合在一起，便能理解博物馆为何",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "分类把不同做法分清了，也让桌上那些外",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "开头那批刚离开枝头的叶子，之所以会较",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "现在可以从工序旁退开，回到那张想象的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "tender",
+   "text": "窗边的竹盘已经摆稳，空着的木凳留在桌",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "030",
+   "mood": "tender",
+   "text": "想象的茶间里，窗光慢慢变柔。长桌的木",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "031",
+   "mood": "tender",
+   "text": "鲜叶留在竹盘里，轻轻相邻，叶缘带着柔",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "成品碟离竹盘有些距离，细细的条索安稳"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "木凳放在桌旁，凳面擦得平净。坐下以后"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "竹盘编织的纹路，在亮处显得细，在暗处"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "盘边的竹色浅淡，被手摸过的地方很光滑"
+  },
+  {
+   "id": "036",
+   "mood": "fade",
+   "text": "窗框安静地立着，外面的树影缓缓经过。"
+  },
+  {
+   "id": "037",
+   "mood": "fade",
+   "text": "浅碟的边缘圆润，靠近桌面的地方有柔和"
+  },
+  {
+   "id": "038",
+   "mood": "fade",
+   "text": "从坐着的地方看过去，深色的干茶有清楚"
+  },
+  {
+   "id": "039",
+   "mood": "fade",
+   "text": "衣料随着呼吸缓缓起伏，手掌平放，手指"
+  },
+  {
+   "id": "040",
+   "mood": "fade",
+   "text": "木纹向桌子较远的一端延伸，到了阴影里"
+  },
+  {
+   "id": "041",
+   "mood": "fade",
+   "text": "凳面平稳地承着身体，衣摆沿着木边垂下"
+  },
+  {
+   "id": "042",
+   "mood": "fade",
+   "text": "空气里留下淡淡的茶叶气味，近处很轻，"
+  },
+  {
+   "id": "043",
+   "mood": "fade",
+   "text": "长桌、竹盘与小碟，都在柔软的光里。叶"
+  },
+  {
+   "id": "044",
+   "mood": "fade",
+   "text": "肩头放松，衣摆垂下。窗外的树影慢慢连"
+  },
+  {
+   "id": "045",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

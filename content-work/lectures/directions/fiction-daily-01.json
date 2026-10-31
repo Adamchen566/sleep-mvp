@@ -1,0 +1,97 @@
+{
+ "content_id": "fiction-daily-01",
+ "script_sha256": "ae36dfce9a2c617daaf85a1d77ba3a86547e69b24423c7b2c259c86dbd9b13dc",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "老人送来的旧食谱散了线，页角那句“糖",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "雨刚停，许禾的修书铺还亮着灯。她正要",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "curious",
+   "text": "书不厚，封面却被摸得很软。几页纸用旧",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "reveal",
+   "text": "老人去街口买东西，许禾留下来工作。她",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "有一页夹着一张公交车票，已经褪了颜色",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "老人回来时，布袋里多了莲子和一小包冰",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "许禾说，旁边的字也算书的一部分。她把",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "新线穿过最后一个孔时，雨又落了几滴。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "等胶稳一些，她把食谱拿出来，慢慢翻了",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "街口的店铺陆续关门。老人走后，许禾把",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "那只放工具的抽屉里，还留着一段没有用",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "013",
+   "mood": "tender",
+   "text": "老人离开以前，还问她明早什么时候开门",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "014",
+   "mood": "tender",
+   "text": "她又看了一眼修书用的木板，板面有许多",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "015",
+   "mood": "fade",
+   "text": "关灯之前，她发现窗外的一片叶子被雨水"
+  }
+ ]
+}

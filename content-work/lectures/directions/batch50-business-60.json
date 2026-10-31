@@ -1,0 +1,792 @@
+{
+ "content_id": "batch50-business-60",
+ "script_sha256": "1e8ef527b88004518d463ef0260c3ef747746752f1b14515542ed8223f40d649",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "一副还在远处仓库里的合页，先以小小的",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，声音由人工智",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "我们要看一份目录怎样印成，怎样沿着邮",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "reveal",
+   "text": "桌上的东西很简单。目录合着，旁边放着",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "先在印刷的桌边停一会儿，看看商品怎样",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "邮购把挑选商品的一部分过程搬到了纸上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "在保存下来的西尔斯建材专门目录里，可",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "我们在想象中把目录平放。靠近封面的地",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "图画擅长让形状被认出来。一个长柄，一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "curious",
+   "text": "商品编号又做着另一件事。有人在家里把",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "想象一位整理页面的人，把图放在左侧，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "reveal",
+   "text": "价格也要有单位。在原来的五金页面里，",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "013",
+   "mood": "letter",
+   "text": "目录并不只列“有”什么，还需要写出“",
+   "pause_after_s": 1.9
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "版面校对也因此有了很具体的目的。想象",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "纸页还要在前后之间相互照应。索引所指",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "curious",
+   "text": "看久一些，还能听见页面里不同文字的口",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "curious",
+   "text": "在想象的工作台上，一张已经排好的页面",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "不同商品还会借不同的图来说明自己。平",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "reveal",
+   "text": "目录印出来以后，大张纸还要成为可以翻",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "邮购经营与印刷有着近的联系。在芝加哥",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "想象印好的册子叠在一起。最上面的一本",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "到这里，商品与读者之间已经有了一座小",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "寄送之前，地址要与收件人相对。想象书",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "印着门的页面仍藏在里面，印着合页的那",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "目录走上邮路以后，我们到路边的信箱旁",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "在乡村免费投递开展以前，美国乡间居民",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "tender",
+   "text": "乡村免费投递从一八九六年开始试验，后",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "想象邮局里已经分好准备出发的邮件。投",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "我们来到一条没有指定真实地名的乡间道",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "narrate",
+   "text": "早期的乡村信箱并不总是一样。美国邮政",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "curious",
+   "text": "在想象的路边，信箱固定在支柱上。盖子",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "邮件的厚薄又给信箱出了新的小题目。信",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "我们这份目录来到时，箱里已经留出位置",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "narrate",
+   "text": "农场里的人取到目录，先把它夹在手臂下",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "035",
+   "mood": "tender",
+   "text": "这一家人想替储物间的门配一副合适的合",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "036",
+   "mood": "narrate",
+   "text": "目录里并排放着相近的款式。图画让人看",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "narrate",
+   "text": "量过的纸条保留着木门那边的尺度，目录",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "038",
+   "mood": "narrate",
+   "text": "他们还要看清成副出售的单位。门边需要",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "039",
+   "mood": "narrate",
+   "text": "随后，有人读到了螺钉不包含在内的说明",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "040",
+   "mood": "curious",
+   "text": "目录还有许多更大的商品，但桌边的人只",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "041",
+   "mood": "curious",
+   "text": "现在把需要的内容抄到订单上。先是商品",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "042",
+   "mood": "narrate",
+   "text": "家里的人轮流看了一遍。写字的人用铅笔",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "043",
+   "mood": "narrate",
+   "text": "目录被合到一旁，订单仍摊在桌上。这次",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "044",
+   "mood": "narrate",
+   "text": "接着，我们随一封订货信回到城市，走进",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "045",
+   "mood": "narrate",
+   "text": "信封里装着写好的订货内容，也要交代这",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "046",
+   "mood": "narrate",
+   "text": "付款也与订单一起安排。我们翻看的原版",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "047",
+   "mood": "narrate",
+   "text": "家里的人把纸折好，折痕没有压到主要文",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "048",
+   "mood": "narrate",
+   "text": "次日走到路旁，信封离开家里。我们把途",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "049",
+   "mood": "narrate",
+   "text": "处理订单的人先认出收件地点，再看商品",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "050",
+   "mood": "narrate",
+   "text": "有时订单不是只要一件东西。不同商品可",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "051",
+   "mood": "narrate",
+   "text": "把订单抄转给下一处，并不只是重复写字",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "052",
+   "mood": "narrate",
+   "text": "西尔斯的芝加哥建筑群，曾把邮购经营所",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "053",
+   "mood": "curious",
+   "text": "这份建筑档案也提到，早先商品储存分散",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "054",
+   "mood": "tender",
+   "text": "建筑档案还描述过内部使用的传送设备，",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "055",
+   "mood": "narrate",
+   "text": "在我们的导览里，一张纸被送到负责五金",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "056",
+   "mood": "narrate",
+   "text": "货架让东西有固定的位置，也让取用的人",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "057",
+   "mood": "curious",
+   "text": "这里的数量也值得慢一点。目录上写按副",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "058",
+   "mood": "letter",
+   "text": "工作人员把要送往同一处的东西放到一起",
+   "pause_after_s": 1.9
+  },
+  {
+   "id": "059",
+   "mood": "narrate",
+   "text": "纸面与实物各有容易混淆的地方。字写得",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "060",
+   "mood": "narrate",
+   "text": "接下来轮到包装。金属物件的边缘较硬，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "061",
+   "mood": "curious",
+   "text": "包装在商业过程里做着朴素的工作。它让",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "062",
+   "mood": "narrate",
+   "text": "地址随后回到外面。商品编号帮助找到物",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "063",
+   "mood": "narrate",
+   "text": "包裹的重量与体积，也会影响怎样把它送",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "064",
+   "mood": "narrate",
+   "text": "原版目录还提供关于运送的文字与表格，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "065",
+   "mood": "letter",
+   "text": "为了让这次交付走完整，商家还需要处理",
+   "pause_after_s": 1.9
+  },
+  {
+   "id": "066",
+   "mood": "narrate",
+   "text": "这张想象中的订单并不需要退换。包装前",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "067",
+   "mood": "reveal",
+   "text": "另一张桌上，又有人收到别处的来信。我",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "068",
+   "mood": "narrate",
+   "text": "仓库的这一段已经走完。手边没有待找的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "069",
+   "mood": "narrate",
+   "text": "最后，我们跟着包裹回到乡间，让纸上的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "070",
+   "mood": "curious",
+   "text": "乡村投递与包裹邮政，是互相关联却不同",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "071",
+   "mood": "narrate",
+   "text": "这条道路也有实际的条件。包裹不能只凭",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "072",
+   "mood": "narrate",
+   "text": "我们的小包裹放上工作台时，包装已经完",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "073",
+   "mood": "tender",
+   "text": "包在里面的商品也暂时换了一种被认识的",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "074",
+   "mood": "curious",
+   "text": "包裹与目录走过的路，在这里有了一点相",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "075",
+   "mood": "narrate",
+   "text": "想象包裹被放稳，旁边还有别家的邮件。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "076",
+   "mood": "narrate",
+   "text": "途中需要用到的车辆与转运场所，会随地",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "077",
+   "mood": "narrate",
+   "text": "对收件人来说，这些动作大都藏在等待里",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "078",
+   "mood": "narrate",
+   "text": "等待并非一段什么都没有的空白。包裹正",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "079",
+   "mood": "reveal",
+   "text": "终于，包裹来到接近农场的邮局。地址中",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "080",
+   "mood": "curious",
+   "text": "路旁的信箱此刻又变得重要。信件与目录",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "081",
+   "mood": "curious",
+   "text": "我们的包裹足够小，能够安稳放入。投递",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "082",
+   "mood": "narrate",
+   "text": "家里的人沿着小径走来，打开信箱，先看",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "083",
+   "mood": "reveal",
+   "text": "拆包时，先把外面的纸放平。手指找到折",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "084",
+   "mood": "narrate",
+   "text": "目录也被拿到桌上，翻到做过记号的地方",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "085",
+   "mood": "narrate",
+   "text": "清点以后，东西都在。合页相配，另装的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "086",
+   "mood": "narrate",
+   "text": "想象家里的人在白日把安装办好。门开合",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "087",
+   "mood": "narrate",
+   "text": "还有外面的包装纸，也已经失去运输时的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "088",
+   "mood": "narrate",
+   "text": "这一次邮购，从看见到取得，并不是一个",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "089",
+   "mood": "curious",
+   "text": "我们还可以把这条路看成几次相互照应的",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "090",
+   "mood": "narrate",
+   "text": "核对到这里已经完成，手中的东西也有了",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "091",
+   "mood": "curious",
+   "text": "商业史的大词，在这里变得很有形。商品",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "092",
+   "mood": "narrate",
+   "text": "等到傍晚，我们重新坐到屋里的桌旁。门",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "093",
+   "mood": "tender",
+   "text": "桌上的目录已经合好。封面靠着平整的桌",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "094",
+   "mood": "tender",
+   "text": "门在原来的地方，已经轻轻合拢。靠近门",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "095",
+   "mood": "fade",
+   "text": "外面的包装纸收好了。折过的地方还留着"
+  },
+  {
+   "id": "096",
+   "mood": "fade",
+   "text": "目录的封面略有起伏，手掌轻轻经过时，"
+  },
+  {
+   "id": "097",
+   "mood": "fade",
+   "text": "屋里的光靠近桌角，停在一小片木纹上。"
+  },
+  {
+   "id": "098",
+   "mood": "fade",
+   "text": "衣袖顺着手腕垂下，布面贴在身旁。行走"
+  },
+  {
+   "id": "099",
+   "mood": "fade",
+   "text": "门边偶尔有一点轻响，随后便静下来。屋"
+  },
+  {
+   "id": "100",
+   "mood": "fade",
+   "text": "书的边缘仍然整齐。靠近光的地方能看见"
+  },
+  {
+   "id": "101",
+   "mood": "fade",
+   "text": "桌面有足够的空处。目录与铅笔隔着一点"
+  },
+  {
+   "id": "102",
+   "mood": "fade",
+   "text": "屋里的暗色慢慢深一些，边缘却更柔和。"
+  },
+  {
+   "id": "103",
+   "mood": "fade",
+   "text": "叠好的纸很轻，轻到不需要再用手压住。"
+  },
+  {
+   "id": "104",
+   "mood": "fade",
+   "text": "书脊靠着桌面，平稳地躺着。上方的封面"
+  },
+  {
+   "id": "105",
+   "mood": "fade",
+   "text": "外面的路已经听不见脚步。风来时，墙外"
+  },
+  {
+   "id": "106",
+   "mood": "fade",
+   "text": "窗边的余光淡下来，照着靠近手边的木纹"
+  },
+  {
+   "id": "107",
+   "mood": "fade",
+   "text": "衣角贴着座位，布面柔软，温度也柔和。"
+  },
+  {
+   "id": "108",
+   "mood": "fade",
+   "text": "那只已经空下来的包裹，留下的纸也都叠"
+  },
+  {
+   "id": "109",
+   "mood": "fade",
+   "text": "目录还在桌上。纸里收着许多形状，此刻"
+  },
+  {
+   "id": "110",
+   "mood": "fade",
+   "text": "门稳稳地关着。白日里轻轻开合过的地方"
+  },
+  {
+   "id": "111",
+   "mood": "fade",
+   "text": "空气从窗旁慢慢经过，碰到衣袖外侧，留"
+  },
+  {
+   "id": "112",
+   "mood": "fade",
+   "text": "桌边的光只剩浅浅的颜色。铅笔的影子淡"
+  },
+  {
+   "id": "113",
+   "mood": "fade",
+   "text": "我们把书留在原处，把纸留在原处。没有"
+  },
+  {
+   "id": "114",
+   "mood": "fade",
+   "text": "稍远的声音来到这里，就散得很开。像风"
+  },
+  {
+   "id": "115",
+   "mood": "fade",
+   "text": "书页挨着书页，轻轻地叠在一起。曾经翻"
+  },
+  {
+   "id": "116",
+   "mood": "fade",
+   "text": "夜色在屋外铺开，慢慢靠近窗边。靠近桌"
+  },
+  {
+   "id": "117",
+   "mood": "fade",
+   "text": "手边的空处一直留着。目录没有占满桌子"
+  },
+  {
+   "id": "118",
+   "mood": "fade",
+   "text": "门口没有新的脚步，桌边没有新的消息。"
+  },
+  {
+   "id": "119",
+   "mood": "fade",
+   "text": "那点余光更淡了，木纹也柔和得不必辨认"
+  },
+  {
+   "id": "120",
+   "mood": "fade",
+   "text": "风轻轻经过屋外，声音像绕过墙角的一道"
+  },
+  {
+   "id": "121",
+   "mood": "fade",
+   "text": "纸的折痕留在纸里，书的轮廓留在桌上。"
+  },
+  {
+   "id": "122",
+   "mood": "fade",
+   "text": "桌角靠外的一面，先前还能看见浅浅的木"
+  },
+  {
+   "id": "123",
+   "mood": "fade",
+   "text": "目录的封边贴着桌面，留出微微的起伏。"
+  },
+  {
+   "id": "124",
+   "mood": "fade",
+   "text": "叠在旁边的包装纸，外面是平缓的折线，"
+  },
+  {
+   "id": "125",
+   "mood": "fade",
+   "text": "门与地面之间的轮廓慢慢淡下。那里没有"
+  },
+  {
+   "id": "126",
+   "mood": "fade",
+   "text": "手腕旁的衣料略微弯起，又顺着身体落下"
+  },
+  {
+   "id": "127",
+   "mood": "fade",
+   "text": "铅笔靠着纸旁，已经不再留下字迹。握过"
+  },
+  {
+   "id": "128",
+   "mood": "fade",
+   "text": "窗外的夜色显得均匀，深一些的地方与浅"
+  },
+  {
+   "id": "129",
+   "mood": "fade",
+   "text": "从门边到桌边，空气静静地铺着。白日走"
+  },
+  {
+   "id": "130",
+   "mood": "fade",
+   "text": "书页最外面的边，曾经被手指轻轻带起，"
+  },
+  {
+   "id": "131",
+   "mood": "fade",
+   "text": "包装纸边上那段绳线很松，绕着原来的弯"
+  },
+  {
+   "id": "132",
+   "mood": "fade",
+   "text": "光从桌面退到更柔和的地方，影子也随之"
+  },
+  {
+   "id": "133",
+   "mood": "fade",
+   "text": "风声又轻了一些。它经过屋外，经过窗旁"
+  },
+  {
+   "id": "134",
+   "mood": "fade",
+   "text": "夜里不再有纸张出发。目录留在桌上，叠"
+  },
+  {
+   "id": "135",
+   "mood": "fade",
+   "text": "靠近座位的地方，衣角垂成自然的弧形。"
+  },
+  {
+   "id": "136",
+   "mood": "fade",
+   "text": "目录贴着桌面，叠好的纸也贴着桌面。它"
+  },
+  {
+   "id": "137",
+   "mood": "fade",
+   "text": "我们停在这里。桌面平稳，门边平稳，手"
+  },
+  {
+   "id": "138",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

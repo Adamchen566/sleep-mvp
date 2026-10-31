@@ -1,0 +1,1103 @@
+{
+ "content_id": "batch50-shuffle-60",
+ "script_sha256": "5c929a259bdb85fc36828d3ba22bfe011544442e7681214d11578d69d3a58772",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "一枚松果、一小片海玻璃和一只空纸匣，",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "fade",
+   "text": "这段声音会带来许多分开的画面。一件小",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "fade",
+   "text": "看得见形状就看形状，只想到一种颜色也",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "fade",
+   "text": "你不必移动身体去触摸这些物件。下面说",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "fade",
+   "text": "有些画面会很清楚，有些只像一小块明暗",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "fade",
+   "text": "先让那几样东西各自停着。松果留在木盘",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "008",
+   "mood": "fade",
+   "text": "一块扁扁的石头停在沙上，表面是灰白色",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "009",
+   "mood": "fade",
+   "text": "木梳横放在布袋旁，梳齿排列整齐。齿尖",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "010",
+   "mood": "fade",
+   "text": "小圆镜翻着面，露出木质背板。背板中央",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "011",
+   "mood": "fade",
+   "text": "浅色卵石搁在木盘中央，旁边没有别的东",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "012",
+   "mood": "fade",
+   "text": "小纸袋鼓起一点，里面装着干燥的种子。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "013",
+   "mood": "fade",
+   "text": "一段干燥的漂流木横在沙滩上，两端都圆",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "014",
+   "mood": "fade",
+   "text": "梧桐叶已经压平，宽大的叶面分出几个角",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "015",
+   "mood": "fade",
+   "text": "浅瓷碟里没有水，底部露出一圈淡色的釉",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "016",
+   "mood": "fade",
+   "text": "石沿的一线青苔顺着阴凉处长着，绿色不",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "017",
+   "mood": "fade",
+   "text": "木桶里没有水，桶底是一圈浅浅的圆。侧",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "018",
+   "mood": "fade",
+   "text": "篮底的柳条从中心交错开去，一道压着一",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "019",
+   "mood": "fade",
+   "text": "一片桦树皮的外侧很浅，横着几道细纹。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "020",
+   "mood": "fade",
+   "text": "一小块蓝布包着方形木块，四角折到背面",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "021",
+   "mood": "fade",
+   "text": "围巾叠在椅背上，一半朝里，一半朝外。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "022",
+   "mood": "fade",
+   "text": "陶扣的表面是温和的褐色，中央开着细孔",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "023",
+   "mood": "fade",
+   "text": "水壶放在托盘里，壶嘴向着空处。把手围",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "024",
+   "mood": "fade",
+   "text": "干燥的海草叶摊在浅盘中，叶身窄而长。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "025",
+   "mood": "fade",
+   "text": "棉帘卷到一半，剩下的布平铺在桌上。两",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "026",
+   "mood": "fade",
+   "text": "石头上覆着一小片苔藓，绿色有深有浅。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "027",
+   "mood": "fade",
+   "text": "陶碗放在编织垫上，碗口比碗底宽。里面",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "028",
+   "mood": "fade",
+   "text": "两只木圈套在一起，中间绷着空白棉布。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "029",
+   "mood": "fade",
+   "text": "棉布的角收在桌边，缝线沿两侧转过来。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "030",
+   "mood": "fade",
+   "text": "空麻布袋叠在架上，粗细不一的线织成纹",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "木船模型放在架上，船底平稳地卡在支座",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "一根短枝分出两个细叉，表皮完整而干燥",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "托碟停在干燥的布面上，边沿有很缓的起",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "浅灰羊毛线松松搭在篮沿，绒毛在光里显",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "一只陶制的小坠子放在布上，没有悬起来",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "036",
+   "mood": "fade",
+   "text": "布袋口已经展开，穿绳的小孔沿边排着。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "037",
+   "mood": "fade",
+   "text": "陶制托盘里没有积水，底部留下淡淡的圆",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "038",
+   "mood": "fade",
+   "text": "两片贝壳相隔很近，一片正着，一片反着",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "039",
+   "mood": "fade",
+   "text": "一片落下的玉兰花瓣停在纸上，中央厚一",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "040",
+   "mood": "fade",
+   "text": "木架的一只脚落在地板接缝旁，底端磨得",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "041",
+   "mood": "fade",
+   "text": "栅栏上的小木扣横着，刚好卡进凹槽。扣",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "042",
+   "mood": "fade",
+   "text": "一个小浮标模型立在平底座上，顶端圆润",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "043",
+   "mood": "fade",
+   "text": "一片叶纹刻在小木片上，纹路很浅。叶柄",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "044",
+   "mood": "fade",
+   "text": "芦苇穗轻轻垂着，细绒聚在穗轴两旁。靠",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "045",
+   "mood": "fade",
+   "text": "灯罩还没有装灯，浅色纸面撑在细骨架上",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "046",
+   "mood": "fade",
+   "text": "厚棉布杯套已经取下来，单独放在桌旁。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "047",
+   "mood": "fade",
+   "text": "方木片的一面平整，另一面留着浅纹。它",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "048",
+   "mood": "fade",
+   "text": "花架上暂时没有花盆，每层木板都擦干净",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "049",
+   "mood": "fade",
+   "text": "小石头的顶面像缓缓鼓起的弧，底面稍平",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "050",
+   "mood": "fade",
+   "text": "木碗架上空出几个浅槽，槽与槽之间留着",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "051",
+   "mood": "fade",
+   "text": "橡子的帽子像一只小碗，扣在光滑的果实",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "052",
+   "mood": "fade",
+   "text": "木线轴立在桌边，上下两头略宽。中间留",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "053",
+   "mood": "fade",
+   "text": "窄布带卷成扁扁的一圈，外侧贴得平整。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "054",
+   "mood": "fade",
+   "text": "纸带绕成一个松松的圆，接头搭在外边。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "055",
+   "mood": "fade",
+   "text": "木门闩平放在支架上，两端都磨得光滑。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "056",
+   "mood": "fade",
+   "text": "浅水停在沙岸边，能看见底下细小的纹路",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "057",
+   "mood": "fade",
+   "text": "窄窄的竹叶斜放在石面上，中央有一道叶",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "058",
+   "mood": "fade",
+   "text": "木环平放在纸上，圆孔中央空空的。内边",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "059",
+   "mood": "fade",
+   "text": "棉布巾对折着，折边朝外，侧面叠出几层",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "060",
+   "mood": "fade",
+   "text": "石碟中间浅浅凹着，外圈边缘很宽。灰色",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "061",
+   "mood": "fade",
+   "text": "木环的内外两圈都磨得圆润，中央空着。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "062",
+   "mood": "fade",
+   "text": "一根干草茎横在石阶上，细小的节间隔开",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "063",
+   "mood": "fade",
+   "text": "浅色螺壳放在干沙上，细纹沿着螺旋转过",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "064",
+   "mood": "fade",
+   "text": "一支干麦穗躺在布面上，籽粒还排得整齐",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "065",
+   "mood": "fade",
+   "text": "毛毡剪成圆片，边缘有细细的绒。它放在",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "066",
+   "mood": "fade",
+   "text": "几片花瓣分散在石面上，边缘薄，中央稍",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "067",
+   "mood": "fade",
+   "text": "遮阳布卷好放在架上，布带绕过中段。两",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "068",
+   "mood": "fade",
+   "text": "书托展开着，上面没有书。两根细支架撑",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "069",
+   "mood": "fade",
+   "text": "圆木片的切面上，有一圈圈浅色纹路。中",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "070",
+   "mood": "fade",
+   "text": "铜碟的颜色已经暗了一点，中央仍有细小",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "071",
+   "mood": "fade",
+   "text": "布片剪成近乎圆形，边缘还没有缝起来。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "072",
+   "mood": "fade",
+   "text": "素纸松松卷起，放在一只长托盘里。纸边",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "073",
+   "mood": "fade",
+   "text": "几根细竹并排站着，用棉绳松紧合适地扎",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "074",
+   "mood": "fade",
+   "text": "水罐的肚子圆圆的，颈部略窄，盖子放稳",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "075",
+   "mood": "fade",
+   "text": "细竹条围成一个小圆架，交接处用棉线扎",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "076",
+   "mood": "fade",
+   "text": "空壳只有指尖大小，浅褐色的纹路绕着中",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "077",
+   "mood": "fade",
+   "text": "毡垫卷成一个宽筒，外面用布带松松系着",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "078",
+   "mood": "fade",
+   "text": "木梭躺在布面上，两头都收成圆缓的尖。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "079",
+   "mood": "fade",
+   "text": "圆盘平放着，盘沿比底部高一点。米白色",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "080",
+   "mood": "fade",
+   "text": "石阶边缘被磨得圆了，灰色表面有细小砂",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "081",
+   "mood": "fade",
+   "text": "帆布的一角压在木板下，厚实的织纹一格",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "082",
+   "mood": "fade",
+   "text": "麻纸的颜色接近米白，细纤维散在纸面里",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "083",
+   "mood": "fade",
+   "text": "一块圆石包在薄布里，布边收在下面。上",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "084",
+   "mood": "fade",
+   "text": "树桩的顶面平平，外缘留着一圈粗树皮。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "085",
+   "mood": "fade",
+   "text": "窗帘折成宽宽的几层，放在干燥的篮子里",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "086",
+   "mood": "fade",
+   "text": "一张厚纸的边正对着光，细细的纤维露出",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "087",
+   "mood": "fade",
+   "text": "浅褐色卵石放在水边，水面刚好碰到它的",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "088",
+   "mood": "fade",
+   "text": "软纸包成一个小方块，折口朝下。上面没",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "089",
+   "mood": "fade",
+   "text": "空豆荚壳已经分开，内壁留下浅浅的圆痕",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "090",
+   "mood": "fade",
+   "text": "竹盘的口沿裹着一圈窄竹条，接缝收在背",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "091",
+   "mood": "fade",
+   "text": "一颗山核桃停在掌心大小的木碟里，壳上",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "092",
+   "mood": "fade",
+   "text": "水边的碎石颜色接近，大小却各不相同。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "093",
+   "mood": "fade",
+   "text": "石杯搁在布垫上，杯壁稍厚，杯底很平。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "094",
+   "mood": "fade",
+   "text": "一小段杉枝横在树桩上，细叶挨得很近。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "095",
+   "mood": "fade",
+   "text": "一段棉绳系成简单的结，绳头分向两边。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "096",
+   "mood": "fade",
+   "text": "裁好的纸样摊在布上，边缘绕成缓缓的曲",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "097",
+   "mood": "fade",
+   "text": "细竹丝绕着浅浅的圆盘，接头藏在盘底。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "098",
+   "mood": "fade",
+   "text": "篮子的编纹很清楚，一条草压住另一条草",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "099",
+   "mood": "fade",
+   "text": "沙上的浅纹一条条弯着，距离不完全相同",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "100",
+   "mood": "fade",
+   "text": "木盘的底很平，四边慢慢收起来。里面没",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "101",
+   "mood": "fade",
+   "text": "一片竹片的边已经磨平，表面带着淡淡的",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "102",
+   "mood": "fade",
+   "text": "托盘的边沿略微向上，四角圆圆的。里面",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "103",
+   "mood": "fade",
+   "text": "茶叶罐已经洗干净，盖子扣在旁边。罐口",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "104",
+   "mood": "fade",
+   "text": "横档接在木架两边，接头收得平整。上面",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "105",
+   "mood": "fade",
+   "text": "空鸟巢留在低枝间，细草绕成浅浅的窝。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "106",
+   "mood": "fade",
+   "text": "一枚旧浮子已经洗净，圆圆的表面留着浅",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "107",
+   "mood": "fade",
+   "text": "一片光滑陶片躺在沙上，外侧带着浅绿的",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "108",
+   "mood": "fade",
+   "text": "小挡块靠在架边，顶面是平的，两侧略微",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "109",
+   "mood": "fade",
+   "text": "几颗陶珠散在浅盘里，表面没有上釉。每",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "110",
+   "mood": "fade",
+   "text": "窗框刷着很浅的颜色，边角露出一点木纹",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "111",
+   "mood": "fade",
+   "text": "小陶托比碗更浅，盘底能看见拉坯的圆纹",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "112",
+   "mood": "fade",
+   "text": "空栗子壳分成两半，放在竹盘中。外面光",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "113",
+   "mood": "fade",
+   "text": "草席的边缝着窄布条，针脚在布上排成细",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "114",
+   "mood": "fade",
+   "text": "干莲蓬的表面朝上，几个圆孔深浅不同。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "115",
+   "mood": "fade",
+   "text": "布卷停在架子最下面，圆口朝向空处。卷",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "116",
+   "mood": "fade",
+   "text": "竹筒竖在木桌上，底部封着，里面是空的",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "117",
+   "mood": "fade",
+   "text": "木柱立在水边，表面的纹路粗细不一。上",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "118",
+   "mood": "fade",
+   "text": "木碗的口沿平整，里面凹成不深的弧。碗",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "119",
+   "mood": "fade",
+   "text": "叶片平铺着，边缘细细的锯齿排到叶尖。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "120",
+   "mood": "fade",
+   "text": "盒盖翻着面，里面没有装饰。四边的木框",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "121",
+   "mood": "fade",
+   "text": "木线轮停在一只浅盘里，圆边比中轴宽。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "122",
+   "mood": "fade",
+   "text": "木格的两片边框叠在一起，格孔大小相同",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "123",
+   "mood": "fade",
+   "text": "栎树叶的边缘有几个圆弧，叶柄很短。叶",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "124",
+   "mood": "fade",
+   "text": "一截棉绳松松盘着，绳股拧得均匀。靠近",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "125",
+   "mood": "fade",
+   "text": "空陶盆的边沿稍厚，外侧略向外翻。浅褐",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "126",
+   "mood": "fade",
+   "text": "银杏叶像一把小扇，叶脉从柄端慢慢散开",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "127",
+   "mood": "fade",
+   "text": "一只竹夹夹在布边，弹簧收在中间。两侧",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "128",
+   "mood": "fade",
+   "text": "纸扇展开一半，放在平桌上。浅色纸面没",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "129",
+   "mood": "fade",
+   "text": "布面铺在平桌上，织线细细地交叉着。靠",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "130",
+   "mood": "fade",
+   "text": "草编垫铺在干燥的地方，草条交错着穿过",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "131",
+   "mood": "fade",
+   "text": "竹篓口大，底小，编好的条纹顺着侧面收",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "132",
+   "mood": "fade",
+   "text": "一块小砖放在院角，表面有浅浅的颗粒。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "133",
+   "mood": "fade",
+   "text": "底板是浅褐色的，边缘能看见纸层。表面",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "134",
+   "mood": "fade",
+   "text": "细藤绕成一个圈，接头藏在内侧。藤皮颜",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "135",
+   "mood": "fade",
+   "text": "方形坐垫平放在木椅上，四角缝得圆润。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "136",
+   "mood": "fade",
+   "text": "木球停在布围成的小圈中，不会滚走。表",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "137",
+   "mood": "fade",
+   "text": "一截细柳枝弯在地面上，颜色偏黄绿。枝",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "138",
+   "mood": "fade",
+   "text": "架子只比毛巾宽一点，横杆干燥。两只支",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "139",
+   "mood": "fade",
+   "text": "一根浅灰羽毛平放在纸上，中间羽轴细而",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "140",
+   "mood": "fade",
+   "text": "一座小木桥模型放在底板上，桥面微微拱",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "141",
+   "mood": "fade",
+   "text": "路面的卵石大小不同，一块挨着一块。缝",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "142",
+   "mood": "fade",
+   "text": "一面小布帆已经折好，折痕宽宽的。帆角",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "143",
+   "mood": "fade",
+   "text": "一小块绒布摊在掌心大的木板上，绒毛朝",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "144",
+   "mood": "fade",
+   "text": "一片掉落的树皮放在地上，外侧粗糙，里",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "145",
+   "mood": "fade",
+   "text": "合起的竹扇躺在纸上，扇骨贴得整齐。扇",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "146",
+   "mood": "fade",
+   "text": "浅色布上留着一排白线，针脚大小接近。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "147",
+   "mood": "fade",
+   "text": "罐盖倒放在软布上，内侧比外侧浅一些。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "148",
+   "mood": "fade",
+   "text": "细沙铺在浅盘里，中间平，边缘略高。几",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "149",
+   "mood": "fade",
+   "text": "玻璃球已经清洗干净，放在软布中央。球",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "150",
+   "mood": "fade",
+   "text": "几粒草籽放在浅碟底部，一粒靠着一粒。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "151",
+   "mood": "fade",
+   "text": "松果的鳞片一层层叠着，靠近顶部的更小",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "152",
+   "mood": "fade",
+   "text": "透明玻璃罐空着，底部比罐壁厚。圆盖放",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "153",
+   "mood": "fade",
+   "text": "一卷细竹席靠在架边，竹片宽窄相近。卷",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "154",
+   "mood": "fade",
+   "text": "小纸匣敞着口，四壁方正，里面是同样的",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "155",
+   "mood": "fade",
+   "text": "低木凳靠在墙边，四条腿稳稳落地。凳面",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "156",
+   "mood": "fade",
+   "text": "一小片海玻璃停在白碟上，边缘没有尖角",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "157",
+   "mood": "fade",
+   "text": "小木块的边角都已磨圆，一面露着横断纹",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "158",
+   "mood": "fade",
+   "text": "细草编成一个松松的小球，草条从不同方",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "159",
+   "mood": "fade",
+   "text": "一块栗木板竖在架旁，木纹像慢慢分开的",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "160",
+   "mood": "fade",
+   "text": "空瓶倒放在布垫上，厚厚的瓶底朝着光。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "161",
+   "mood": "fade",
+   "text": "杯垫像一小片平整石板，浅灰里有细细的",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "162",
+   "mood": "fade",
+   "text": "小木勺搁在布巾上，勺面凹成浅浅的弧。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "163",
+   "mood": "fade",
+   "text": "木扣平放着，中央穿了两只小孔。浅色的",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "164",
+   "mood": "fade",
+   "text": "桌垫的角折出一个小弯，背面颜色更浅。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "165",
+   "mood": "fade",
+   "text": "盒身用细藤编好，里面铺着浅色棉布。盖",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "166",
+   "mood": "fade",
+   "text": "一片薄荷叶放在白碟里，叶缘细细起伏。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "167",
+   "mood": "fade",
+   "text": "木桨柄靠在墙边，握过的地方细而光滑。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "168",
+   "mood": "fade",
+   "text": "蓝布巾搭在篮沿，折口松松的。向着光的",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "169",
+   "mood": "fade",
+   "text": "两片薄薄的翅连在一起，中间微微弯着。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "170",
+   "mood": "fade",
+   "text": "一粒包着布的纽扣停在碟子里，正面微微",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "171",
+   "mood": "fade",
+   "text": "一小团干净棉花放在纸上，边缘松松的。",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "172",
+   "mood": "fade",
+   "text": "小石磨上下叠着，侧面的纹理很浅。木柄",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "173",
+   "mood": "fade",
+   "text": "一滴水停在叶面中央，形状圆圆的。透过",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "174",
+   "mood": "fade",
+   "text": "几粒细碎贝壳混在沙里，有白的，也有浅",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "175",
+   "mood": "fade",
+   "text": "干叶的一侧卷起，另一侧仍贴着地面。卷",
+   "pause_after_s": 11.02
+  },
+  {
+   "id": "176",
+   "mood": "fade",
+   "text": "画面可以慢慢淡下来。"
+  },
+  {
+   "id": "177",
+   "mood": "fade",
+   "text": "纸面不再需要看清。布边不再需要分辨。"
+  },
+  {
+   "id": "178",
+   "mood": "fade",
+   "text": "木头上那一点浅色，停在原处。"
+  },
+  {
+   "id": "179",
+   "mood": "fade",
+   "text": "没有东西需要追上，也没有哪一个名称，"
+  },
+  {
+   "id": "180",
+   "mood": "fade",
+   "text": "已经模糊的轮廓，就让它模糊。"
+  },
+  {
+   "id": "181",
+   "mood": "fade",
+   "text": "这里只留着一点明暗，和句子之间的空处"
+  },
+  {
+   "id": "182",
+   "mood": "fade",
+   "text": "眼睛可以继续合着。身体保持舒服的样子"
+  },
+  {
+   "id": "183",
+   "mood": "fade",
+   "text": "声音慢慢停下来。"
+  },
+  {
+   "id": "184",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

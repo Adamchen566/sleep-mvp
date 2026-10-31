@@ -1,0 +1,91 @@
+[
+  {
+    "content_id": "batch50-philosophy-15",
+    "title": "庄子树下的一段闲谈",
+    "kind": "lecture",
+    "field": "philosophy",
+    "field_label": "B 哲学、宗教",
+    "clc": "B",
+    "clc_name": "哲学、宗教",
+    "target_minutes": 15,
+    "script_path": "scripts/B-哲学宗教/batch50-philosophy-15.txt",
+    "facts_path": "scripts/B-哲学宗教/batch50-philosophy-15.facts.md",
+    "han_chars": 2808,
+    "estimated_minutes": 15.1,
+    "estimate_note": "按正文汉字数除以整体约186汉字/分粗估；不含结构标记。渐弱按制作规范增加停顿，以未来TTS实测为准。",
+    "hook_first_sentence": "路旁那棵枝干弯曲的大树，因为做不成木料，留住了一片可以躺下的阴凉。",
+    "tags": [
+      "庄子",
+      "寓言",
+      "思想史",
+      "树下闲谈",
+      "平静"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://zh.wikisource.org/wiki/莊子/逍遙遊",
+      "https://zh.wikisource.org/wiki/莊子/人間世",
+      "https://zh.wikisource.org/wiki/莊子/秋水"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创撰写，2026-10-31；本轮检索并实际打开所列来源，按humanizer-zh规范通读；待人工事实核查与试听。",
+    "sha256": "1bc169f74b29321a0325bc899ea40edef499383a8f3934ed8857bfbe9fb451ee",
+    "phase_han_chars": {
+      "入场": 269,
+      "主体": 1868,
+      "渐弱": 671
+    },
+    "fade_han_share": 0.239,
+    "human_reviewer": null,
+    "human_review_date": null
+  },
+  {
+    "content_id": "batch50-philosophy-60",
+    "title": "古希腊柱廊里的一天",
+    "kind": "lecture",
+    "field": "philosophy",
+    "field_label": "B 哲学、宗教",
+    "clc": "B",
+    "clc_name": "哲学、宗教",
+    "target_minutes": 60,
+    "script_path": "scripts/B-哲学宗教/batch50-philosophy-60.txt",
+    "facts_path": "scripts/B-哲学宗教/batch50-philosophy-60.facts.md",
+    "han_chars": 10971,
+    "estimated_minutes": 58.98,
+    "estimate_note": "按正文汉字数除以整体约186汉字/分粗估；不含结构标记。渐弱按制作规范增加停顿，以未来TTS实测为准。",
+    "hook_first_sentence": "古希腊有一派哲学，把一段遮雨的柱廊留在了自己的名字里。",
+    "tags": [
+      "古希腊",
+      "柱廊",
+      "古代文本",
+      "思想史",
+      "平静"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www.ascsa.edu.gr/events/details/live-from-the-agora-the-royal-stoa",
+      "https://classics.mit.edu/Plato/euthyfro.html",
+      "https://classics.mit.edu/Plato/phaedrus.html",
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/7/Zeno%2A.html",
+      "https://www.ascsa.edu.gr/uploads/media/hesperia/25068038.pdf"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创撰写，2026-10-31；本轮检索并实际打开所列来源，按humanizer-zh规范通读；待人工事实核查与试听。",
+    "sha256": "9de02a63f678aa0a150778d7113eb48bc91efc289b9e32cedfe7d6a0dbdf5e60",
+    "phase_han_chars": {
+      "入场": 481,
+      "主体": 7733,
+      "渐弱": 2762
+    },
+    "fade_han_share": 0.2516,
+    "human_reviewer": null,
+    "human_review_date": null,
+    "editorial_note": "主代理复核首句具体性与正文中的写作过程残留"
+  }
+]

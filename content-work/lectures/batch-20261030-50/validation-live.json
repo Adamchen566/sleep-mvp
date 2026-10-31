@@ -1,0 +1,233 @@
+{
+  "finished_fields": 21,
+  "short_scripts": 21,
+  "completed_long_scripts": 10,
+  "scripts": 31,
+  "han_chars_total": 163675,
+  "missing_fields": [
+    "technology",
+    "transport",
+    "aerospace",
+    "journey"
+  ],
+  "failed": [],
+  "rows": [
+    {
+      "id": "batch50-philosophy-15",
+      "field": "philosophy",
+      "target_minutes": 15,
+      "han_chars": 2808,
+      "issues": []
+    },
+    {
+      "id": "batch50-philosophy-60",
+      "field": "philosophy",
+      "target_minutes": 60,
+      "han_chars": 10971,
+      "issues": []
+    },
+    {
+      "id": "batch50-economy-15",
+      "field": "economy",
+      "target_minutes": 15,
+      "han_chars": 2799,
+      "issues": []
+    },
+    {
+      "id": "batch50-economy-60",
+      "field": "economy",
+      "target_minutes": 60,
+      "han_chars": 11023,
+      "issues": []
+    },
+    {
+      "id": "batch50-business-15",
+      "field": "business",
+      "target_minutes": 15,
+      "han_chars": 2759,
+      "issues": []
+    },
+    {
+      "id": "batch50-business-60",
+      "field": "business",
+      "target_minutes": 60,
+      "han_chars": 11013,
+      "issues": []
+    },
+    {
+      "id": "batch50-sports-15",
+      "field": "sports",
+      "target_minutes": 15,
+      "han_chars": 2801,
+      "issues": []
+    },
+    {
+      "id": "batch50-sports-60",
+      "field": "sports",
+      "target_minutes": 60,
+      "han_chars": 11010,
+      "issues": []
+    },
+    {
+      "id": "batch50-culture-15",
+      "field": "culture",
+      "target_minutes": 15,
+      "han_chars": 2805,
+      "issues": []
+    },
+    {
+      "id": "batch50-culture-60",
+      "field": "culture",
+      "target_minutes": 60,
+      "han_chars": 11003,
+      "issues": []
+    },
+    {
+      "id": "batch50-language-15",
+      "field": "language",
+      "target_minutes": 15,
+      "han_chars": 2772,
+      "issues": []
+    },
+    {
+      "id": "batch50-poetry-15",
+      "field": "poetry",
+      "target_minutes": 15,
+      "han_chars": 2799,
+      "issues": []
+    },
+    {
+      "id": "batch50-mystery-15",
+      "field": "mystery",
+      "target_minutes": 15,
+      "han_chars": 2761,
+      "issues": []
+    },
+    {
+      "id": "batch50-mystery-60",
+      "field": "mystery",
+      "target_minutes": 60,
+      "han_chars": 10937,
+      "issues": []
+    },
+    {
+      "id": "batch50-folklore-15",
+      "field": "folklore",
+      "target_minutes": 15,
+      "han_chars": 2815,
+      "issues": []
+    },
+    {
+      "id": "batch50-folklore-60",
+      "field": "folklore",
+      "target_minutes": 60,
+      "han_chars": 11021,
+      "issues": []
+    },
+    {
+      "id": "batch50-scifi-15",
+      "field": "scifi",
+      "target_minutes": 15,
+      "han_chars": 2813,
+      "issues": []
+    },
+    {
+      "id": "batch50-healing-15",
+      "field": "healing",
+      "target_minutes": 15,
+      "han_chars": 2807,
+      "issues": []
+    },
+    {
+      "id": "batch50-art-15",
+      "field": "art",
+      "target_minutes": 15,
+      "han_chars": 2769,
+      "issues": []
+    },
+    {
+      "id": "batch50-art-60",
+      "field": "art",
+      "target_minutes": 60,
+      "han_chars": 10983,
+      "issues": []
+    },
+    {
+      "id": "batch50-history-15",
+      "field": "history",
+      "target_minutes": 15,
+      "han_chars": 2796,
+      "issues": []
+    },
+    {
+      "id": "batch50-geography-15",
+      "field": "geography",
+      "target_minutes": 15,
+      "han_chars": 2802,
+      "issues": []
+    },
+    {
+      "id": "batch50-science-15",
+      "field": "science",
+      "target_minutes": 15,
+      "han_chars": 2812,
+      "issues": []
+    },
+    {
+      "id": "batch50-astronomy-15",
+      "field": "astronomy",
+      "target_minutes": 15,
+      "han_chars": 2763,
+      "issues": []
+    },
+    {
+      "id": "batch50-biology-15",
+      "field": "biology",
+      "target_minutes": 15,
+      "han_chars": 2797,
+      "issues": []
+    },
+    {
+      "id": "batch50-health-15",
+      "field": "health",
+      "target_minutes": 15,
+      "han_chars": 2815,
+      "issues": []
+    },
+    {
+      "id": "batch50-agriculture-15",
+      "field": "agriculture",
+      "target_minutes": 15,
+      "han_chars": 2796,
+      "issues": []
+    },
+    {
+      "id": "batch50-shuffle-15",
+      "field": "shuffle",
+      "target_minutes": 15,
+      "han_chars": 1965,
+      "issues": []
+    },
+    {
+      "id": "batch50-shuffle-60",
+      "field": "shuffle",
+      "target_minutes": 60,
+      "han_chars": 6933,
+      "issues": []
+    },
+    {
+      "id": "batch50-bulletin-15",
+      "field": "bulletin",
+      "target_minutes": 15,
+      "han_chars": 2780,
+      "issues": []
+    },
+    {
+      "id": "batch50-bulletin-60",
+      "field": "bulletin",
+      "target_minutes": 60,
+      "han_chars": 10947,
+      "issues": []
+    }
+  ]
+}

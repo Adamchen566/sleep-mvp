@@ -1,0 +1,91 @@
+{
+ "content_id": "knowledge-history-02",
+ "script_sha256": "4f5382516b40cf1ac76258675bc95d6099c55ac18fc7450046889eb1015b54e9",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "002",
+   "mood": "hook",
+   "text": "一件旧书有时会把重要的信息放在最后。",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "在英国图书馆收藏、国际敦煌项目介绍的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "这件印本并不是今天常见的装订册子，而",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "reveal",
+   "text": "卷末的题记提到王玠，以及为父母敬造、",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "它经常被称为现存最早有明确纪年的完整",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "因此，这件印本的年代，并不等于印刷术",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "卷轴与敦煌莫高窟的藏经洞有关。那里保",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "009",
+   "mood": "curious",
+   "text": "这里不展开发现、流散和收藏过程中的复",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "我们也不需要为没有记载的部分补上确定",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "如果有人在今天的一本书后面写下印制日",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "012",
+   "mood": "tender",
+   "text": "这段说明是在介绍阅读史料的一种态度，",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "013",
+   "mood": "tender",
+   "text": "给结论留出边界，也给后来新的发现留下",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "014",
+   "mood": "fade",
+   "text": "可以想象一卷纸被慢慢展开，最后又妥帖"
+  }
+ ]
+}

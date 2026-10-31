@@ -1,0 +1,401 @@
+{
+ "updated": "2026-10-31",
+ "note": "按内容分配声音。tts_qwen.py batch 按这个顺序配音（短的在前）。tense=可用紧张语气；style=calm 故意不带情绪。",
+ "items": [
+  {
+   "script": "scripts/fiction/fiction-daily-01.txt",
+   "han": 1029,
+   "voices": "老奶奶音",
+   "why": "老人和旧食谱，奶奶讲最贴"
+  },
+  {
+   "script": "scripts/fiction/fiction-daily-02.txt",
+   "han": 1081,
+   "voices": "甜妹音",
+   "why": "末班车和薄荷，轻盈日常"
+  },
+  {
+   "script": "scripts/fiction/fiction-suspense-01.txt",
+   "han": 1111,
+   "voices": "御姐音",
+   "why": "悬疑，沉稳又有悬念",
+   "tense": true
+  },
+  {
+   "script": "scripts/fiction/fiction-horror-01.txt",
+   "han": 1115,
+   "voices": "御姐音",
+   "why": "恐怖，靠沉稳压住场",
+   "tense": true
+  },
+  {
+   "script": "scripts/fiction/fiction-horror-02.txt",
+   "han": 1129,
+   "voices": "青年音",
+   "why": "海边旅店值班员，年轻视角",
+   "tense": true
+  },
+  {
+   "script": "scripts/fiction/fiction-suspense-02.txt",
+   "han": 1136,
+   "voices": "御姐音",
+   "why": "悬疑，沉稳又有悬念",
+   "tense": true
+  },
+  {
+   "script": "scripts/knowledge/knowledge-history-01.txt",
+   "han": 1144,
+   "voices": "老教授音",
+   "why": "历史话题，长辈讲古"
+  },
+  {
+   "script": "scripts/knowledge/knowledge-science-02.txt",
+   "han": 1148,
+   "voices": "老教授音",
+   "why": "科学话题，博学长者"
+  },
+  {
+   "script": "scripts/knowledge/knowledge-history-02.txt",
+   "han": 1153,
+   "voices": "老教授音",
+   "why": "历史话题，长辈讲古"
+  },
+  {
+   "script": "scripts/knowledge/knowledge-science-01.txt",
+   "han": 1163,
+   "voices": "老教授音",
+   "why": "科学话题，博学长者"
+  },
+  {
+   "script": "scripts/knowledge/knowledge-technology-01.txt",
+   "han": 1174,
+   "voices": "青年音",
+   "why": "科技话题，年轻、清爽的讲述"
+  },
+  {
+   "script": "scripts/knowledge/knowledge-business-01.txt",
+   "han": 1175,
+   "voices": "御姐音",
+   "why": "商业话题，成熟可靠"
+  },
+  {
+   "script": "scripts/knowledge/knowledge-business-02.txt",
+   "han": 1186,
+   "voices": "御姐音",
+   "why": "商业话题，成熟可靠"
+  },
+  {
+   "script": "scripts/knowledge/knowledge-economy-01.txt",
+   "han": 1193,
+   "voices": "御姐音",
+   "why": "经济话题，成熟可靠"
+  },
+  {
+   "script": "scripts/knowledge/knowledge-economy-02.txt",
+   "han": 1227,
+   "voices": "御姐音",
+   "why": "经济话题，成熟可靠"
+  },
+  {
+   "script": "scripts/knowledge/knowledge-technology-02.txt",
+   "han": 1240,
+   "voices": "青年音",
+   "why": "科技话题，年轻、清爽的讲述"
+  },
+  {
+   "script": "lectures/scripts/G-文化教育/dialogue-debate-books-01.txt",
+   "han": 1668,
+   "voices": {
+    "甲": "甜妹音",
+    "乙": "青年音"
+   },
+   "why": "两个朋友斗嘴，一男一女、年纪相仿"
+  },
+  {
+   "script": "lectures/scripts/U-交通/dialogue-interview-lighthouse-01.txt",
+   "han": 1739,
+   "voices": {
+    "主持": "甜妹音",
+    "嘉宾": "老教授音"
+   },
+   "why": "年轻主持和老守塔人"
+  },
+  {
+   "script": "lectures/scripts/Z-特色/认知洗牌/batch50-shuffle-15.txt",
+   "han": 1971,
+   "voices": "甜妹音",
+   "why": "认知洗牌，故意不带情绪，保留画面留白",
+   "style": "calm"
+  },
+  {
+   "script": "lectures/scripts/Z-特色/慢旅行/journey-snowfield-train-01.txt",
+   "han": 2185,
+   "voices": "甜妹音",
+   "why": "第二人称陪伴式旅行"
+  },
+  {
+   "script": "lectures/scripts/I-文学/悬疑/story-mystery-bookshop-letter-01.txt",
+   "han": 2223,
+   "voices": "御姐音",
+   "why": "温和悬疑，已配并经用户认可"
+  },
+  {
+   "script": "lectures/scripts/I-文学/怪谈/story-folklore-oldhouse-piano-01.txt",
+   "han": 2228,
+   "voices": "老奶奶音",
+   "why": "老宅旧事，像老人讲古",
+   "tense": true
+  },
+  {
+   "script": "lectures/scripts/I-文学/悬疑/story-mystery-snow-watch-01.txt",
+   "han": 2237,
+   "voices": "御姐音",
+   "why": "雪夜山庄悬疑",
+   "tense": true
+  },
+  {
+   "script": "lectures/scripts/I-文学/治愈/story-healing-snow-bakery-01.txt",
+   "han": 2247,
+   "voices": "老奶奶音",
+   "why": "治愈童话感，奶奶讲最暖"
+  },
+  {
+   "script": "lectures/scripts/I-文学/科幻/story-scifi-moonspring-01.txt",
+   "han": 2247,
+   "voices": "甜妹音",
+   "why": "用户已认可的轻盈科幻日常"
+  },
+  {
+   "script": "lectures/scripts/I-文学/科幻/story-scifi-cargo-night-01.txt",
+   "han": 2262,
+   "voices": "青年音",
+   "why": "年轻夜班船员的安静故事"
+  },
+  {
+   "script": "lectures/scripts/K-历史/lecture-history-textile-01.txt",
+   "han": 2698,
+   "voices": "御姐音",
+   "why": "产业史，偏经济，清晰可靠"
+  },
+  {
+   "script": "lectures/scripts/B-哲学宗教/lecture-history-buddhism-01.txt",
+   "han": 2721,
+   "voices": "老教授音",
+   "why": "宗教史，长者讲述"
+  },
+  {
+   "script": "lectures/scripts/F-商业/batch50-business-15.txt",
+   "han": 2765,
+   "voices": "御姐音",
+   "why": "商业史"
+  },
+  {
+   "script": "lectures/scripts/I-文学/悬疑/batch50-mystery-15.txt",
+   "han": 2767,
+   "voices": "御姐音",
+   "why": "悬疑",
+   "tense": true
+  },
+  {
+   "script": "lectures/scripts/P-天文地球/batch50-astronomy-15.txt",
+   "han": 2769,
+   "voices": "甜妹音",
+   "why": "月亮，轻柔"
+  },
+  {
+   "script": "lectures/scripts/K-历史/lecture-history-silkroad-01.txt",
+   "han": 2770,
+   "voices": "老教授音",
+   "why": "丝路历史，长者讲述"
+  },
+  {
+   "script": "lectures/scripts/J-艺术/batch50-art-15.txt",
+   "han": 2775,
+   "voices": "甜妹音",
+   "why": "园林和画，柔和"
+  },
+  {
+   "script": "lectures/scripts/H-语言文字/batch50-language-15.txt",
+   "han": 2778,
+   "voices": "老教授音",
+   "why": "字典和文字，老学者讲最贴"
+  },
+  {
+   "script": "lectures/scripts/Z-特色/夜间播报/batch50-bulletin-15.txt",
+   "han": 2786,
+   "voices": "青年音",
+   "why": "夜间值守播报，像电台男主播"
+  },
+  {
+   "script": "lectures/scripts/K-历史/batch50-history-15.txt",
+   "han": 2802,
+   "voices": "老教授音",
+   "why": "历史，长者讲述"
+  },
+  {
+   "script": "lectures/scripts/S-农业/batch50-agriculture-15.txt",
+   "han": 2802,
+   "voices": "老教授音",
+   "why": "茶叶农事，长者讲述"
+  },
+  {
+   "script": "lectures/scripts/Q-生物/batch50-biology-15.txt",
+   "han": 2803,
+   "voices": "甜妹音",
+   "why": "树和春天，轻柔"
+  },
+  {
+   "script": "lectures/scripts/F-经济/batch50-economy-15.txt",
+   "han": 2805,
+   "voices": "御姐音",
+   "why": "经济史"
+  },
+  {
+   "script": "lectures/scripts/I-文学/诗文/batch50-poetry-15.txt",
+   "han": 2805,
+   "voices": "老奶奶音",
+   "why": "唐诗慢读，老人家念诗有味道"
+  },
+  {
+   "script": "lectures/scripts/G-体育/batch50-sports-15.txt",
+   "han": 2807,
+   "voices": "青年音",
+   "why": "运动场馆慢行，年轻有活力"
+  },
+  {
+   "script": "lectures/scripts/K9-地理/batch50-geography-15.txt",
+   "han": 2808,
+   "voices": "青年音",
+   "why": "河流地理，清爽的讲述"
+  },
+  {
+   "script": "lectures/scripts/G-文化教育/batch50-culture-15.txt",
+   "han": 2811,
+   "voices": "甜妹音",
+   "why": "图书馆和借书卡，亲切"
+  },
+  {
+   "script": "lectures/scripts/I-文学/治愈/batch50-healing-15.txt",
+   "han": 2813,
+   "voices": "老奶奶音",
+   "why": "治愈故事，奶奶讲最暖"
+  },
+  {
+   "script": "lectures/scripts/B-哲学宗教/batch50-philosophy-15.txt",
+   "han": 2814,
+   "voices": "老教授音",
+   "why": "哲学，长者闲谈"
+  },
+  {
+   "script": "lectures/scripts/N-数理/batch50-science-15.txt",
+   "han": 2818,
+   "voices": "青年音",
+   "why": "自然科学，清爽的讲述"
+  },
+  {
+   "script": "lectures/scripts/I-文学/科幻/batch50-scifi-15.txt",
+   "han": 2819,
+   "voices": "甜妹音",
+   "why": "轻盈的科幻想象"
+  },
+  {
+   "script": "lectures/scripts/I-文学/怪谈/batch50-folklore-15.txt",
+   "han": 2821,
+   "voices": "青年音",
+   "why": "雨夜末班车怪谈，年轻视角",
+   "tense": true
+  },
+  {
+   "script": "lectures/scripts/R-医药卫生/batch50-health-15.txt",
+   "han": 2821,
+   "voices": "御姐音",
+   "why": "睡眠健康，成熟可靠"
+  },
+  {
+   "script": "lectures/scripts/I-文学/怪谈/story-folklore-inn-room13-01.txt",
+   "han": 4878,
+   "voices": "青年音",
+   "why": "主角是年轻男住客；甜妹音不适合怪谈",
+   "tense": true
+  },
+  {
+   "script": "lectures/scripts/I-文学/悬疑/story-mystery-lighthouse-log-01.txt",
+   "han": 5184,
+   "voices": "御姐音",
+   "why": "长篇悬疑，主角是接班的女守塔人",
+   "tense": true
+  },
+  {
+   "script": "lectures/scripts/G-文化教育/dialogue-life-librarian-canal-01.txt",
+   "han": 6401,
+   "voices": {
+    "主持": "甜妹音",
+    "嘉宾": "老奶奶音"
+   },
+   "why": "年轻主持和退休的老馆员"
+  },
+  {
+   "script": "lectures/scripts/Z-特色/认知洗牌/batch50-shuffle-60.txt",
+   "han": 6939,
+   "voices": "甜妹音",
+   "why": "认知洗牌，故意不带情绪，保留画面留白",
+   "style": "calm"
+  },
+  {
+   "script": "lectures/scripts/I-文学/悬疑/batch50-mystery-60.txt",
+   "han": 10943,
+   "voices": "御姐音",
+   "why": "悬疑",
+   "tense": true
+  },
+  {
+   "script": "lectures/scripts/Z-特色/夜间播报/batch50-bulletin-60.txt",
+   "han": 10953,
+   "voices": "青年音",
+   "why": "夜间值守播报，像电台男主播"
+  },
+  {
+   "script": "lectures/scripts/B-哲学宗教/batch50-philosophy-60.txt",
+   "han": 10977,
+   "voices": "老教授音",
+   "why": "哲学，长者闲谈"
+  },
+  {
+   "script": "lectures/scripts/J-艺术/batch50-art-60.txt",
+   "han": 10989,
+   "voices": "甜妹音",
+   "why": "山水长卷，柔和"
+  },
+  {
+   "script": "lectures/scripts/G-文化教育/batch50-culture-60.txt",
+   "han": 11009,
+   "voices": "甜妹音",
+   "why": "图书馆长篇，亲切"
+  },
+  {
+   "script": "lectures/scripts/G-体育/batch50-sports-60.txt",
+   "han": 11016,
+   "voices": "青年音",
+   "why": "运动场馆慢行，年轻有活力"
+  },
+  {
+   "script": "lectures/scripts/F-商业/batch50-business-60.txt",
+   "han": 11019,
+   "voices": "御姐音",
+   "why": "商业史"
+  },
+  {
+   "script": "lectures/scripts/I-文学/怪谈/batch50-folklore-60.txt",
+   "han": 11027,
+   "voices": "御姐音",
+   "why": "长篇怪谈，靠沉稳压住场",
+   "tense": true
+  },
+  {
+   "script": "lectures/scripts/F-经济/batch50-economy-60.txt",
+   "han": 11029,
+   "voices": "御姐音",
+   "why": "经济史"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "content_id": "fiction-horror-02",
+ "script_sha256": "26b2992d6b721acaafaa08f016f83092295c77b5c81aa8efb9e82f1c348cfba0",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "七号房整夜没人进去，天亮后，桌上的干",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "海边旅店的七号房一直空着。家具完好，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "tense",
+   "text": "新来的值班员叶青第一次注意到异样，是",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "005",
+   "mood": "tense",
+   "text": "第二天，湿印又出现了。它不在杯底下面",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "叶青把事情告诉老板。老板没有显得惊讶",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "雾越来越浓的那晚，旅店只住着两个人，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "curious",
+   "text": "她没有上楼，而是在值班室坐下，打开当",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "curious",
+   "text": "天亮以后，七号房的椅子果然离开桌边一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "老板把船票收进一个信封，说这样的票出",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "后来连着晴了许多天。七号房的桌面始终",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "入冬前，海上又起了一场雾。叶青在楼下",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "reveal",
+   "text": "旅店还有一本更早的值班册，纸边已经起",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "014",
+   "mood": "tender",
+   "text": "白天的七号房其实很普通。海鸟从窗外经",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "015",
+   "mood": "tender",
+   "text": "有一天，老板拿来一块新的杯垫，摆上去",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "016",
+   "mood": "fade",
+   "text": "第二天清晨，雾散了。她去开窗，发现桌"
+  }
+ ]
+}

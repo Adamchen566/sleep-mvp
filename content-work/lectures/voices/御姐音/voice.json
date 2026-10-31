@@ -82,5 +82,18 @@
   "B": "candidates-r1/cand-03.wav",
   "C": "candidates-r2/cand-06.wav",
   "D": "candidates-r1/cand-01.wav"
+ },
+ "mood_voice": {
+  "persona": "三十岁左右的女性，一位声音好听、很会讲故事的姐姐。声音温暖醇和，音调中等，吐字清楚，成熟从容。她",
+  "tail": "不要低沉，不要沙哑，不要气泡音，不要性感，不要撒娇，不要造作。",
+  "seed": 20261239,
+  "guard": {
+   "f0_p5_min_hz": 100,
+   "f0_median_hz": [
+    140,
+    300
+   ],
+   "min_cpm": 100
+  }
  }
 }

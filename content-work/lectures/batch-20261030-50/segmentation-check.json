@@ -1,0 +1,142 @@
+[
+  {
+    "id": "batch50-philosophy-15",
+    "segments": 36,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-philosophy-60",
+    "segments": 137,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-economy-15",
+    "segments": 38,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-economy-60",
+    "segments": 147,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-business-15",
+    "segments": 36,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-business-60",
+    "segments": 138,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-sports-15",
+    "segments": 36,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-sports-60",
+    "segments": 129,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-culture-15",
+    "segments": 36,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-culture-60",
+    "segments": 140,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-language-15",
+    "segments": 35,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-poetry-15",
+    "segments": 67,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-mystery-15",
+    "segments": 50,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-mystery-60",
+    "segments": 163,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-folklore-15",
+    "segments": 46,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-folklore-60",
+    "segments": 169,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-scifi-15",
+    "segments": 45,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-healing-15",
+    "segments": 47,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-art-15",
+    "segments": 35,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-art-60",
+    "segments": 130,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-history-15",
+    "segments": 34,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-geography-15",
+    "segments": 35,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-science-15",
+    "segments": 34,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-astronomy-15",
+    "segments": 34,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-shuffle-15",
+    "segments": 51,
+    "additional_timing_required": true
+  },
+  {
+    "id": "batch50-shuffle-60",
+    "segments": 184,
+    "additional_timing_required": true
+  },
+  {
+    "id": "batch50-bulletin-15",
+    "segments": 44,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-bulletin-60",
+    "segments": 174,
+    "additional_timing_required": false
+  }
+]

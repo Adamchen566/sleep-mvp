@@ -1,0 +1,35 @@
+[
+  {
+    "content_id": "batch50-healing-15",
+    "title": "云上邮局的一封慢信",
+    "kind": "story",
+    "field": "healing",
+    "field_label": "I 奇幻与治愈",
+    "clc": "I",
+    "clc_name": "文学",
+    "genre": "治愈",
+    "target_minutes": 15,
+    "script_path": "scripts/I-文学/治愈/batch50-healing-15.txt",
+    "review_path": "scripts/I-文学/治愈/batch50-healing-15.review.md",
+    "han_chars": 2807,
+    "estimated_minutes": 15.09,
+    "estimate_note": "按正文汉字数／186粗估；渐弱约四分之一，拟用较多停顿；未配音，实际时长待合成测量。",
+    "hook_first_sentence": "那封在云上邮局歇了很久的信，信封里装着一小块晚霞。",
+    "tags": [
+      "治愈",
+      "原创虚构",
+      "奇幻",
+      "云上邮局",
+      "慢信",
+      "晚霞"
+    ],
+    "stimulation": 1,
+    "source_urls": [],
+    "status": "draft_awaiting_editorial_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）撰写，2026-10-31；原创虚构；按 Humanizer-zh 自检，待人工编辑审阅",
+    "sha256": "68e3ecad861781bd047ee10a36ea24dc74fed31c994df036d70f8204722d2b2d"
+  }
+]

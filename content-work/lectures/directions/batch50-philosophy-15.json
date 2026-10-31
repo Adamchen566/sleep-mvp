@@ -1,0 +1,214 @@
+{
+ "content_id": "batch50-philosophy-15",
+ "script_sha256": "1bc169f74b29321a0325bc899ea40edef499383a8f3934ed8857bfbe9fb451ee",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "路旁那棵枝干弯曲的大树，因为做不成木",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，声音由人工智",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "今晚读到的树，长在《庄子》的寓言里。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "想象一条宽窄不齐的土路。树根在路边露",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "curious",
+   "text": "《逍遥游》里，惠子向庄子说起自己的一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "庄子的回答没有把弯曲的枝干说成笔直，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "tender",
+   "text": "这段寓言可以这样读：惠子衡量的是树能",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "可以想象，木匠手边有一条用来取直的墨",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "curious",
+   "text": "树的故事还有另一个版本。《人间世》写",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "接下来，寓言让树进入木匠的梦，自己开",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "讲述者给了树一个发言的位置，让被衡量",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "curious",
+   "text": "两篇里的树不能简单当作同一棵。《逍遥",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "curious",
+   "text": "我们可以在想象中停在那条路边。弟子先",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "如果只听见“无用”两个字，容易以为书",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "curious",
+   "text": "《庄子》也常常把交谈放在途中。《秋水",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "tender",
+   "text": "关于这场问答，可以有不同的解释。今晚",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "017",
+   "mood": "curious",
+   "text": "想象桥下有一片明暗交错的水。鱼游过去",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "树下的交谈和桥上的交谈，都借了一个可",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "这些片段属于传世《庄子》的文本。讲到",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "tender",
+   "text": "再听这些段落里的动词，也能听见各自的",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "021",
+   "mood": "reveal",
+   "text": "梦中的树尤其适合慢慢读。开头它只是路",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "桥上的问答则把词语轻轻转动。日常说“",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "书里的道路把这些段落隔开，也把它们轻",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "reveal",
+   "text": "现在回到开头的树。没有人把它改造成更",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "025",
+   "mood": "tender",
+   "text": "我们把书轻轻合上，手指离开页边。想象",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "026",
+   "mood": "tender",
+   "text": "不必再去量树干。手边空着，身边也空着",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "027",
+   "mood": "fade",
+   "text": "风从枝叶间过去，先是轻轻的摩擦声，随"
+  },
+  {
+   "id": "028",
+   "mood": "fade",
+   "text": "远处的路转到树后。经过的人已经走远，"
+  },
+  {
+   "id": "029",
+   "mood": "fade",
+   "text": "叶子有时翻过来，叶背接到一点光。过一"
+  },
+  {
+   "id": "030",
+   "mood": "fade",
+   "text": "书放在旁边，封面平着，页角也平着。没"
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "那片树影慢慢铺开，路边的小石子落在影"
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "我们也停在这里。不再辨认枝叶，不再追"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "靠近树根的地方，落着已经卷起的叶片。"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "暗处的颜色渐渐相近。树身与身后的阴影"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "声音也近了，轻了。衣角挨着身旁，书脊"
+  },
+  {
+   "id": "036",
+   "mood": "fade",
+   "text": "树还在，阴凉还在。叶子轻轻相触，又轻"
+  }
+ ]
+}

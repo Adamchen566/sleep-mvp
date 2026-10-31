@@ -1,0 +1,204 @@
+{
+ "content_id": "batch50-science-15",
+ "script_sha256": "c9622e5985346f2d46ced4279daf01f88241a80da4458093cae591f1591c260c",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "窗外冷台面上的那枚雪晶，细枝围着中心",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，并将使用人工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "curious",
+   "text": "我们先把雪晶看得稍大些。中心很小，细",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "雪晶由冰组成，冰里的水分子会按一定的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "这里不能把一个水分子想成小小的六角纸",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "tender",
+   "text": "把视线慢慢从内部移到外形，会先遇到比",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "因此，常见的六角倾向，并不等于所有冰",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "curious",
+   "text": "六个角也不自动等于六条长枝。一块较完",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "我们再把想象里的小星放回中心。它从较",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "晶体各处生长的速度可以不同。加州理工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "curious",
+   "text": "在这枚示意雪晶里，分枝从中心向外伸，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "决定具体形状的，不只内部的排列。雪晶",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "curious",
+   "text": "一枚雪晶在云中经过的地方，也未必始终",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "curious",
+   "text": "为什么有些主枝看起来很相像呢。研究者",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "各条枝独立地生长，却面对相近条件，最",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "研究者也提醒，接近完美对称的雪晶并不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "curious",
+   "text": "想象示意图中的某条枝略短，另一条旁边",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "tender",
+   "text": "雪花与一枚单独的雪晶，也不一定完全相",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "如果把几枚形状不同的晶体放在想象里，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "tender",
+   "text": "常听见“雪花没有相同的”这样的说法，",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "从整枚到细部，观察的距离也会改变看见",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "curious",
+   "text": "同一块晶体，换个朝向也可能显得不同。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "再回到开头那枚小星。六角的倾向来自冰",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "现在让想象中的观察结束。雪晶仍停在冷",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "025",
+   "mood": "tender",
+   "text": "窗边的光很淡，落在冷台面上，留着温和",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "026",
+   "mood": "tender",
+   "text": "近处有浅浅的亮，远处稍暗。枝影与背景",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "027",
+   "mood": "fade",
+   "text": "窗框的暗色很稳，台面的光也很稳。没有"
+  },
+  {
+   "id": "028",
+   "mood": "fade",
+   "text": "浅色在小小的空隙间停留，亮点并不强，"
+  },
+  {
+   "id": "029",
+   "mood": "fade",
+   "text": "台面留着安稳的空处，窗框也留着熟悉的"
+  },
+  {
+   "id": "030",
+   "mood": "fade",
+   "text": "窗外的背景很柔和，深的地方不重，浅的"
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "台面边缘有窄窄的暗，向里慢慢淡下。光"
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "近处的亮渐渐铺匀，与背景安静相接。那"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "那一点浅色慢慢退得更轻，细枝的边已经"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "窗边很静，光停在熟悉的位置。小小的雪"
+  }
+ ]
+}

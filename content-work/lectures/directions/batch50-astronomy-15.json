@@ -1,0 +1,203 @@
+{
+ "content_id": "batch50-astronomy-15",
+ "script_sha256": "95180a47278fba94a519ea7c4eb49bba8c9b3fbaea0cc2f45e669690224f138d",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "窗外的月亮像被轻轻分成两半，一边明亮",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，并将使用人工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "我们先留住那个半圆。亮处的弧边清楚，",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "通常说的月光，是月球表面反射来的太阳",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "curious",
+   "text": "我们从地球看月亮，却不是站在太阳所在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "开头那个半圆，正可以从这里理解。我们",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "curious",
+   "text": "从地球远望，月亮显得像一个圆盘，实际",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "tender",
+   "text": "为了把空间关系想得简单，可以在心里放",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "美国航天局喷气推进实验室的教育材料，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "把想象中的小球移到一个只露出少量受光",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "curious",
+   "text": "满月附近，从地球看，朝向我们的月面几",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "curious",
+   "text": "月相不是突然切换的一叠卡片。资料把常",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "明与暗之间的那条边，也不是月球表面一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "curious",
+   "text": "看起来近似半圆的月亮，在一个月相周期",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "tender",
+   "text": "英文名称里的四分之一，指的是从新月起",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "月相完整重复，大约需要一个月。我们今",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "现在把月相与月食分开。月食是地球的影",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "curious",
+   "text": "在想象的小球旁，这个区别也容易保留。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "较暗的月面，也不一定完全无法看见。航",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "这点淡光不能与直接日照的亮面混为一谈",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "月亮也不只属于夜空。航天局介绍，它有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "现在回到窗边。我们想象的半月，已经放",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "tender",
+   "text": "桌上的小球和灯只留在想象里，知识也已",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "024",
+   "mood": "tender",
+   "text": "窗边的夜色很安静，浅亮的月面留在远处",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "025",
+   "mood": "tender",
+   "text": "桌面空着，想象中的小球已经放下。木色",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "026",
+   "mood": "fade",
+   "text": "那片浅亮安静停着，周围是宽松的夜色。"
+  },
+  {
+   "id": "027",
+   "mood": "fade",
+   "text": "窗沿的影子贴着木面，边上有一点浅色。"
+  },
+  {
+   "id": "028",
+   "mood": "fade",
+   "text": "桌沿有温和的木色，向里渐渐退入阴影。"
+  },
+  {
+   "id": "029",
+   "mood": "fade",
+   "text": "月面的亮可以淡一些，像记忆里一片温和"
+  },
+  {
+   "id": "030",
+   "mood": "fade",
+   "text": "我们不再把目光送向很远的地方。桌边的"
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "屋里没有正在移动的小球，也没有人继续"
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "可以让整片夜色柔和下来。窗沿仍在，桌"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "远处那点浅亮，与近处的窗影隔着安静的"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "熟悉的月面隐在安静里，不再等待新的解"
+  }
+ ]
+}

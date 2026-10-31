@@ -1,0 +1,39 @@
+[
+  {
+    "content_id": "batch50-agriculture-15",
+    "title": "一片茶叶离开枝头以后",
+    "kind": "lecture",
+    "field": "agriculture",
+    "field_label": "S 农业",
+    "clc": "S",
+    "clc_name": "农业科学",
+    "target_minutes": 15,
+    "script_path": "scripts/S-农业/batch50-agriculture-15.txt",
+    "facts_path": "scripts/S-农业/batch50-agriculture-15.facts.md",
+    "han_chars": 2796,
+    "estimated_minutes": 15.03,
+    "estimate_note": "按正文汉字数／186粗估；渐弱约四分之一，拟用较多停顿；尚未配音，实际时长待合成测量。",
+    "hook_first_sentence": "同样刚离开枝头的茶叶，有的较早遇到热，有的先在通风处慢慢变软。",
+    "tags": [
+      "讲堂",
+      "茶叶加工",
+      "农业",
+      "工艺差异",
+      "低信息密度"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://img.dpm.org.cn/Uploads/File/2023/08/29/u64ed579217527.pdf",
+      "https://www.gdaas.cn/fwsnn/ztjs/content/post_1017757.html",
+      "https://www.tea-a.gr.jp/knowledge/tea_production/",
+      "https://www.naro.go.jp/project/results/5th_laboratory/nifts/2021/nifts21_s12.html",
+      "https://www.maff.go.jp/j/pr/aff/2204/spe1_02.html"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）撰写，2026-10-31；五项机构一手来源已实际打开，按 Humanizer-zh 自检，待人工事实核查",
+    "sha256": "44936f2778d3149dd786ee2d3c3a24fa012c1c27be805459eeb716dddfdd75ae"
+  }
+]

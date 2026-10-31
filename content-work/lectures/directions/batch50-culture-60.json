@@ -1,0 +1,804 @@
+{
+ "content_id": "batch50-culture-60",
+ "script_sha256": "0b6857d3c087c3e9d07f04ad1a953cea9c83053f99875daa13a00e4c3164cd91",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "在这排旧书架上，朝外的是书页的边缘，",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，声音由人工智",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "今晚的路分成几段。先看书怎样留在架旁",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "不需要带着一串书名进门。衣袋里只有一",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "先走到旧书架旁，看看一本书怎样在原处",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "十九世纪的书目学家威廉·布莱兹，汇集",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "reveal",
+   "text": "书用链子连在固定的位置，便能够在附近",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "想象你站在这样一排书前，先看见纸的边",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "reveal",
+   "text": "我们熟悉把书拿起来转个方向，让封面朝",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "布莱兹的记录还提到，有些链条中间设有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "在想象的台面上，书的封板先落稳，纸页",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "curious",
+   "text": "这种书架把存放与阅读安在很近的地方。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "一本书的形状也影响这个角落。较大的封",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "reveal",
+   "text": "可以想象，邻近的书也有自己的连接。它",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "若目光移到书的封面，会看见人与书相遇",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "布莱兹记述的赫里福德藏书中，连目录本",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "图书馆的家具在这里显得很具体。书架不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "在布莱兹的书里，不同地方留下的安排并",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "这幅场景里，声音不多。书被挪动时，金",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "坐下来以后，眼睛能在同一页上留很久。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "我们也可以把目光从书上移开，看看阅读",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "等读者准备离开，他先把松开的纸页轻轻",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "reveal",
+   "text": "这段阅读到这里完整地结束。书没有随人",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "我们在旧书架旁停一会儿。浅色的书口挨",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "随后走进公共阅览大厅，给一本书找一张",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "把脚步换到十九世纪的城市图书馆，空间",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "馆方介绍说，麦金大楼在一八九五年开放",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "curious",
+   "text": "想象你走进来时，手上还没有打开的书。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "贝茨大厅资料里提到，桌子和书柜中有不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "curious",
+   "text": "公共阅览的安排，需要照应许多不相识的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "一个人坐到空椅上，先把书放稳，再从口",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "curious",
+   "text": "大厅让阅读有了可停留的时间。进入建筑",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "我们可以为这位无名读者挑一本普通的地",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "narrate",
+   "text": "旁边的读者在看一本植物图谱。眼睛先认",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "馆员的工作也在这间屋子的周围发生。有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "narrate",
+   "text": "想象读者走到服务台，只记得一部作品的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "narrate",
+   "text": "找到资料以后，书被带到桌前。读者先看",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "038",
+   "mood": "narrate",
+   "text": "读到一处需要比较的地方，他把另一册资",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "039",
+   "mood": "narrate",
+   "text": "大厅里的窗与桌上的灯，也把光放在不同",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "040",
+   "mood": "reveal",
+   "text": "这里还有一种时间，属于稍稍停下的目光",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "041",
+   "mood": "curious",
+   "text": "在图书馆，书的存放与人的使用之间有许",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "042",
+   "mood": "letter",
+   "text": "纸上的笔记还有一点小小的准备。他在摘",
+   "pause_after_s": 1.9
+  },
+  {
+   "id": "043",
+   "mood": "tender",
+   "text": "当这位读者把抄写做完，他把自己的纸收",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "044",
+   "mood": "narrate",
+   "text": "他沿着来时的过道慢慢离开。桌前重新空",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "045",
+   "mood": "narrate",
+   "text": "我们也在大厅里坐一会儿。绿色灯罩下面",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "046",
+   "mood": "narrate",
+   "text": "再来到目录柜旁，让一张小卡片替我们找",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "047",
+   "mood": "curious",
+   "text": "美国国会图书馆自己的目录史，保留着从",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "048",
+   "mood": "reveal",
+   "text": "卡片把原来连在一册中的消息，分到可以",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "049",
+   "mood": "narrate",
+   "text": "馆方的资料还记下，一种较早的目录，曾",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "050",
+   "mood": "narrate",
+   "text": "想象一张卡放在桌上，上面贴着较小的一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "051",
+   "mood": "narrate",
+   "text": "后来，国会图书馆开始为新编目的图书印",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "052",
+   "mood": "tender",
+   "text": "读者来到柜前，先看抽屉外面的标示。标",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "053",
+   "mood": "narrate",
+   "text": "卡片的次序是为了让寻找可重复。今天从",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "054",
+   "mood": "narrate",
+   "text": "有人知道书名，便从书名进入；有人记得",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "055",
+   "mood": "curious",
+   "text": "想象今天有位读者想看树木的叶形。他记",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "056",
+   "mood": "tender",
+   "text": "每张卡上的书目信息都帮了一点忙。作者",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "057",
+   "mood": "reveal",
+   "text": "目录卡因此很节制。它能说这是一部怎样",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "058",
+   "mood": "narrate",
+   "text": "在我们的画面里，读者找到一项合适的记",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "059",
+   "mood": "narrate",
+   "text": "他没有把卡片抽走。用过以后，把分开的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "060",
+   "mood": "narrate",
+   "text": "接下来，如果书架可以自行取阅，他就沿",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "061",
+   "mood": "narrate",
+   "text": "我们看着纸条被接到手里，馆员读清以后",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "062",
+   "mood": "narrate",
+   "text": "当书被送到桌前，读者先看看封面，再翻",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "063",
+   "mood": "narrate",
+   "text": "若书名有些相近，出版信息就能再帮人分",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "064",
+   "mood": "curious",
+   "text": "同一部作品，也可以有不同的查找入口。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "065",
+   "mood": "narrate",
+   "text": "编目的人要为这些小差异花时间。想象桌",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "066",
+   "mood": "tender",
+   "text": "新卡准备好时，抽屉里原有的卡不必全部",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "067",
+   "mood": "narrate",
+   "text": "目录的增长也会占用实际空间。国会图书",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "068",
+   "mood": "curious",
+   "text": "看一眼柜前的地面，就能想到多位读者怎",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "069",
+   "mood": "reveal",
+   "text": "我们今天跟随的那位读者，已经把图页找",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "070",
+   "mood": "curious",
+   "text": "让这一段时光停在合拢的抽屉旁。卡片不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "071",
+   "mood": "narrate",
+   "text": "最后走到一张安放旧书的桌旁，看书页怎",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "072",
+   "mood": "narrate",
+   "text": "一本书到了桌前，除了里面的文字，还有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "073",
+   "mood": "reveal",
+   "text": "有的纸张较厚，翻起时会留出明显的弧度",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "074",
+   "mood": "narrate",
+   "text": "想象工作人员先把书放在干净的平面上，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "075",
+   "mood": "curious",
+   "text": "馆方资料列出的书托，可以由不同材料制",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "076",
+   "mood": "narrate",
+   "text": "手也需要为纸页准备好。说明提醒双手与",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "077",
+   "mood": "narrate",
+   "text": "翻页时，我们的读者先停下写字的手。空",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "078",
+   "mood": "narrate",
+   "text": "这册书里面有一张折出的图页。读者看见",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "079",
+   "mood": "reveal",
+   "text": "在想象中，工作人员把较宽的部分安放到",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "080",
+   "mood": "curious",
+   "text": "纸上的字与绘画，也需要被留意。馆方提",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "081",
+   "mood": "narrate",
+   "text": "桌边有时会准备合适的压页物，让打开的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "082",
+   "mood": "narrate",
+   "text": "如果一页边角已经松了，读者只要把情况",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "083",
+   "mood": "narrate",
+   "text": "我们可以想象，这册书的一处旧折痕被工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "084",
+   "mood": "narrate",
+   "text": "装订同样保存着时间。一道缝线把若干页",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "085",
+   "mood": "reveal",
+   "text": "当需要查阅的不只是一册书，而是一盒纸",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "086",
+   "mood": "reveal",
+   "text": "想象盒里放着几个文件夹，读者只取眼下",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "087",
+   "mood": "narrate",
+   "text": "这一趟取放，和最初的链书有一点可以相",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "088",
+   "mood": "narrate",
+   "text": "书托、压页物和盒子，并不代替书的封面",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "089",
+   "mood": "tender",
+   "text": "照顾书页，也是在为后来的阅读留下条件",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "090",
+   "mood": "narrate",
+   "text": "我们的读者已经把今天需要的内容记下。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "091",
+   "mood": "reveal",
+   "text": "盒里的文件夹已经回到原来的位置，折出",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "092",
+   "mood": "narrate",
+   "text": "到这里，我们走过的几段时光都有了结束",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "093",
+   "mood": "narrate",
+   "text": "图书馆让书有地方保存，也让读书有地方",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "094",
+   "mood": "narrate",
+   "text": "工作人员把最后一册书接好，桌面恢复清",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "095",
+   "mood": "tender",
+   "text": "桌上的书已经合好，书托安静地停在旁边",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "096",
+   "mood": "tender",
+   "text": "纸页在里面安稳地待着。靠近书口的地方",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "097",
+   "mood": "fade",
+   "text": "书托的一侧靠着平面，另一侧微微抬起。"
+  },
+  {
+   "id": "098",
+   "mood": "fade",
+   "text": "远一点的书架不再那么清楚。深色的封面"
+  },
+  {
+   "id": "099",
+   "mood": "fade",
+   "text": "桌边的衣袖垂到身旁，布面顺着身体停住"
+  },
+  {
+   "id": "100",
+   "mood": "fade",
+   "text": "馆里的轻响渐渐走远。像脚步经过平整地"
+  },
+  {
+   "id": "101",
+   "mood": "fade",
+   "text": "目录柜的把手在不远处静着，抽屉都已合"
+  },
+  {
+   "id": "102",
+   "mood": "fade",
+   "text": "灯下的桌面只留着浅浅的颜色。木纹从亮"
+  },
+  {
+   "id": "103",
+   "mood": "fade",
+   "text": "合好的封面略微弯起，又顺着纸页的形状"
+  },
+  {
+   "id": "104",
+   "mood": "fade",
+   "text": "身旁的座位已经托稳身体，脚掌也落在平"
+  },
+  {
+   "id": "105",
+   "mood": "fade",
+   "text": "书架上浅色的边缘，渐渐像一片柔和的颜"
+  },
+  {
+   "id": "106",
+   "mood": "fade",
+   "text": "桌面很清爽。私人的纸已经收好，馆里的"
+  },
+  {
+   "id": "107",
+   "mood": "fade",
+   "text": "偶尔有一声很轻的摩擦，像衣料沿着座位"
+  },
+  {
+   "id": "108",
+   "mood": "fade",
+   "text": "书托上没有别的东西。它按原来的角度静"
+  },
+  {
+   "id": "109",
+   "mood": "fade",
+   "text": "我们把目光停在较近的桌沿，不必一直看"
+  },
+  {
+   "id": "110",
+   "mood": "fade",
+   "text": "纸上的字都藏在合拢的页面里。书名也不"
+  },
+  {
+   "id": "111",
+   "mood": "fade",
+   "text": "外面的光已经柔和了，屋里的光也柔和了"
+  },
+  {
+   "id": "112",
+   "mood": "fade",
+   "text": "衣袖里仍有一点温暖，手背接到一点凉。"
+  },
+  {
+   "id": "113",
+   "mood": "fade",
+   "text": "柜子里的卡片排在一起，上缘不再被手指"
+  },
+  {
+   "id": "114",
+   "mood": "fade",
+   "text": "书页轻轻合着，封面轻轻收着。没有风把"
+  },
+  {
+   "id": "115",
+   "mood": "fade",
+   "text": "桌上的空处很宽。书与书托之间留着一点"
+  },
+  {
+   "id": "116",
+   "mood": "fade",
+   "text": "我们坐在原处，听声音慢慢变少。有时还"
+  },
+  {
+   "id": "117",
+   "mood": "fade",
+   "text": "封面靠里的那一侧已经暗了，靠外的纸边"
+  },
+  {
+   "id": "118",
+   "mood": "fade",
+   "text": "已经走过的书架与长桌，慢慢留在远处。"
+  },
+  {
+   "id": "119",
+   "mood": "fade",
+   "text": "光落下时没有声音，影子靠近时也没有声"
+  },
+  {
+   "id": "120",
+   "mood": "fade",
+   "text": "那只合拢的抽屉远远地留着，书架也远远"
+  },
+  {
+   "id": "121",
+   "mood": "fade",
+   "text": "我们让手边继续空着。没有卡片等着抄写"
+  },
+  {
+   "id": "122",
+   "mood": "fade",
+   "text": "纸边像一道很浅的纹，贴着封面停住。看"
+  },
+  {
+   "id": "123",
+   "mood": "fade",
+   "text": "最后的声音可以轻一些，再轻一些。说到"
+  },
+  {
+   "id": "124",
+   "mood": "fade",
+   "text": "靠近桌沿的地方，光只留着很浅的一道。"
+  },
+  {
+   "id": "125",
+   "mood": "fade",
+   "text": "安放书的那片平面，刚才还显得很宽，现"
+  },
+  {
+   "id": "126",
+   "mood": "fade",
+   "text": "远处的长桌只剩下一点轮廓。灯罩下面没"
+  },
+  {
+   "id": "127",
+   "mood": "fade",
+   "text": "我们可以不再把近处与远处分开。书架上"
+  },
+  {
+   "id": "128",
+   "mood": "fade",
+   "text": "衣角顺着座位落下，折痕松松地停住。没"
+  },
+  {
+   "id": "129",
+   "mood": "fade",
+   "text": "合好的书留出浅浅的书口，细小的纸边彼"
+  },
+  {
+   "id": "130",
+   "mood": "fade",
+   "text": "抽屉与柜身贴合的那条边，在渐暗的光里"
+  },
+  {
+   "id": "131",
+   "mood": "fade",
+   "text": "身旁的空处缓缓铺开，没有书堆，也没有"
+  },
+  {
+   "id": "132",
+   "mood": "fade",
+   "text": "那张用来抄写的纸已经收在自己身旁，边"
+  },
+  {
+   "id": "133",
+   "mood": "fade",
+   "text": "光淡了，桌面的木色也淡了。书与书托之"
+  },
+  {
+   "id": "134",
+   "mood": "fade",
+   "text": "远处仿佛还有一点声响，慢慢绕过书架，"
+  },
+  {
+   "id": "135",
+   "mood": "fade",
+   "text": "衣袖贴着手腕的地方，留着温和的触感。"
+  },
+  {
+   "id": "136",
+   "mood": "fade",
+   "text": "屋里的轮廓越来越柔和，较高的地方隐在"
+  },
+  {
+   "id": "137",
+   "mood": "fade",
+   "text": "书页已经休息，抽屉已经休息。旧书架旁"
+  },
+  {
+   "id": "138",
+   "mood": "fade",
+   "text": "纸边相触以后，又没有声音了。封面平稳"
+  },
+  {
+   "id": "139",
+   "mood": "fade",
+   "text": "书已经合好，路已经走完。我们就在这里"
+  },
+  {
+   "id": "140",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "content_id": "batch50-business-15",
+ "script_sha256": "52100e6053399afe90e13178c727af6ca28d088fbe10a133ab3189528ce3967c",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "老茶馆还没有开门，柜台上的茶盏已经先",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，声音由人工智",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "想象你从侧门进来。桌面擦过，凳子挪到",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "curious",
+   "text": "这里说的茶馆，有时也会在古书里叫作茶",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "宋人吴自牧的《梦粱录》，写过杭城茶肆",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "tender",
+   "text": "在想象的这间茶馆里，店家先扶正花枝。",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "接下来是茶盏与承托它的器物。《梦粱录",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "店家把盏口朝向光，转着看一圈，再放回",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "茶也有预备的次序。蔡襄的《茶录》里，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "柜后有一处可以安放茶具的平面。想象细",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "《茶录》还留意储藏，提到茶要避开潮湿",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "想象店家只取眼下需要的一点，把剩下的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "curious",
+   "text": "水在另一边等候。蔡襄说候汤不容易，因",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "我们的店家在柜旁稍停，听见细细的水声",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "古书中的温盏也很具体。《茶录》说，点",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "在想象中，店家把准备好的盏移到漆托上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "茶肆也会照应不同的时令。《梦粱录》写",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "茶水的生意还可以走出店门。《梦粱录》",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "tender",
+   "text": "店内与店外，在这几行古书里相互挨着。",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "想象客人坐定以后，店家先听清他要的是",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "再到另一部宋人笔记里看看。孟元老的《",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "tender",
+   "text": "在我们这间茶馆外，清早经过的人也许只",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "现在，店家把柜上最后一只茶盏挪正。最",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "024",
+   "mood": "tender",
+   "text": "我们停在窗边的座位上。茶盏放好了，漆",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "025",
+   "mood": "tender",
+   "text": "盏口的轮廓很圆，靠近亮处的地方清楚一",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "026",
+   "mood": "fade",
+   "text": "花枝立在原来的地方，叶子没有碰到茶盏"
+  },
+  {
+   "id": "027",
+   "mood": "fade",
+   "text": "门外有脚步经过，声音轻轻落下，又慢慢"
+  },
+  {
+   "id": "028",
+   "mood": "fade",
+   "text": "手边留着空处。衣袖沿着手腕垂下，布面"
+  },
+  {
+   "id": "029",
+   "mood": "fade",
+   "text": "茶盏就在眼前，已经不需要端起。热气渐"
+  },
+  {
+   "id": "030",
+   "mood": "fade",
+   "text": "柜上的器具也都放好了。远一点的轮廓看"
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "桌面平稳，漆托平稳，衣袖也平稳。声音"
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "开门前的事情已经做完，手边的东西也已"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "窗边的光慢慢移到桌沿，沿着木纹停了一"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "盏旁的热气已经散得很开，只剩柔软的轮"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "花影在墙上淡了，画的边缘也淡了。近处"
+  },
+  {
+   "id": "036",
+   "mood": "fade",
+   "text": "茶馆很安静。盏在桌上，花在窗旁，门外"
+  }
+ ]
+}

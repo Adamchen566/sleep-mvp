@@ -1,0 +1,1000 @@
+{
+ "content_id": "story-folklore-inn-room13-01",
+ "script_sha256": "ff7ee7e2f328f8813f6ce7e25b0e4e92dd765a0e8cb3976d6699b7cf1c239f05",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "客栈的第十三间房从不租给客人，可一到",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "许舟住进来那天，刚好下雨。他的房间在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "那间小屋里的声音，后来有了清楚的来处",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "tender",
+   "text": "你可以把被子盖好，听一会儿山里的雨。",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "许舟是在一个秋天的下午，走到云栖村的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "他是个喜欢走古道的人。这一回，他沿着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "那条路很老了。石板被几百年来的脚步磨",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "curious",
+   "text": "许舟走一段，就停下来，在本子上画几笔",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "到了下午，雨点一颗一颗地落下来，打在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "雨越下越密。山路变得又湿又滑。许舟看",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "云栖村是山口前面的最后一个村子。村子",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "letter",
+   "text": "银杏树后面，有一座两层的木楼，门口挂",
+   "pause_after_s": 1.9
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "许舟推开门，门轴吱呀响了一声。屋里很",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "curious",
+   "text": "一位六十来岁的阿姨从里屋走出来，系着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "她就是客栈的老板娘，村里人都叫她秦姨",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "秦姨给许舟倒了一碗姜茶，又从柜台下面",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "许舟道了谢，端着姜茶上了楼。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "楼上的走廊很长，地板是木头的，踩上去",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "curious",
+   "text": "可是在十二号的旁边，走廊的最后，还有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "letter",
+   "text": "那扇门比别的门窄一点，矮一点，颜色也",
+   "pause_after_s": 1.9
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "许舟多看了它两眼，开门进了自己的房间",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "curious",
+   "text": "十二号房间不大，可是很干净。一张木床",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "晚饭是在楼下的堂屋里吃的。秦姨做了腊",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "curious",
+   "text": "吃着吃着，小武压低了声音，凑过来问许",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "chat",
+   "text": "\"十二号。\"",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "027",
+   "mood": "chat",
+   "text": "\"哟，\"小武眨了眨眼睛，\"那你隔壁就",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "curious",
+   "text": "\"十三号不是不住人吗？门锁着。\"",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "chat",
+   "text": "\"是不住人，\"小武说，\"可是村里都说",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "tender",
+   "text": "老先生在旁边轻轻咳了一声，笑着摇摇头",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "031",
+   "mood": "tender",
+   "text": "秦姨端着一盘菜从厨房出来，听见了，也",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "小武嘿嘿一笑，低头扒饭，没再说下去。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "吃过饭，大家围着堂屋里的火塘坐了一会",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "034",
+   "mood": "narrate",
+   "text": "秦姨坐在角落里，手里纳着一只鞋底，针",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "外面的雨一直下着。屋里很暖，很安静。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "curious",
+   "text": "许舟也笑了。他不太信这些。可是那天晚",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "narrate",
+   "text": "夜深了。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "038",
+   "mood": "narrate",
+   "text": "客栈里的人都睡了，走廊上的灯也熄了。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "039",
+   "mood": "narrate",
+   "text": "许舟快要睡着的时候，听见了第一个声音",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "040",
+   "mood": "narrate",
+   "text": "沙沙。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "041",
+   "mood": "narrate",
+   "text": "很轻，很轻。像是有人在隔壁，翻了一页",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "042",
+   "mood": "narrate",
+   "text": "他睁开眼睛，听了一会儿。只有雨声。他",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "043",
+   "mood": "curious",
+   "text": "可是过了一会儿，又是一声。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "044",
+   "mood": "narrate",
+   "text": "沙沙。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "045",
+   "mood": "narrate",
+   "text": "这一次，他听得很清楚。那声音不是从窗",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "046",
+   "mood": "narrate",
+   "text": "许舟坐起来，把外套披在肩上，又听了一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "047",
+   "mood": "narrate",
+   "text": "就在这时候，第二个声音来了。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "048",
+   "mood": "narrate",
+   "text": "那是一种很低很低的声音，呜——呜——",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "049",
+   "mood": "narrate",
+   "text": "许舟听了一会儿。那调子没有词，也听不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "050",
+   "mood": "narrate",
+   "text": "他披上外套，轻轻打开房门，走到走廊上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "051",
+   "mood": "tense",
+   "text": "走廊里很暗。可是十三号的门缝下面，透",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "052",
+   "mood": "narrate",
+   "text": "许舟站在门前，犹豫了一下，轻轻敲了两",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "053",
+   "mood": "curious",
+   "text": "\"您好？\"",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "054",
+   "mood": "tense",
+   "text": "没有人回答。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "055",
+   "mood": "narrate",
+   "text": "翻书声停了一会儿，又响了起来。沙沙。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "056",
+   "mood": "narrate",
+   "text": "铜锁好好地挂在门上。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "057",
+   "mood": "narrate",
+   "text": "许舟在门口站了一会儿。他渐渐听清，那",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "058",
+   "mood": "tense",
+   "text": "他想了想，没有再敲门，轻轻地回到房间",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "059",
+   "mood": "narrate",
+   "text": "明天早上，问问秦姨吧，他想。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "060",
+   "mood": "narrate",
+   "text": "隔壁的翻书声，一下，一下。低低的哼唱",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "061",
+   "mood": "narrate",
+   "text": "第二天早上，雨停了。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "062",
+   "mood": "narrate",
+   "text": "许舟推开窗，一股清凉的、带着竹叶味道",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "063",
+   "mood": "narrate",
+   "text": "他下楼的时候，秦姨正在堂屋里扫地。桌",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "064",
+   "mood": "narrate",
+   "text": "许舟坐下来，喝了一口粥。粥熬得很稠，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "065",
+   "mood": "chat",
+   "text": "\"秦姨，\"许舟说，\"昨天夜里，十三号",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "066",
+   "mood": "curious",
+   "text": "秦姨停下扫帚，看了看他，笑了起来。\"",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "067",
+   "mood": "narrate",
+   "text": "许舟点点头。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "068",
+   "mood": "chat",
+   "text": "\"来，\"秦姨放下扫帚，从围裙口袋里掏",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "069",
+   "mood": "narrate",
+   "text": "他们一起上了楼，走到走廊尽头。秦姨打",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "070",
+   "mood": "narrate",
+   "text": "房间很小，比十二号还要小一半。里面没",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "071",
+   "mood": "narrate",
+   "text": "桌上放着一盏煤油灯。玻璃灯罩擦得干干",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "072",
+   "mood": "narrate",
+   "text": "灯的旁边，摊着一本很厚很厚的本子。本",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "073",
+   "mood": "narrate",
+   "text": "沙沙。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "074",
+   "mood": "reveal",
+   "text": "许舟愣了一下，然后笑了。原来翻书的，",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "075",
+   "mood": "curious",
+   "text": "\"那哼歌的呢？\"他问。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "076",
+   "mood": "narrate",
+   "text": "秦姨走到窗边，把窗户推开一点，指给他",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "077",
+   "mood": "chat",
+   "text": "\"村里家家都这样引水，\"秦姨说，\"平",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "078",
+   "mood": "curious",
+   "text": "许舟把耳朵凑近窗口，听了听。雨停了，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "079",
+   "mood": "curious",
+   "text": "\"那这盏灯呢？\"许舟问，\"为什么整夜",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "080",
+   "mood": "narrate",
+   "text": "秦姨在椅子上坐下来，慢慢地，说起了这",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "081",
+   "mood": "narrate",
+   "text": "很多年以前，那时候还是秦姨的爷爷在开",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "082",
+   "mood": "narrate",
+   "text": "有一年，一个挑担子的货郎，在雨夜里迷",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "083",
+   "mood": "narrate",
+   "text": "从那以后，秦姨的爷爷就留出了这间朝着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "084",
+   "mood": "curious",
+   "text": "后来，秦姨的父亲接手了客栈，也接着点",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "085",
+   "mood": "chat",
+   "text": "\"点灯的晚上，我夜里要起来两回，\"秦",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "086",
+   "mood": "chat",
+   "text": "\"这间屋子不租给客人，\"秦姨又说，\"",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "087",
+   "mood": "chat",
+   "text": "\"那村里说的，住了几十年没退房的客人",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "088",
+   "mood": "narrate",
+   "text": "秦姨笑出了声。\"就是这盏灯呀。它住了",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "089",
+   "mood": "tender",
+   "text": "许舟也笑了。他翻开桌上那本厚厚的本子",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "090",
+   "mood": "narrate",
+   "text": "本子里，是一页一页的留言。字迹各不相",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "091",
+   "mood": "chat",
+   "text": "\"雨夜迷路，看见灯，走到了。谢谢。\"",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "092",
+   "mood": "chat",
+   "text": "\"夜里从山口下来，又冷又饿。秦家的灯",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "093",
+   "mood": "chat",
+   "text": "\"带着女儿翻山，女儿说，那盏灯像星星",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "094",
+   "mood": "chat",
+   "text": "\"今年又路过，灯还在。真好。\"",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "095",
+   "mood": "chat",
+   "text": "\"下山的时候脚扭了，秦家的人背我下来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "096",
+   "mood": "elder",
+   "text": "\"我是那年迷路的货郎的孙子。爷爷让我",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "097",
+   "mood": "chat",
+   "text": "\"没迷路，就是想来坐坐。\"",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "098",
+   "mood": "narrate",
+   "text": "许舟一页一页地往后翻。几十年的雨夜，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "099",
+   "mood": "narrate",
+   "text": "翻到最新的一页，是空白的。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "100",
+   "mood": "narrate",
+   "text": "秦姨把桌上的笔递给他。\"你也写一句吧",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "101",
+   "mood": "chat",
+   "text": "\"可是我没有迷路。\"",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "102",
+   "mood": "chat",
+   "text": "\"没迷路也可以写，\"秦姨说，\"写给以",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "103",
+   "mood": "letter",
+   "text": "许舟想了想，没有写字。他拿出随身带着",
+   "pause_after_s": 1.9
+  },
+  {
+   "id": "104",
+   "mood": "narrate",
+   "text": "画完了，他在角落里写了一行小字：",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "105",
+   "mood": "chat",
+   "text": "\"往这边走，有灯。\"",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "106",
+   "mood": "narrate",
+   "text": "那天，许舟没有急着翻山。他又在云栖村",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "107",
+   "mood": "narrate",
+   "text": "白天，他在村子里慢慢地走。雨后的村子",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "108",
+   "mood": "narrate",
+   "text": "他在银杏树下坐了一会儿，画下了这棵老",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "109",
+   "mood": "curious",
+   "text": "下午，小武背着收好的山货下山去了，临",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "110",
+   "mood": "narrate",
+   "text": "客栈里只剩下许舟一个客人了。",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "111",
+   "mood": "tender",
+   "text": "傍晚的时候，又下起了小雨。",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "112",
+   "mood": "tender",
+   "text": "雨很细，很轻，落在竹叶上，沙沙，沙沙",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "113",
+   "mood": "fade",
+   "text": "许舟坐在十二号房间的窗边，喝着秦姨煮"
+  },
+  {
+   "id": "114",
+   "mood": "fade",
+   "text": "天慢慢地黑了。"
+  },
+  {
+   "id": "115",
+   "mood": "fade",
+   "text": "隔壁，十三号的灯，又点起来了。"
+  },
+  {
+   "id": "116",
+   "mood": "fade",
+   "text": "他知道，那盏灯就在窗台上，小小的火苗"
+  },
+  {
+   "id": "117",
+   "mood": "fade",
+   "text": "雨大了一点。"
+  },
+  {
+   "id": "118",
+   "mood": "fade",
+   "text": "屋檐下的竹管里，水流慢慢地多了起来。"
+  },
+  {
+   "id": "119",
+   "mood": "fade",
+   "text": "呜——"
+  },
+  {
+   "id": "120",
+   "mood": "fade",
+   "text": "呜——"
+  },
+  {
+   "id": "121",
+   "mood": "fade",
+   "text": "有高，有低。断断续续。像一首很老很老"
+  },
+  {
+   "id": "122",
+   "mood": "fade",
+   "text": "这一次，许舟一点也不紧张了。他听着那"
+  },
+  {
+   "id": "123",
+   "mood": "fade",
+   "text": "风从窗缝里钻进去，隔壁的留言本，又被"
+  },
+  {
+   "id": "124",
+   "mood": "fade",
+   "text": "沙沙。"
+  },
+  {
+   "id": "125",
+   "mood": "fade",
+   "text": "不知道翻到了哪一页。也许是那个挑担子"
+  },
+  {
+   "id": "126",
+   "mood": "fade",
+   "text": "许舟放下茶杯，钻进被子里。"
+  },
+  {
+   "id": "127",
+   "mood": "fade",
+   "text": "棉被很厚，很软，有一股晒过太阳的味道"
+  },
+  {
+   "id": "128",
+   "mood": "fade",
+   "text": "他把手放在被子外面，又放回被子里面。"
+  },
+  {
+   "id": "129",
+   "mood": "fade",
+   "text": "窗外是黑黑的竹林。竹叶上的雨水，攒够"
+  },
+  {
+   "id": "130",
+   "mood": "fade",
+   "text": "嗒。"
+  },
+  {
+   "id": "131",
+   "mood": "fade",
+   "text": "嗒。"
+  },
+  {
+   "id": "132",
+   "mood": "fade",
+   "text": "很慢，很轻。"
+  },
+  {
+   "id": "133",
+   "mood": "fade",
+   "text": "雨声沙沙的。竹管呜呜的。隔壁的纸页，"
+  },
+  {
+   "id": "134",
+   "mood": "fade",
+   "text": "这些声音交织在一起，慢慢地，变成了一"
+  },
+  {
+   "id": "135",
+   "mood": "fade",
+   "text": "他想起白天走过的石板路，想起路边的小"
+  },
+  {
+   "id": "136",
+   "mood": "fade",
+   "text": "他想起凉亭里的石凳，凉凉的，光光的，"
+  },
+  {
+   "id": "137",
+   "mood": "fade",
+   "text": "他想起银杏树下那一地金黄的叶子，踩上"
+  },
+  {
+   "id": "138",
+   "mood": "fade",
+   "text": "想着想着，那些画面也慢慢地变淡了，变"
+  },
+  {
+   "id": "139",
+   "mood": "fade",
+   "text": "楼下，秦姨收拾好了厨房，把炉子里的火"
+  },
+  {
+   "id": "140",
+   "mood": "fade",
+   "text": "整座客栈，暗了下来。"
+  },
+  {
+   "id": "141",
+   "mood": "fade",
+   "text": "堂屋里的火塘，只剩下一层暗红的炭，偶"
+  },
+  {
+   "id": "142",
+   "mood": "fade",
+   "text": "楼梯安安静静的。走廊安安静静的。一号"
+  },
+  {
+   "id": "143",
+   "mood": "fade",
+   "text": "只有十三号的窗户，还亮着一点暖暖的、"
+  },
+  {
+   "id": "144",
+   "mood": "fade",
+   "text": "光从窗口照出去，照在湿漉漉的竹林上，"
+  },
+  {
+   "id": "145",
+   "mood": "fade",
+   "text": "如果这时候，山上有人迷了路，他会看见"
+  },
+  {
+   "id": "146",
+   "mood": "fade",
+   "text": "他会朝着这点光，慢慢地，一步一步地走"
+  },
+  {
+   "id": "147",
+   "mood": "fade",
+   "text": "走到村口，走到银杏树下，走到客栈的门"
+  },
+  {
+   "id": "148",
+   "mood": "fade",
+   "text": "门会打开。会有热水，有姜茶，有一间小"
+  },
+  {
+   "id": "149",
+   "mood": "fade",
+   "text": "今晚，山上没有人迷路。"
+  },
+  {
+   "id": "150",
+   "mood": "fade",
+   "text": "山口那边，雾慢慢地又升起来了，白白的"
+  },
+  {
+   "id": "151",
+   "mood": "fade",
+   "text": "那些白天画过的东西，都在雾里，安安静"
+  },
+  {
+   "id": "152",
+   "mood": "fade",
+   "text": "可是灯，还是亮着。"
+  },
+  {
+   "id": "153",
+   "mood": "fade",
+   "text": "雨还在下。"
+  },
+  {
+   "id": "154",
+   "mood": "fade",
+   "text": "沙沙。"
+  },
+  {
+   "id": "155",
+   "mood": "fade",
+   "text": "呜——"
+  },
+  {
+   "id": "156",
+   "mood": "fade",
+   "text": "沙沙。"
+  },
+  {
+   "id": "157",
+   "mood": "fade",
+   "text": "竹管里的水，流得慢了一些。那低低的哼"
+  },
+  {
+   "id": "158",
+   "mood": "fade",
+   "text": "呜——"
+  },
+  {
+   "id": "159",
+   "mood": "fade",
+   "text": "停一停。"
+  },
+  {
+   "id": "160",
+   "mood": "fade",
+   "text": "呜——"
+  },
+  {
+   "id": "161",
+   "mood": "fade",
+   "text": "再停一停。"
+  },
+  {
+   "id": "162",
+   "mood": "fade",
+   "text": "最后，只剩下细细的、轻轻的流水声，和"
+  },
+  {
+   "id": "163",
+   "mood": "fade",
+   "text": "许舟的呼吸，慢慢地，慢慢地，长了。"
+  },
+  {
+   "id": "164",
+   "mood": "fade",
+   "text": "你也可以跟着这些声音，慢慢地呼吸。"
+  },
+  {
+   "id": "165",
+   "mood": "fade",
+   "text": "吸一口气，像雨水落进竹林。"
+  },
+  {
+   "id": "166",
+   "mood": "fade",
+   "text": "呼一口气，像泉水流过竹管。"
+  },
+  {
+   "id": "167",
+   "mood": "fade",
+   "text": "吸气。"
+  },
+  {
+   "id": "168",
+   "mood": "fade",
+   "text": "呼气。"
+  },
+  {
+   "id": "169",
+   "mood": "fade",
+   "text": "身体越来越沉，越来越暖。"
+  },
+  {
+   "id": "170",
+   "mood": "fade",
+   "text": "肩膀放松。手放松。脚放松。"
+  },
+  {
+   "id": "171",
+   "mood": "fade",
+   "text": "被子盖得刚刚好，不冷，也不热。"
+  },
+  {
+   "id": "172",
+   "mood": "fade",
+   "text": "枕头软软的，稳稳地托着你的头。"
+  },
+  {
+   "id": "173",
+   "mood": "fade",
+   "text": "枕头就在颈后。"
+  },
+  {
+   "id": "174",
+   "mood": "fade",
+   "text": "被子盖过肩膀，窗外的雨声还很轻。"
+  },
+  {
+   "id": "175",
+   "mood": "fade",
+   "text": "就在这里，安心地，睡吧。"
+  },
+  {
+   "id": "176",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

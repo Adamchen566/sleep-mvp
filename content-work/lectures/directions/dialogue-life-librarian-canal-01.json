@@ -1,0 +1,1188 @@
+{
+ "content_id": "dialogue-life-librarian-canal-01",
+ "script_sha256": "346f8df7d39f60b841056071a7a71e1658c543443737f7d600d1c7d8636cd294",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "周岚每次沿运河出门，都带两本书，一本",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期节目由人工智能撰写，对谈角色均为",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "chat",
+   "text": "这里是眠屿的深夜对谈。周岚在县城图书",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "tender",
+   "text": "今晚分四段，聊她小时候的书、图书馆的",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "005",
+   "mood": "chat",
+   "text": "周老师，晚上好。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "006",
+   "mood": "chat",
+   "text": "晚上好。叫我周老师，我有点不好意思。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "007",
+   "mood": "chat",
+   "text": "那我们先聊聊，你小时候拿到的第一本书",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "008",
+   "mood": "curious",
+   "text": "第一部分，我们聊聊小时候。你还记得，",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "009",
+   "mood": "chat",
+   "text": "记得。说是属于我，其实也不是买的。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "chat",
+   "text": "我小时候住在一个很小的镇子上。镇子中",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "chat",
+   "text": "有一年冬天，我舅舅从城里回来，带了一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "chat",
+   "text": "我拿起来翻。没有封面，不知道书名，也",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "chat",
+   "text": "后来舅舅走的时候，没有把它带走。那本",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "014",
+   "mood": "chat",
+   "text": "一本没有开头的书。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "015",
+   "mood": "reveal",
+   "text": "是啊。很多年以后，我已经在图书馆工作",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "016",
+   "mood": "reveal",
+   "text": "那天我坐在书架中间的小凳子上，把缺掉",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "017",
+   "mood": "curious",
+   "text": "那时候在镇上，还能从哪里找到书？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "018",
+   "mood": "chat",
+   "text": "镇上的文化站，有一个小小的借书角。一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "reveal",
+   "text": "借书要登记，一次只能借一本，七天之内",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "020",
+   "mood": "chat",
+   "text": "书架上的书，我差不多都借过一遍。有的",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "021",
+   "mood": "chat",
+   "text": "读不懂也读。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "022",
+   "mood": "chat",
+   "text": "小孩子嘛，不知道什么叫读懂。字一个一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "chat",
+   "text": "夏天的时候，我喜欢拿着书，坐到河边的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "chat",
+   "text": "那时候我还不知道，后来我会沿着另一条",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "025",
+   "mood": "curious",
+   "text": "家里人支持你读书吗？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "026",
+   "mood": "curious",
+   "text": "不反对，也谈不上支持。我母亲总说，晚",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "chat",
+   "text": "有时候我读到很晚，她会起来，往我手边",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "chat",
+   "text": "现在想起来，那碗热水，大概就是她的支",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "029",
+   "mood": "chat",
+   "text": "那是一种很安静的支持。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "030",
+   "mood": "curious",
+   "text": "嗯。她不怎么会说话，可是她会做这样的",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "031",
+   "mood": "curious",
+   "text": "小时候读过的书里，有没有哪一本，你一",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "032",
+   "mood": "chat",
+   "text": "有一本地图册。很旧了，纸都发黄了，每",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "chat",
+   "text": "我那时候看不太懂比例尺，就喜欢用手指",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "chat",
+   "text": "有一条蓝线特别长，从北往南，差不多穿",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "035",
+   "mood": "curious",
+   "text": "我当时觉得很不可思议。人怎么能挖出这",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "036",
+   "mood": "chat",
+   "text": "那就是后来你走的那条运河。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "037",
+   "mood": "chat",
+   "text": "是。不过那是很多很多年以后的事了。那",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "038",
+   "mood": "curious",
+   "text": "冬天的晚上，你会在哪里读书？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "039",
+   "mood": "chat",
+   "text": "在灶台边上。冬天屋里冷，只有灶台那里",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "040",
+   "mood": "chat",
+   "text": "我搬一个小板凳，坐在灶台边，把书放在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "041",
+   "mood": "chat",
+   "text": "外面有时候下雪。雪落在屋顶的瓦上，一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "042",
+   "mood": "chat",
+   "text": "读到后来，炭也暗了，屋里也暗了。我就",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "043",
+   "mood": "chat",
+   "text": "从一本没有开头的书，到一条用手指走过",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "044",
+   "mood": "curious",
+   "text": "第二部分，我们聊聊图书馆。你是怎么去",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "045",
+   "mood": "chat",
+   "text": "很偶然。我念完书，在县里等着分配工作",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "046",
+   "mood": "chat",
+   "text": "就这样去了。一去，就是三十年。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "047",
+   "mood": "curious",
+   "text": "刚去的时候，图书馆是什么样子？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "048",
+   "mood": "chat",
+   "text": "是一栋两层的小楼，在县城老街的尽头。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "049",
+   "mood": "chat",
+   "text": "一楼是借书处和报刊阅览室，二楼是书库",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "050",
+   "mood": "curious",
+   "text": "每天的工作，都做些什么？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "051",
+   "mood": "chat",
+   "text": "早上来了，先开窗通风，扫地，擦桌子。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "052",
+   "mood": "chat",
+   "text": "放书是有讲究的。每本书的书脊上，都贴",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "053",
+   "mood": "chat",
+   "text": "中午人少，我就修书。有的书被翻得太多",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "054",
+   "mood": "chat",
+   "text": "修书，听起来是一件很慢的事。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "055",
+   "mood": "chat",
+   "text": "很慢。急不得。浆糊要调得不稀不稠，刷",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "056",
+   "mood": "chat",
+   "text": "第二天早上掀开来看，书页平平整整的，",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "057",
+   "mood": "curious",
+   "text": "那时候借书，是怎么登记的？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "058",
+   "mood": "chat",
+   "text": "用借书卡。每本书的封底，都有一个小纸",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "059",
+   "mood": "chat",
+   "text": "所以一本书被借了多少次，翻开卡片一看",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "060",
+   "mood": "chat",
+   "text": "我有时候会特意去借那些没人借过的书。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "061",
+   "mood": "curious",
+   "text": "那些书好看吗？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "062",
+   "mood": "reveal",
+   "text": "有的好看，有的不好看。可是读完了，把",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "063",
+   "mood": "curious",
+   "text": "三十年里，有没有哪位读者，让你印象特",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "064",
+   "mood": "chat",
+   "text": "有很多。我说两个吧。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "065",
+   "mood": "chat",
+   "text": "一位是个老先生。他每天上午九点准时来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "066",
+   "mood": "curious",
+   "text": "他来了十几年，我们说过的话，加起来可",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "067",
+   "mood": "tender",
+   "text": "有一段时间，他真的很久没有来。过了一",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "068",
+   "mood": "curious",
+   "text": "那一刻，我忽然想起我母亲，想起她放在",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "069",
+   "mood": "curious",
+   "text": "另一位呢？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "070",
+   "mood": "chat",
+   "text": "另一位是个小男孩。大概十来岁，每个星",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "071",
+   "mood": "chat",
+   "text": "我们馆里讲天文的书不多，没过多久，他",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "072",
+   "mood": "chat",
+   "text": "我就去翻目录，从别的馆里帮他调书。调",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "073",
+   "mood": "chat",
+   "text": "后来他考上了大学，走之前特意来了一趟",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "074",
+   "mood": "curious",
+   "text": "下雨天，图书馆里人多吗？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "075",
+   "mood": "chat",
+   "text": "下雨天，人反而多一点。路上的人没地方",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "076",
+   "mood": "chat",
+   "text": "进门的时候，大家都在门口跺跺脚，把伞",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "077",
+   "mood": "chat",
+   "text": "有的人本来只是来躲雨的，随手拿起一份",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "078",
+   "mood": "chat",
+   "text": "那样的下午，阅览室里特别安静。只有雨",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "079",
+   "mood": "curious",
+   "text": "你会不会羡慕他们？他们可以一直读，而",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "080",
+   "mood": "curious",
+   "text": "年轻的时候有一点。总觉得书都在我手边",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "081",
+   "mood": "chat",
+   "text": "后来就想通了。书是读不完的，谁也读不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "082",
+   "mood": "chat",
+   "text": "图书馆闭馆以后，我常常一个人在阅览室",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "083",
+   "mood": "curious",
+   "text": "闭馆以后，那间阅览室，是什么样子的？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "084",
+   "mood": "chat",
+   "text": "很安静。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "085",
+   "mood": "chat",
+   "text": "读者都走了，椅子一把一把推回桌子底下",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "086",
+   "mood": "chat",
+   "text": "我把窗户关上一半，留一条缝，让风慢慢",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "087",
+   "mood": "chat",
+   "text": "最后一盏灯，我总是最后才关。关之前，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "088",
+   "mood": "chat",
+   "text": "然后我关灯，锁门，走下台阶。走到梧桐",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "089",
+   "mood": "chat",
+   "text": "三十年的图书馆，我们就先停在这间安静",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "090",
+   "mood": "curious",
+   "text": "第三部分，我们聊聊那条河。退休以后，",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "091",
+   "mood": "curious",
+   "text": "退休那天，我把钥匙交给了接班的年轻人",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "092",
+   "mood": "chat",
+   "text": "回到家，我收拾旧东西，又翻出了那本旧",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "093",
+   "mood": "curious",
+   "text": "家里人怎么说？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "094",
+   "mood": "curious",
+   "text": "孩子们都担心。说我这个年纪，一个人走",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "095",
+   "mood": "chat",
+   "text": "我跟他们说，我不是去探险，我是去散步",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "096",
+   "mood": "reveal",
+   "text": "我们约好了，每天晚上给他们打个电话，",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "097",
+   "mood": "curious",
+   "text": "运河这么长，你是怎么走的？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "098",
+   "mood": "chat",
+   "text": "不是一口气走完的。大运河从北到南，很",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "099",
+   "mood": "chat",
+   "text": "每次出门，走一个星期，或者十来天。走",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "100",
+   "mood": "tender",
+   "text": "有的地方，河边修了步道，走起来很舒服",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "101",
+   "mood": "curious",
+   "text": "走之前，你有没有先去读一读这条河的历",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "102",
+   "mood": "chat",
+   "text": "读了。这是我的老本行嘛。我从图书馆借",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "103",
+   "mood": "chat",
+   "text": "书上说，这条河不是一个朝代挖成的。早",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "104",
+   "mood": "chat",
+   "text": "很长一段时间里，南方的粮食，就是沿着",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "105",
+   "mood": "curious",
+   "text": "读完这些，再去走，感觉会不一样吗？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "106",
+   "mood": "chat",
+   "text": "会不一样。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "107",
+   "mood": "chat",
+   "text": "走在河边，看着很平常的一段水，你会想",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "108",
+   "mood": "reveal",
+   "text": "他们早就不在了。可是这条河还在，水还",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "109",
+   "mood": "chat",
+   "text": "我在河边走着，有时候会觉得，好像不是",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "110",
+   "mood": "curious",
+   "text": "出门的时候，都带些什么？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "111",
+   "mood": "chat",
+   "text": "一个双肩包。几件换洗的衣服，一把伞，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "112",
+   "mood": "chat",
+   "text": "还有两本书。一本是要读的，一本是要送",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "113",
+   "mood": "curious",
+   "text": "要送人的？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "114",
+   "mood": "chat",
+   "text": "是。在图书馆待久了，落下的毛病。我总",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "115",
+   "mood": "chat",
+   "text": "所以每次出门，我都带一本自己读过的书",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "116",
+   "mood": "chat",
+   "text": "我在扉页上写一行字：这本书从哪里来，",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "117",
+   "mood": "curious",
+   "text": "那些书后来去了哪里，你知道吗？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "118",
+   "mood": "chat",
+   "text": "不知道，也不想去知道。它们大概还在路",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "119",
+   "mood": "curious",
+   "text": "沿着运河走，一路上看到的，是什么样的",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "120",
+   "mood": "chat",
+   "text": "北边的河，宽，平，两岸是一眼望不到头",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "121",
+   "mood": "chat",
+   "text": "越往南走，水就越多，两边开始有了白墙",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "122",
+   "mood": "chat",
+   "text": "有一些河段，现在还在通船。运沙子的船",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "123",
+   "mood": "curious",
+   "text": "一路上，有没有什么让你停下来看了很久",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "124",
+   "mood": "chat",
+   "text": "船闸。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "125",
+   "mood": "chat",
+   "text": "运河有的地方，上游和下游的水面不一样",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "126",
+   "mood": "chat",
+   "text": "一条船慢慢地开进一段两头都有闸门的河",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "127",
+   "mood": "chat",
+   "text": "等到里面的水，和前面的水一样高了，前",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "128",
+   "mood": "chat",
+   "text": "整个过程很慢，很安静。没有人着急。船",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "129",
+   "mood": "chat",
+   "text": "我在岸边站着，也跟着等。水没到一样高",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "130",
+   "mood": "curious",
+   "text": "一路上，会不会想起读过的书？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "131",
+   "mood": "chat",
+   "text": "常常想起。尤其是诗。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "132",
+   "mood": "chat",
+   "text": "有一次，我走到苏州，正好是深秋。晚上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "133",
+   "mood": "chat",
+   "text": "我躺在床上，一下子就想起那两句：\"姑",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "134",
+   "mood": "curious",
+   "text": "小时候背这首诗，只觉得句子好听。那天",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "135",
+   "mood": "curious",
+   "text": "是什么样的心情呢？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "136",
+   "mood": "chat",
+   "text": "有一点孤单，可是又很安心。好像有人在",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "137",
+   "mood": "curious",
+   "text": "走了这么多段，你会把一路上的事情记下",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "138",
+   "mood": "chat",
+   "text": "会。每天晚上，在旅馆里，我都会写几行",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "139",
+   "mood": "chat",
+   "text": "写得很简单，跟我以前在图书馆里登记借",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "140",
+   "mood": "chat",
+   "text": "有时候翻看这些笔记，我会觉得，我这一",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "141",
+   "mood": "curious",
+   "text": "有没有哪一天的路，你到现在还记得特别",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "142",
+   "mood": "chat",
+   "text": "有一天下雨。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "143",
+   "mood": "chat",
+   "text": "那天早上出门的时候，天就阴着。走到中",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "144",
+   "mood": "chat",
+   "text": "河边一个人也没有。河面上全是小小的雨",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "145",
+   "mood": "curious",
+   "text": "我就撑着伞，慢慢地走。不赶路，也不着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "146",
+   "mood": "chat",
+   "text": "傍晚的时候，雨停了。我走到一座小镇，",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "147",
+   "mood": "chat",
+   "text": "替书记下来处和去处，也替一条河记下来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "148",
+   "mood": "curious",
+   "text": "第四部分，我们聊聊现在。这条河，你走",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "149",
+   "mood": "chat",
+   "text": "还没走完，还剩最南边的一段。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "150",
+   "mood": "chat",
+   "text": "我不着急。有时候我甚至想，不走完也挺",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "151",
+   "mood": "curious",
+   "text": "现在平时的日子，是怎么过的？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "152",
+   "mood": "chat",
+   "text": "很简单。我后来搬到了运河边上的一座小",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "153",
+   "mood": "chat",
+   "text": "早上起来，先去河边走一圈。回来浇浇花",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "154",
+   "mood": "chat",
+   "text": "下午读书。不再像年轻的时候那样，想着",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "155",
+   "mood": "curious",
+   "text": "一个人住在小城里，会不会想家里人？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "156",
+   "mood": "curious",
+   "text": "会想。可是现在跟以前不一样了，想了，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "157",
+   "mood": "chat",
+   "text": "有时候我也写信。孩子们笑我，说现在谁",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "158",
+   "mood": "chat",
+   "text": "写完了，折好，装进信封，贴上邮票，走",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "159",
+   "mood": "chat",
+   "text": "过了几天，孩子们打电话来，说信收到了",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "160",
+   "mood": "curious",
+   "text": "在这座小城里，你还会去图书馆吗？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "161",
+   "mood": "chat",
+   "text": "会。小城里有一座小图书馆，比我以前那",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "162",
+   "mood": "chat",
+   "text": "后来，馆里的人知道了我以前是干什么的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "163",
+   "mood": "chat",
+   "text": "还是那样，调浆糊，刷薄薄的一层，压在",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "164",
+   "mood": "chat",
+   "text": "又回到了老本行。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "165",
+   "mood": "chat",
+   "text": "是啊。兜了一个大圈子，又回来了。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "166",
+   "mood": "chat",
+   "text": "不过这一次，我一点也不着急。修好一本",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "167",
+   "mood": "curious",
+   "text": "你说过，书是读不完的。那现在，读书对",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "168",
+   "mood": "chat",
+   "text": "是一种陪伴吧。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "169",
+   "mood": "chat",
+   "text": "年轻的时候，读书是为了知道更多的事情",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "170",
+   "mood": "chat",
+   "text": "我觉得这样就很好了。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "171",
+   "mood": "curious",
+   "text": "如果可以对小时候坐在河边读书的那个小",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "172",
+   "mood": "chat",
+   "text": "我会说，慢慢读，不用着急。那条河先留",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "173",
+   "mood": "chat",
+   "text": "还有，记得也给你母亲，倒一碗热水。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "174",
+   "mood": "tender",
+   "text": "谢谢你，周老师。时间不早了。最后，能",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "175",
+   "mood": "tender",
+   "text": "好。",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "176",
+   "mood": "fade",
+   "text": "天黑以后，小城就安静下来了。"
+  },
+  {
+   "id": "177",
+   "mood": "fade",
+   "text": "河边的路灯，一盏一盏亮起来。灯光落在"
+  },
+  {
+   "id": "178",
+   "mood": "fade",
+   "text": "偶尔还有一条晚归的船，从河上开过。马"
+  },
+  {
+   "id": "179",
+   "mood": "fade",
+   "text": "我在院子里坐一会儿。枇杷树的叶子很大"
+  },
+  {
+   "id": "180",
+   "mood": "fade",
+   "text": "隔壁人家的窗户，一扇一扇地暗下去。有"
+  },
+  {
+   "id": "181",
+   "mood": "fade",
+   "text": "院子的墙角，有一只小虫在叫。叫几声，"
+  },
+  {
+   "id": "182",
+   "mood": "fade",
+   "text": "天上的云很薄，月亮从云后面慢慢地移出"
+  },
+  {
+   "id": "183",
+   "mood": "fade",
+   "text": "我坐到有一点凉了，就起身，把椅子搬回"
+  },
+  {
+   "id": "184",
+   "mood": "fade",
+   "text": "屋里的台灯亮着，光是暖黄色的。床头放"
+  },
+  {
+   "id": "185",
+   "mood": "fade",
+   "text": "我烧了一壶水，给自己倒了一碗热水，放"
+  },
+  {
+   "id": "186",
+   "mood": "fade",
+   "text": "我洗好脸，换上干净的睡衣，靠在床头，"
+  },
+  {
+   "id": "187",
+   "mood": "fade",
+   "text": "读着读着，字就开始有一点模糊了。我就"
+  },
+  {
+   "id": "188",
+   "mood": "fade",
+   "text": "关了灯，屋里暗下来。窗外，河水在慢慢"
+  },
+  {
+   "id": "189",
+   "mood": "fade",
+   "text": "它从很远很远的北方流过来。流过田野，"
+  },
+  {
+   "id": "190",
+   "mood": "fade",
+   "text": "它流了一千多年，一点也不着急。"
+  },
+  {
+   "id": "191",
+   "mood": "fade",
+   "text": "我躺在床上，听着它。水声很轻，很均匀"
+  },
+  {
+   "id": "192",
+   "mood": "fade",
+   "text": "翻过一页，又翻过一页。"
+  },
+  {
+   "id": "193",
+   "mood": "fade",
+   "text": "你也不用着急。"
+  },
+  {
+   "id": "194",
+   "mood": "fade",
+   "text": "今天的路，已经走完了。明天的路，明天"
+  },
+  {
+   "id": "195",
+   "mood": "fade",
+   "text": "就听着河水的声音，慢慢地，睡吧。"
+  },
+  {
+   "id": "196",
+   "mood": "fade",
+   "text": "谢谢周老师。"
+  },
+  {
+   "id": "197",
+   "mood": "fade",
+   "text": "今晚的对谈，就停在河边这个小院里。"
+  },
+  {
+   "id": "198",
+   "mood": "fade",
+   "text": "河水还在流，灯已经暗了。"
+  },
+  {
+   "id": "199",
+   "mood": "fade",
+   "text": "你可以闭上眼睛了。"
+  },
+  {
+   "id": "200",
+   "mood": "fade",
+   "text": "晚安。"
+  },
+  {
+   "id": "201",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

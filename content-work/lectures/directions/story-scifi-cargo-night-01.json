@@ -1,0 +1,328 @@
+{
+ "content_id": "story-scifi-cargo-night-01",
+ "script_sha256": "47760209297b7812c4b6e6a3a1481c4d04d86b3ec641e0549a26f66b1a3f3220",
+ "note": "配音导演表：每段的情绪和段后停顿。只影响配音，不改稿子；稿子改过后要重新核对。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "星际货船的货单背面，贴着一张照片，照",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "船叫青禾，正在驶往苔湾小站。夜班的林",
+   "pause_after_s": 1.2
+  },
+  {
+   "id": "004",
+   "mood": "curious",
+   "text": "他拿起货单，准备去看看那些杯子、窗帘",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "005",
+   "mood": "tender",
+   "text": "你可以舒服地躺着，陪他走一小段。想休",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "林澈接班时，白班留下的记录只有短短几",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "航行平稳，货舱温度合适，寄往苔湾小站",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "林澈把记录读完，在桌边坐了一会儿。眼",
+   "pause_after_s": 1.2
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "这艘船叫青禾。它往返在几处有人居住的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "故事里的飞船，用人工重力让人可以照常",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "值班桌旁放着一张货单。林澈拿起它，先",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "货架之间留着宽宽的通道。箱子都固定好",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "curious",
+   "text": "最靠近舱门的，是一箱浅绿色的杯子。箱",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "这批杯子要送到小站的公共餐厅。原来的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "旁边装着窗帘。布料卷成宽宽的圆筒，边",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "016",
+   "mood": "tender",
+   "text": "林澈伸出手，摸了摸布样。布面略有纹路",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "装窗帘的长箱上，贴着打包的人留下的便",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "018",
+   "mood": "curious",
+   "text": "再往里走，是准备给小站花房用的木架。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "tender",
+   "text": "林澈喜欢这一类货物。离开货舱以后，它",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "020",
+   "mood": "curious",
+   "text": "他把货单翻到背面，看见一张贴好的卡片",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "021",
+   "mood": "reveal",
+   "text": "卡片上，是苔湾小站寄来的照片。照片里",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "022",
+   "mood": "letter",
+   "text": "照片下面写着：位置已经留好，等送到以",
+   "pause_after_s": 1.9
+  },
+  {
+   "id": "023",
+   "mood": "tender",
+   "text": "林澈把卡片贴牢，走出货舱。舱门在身后",
+   "pause_after_s": 1.2
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "接下来，他要给休息室里的绿叶补水。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "长槽放在墙边，槽面铺着浅色的小石子。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "tender",
+   "text": "照料这些植物，是船员轮流做的事。谁看",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "tender",
+   "text": "今晚，壶里的水早就接好了。壶把朝外，",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "028",
+   "mood": "tender",
+   "text": "林澈把手指碰过的叶片扶正。绿叶上留着",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "完成巡看后，他回到值班桌。所有项目都",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "030",
+   "mood": "tender",
+   "text": "同事如果想看，接班时就能看到。",
+   "pause_after_s": 1.2
+  },
+  {
+   "id": "031",
+   "mood": "tender",
+   "text": "货单上有一处被折起的角，林澈用指腹慢",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "他将记录保存，给苔湾小站发送了例行的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "事情做完，林澈去厨房盛了晚饭。汤放在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "narrate",
+   "text": "值班桌旁有一把宽些的椅子，坐在那里，",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "035",
+   "mood": "tender",
+   "text": "夜间的灯光铺在过道上。靠近值班桌的地",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "036",
+   "mood": "tender",
+   "text": "林澈将手搭在扶手上。扶手包着柔软的布",
+   "pause_after_s": 2.4
+  },
+  {
+   "id": "037",
+   "mood": "fade",
+   "text": "舷窗外还是那片安静的星空。星星没有向"
+  },
+  {
+   "id": "038",
+   "mood": "fade",
+   "text": "他看了一会儿，把目光收回屋里。"
+  },
+  {
+   "id": "039",
+   "mood": "fade",
+   "text": "刚洗好的杯子扣在架上，水已经沥干。厨"
+  },
+  {
+   "id": "040",
+   "mood": "fade",
+   "text": "货舱里，那些杯子仍被软垫包着。淡黄的"
+  },
+  {
+   "id": "041",
+   "mood": "fade",
+   "text": "它们安静地待在各自的位置。"
+  },
+  {
+   "id": "042",
+   "mood": "fade",
+   "text": "包装纸的边沿被抚平，固定带贴着箱面，"
+  },
+  {
+   "id": "043",
+   "mood": "fade",
+   "text": "休息室的绿叶垂在长槽上方。水已经渗进"
+  },
+  {
+   "id": "044",
+   "mood": "fade",
+   "text": "过道里传来均匀的通风声。声音很低，像"
+  },
+  {
+   "id": "045",
+   "mood": "fade",
+   "text": "林澈的衣袖搭在扶手边。他把袖口往上收"
+  },
+  {
+   "id": "046",
+   "mood": "fade",
+   "text": "屏幕上的弧线仍旧平缓。船形标记沿着它"
+  },
+  {
+   "id": "047",
+   "mood": "fade",
+   "text": "他无需一直盯着，只偶尔看一眼。"
+  },
+  {
+   "id": "048",
+   "mood": "fade",
+   "text": "走廊尽头，休息室的门虚掩着。灯光从门"
+  },
+  {
+   "id": "049",
+   "mood": "fade",
+   "text": "整艘船里，白班的工作已经收好，夜班的"
+  },
+  {
+   "id": "050",
+   "mood": "fade",
+   "text": "此刻没有人搬动它们。"
+  },
+  {
+   "id": "051",
+   "mood": "fade",
+   "text": "舷窗的玻璃映着屋里的灯，也映着椅背柔"
+  },
+  {
+   "id": "052",
+   "mood": "fade",
+   "text": "林澈在值班的位置上安静坐着，替这段航"
+  },
+  {
+   "id": "053",
+   "mood": "fade",
+   "text": "而听故事的你，不必陪他值班。你可以让"
+  },
+  {
+   "id": "054",
+   "mood": "fade",
+   "text": "货船仍在平稳地走。"
+  },
+  {
+   "id": "055",
+   "mood": "fade",
+   "text": "绿叶已经浇过水。"
+  },
+  {
+   "id": "056",
+   "mood": "fade",
+   "text": "货单夹在桌边，照片还贴在背面。"
+  },
+  {
+   "id": "057",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "content_id": "batch50-geography-15",
+ "script_sha256": "30a28514582a89a4cc760c327f1d2cd748867ff5ab672a5ff11324451d346da0",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "同一个河弯，一边露着浅浅的沙滩，另一",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，并将使用人工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "tender",
+   "text": "我们先在心里画一条平缓弯曲的河。水道",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "从上方想象河流，弯道容易辨认，像一条",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "水道也不是只有纸上画出的左右边线。它",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "在许多能够自由调整的冲积河弯里，较强",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "于是开头那幅画面就有了可以理解的缘由",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "这里的内侧与外侧，也不是固定叫左岸或",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "reveal",
+   "text": "侵蚀可以先想成把原来在岸上或床上的材",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "010",
+   "mood": "tender",
+   "text": "我们把目光放到想象中的内侧沙滩。靠水",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "011",
+   "mood": "tender",
+   "text": "美国地质调查局的泥沙资料，把水搬运的",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "有的细颗粒随水悬浮，看起来像水中柔和",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "想象把一小杯含泥沙的水静静放好，细粒",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "内侧沙滩因此不是一个从此再也不动的终",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "再看外侧河岸。我们不把它想成随时会发",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "这也提醒我们，内外侧的常见模式，是理",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "如果外侧逐渐退让，而内侧逐渐积起，河",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "curious",
+   "text": "可以在心里放两张简洁的小图。一张画早",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "curious",
+   "text": "从远处看，河仍旧带着熟悉的弧线。走近",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "水面的小纹来去很快，河岸轮廓的调整却",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "河弯外面，还有较平的沿河地面。国家公",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "河槽是当下主要流动的地方，较宽的谷地",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "现在回看最初的弯道，已经能把沙滩、较",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "这段关于河弯的观察已经完整。我们留在",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "025",
+   "mood": "tender",
+   "text": "浅滩留在河弯里，表面是柔和的淡色。靠",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "026",
+   "mood": "tender",
+   "text": "岸边没有需要我们继续辨认的线。陡些的",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "027",
+   "mood": "fade",
+   "text": "沙面细细的亮慢慢淡下，像光在水边轻轻"
+  },
+  {
+   "id": "028",
+   "mood": "fade",
+   "text": "浅色沙面与较暗的水边，像画里安稳相邻"
+  },
+  {
+   "id": "029",
+   "mood": "fade",
+   "text": "水面的颜色并不很深。天光落下来，在弯"
+  },
+  {
+   "id": "030",
+   "mood": "fade",
+   "text": "想象的沙与岸，都在原来的位置。我们不"
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "细小的水纹靠近，又缓缓散开。它们不需"
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "岸上的影子慢慢贴近水面，深色不再显得"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "远处的弧线逐渐淡了，水的亮也跟着变轻"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "我们在想象里停着，听见水声很轻。河道"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "让光沿着弯道慢慢散开，让沙面的颜色轻"
+  }
+ ]
+}

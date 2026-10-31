@@ -50,7 +50,7 @@ def doc_path(x, doc):
     if doc not in DOC_KEYS or not x or not x.get(f'{doc}_path'):
         return None
     p = (sr.LECTURES / x[f'{doc}_path']).resolve()
-    return p if p.is_relative_to(sr.LECTURES.resolve()) and p.suffix in ('.txt', '.md') else None
+    return p if p.is_relative_to(sr.LECTURES.parent.resolve()) and p.suffix in ('.txt', '.md') else None
 
 
 # ---------- script reviews ----------

@@ -1,0 +1,276 @@
+{
+ "content_id": "batch50-healing-15",
+ "script_sha256": "68e3ecad861781bd047ee10a36ea24dc74fed31c994df036d70f8204722d2b2d",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "那封在云上邮局歇了很久的信，信封里装",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本篇由人工智能撰写，播放时使用人工智",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "阿柚在云上邮局整理木格时，摸到一只厚",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "收信人是住在云坡的南枝。她正在给自己",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "这天早晨，南枝送来一张画着窗的卡。窗",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "006",
+   "mood": "curious",
+   "text": "阿柚把卡放在信封旁，发现两张纸的颜色",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "小盘里的绒布仍然平整，信封靠窗的那一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "线头外面系着一片窄纸，纸上画着展开的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "岚婆送信那天，特意让阿柚看过里面的东",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "tender",
+   "text": "晚霞没有热度，也不会沿着纸面流走，像",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "011",
+   "mood": "reveal",
+   "text": "阿柚于是给小盘贴上纸签。平日打扫，她",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "如今窗已经装好，阿柚便取下一枚画着屋",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "tender",
+   "text": "信封比寻常的薄信厚，阿柚没有让它和别",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "邮局门外有一条宽宽的云路，踩上去很平",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "路上有卖风铃的小铺，门口的铃并不一直",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "南枝的小屋在云坡平缓的地方。屋前铺着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "reveal",
+   "text": "她们在窗边坐下，邮包放在空椅上。阿柚",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "南枝没有急着扯开封口。她找到浅线留出",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "短笺上写着，上回在你家喝茶，看见杯盖",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "reveal",
+   "text": "南枝这才记起岚婆上回来时，她们还坐在",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "她把晚霞从纸里托出，放到新窗台上。窗",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "南枝先拿来一块擦净的素布，想垫在晚霞",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "那方颜色的边角并不完全一样，靠左的淡",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "阿柚看见纸签上的安排已经做完，便请南",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "信封里那小块晚霞有了自己的窗边，等窗",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "她给阿柚倒了温水，杯底垫着素布。窗外",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "reveal",
+   "text": "阿柚把南枝画杯子的卡翻到背面，背面原",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "离开以前，阿柚将外面的布袋折好。南枝",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "回到邮局，阿柚把送信卡夹进记录册，将",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "narrate",
+   "text": "屋檐木章用过以后，底面还留着浅色的印",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "她洗过手，将邮包挂回墙边，再端着自己",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "032",
+   "mood": "tender",
+   "text": "云路在门前平平展开，淡色的踏痕停在木",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "033",
+   "mood": "tender",
+   "text": "杯中的水温和，热气已经很薄。木门后面",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "墙边的邮包挂好了，提带自然弯着，布袋"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "小盘的绒布铺得平，边角藏在木边下面。"
+  },
+  {
+   "id": "036",
+   "mood": "fade",
+   "text": "记录册已经合拢。画歪的小杯藏在册页里"
+  },
+  {
+   "id": "037",
+   "mood": "fade",
+   "text": "云坡那边的晚霞已经铺好。淡金的边靠着"
+  },
+  {
+   "id": "038",
+   "mood": "fade",
+   "text": "晚霞像柔软的织物，安稳地留在窗台。边"
+  },
+  {
+   "id": "039",
+   "mood": "fade",
+   "text": "从杯子旁边看过去，晚霞的浅粉很柔和，"
+  },
+  {
+   "id": "040",
+   "mood": "fade",
+   "text": "窗外的云草轻轻低下，又慢慢抬起。风绕"
+  },
+  {
+   "id": "041",
+   "mood": "fade",
+   "text": "阿柚靠住长凳的木背，杯子落在膝旁的小"
+  },
+  {
+   "id": "042",
+   "mood": "fade",
+   "text": "凳沿照着门内的暖光，靠近木阶的地方较"
+  },
+  {
+   "id": "043",
+   "mood": "fade",
+   "text": "门内有灯，门外有宽宽的云路。云路延伸"
+  },
+  {
+   "id": "044",
+   "mood": "fade",
+   "text": "南枝的短笺收好了，米色的信封也收好了"
+  },
+  {
+   "id": "045",
+   "mood": "fade",
+   "text": "阿柚坐着，南枝也坐着。她们各在熟悉的"
+  },
+  {
+   "id": "046",
+   "mood": "fade",
+   "text": "邮包安静，木格安静。长凳托着身体，暖"
+  },
+  {
+   "id": "047",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

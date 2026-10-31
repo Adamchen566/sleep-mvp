@@ -1,0 +1,103 @@
+{
+ "content_id": "fiction-daily-02",
+ "script_sha256": "f17a88817ffe7d4998702d0c6ca74fba6a4ed880156e9029d1b93d72fd712d8c",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "乘客把薄荷落在了末班车上，来取的时候",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "那晚，周宁等车上的乘客走完，才看见最",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "tender",
+   "text": "电话很快接通。对面是一位年轻人，说自",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "005",
+   "mood": "curious",
+   "text": "小站的值班室很简单。一张桌子，两把椅",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "住在附近的老赵来关侧门，闻到叶子的气",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "curious",
+   "text": "两人没有继续说什么。周宁把站前长椅上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "第二天清晨，年轻人带着一个塑料袋来到",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "周宁看了看窗台，让出靠左的位置。年轻",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "那以后，周宁每天交班时会看一眼花盆。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "curious",
+   "text": "一个星期后的夜里，又有乘客落下一把伞",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "他给小站拍了一张照片，没有特别对准花",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "值班室的门上有一道旧划痕，以前搬桌子",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "014",
+   "mood": "tender",
+   "text": "老赵后来找来一只小喷壶，壶嘴有些歪，",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "015",
+   "mood": "tender",
+   "text": "天气好的下午，光会在薄荷旁边停一会儿",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "016",
+   "mood": "fade",
+   "text": "夜深以后，终点站仍然像往常那样安静。"
+  }
+ ]
+}

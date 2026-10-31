@@ -1,0 +1,71 @@
+[
+  {
+    "content_id": "batch50-art-15",
+    "title": "园林窗里的一幅画",
+    "kind": "lecture",
+    "field": "art",
+    "field_label": "J 艺术",
+    "clc": "J",
+    "clc_name": "艺术",
+    "target_minutes": 15,
+    "script_path": "scripts/J-艺术/batch50-art-15.txt",
+    "facts_path": "scripts/J-艺术/batch50-art-15.facts.md",
+    "han_chars": 2769,
+    "estimated_minutes": 14.9,
+    "estimate_note": "按正文净汉字数（不含三段结构标记）除以整体186汉字/分粗估；末尾渐弱约四分之一字数并需较多停顿，最终以TTS生成后的实测和试听为准。",
+    "hook_first_sentence": "窗外那块湖石没有移动，你向旁边挪了一点，它却像换进了另一幅画。",
+    "tags": [
+      "园林艺术",
+      "框景",
+      "漏窗",
+      "空间构图"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://ylj.suzhou.gov.cn/szsylj/ylys/201903/484421d38f504f5787a8f307925e3ad7.shtml",
+      "https://ylj.suzhou.gov.cn/szsylj/ylys/202404/613a96d3071d489d82e3b0f303e41754.shtml",
+      "https://whc.unesco.org/en/list/813/"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex AI 原创撰写，2026-10-31；来源已检索并实际打开，按 Humanizer-zh 规则审稿；待人工事实核查与试听。",
+    "sha256": "890d293cb0b1e617a43deaab0e1a5aac2da68fa0fdb5b9241d85fe815a0b5c43"
+  },
+  {
+    "content_id": "batch50-art-60",
+    "title": "展开山水长卷的一夜",
+    "kind": "lecture",
+    "field": "art",
+    "field_label": "J 艺术",
+    "clc": "J",
+    "clc_name": "艺术",
+    "target_minutes": 60,
+    "script_path": "scripts/J-艺术/batch50-art-60.txt",
+    "facts_path": "scripts/J-艺术/batch50-art-60.facts.md",
+    "han_chars": 10983,
+    "estimated_minutes": 59.0,
+    "estimate_note": "按正文净汉字数（不含三段结构标记）除以整体186汉字/分粗估；末尾渐弱约四分之一字数并需较多停顿，最终以TTS生成后的实测和试听为准。",
+    "hook_first_sentence": "桌上明明只展开了一小段绢，里面的山路却已经绕到了看不见的地方。",
+    "tags": [
+      "山水画",
+      "手卷",
+      "笔墨",
+      "青绿设色"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www.metmuseum.org/essays/chinese-handscrolls",
+      "https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33370.shtml",
+      "https://www.dpm.org.cn/collection/paint/228354.html",
+      "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F1916.538/"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex AI 原创撰写，2026-10-31；来源已检索并实际打开，按 Humanizer-zh 规则审稿；待人工事实核查与试听。",
+    "sha256": "8b06657363c57224af32d7ff5c113939f58894e0c2583b116fcc6f4b7a8fdd24"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "required_short_fields": 25,
+  "short_fields_completed": 18,
+  "missing_fields": [
+    "aerospace",
+    "agriculture",
+    "biology",
+    "health",
+    "journey",
+    "technology",
+    "transport"
+  ],
+  "unique_ids": 28,
+  "reused_long_paragraphs": 0,
+  "human_fact_review": "not_performed",
+  "audio_generated": false
+}

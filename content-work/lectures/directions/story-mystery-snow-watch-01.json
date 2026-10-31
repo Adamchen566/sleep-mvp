@@ -1,0 +1,343 @@
+{
+ "content_id": "story-mystery-snow-watch-01",
+ "script_sha256": "c1cbc5c41f56a6019b0d7715bdb8cd308952b59dd07f835b2a012d31f8b2ae38",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "怀表不见了，周先生却说，它大概只是找",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "雪已经盖住山庄的栏杆，晚饭后的碗盘也",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "tense",
+   "text": "没有人赶时间。他和女儿小宁打算从下午",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "你不用替他们记线索。可以靠好枕头，听",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "006",
+   "mood": "curious",
+   "text": "周先生发现怀表不在的时候，正在给窗边",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "他摸了摸背心口袋，又把手伸进外套里。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "chat",
+   "text": "“我的表，大概在哪儿歇下了。”他说。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "这座小山庄是他和女儿小宁一起打理的。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "下午擦玻璃时，他怕表壳碰到窗台，就把",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "现在，木碗还在，桌巾也在。原本放表的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "tense",
+   "text": "小宁从餐厅走过来，听他说完，先把客厅",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "周先生说，他擦完玻璃，去厨房切了梨。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "chat",
+   "text": "“不急，明早不赶时间。”小宁说。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "周先生点点头，把手帕从外套里拿出来，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "她把一只软垫放在矮柜旁，跪坐下来，往",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "靠近壁炉，坐着住了好几天的陶老师。她",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "她说，下午见过那块怀表。当时她坐在矮",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "小宁摸了一下木碗的底部。碗下没有表，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "那不是表绳，是一小截蓝毛线。线头从桌",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "陶老师拿起自己的围巾，看了看，说她下",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "篮里只有剪刀、顶针和几枚纽扣。怀表没",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "elder",
+   "text": "“颜色碰巧一样。”陶老师笑着说，“倒",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "她们把线团重新放好。小宁顺手替陶老师",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "周先生端来了切好的梨。梨片放在白盘里",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "chat",
+   "text": "“窗边漏了点风，我拿了条厚毯子，垫在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "tense",
+   "text": "小宁走到窗边。毯子仍旧折在窗台上，边",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "028",
+   "mood": "curious",
+   "text": "陶老师却抬起头来，说，她下午看到的毯",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "她记得，周先生拿的是带格纹的那条。后",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "narrate",
+   "text": "小宁想起来了。换下来的格纹毯，她收进",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "藤篮就在她脚边，盖子轻轻扣着。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "她揭开盖子，把格纹毯捧到沙发上。毯子",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "周先生看见怀表，立刻想起了那段小事。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "narrate",
+   "text": "怀表跟着毯子换了地方，一直就在他们身",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "035",
+   "mood": "chat",
+   "text": "“好了，找到自己的床了。”他说。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "036",
+   "mood": "narrate",
+   "text": "小宁还记得小时候，父亲总把怀表放在手",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "narrate",
+   "text": "陶老师把修好的围巾展开，铺在膝上。小",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "038",
+   "mood": "reveal",
+   "text": "周先生把大灯调回原来的亮度。大家吃完",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "039",
+   "mood": "tender",
+   "text": "客厅安静下来。窗外的雪仍在落，靠近窗",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "040",
+   "mood": "tender",
+   "text": "小宁坐在沙发里，把刚叠好的格纹毯打开",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "041",
+   "mood": "fade",
+   "text": "周先生坐在旁边，手里捧着温水杯。背心"
+  },
+  {
+   "id": "042",
+   "mood": "fade",
+   "text": "木碗里的松果留着淡淡的木头颜色。柜上"
+  },
+  {
+   "id": "043",
+   "mood": "fade",
+   "text": "小宁看了一会儿，目光渐渐落到地毯上。"
+  },
+  {
+   "id": "044",
+   "mood": "fade",
+   "text": "壁炉的暖意缓缓传过来，先到脚边，再到"
+  },
+  {
+   "id": "045",
+   "mood": "fade",
+   "text": "屋里没有急着要做的事。梨盘已经收走了"
+  },
+  {
+   "id": "046",
+   "mood": "fade",
+   "text": "周先生喝完水，把杯子放在桌垫上。杯底"
+  },
+  {
+   "id": "047",
+   "mood": "fade",
+   "text": "隔着窗帘，外面的雪显得很远。院子里的"
+  },
+  {
+   "id": "048",
+   "mood": "fade",
+   "text": "屋檐下的灯照着门前。没有脚步走来，门"
+  },
+  {
+   "id": "049",
+   "mood": "fade",
+   "text": "小宁用手掌抚平毯角。毛线细细的纹路从"
+  },
+  {
+   "id": "050",
+   "mood": "fade",
+   "text": "炉里的火光比刚才低了，暖意还在。浅浅"
+  },
+  {
+   "id": "051",
+   "mood": "fade",
+   "text": "窗台上的花叶没有动。厚实的毯垫挡住了"
+  },
+  {
+   "id": "052",
+   "mood": "fade",
+   "text": "坐在这里，只能听见很轻的炉声。"
+  },
+  {
+   "id": "053",
+   "mood": "fade",
+   "text": "沙发旁的藤篮留在原地，篮盖已经放平。"
+  },
+  {
+   "id": "054",
+   "mood": "fade",
+   "text": "周先生垂下眼睛，小宁也闭了闭眼。客厅"
+  },
+  {
+   "id": "055",
+   "mood": "fade",
+   "text": "怀表收在口袋里。"
+  },
+  {
+   "id": "056",
+   "mood": "fade",
+   "text": "毯子暖暖地盖着。"
+  },
+  {
+   "id": "057",
+   "mood": "fade",
+   "text": "雪落在窗外，屋里安稳如常。"
+  },
+  {
+   "id": "058",
+   "mood": "fade",
+   "text": "周先生把手放在扶手上。口袋里的表已经"
+  },
+  {
+   "id": "059",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

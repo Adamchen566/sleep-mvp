@@ -1,0 +1,754 @@
+{
+ "content_id": "batch50-art-60",
+ "script_sha256": "8b06657363c57224af32d7ff5c113939f58894e0c2583b116fcc6f4b7a8fdd24",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "桌上明明只展开了一小段绢，里面的山路",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，并将使用人工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "想象一张足够宽的桌子，上面平放着供观",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "今晚不需要眼前有一幅画。我们用声音慢",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "先在桌边看手卷怎样展开。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "006",
+   "mood": "tender",
+   "text": "手卷是横向延伸的画幅，画在纸或绢上，",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "007",
+   "mood": "curious",
+   "text": "想象桌上这幅复制品，右端已经展过，左",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "curious",
+   "text": "这回应了刚才的好奇。画幅露出多少，与",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "可以把展卷想成缓慢打开一本横向的书，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "大都会的说明谈到，手卷常在近处观看，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "桌上的复制品先停在一段水岸。靠近右边",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "curious",
+   "text": "横向的画幅让这条岸有了足够的延伸。若",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "letter",
+   "text": "画在纸上或绢上，也不等于只看它的底色",
+   "pause_after_s": 1.9
+  },
+  {
+   "id": "014",
+   "mood": "curious",
+   "text": "同一卷的每处，不必承担同样的密度。有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "我们把手停在桌边，不继续展。复制品的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "reveal",
+   "text": "看手卷时，后来的一段还能让人重新理解",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "017",
+   "mood": "tender",
+   "text": "画里显出的地形，也不一定都从一个固定",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "这里先只想象一种朴素的连接。小路在前",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "画卷里的文字，也可能与图像一道出现。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "curious",
+   "text": "今晚不把题字逐句念过，也不据一枚印判",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "想象复制品前方有一段留作题字的位置。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "tender",
+   "text": "当题字与山水先后出现，笔线的用途也在",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "023",
+   "mood": "tender",
+   "text": "看过某一段以后，也可以暂时回望记忆中",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "024",
+   "mood": "curious",
+   "text": "展卷的动作因此也像在调节画面的入口。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "curious",
+   "text": "这一点与把整幅画一次铺满墙面的观看很",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "你可以在心里把已经看过的小路轻轻接起",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "这一章到这里便完整了。我们知道手卷如",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "接着，只看墨色怎样让平面的山石有了层",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "letter",
+   "text": "中国国家博物馆介绍的《溪山雨意图》，",
+   "pause_after_s": 1.9
+  },
+  {
+   "id": "030",
+   "mood": "narrate",
+   "text": "想象复制品里有一片山坡，外围的线说明",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "curious",
+   "text": "山石的外轮廓，与表现内部纹理的笔触，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "表现山石质地的笔触，通常称作皴。国博",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "纹理顺着坡面排开时，可以长短相间，也",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "narrate",
+   "text": "不妨让那片坡的一侧笔痕较密，另一侧留",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "美国国立亚洲艺术博物馆对《谿山秋霁图",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "narrate",
+   "text": "把这种对照换成容易听懂的样子：近处的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "curious",
+   "text": "你想象树干在近处有一个小小转折，转折",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "038",
+   "mood": "curious",
+   "text": "墨本来色相不多，浓淡却能带出丰富变化",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "039",
+   "mood": "narrate",
+   "text": "同样的淡墨，落在一片深色旁边，与独自",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "040",
+   "mood": "tender",
+   "text": "想象坡脚有几处深点，沿岸排开，后面留",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "041",
+   "mood": "narrate",
+   "text": "笔痕的方向，也会使山势有不同感觉。顺",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "042",
+   "mood": "narrate",
+   "text": "墨的边缘有时清楚，有时柔和。清楚的线",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "043",
+   "mood": "narrate",
+   "text": "点与线也可以相互配合。线延伸出方向，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "044",
+   "mood": "narrate",
+   "text": "如果浓点散得较开，彼此之间便留下浅处",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "045",
+   "mood": "narrate",
+   "text": "画里的水可以用线表现，也可以借周围景",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "046",
+   "mood": "narrate",
+   "text": "若再添一只很小的舟，水面的范围便更容",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "047",
+   "mood": "tender",
+   "text": "山坡也不必从底到顶同样清楚。前面的树",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "048",
+   "mood": "narrate",
+   "text": "把这些关系放回一段手卷里，便能感到墨",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "049",
+   "mood": "curious",
+   "text": "我们再停在坡与水相接的位置。坡面有纹",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "050",
+   "mood": "narrate",
+   "text": "这一章的观看可以收在这里。深的墨留在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "051",
+   "mood": "narrate",
+   "text": "现在，把目光换到青绿山水里，听颜色怎",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "052",
+   "mood": "narrate",
+   "text": "故宫博物院收藏的《千里江山图》，是北",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "053",
+   "mood": "narrate",
+   "text": "我们暂时把想象桌上的复制品换成一段青",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "054",
+   "mood": "narrate",
+   "text": "青绿有时让人先想到鲜明，但鲜明并不等",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "055",
+   "mood": "narrate",
+   "text": "想象一片坡面较亮，往山腰去，颜色逐渐",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "056",
+   "mood": "narrate",
+   "text": "若山脚间入一点暖褐，冷色的山便显得更",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "057",
+   "mood": "narrate",
+   "text": "同一片绿，放在浅底旁边，和放在深色树",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "058",
+   "mood": "narrate",
+   "text": "色面的大小同样参与这种关系。宽宽的山",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "059",
+   "mood": "narrate",
+   "text": "馆方对《千里江山图》的描述，还让我们",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "060",
+   "mood": "curious",
+   "text": "你可以想象一条很淡的水纹，从舟旁延伸",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "061",
+   "mood": "narrate",
+   "text": "在青绿色面之间，树木也有自己的位置。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "062",
+   "mood": "narrate",
+   "text": "色与墨在这里并没有彼此隔绝。青绿给画",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "063",
+   "mood": "curious",
+   "text": "把画面略略想远一些，细水纹逐渐不分明",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "064",
+   "mood": "narrate",
+   "text": "手卷的长，又给颜色的重复留下变化的机",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "065",
+   "mood": "narrate",
+   "text": "《千里江山图》的馆方说明，谈到各段以",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "066",
+   "mood": "narrate",
+   "text": "联系并不一定要在画幅正中央最显眼的地",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "067",
+   "mood": "narrate",
+   "text": "当同一种青绿在相邻山段中出现，颜色也",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "068",
+   "mood": "tender",
+   "text": "想象一段较宽的江面横在眼前，山分别在",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "069",
+   "mood": "narrate",
+   "text": "另一段不设桥，只让水道顺着山脚转过去",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "070",
+   "mood": "narrate",
+   "text": "馆方还介绍，高远、深远、平远等不同构",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "071",
+   "mood": "curious",
+   "text": "这并不要求观看者真的在山里奔走。纸绢",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "072",
+   "mood": "tender",
+   "text": "现在把青绿这一段停住。眼前有山的起伏",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "073",
+   "mood": "tender",
+   "text": "让青与绿先在心里安稳下来。它们有深浅",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "074",
+   "mood": "narrate",
+   "text": "最后，看看一幅长卷怎样让疏与密相互照",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "075",
+   "mood": "narrate",
+   "text": "经过刚才的观看，眼前已经有熟悉的部分",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "076",
+   "mood": "narrate",
+   "text": "开头的树丛较密，枝干与山石靠得近。你",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "077",
+   "mood": "narrate",
+   "text": "树丛旁边留出水，密处因此有了边。枝叶",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "078",
+   "mood": "curious",
+   "text": "你可以在心里比较同一只小舟。放在许多",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "079",
+   "mood": "narrate",
+   "text": "再往前，水面转窄，山坡靠近，眼前便重",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "080",
+   "mood": "curious",
+   "text": "山路仍然穿行其中。清楚的一段留在坡脚",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "081",
+   "mood": "curious",
+   "text": "路径有时斜斜进入，有时缓缓转过，它与",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "082",
+   "mood": "narrate",
+   "text": "屋舍的几道短线，给附近山坡一个比例。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "083",
+   "mood": "narrate",
+   "text": "小桥也有类似的作用。桥身细，岸边的石",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "084",
+   "mood": "narrate",
+   "text": "有些地方，前景的树把后面山脚挡住。遮",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "085",
+   "mood": "narrate",
+   "text": "换一段水面较宽的地方，远山淡淡留在上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "086",
+   "mood": "narrate",
+   "text": "所谓完整，不是让每处都塞进同样多的东",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "087",
+   "mood": "curious",
+   "text": "收束前再看远近的关系，近岸留得清楚，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "088",
+   "mood": "tender",
+   "text": "最后露出的岸边，仍能认出前面经过的色",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "089",
+   "mood": "curious",
+   "text": "我们把复制品继续展开一点，露出最后一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "090",
+   "mood": "tender",
+   "text": "开头那条路，也在这段岸边变得很淡。它",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "091",
+   "mood": "narrate",
+   "text": "桌边的人停下手，复制品完整看过的一段",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "092",
+   "mood": "narrate",
+   "text": "然后慢慢归卷。露在外面的画面缩小，岸",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "093",
+   "mood": "reveal",
+   "text": "复制品卷好以后，放回素净的衬布上。布",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "094",
+   "mood": "narrate",
+   "text": "我们最后保留的画面，是已被看过的一段",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "095",
+   "mood": "tender",
+   "text": "画卷已经收好，安静放在桌面。衬布柔软",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "096",
+   "mood": "tender",
+   "text": "山路留在记忆里，已经与前后的岸接上。",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "097",
+   "mood": "fade",
+   "text": "桌面上的光很淡。靠近衬布的地方亮些，"
+  },
+  {
+   "id": "098",
+   "mood": "fade",
+   "text": "衬布边沿与桌面相接，浅色到了这里便缓"
+  },
+  {
+   "id": "099",
+   "mood": "fade",
+   "text": "可以想起画中那片水，颜色很浅，旁边有"
+  },
+  {
+   "id": "100",
+   "mood": "fade",
+   "text": "舟边曾经清楚的短线，慢慢融进淡色里。"
+  },
+  {
+   "id": "101",
+   "mood": "fade",
+   "text": "近岸的树影也可以淡一些。枝干曾经清楚"
+  },
+  {
+   "id": "102",
+   "mood": "fade",
+   "text": "树丛之间的小小空处也留着，浅得像透过"
+  },
+  {
+   "id": "103",
+   "mood": "fade",
+   "text": "青绿山色渐渐变轻，深处与浅处的分别不"
+  },
+  {
+   "id": "104",
+   "mood": "fade",
+   "text": "那片青色不必清楚停在哪座山上，绿色也"
+  },
+  {
+   "id": "105",
+   "mood": "fade",
+   "text": "衬布有细小的褶，靠近卷子时略深，向外"
+  },
+  {
+   "id": "106",
+   "mood": "fade",
+   "text": "折进去的布角安静靠着，表面略暗，外沿"
+  },
+  {
+   "id": "107",
+   "mood": "fade",
+   "text": "卷起的边缘很安静。里面收着刚才的山与"
+  },
+  {
+   "id": "108",
+   "mood": "fade",
+   "text": "从桌边望过去，卷子的轮廓与下面的衬布"
+  },
+  {
+   "id": "109",
+   "mood": "fade",
+   "text": "灯下的桌边留着宽松的位置。手已经从画"
+  },
+  {
+   "id": "110",
+   "mood": "fade",
+   "text": "刚才被画幅遮住的地方，此刻重新露出木"
+  },
+  {
+   "id": "111",
+   "mood": "fade",
+   "text": "想象中的水纹渐渐融进浅色。先前清楚的"
+  },
+  {
+   "id": "112",
+   "mood": "fade",
+   "text": "水面与远处山影之间，原来很细的界线也"
+  },
+  {
+   "id": "113",
+   "mood": "fade",
+   "text": "屋舍只余浅浅的轮廓，靠着熟悉的坡。它"
+  },
+  {
+   "id": "114",
+   "mood": "fade",
+   "text": "屋旁的树也不再分明。屋顶与枝影靠近以"
+  },
+  {
+   "id": "115",
+   "mood": "fade",
+   "text": "桥也已经看过。两端各有依靠，中间细细"
+  },
+  {
+   "id": "116",
+   "mood": "fade",
+   "text": "桥旁的水留得很宽，浅色在两岸之间慢慢"
+  },
+  {
+   "id": "117",
+   "mood": "fade",
+   "text": "桌面的光缓缓铺匀，靠边的影子贴得很平"
+  },
+  {
+   "id": "118",
+   "mood": "fade",
+   "text": "那片较浓的墨色，此刻可以慢慢退到远处"
+  },
+  {
+   "id": "119",
+   "mood": "fade",
+   "text": "长的笔痕与短的笔痕，慢慢贴近同一片暗"
+  },
+  {
+   "id": "120",
+   "mood": "fade",
+   "text": "远山轻轻留着，边缘不像刚才那样清楚。"
+  },
+  {
+   "id": "121",
+   "mood": "fade",
+   "text": "空处没有声音，也没有要显出的新形状。"
+  },
+  {
+   "id": "122",
+   "mood": "fade",
+   "text": "卷子旁边没有散开的纸张，也没有等着收"
+  },
+  {
+   "id": "123",
+   "mood": "fade",
+   "text": "我们留在桌边，光线柔和。山水在画卷里"
+  },
+  {
+   "id": "124",
+   "mood": "fade",
+   "text": "灯光没有忽然改变，桌边的亮仍然很淡。"
+  },
+  {
+   "id": "125",
+   "mood": "fade",
+   "text": "窗边的亮与桌边的暗，慢慢连到一起。屋"
+  },
+  {
+   "id": "126",
+   "mood": "fade",
+   "text": "那段绕过坡石的小路，最后也可以只留温"
+  },
+  {
+   "id": "127",
+   "mood": "fade",
+   "text": "青色、绿色与淡淡墨影，可以只留一点点"
+  },
+  {
+   "id": "128",
+   "mood": "fade",
+   "text": "木色留在近处，布色柔软，卷子的轮廓很"
+  },
+  {
+   "id": "129",
+   "mood": "fade",
+   "text": "眼前的明暗渐渐均匀，近处不再很近，远"
+  },
+  {
+   "id": "130",
+   "mood": "fade",
+   "text": "再留一点淡山，再留一点水光，桌上的卷"
+  }
+ ]
+}

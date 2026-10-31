@@ -1,0 +1,103 @@
+{
+ "content_id": "knowledge-economy-02",
+ "script_sha256": "3b6eba6ac20d985aa98e3a8f918e54b8da7453ccaf5af64b2aafd2b62d209133",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "002",
+   "mood": "hook",
+   "text": "在一座虚构的小镇里，有人烤面包，有人",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "这不是一段考据出来的货币起源史，而是",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "tender",
+   "text": "如果小镇普遍接受某种支付工具，事情就",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "005",
+   "mood": "tender",
+   "text": "货币还提供了一种共同的计价单位。面包",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "第三种常见功能，是储藏价值。一个人今",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "说货币能够储存价值，是在描述它可以把",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "交换媒介、计价单位、价值储藏，是理解",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "所以，货币不只是一件摸得着的物品。现",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "010",
+   "mood": "curious",
+   "text": "这里先不展开银行的资产负债，只保留这",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "curious",
+   "text": "支付工具也不等于货币本身。一张银行卡",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "tender",
+   "text": "回到虚构的小镇，还可以把交换分成三次",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "这是对交换媒介功能的进一步演示，并不",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "014",
+   "mood": "tender",
+   "text": "共同计价也像一本大家能够读懂的账本。",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "015",
+   "mood": "tender",
+   "text": "如果听到这里觉得钱仿佛变成一种约定，",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "016",
+   "mood": "fade",
+   "text": "回到那座并不存在的小镇，面包师仍然需"
+  }
+ ]
+}

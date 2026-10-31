@@ -1,0 +1,216 @@
+{
+ "content_id": "batch50-sports-15",
+ "script_sha256": "e561fd5f12b3b1a4f89658594aa19fb9c52ac50a829310687c1601c8dd267099",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "门还没有完全推开，木地板上的篮球就慢",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，并将使用人工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "reveal",
+   "text": "你停在门口，用手轻轻接住那颗球。它滚",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "004",
+   "mood": "tender",
+   "text": "馆里还没有上课，远处没有哨声。高窗透",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "球架旁有一张长凳，管理员刚把折好的擦",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "篮球很适合把我们的目光引向体育馆。斯",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "curious",
+   "text": "篮子带着底，球投进以后，还需要有人取",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "我们不追着变化的年代走，只把装桃子的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "你抬起目光，看见馆里的篮圈。下面的网",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "一只日常的篮子，后来和一种运动的名称",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "你沿边线往前走，鞋底没有去试探球的弹",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "curious",
+   "text": "经过转角时，你能看见线上的颜色略浅，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "靠近墙角，有一张收起来的球网。它没有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "reveal",
+   "text": "排球也有自己的室内起点。国际排球联合",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "015",
+   "mood": "tender",
+   "text": "这里不用想起比分，也不用等一个漂亮的",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "管理员在旁边把几根松开的绳头拢好，没",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "你在羽毛球筒前停一停。一只球放在筒口",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "羽毛球的规则资料，对球的结构有明确描",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "我们眼前托盘中的这只，是想象里的羽毛",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "相邻的拍套没有全拉开，露出一小段拍柄",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "tender",
+   "text": "它们的名称不必记住。你只要像看一把椅",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "你稍微换个站的位置，托盘里的羽片便从",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "再往前，墙上有安静的记分牌。今天还没",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "凳下没有散开的球，打扫用的长柄工具也",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "你在凳边站住，回望刚才走过的路线。门",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "你们沿场边回到窗下。管理员留下的小凳",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "027",
+   "mood": "tender",
+   "text": "窗下的长凳很安静。木面平整，靠近墙的",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "028",
+   "mood": "tender",
+   "text": "地板上有柔和的亮。光沿木纹慢慢铺开，",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "029",
+   "mood": "fade",
+   "text": "球架在墙边，篮球靠着弯曲的托架。它没"
+  },
+  {
+   "id": "030",
+   "mood": "fade",
+   "text": "收好的网像柔软的布，松松搭着。网眼靠"
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "柜门上的光很淡。门沿和墙面挨着，颜色"
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "窗外的亮色缓缓透进来，经过玻璃，落在"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "凳边的影子贴着地板，近处清楚一点，远"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "远处偶尔有很轻的声音，到了馆里已经淡"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "你坐在窗边，身旁留着足够的空处。衣角"
+  },
+  {
+   "id": "036",
+   "mood": "fade",
+   "text": "晨光在木地板上慢慢变得均匀，亮处与暗"
+  }
+ ]
+}

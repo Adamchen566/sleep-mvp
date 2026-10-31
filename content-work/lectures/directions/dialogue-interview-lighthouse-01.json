@@ -1,0 +1,332 @@
+{
+ "content_id": "dialogue-interview-lighthouse-01",
+ "script_sha256": "287bb4548753c7c6a26766ed6ce0180694d65fa888b6b90b9c14b7e8e23a5da0",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "老林守了很多年灯塔，后来回到岸上，反",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期节目由人工智能撰写，对谈角色均为",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "chat",
+   "text": "这里是眠屿的深夜对谈。今晚和我们聊天",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "tender",
+   "text": "你可以靠好枕头，听他慢慢说。老林，晚",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "005",
+   "mood": "chat",
+   "text": "晚上好。在岛上住久了，耳朵也认地方。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "006",
+   "mood": "chat",
+   "text": "那我们先回到您第一次上岛的时候。",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "007",
+   "mood": "curious",
+   "text": "您还记得第一次上岛的情景吗？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "008",
+   "mood": "curious",
+   "text": "记得，怎么会不记得。那天坐的是一条小",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "reveal",
+   "text": "上了岛，才发现岛真的很小。慢慢走一圈",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "010",
+   "mood": "curious",
+   "text": "一开始，会不会觉得孤单？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "011",
+   "mood": "chat",
+   "text": "头几个月有一点。晚上躺下，耳朵里全是",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "012",
+   "mood": "curious",
+   "text": "守灯塔，每天具体要做些什么呢？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "013",
+   "mood": "chat",
+   "text": "说起来，都是很小的事情。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "014",
+   "mood": "chat",
+   "text": "傍晚，太阳快落的时候，要上塔点灯。塔",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "chat",
+   "text": "灯的外面，罩着一个很大的透镜。一层一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "chat",
+   "text": "带我的老师傅说，更早的时候，灯是要靠",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "017",
+   "mood": "chat",
+   "text": "那一整晚，都睡不了一个完整的觉。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "018",
+   "mood": "chat",
+   "text": "老师傅们就是这么过来的。到我上岛的时",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "chat",
+   "text": "白天要擦玻璃。海边的盐气重，玻璃上很",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "chat",
+   "text": "还要记日志。几点点灯，几点熄灯，风从",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "021",
+   "mood": "curious",
+   "text": "日志上，都写些什么样的事？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "022",
+   "mood": "chat",
+   "text": "大多数日子，都是差不多的几行字。风向",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "chat",
+   "text": "偶尔也有不一样的。比如哪天来了一群候",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "letter",
+   "text": "还有一次，半夜里，一条渔船从很远的地",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "025",
+   "mood": "curious",
+   "text": "岛上的日子，吃的用的，都从哪里来？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "026",
+   "mood": "chat",
+   "text": "靠补给船。隔一段时间来一趟，送淡水，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "chat",
+   "text": "船来的那天，是岛上最热闹的一天。大家",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "curious",
+   "text": "平时，我们自己在地里种点青菜、葱、萝",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "029",
+   "mood": "curious",
+   "text": "没有船来的那些日子，空下来的时候，您",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "030",
+   "mood": "chat",
+   "text": "看书。每次休假回岸上，我都背一包书回",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "chat",
+   "text": "有时候也什么都不做，就坐在门口的石头",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "032",
+   "mood": "curious",
+   "text": "现在的灯塔，还需要人守吗？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "033",
+   "mood": "chat",
+   "text": "不少灯塔，已经改成自动的了。到了时间",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "chat",
+   "text": "我离开白礁的时候，把钥匙和那一摞日志",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "035",
+   "mood": "curious",
+   "text": "在岛上的最后一个晚上，您做了什么？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "036",
+   "mood": "chat",
+   "text": "跟平常一样。傍晚上塔，点灯。然后在塔",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "chat",
+   "text": "天黑透了，灯转起来，光扫过海面，一圈",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "038",
+   "mood": "tender",
+   "text": "谢谢您，老林。时间不早了。最后，能请",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "039",
+   "mood": "tender",
+   "text": "好。",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "040",
+   "mood": "fade",
+   "text": "夜里的灯塔，很安静。"
+  },
+  {
+   "id": "041",
+   "mood": "fade",
+   "text": "风不大的时候，能听见浪。一下，又一下"
+  },
+  {
+   "id": "042",
+   "mood": "fade",
+   "text": "灯在头顶上慢慢地转。光扫出去，又转回"
+  },
+  {
+   "id": "043",
+   "mood": "fade",
+   "text": "小屋里，炉子上烧着一壶水。水快开了，"
+  },
+  {
+   "id": "044",
+   "mood": "fade",
+   "text": "床是窄窄的木板床，被子有一点潮，可是"
+  },
+  {
+   "id": "045",
+   "mood": "fade",
+   "text": "屋檐下挂着一盏小马灯，风一吹，轻轻地"
+  },
+  {
+   "id": "046",
+   "mood": "fade",
+   "text": "门口的石头，白天被太阳晒得暖暖的，到"
+  },
+  {
+   "id": "047",
+   "mood": "fade",
+   "text": "岛上的人都睡了。菜地里的青菜，也安安"
+  },
+  {
+   "id": "048",
+   "mood": "fade",
+   "text": "窗外，海是黑的，天也是黑的。只有那一"
+  },
+  {
+   "id": "049",
+   "mood": "fade",
+   "text": "你不用守着它。它自己会转，一直转到天"
+  },
+  {
+   "id": "050",
+   "mood": "fade",
+   "text": "你只要躺着，听着浪声。"
+  },
+  {
+   "id": "051",
+   "mood": "fade",
+   "text": "慢慢地，睡吧。"
+  },
+  {
+   "id": "052",
+   "mood": "fade",
+   "text": "谢谢老林。"
+  },
+  {
+   "id": "053",
+   "mood": "fade",
+   "text": "今晚就陪老林坐到这里。"
+  },
+  {
+   "id": "054",
+   "mood": "fade",
+   "text": "灯还亮着，浪还在响。"
+  },
+  {
+   "id": "055",
+   "mood": "fade",
+   "text": "你可以闭上眼睛了。"
+  },
+  {
+   "id": "056",
+   "mood": "fade",
+   "text": "晚安。"
+  },
+  {
+   "id": "057",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "content_id": "fiction-suspense-02",
+ "script_sha256": "66d7177c08114c6ddfea9e11973c791f83bdfe1997858c4dde2f8cb8968f2112",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "旧车站留下两把同号的钥匙，一把磨得发",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "陈渡要把停用车站的旧物登记入册。钥匙",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "站里还留着一排老储物柜。陈渡按号码找",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "curious",
+   "text": "他本想把木盒一并登记，抬起时，发现盒",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "那天下午，负责修缮的工人来量窗户。看",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "letter",
+   "text": "可包钥匙的纸展开以后，上面写着，等她",
+   "pause_after_s": 1.9
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "柜子里只有一个木盒。他仔细检查登记记",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "reveal",
+   "text": "信里没有紧急的请求，只写着，如果你先",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "陈渡没有照着姓名寻找陌生人。他把信纸",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "妹妹后来搬去了远方，哥哥准备的书没有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "陈渡合好木盒，把两把钥匙重新挂在同一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "curious",
+   "text": "登记入柜前，陈渡用软布擦去钥匙上的浮",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "014",
+   "mood": "tender",
+   "text": "同事问他，是否要替木盒配一本书放进去",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "015",
+   "mood": "tender",
+   "text": "老人临走时在值班室坐了一会儿，说以前",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "016",
+   "mood": "fade",
+   "text": "车站的小展柜布置好后，盒子留在最下面"
+  }
+ ]
+}

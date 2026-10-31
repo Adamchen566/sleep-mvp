@@ -1,0 +1,228 @@
+{
+ "content_id": "batch50-economy-15",
+ "script_sha256": "06f7ce96dc1b95a3f20893836c86a3380f9b146e0222b5bdfcffd498c27d5504",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "摊主还没有往秤盘里添豆子，秤杆就先轻",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，并将使用人工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "我们想象的摊位不大，桌上有口袋，有盛",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "今晚只看这件小工具怎样把一堆豆子，变",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "tender",
+   "text": "古代把衡量轻重的工具叫作衡器。权这个",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "中国国家博物馆收藏的一套天秤和环权，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "这与我们刚才想象的杆秤并不完全相同。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "可以想象，桌面上铺着一块不太新的布，",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "铜环在布上留下浅浅的圆影，衡杆的起伏",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "curious",
+   "text": "轻重为什么值得说清楚呢。因为看起来满",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "tender",
+   "text": "即使是再朴素的交换，也需要大家说的分",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "国博还有一件秦代的八斤铜权。它的表面",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "tender",
+   "text": "称重工具因而有两层事情要做。一层是杆",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "这个解释只是帮助理解标准的作用，不意",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "不妨用桌上的空碗做个想象中的比较。碗",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "工具告诉人轻重，怎样提问、怎样摆放，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "curious",
+   "text": "同样一袋豆子，也可以先分成小份，再把",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "想到这里，抽象的分量就重新落回了手边",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "想象有人把一枚权放在掌心。指尖接触的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "tender",
+   "text": "再回到豆摊。木勺取豆，先落入盘里，细",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "021",
+   "mood": "reveal",
+   "text": "这也回应了开头那个细节。盘子偏轻，或",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "不过，一座集市并不全靠秤来安排货物。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "博物馆保存的明代佚名货郎图，又给我们",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "curious",
+   "text": "画可以让人看见摆放，却不能替我们保留",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "市场上的工具随着货物而变，动作也跟着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "curious",
+   "text": "货架上的物件要让人看得见，装豆子的口",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "两种场面并排放着，动作各有不同，又都",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "现在，让想象中的摊主完成最后的收拾。",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "029",
+   "mood": "tender",
+   "text": "桌面上只余下一点柔和的光。空盘朝上，",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "030",
+   "mood": "tender",
+   "text": "袋口合拢以后，布面松松地垂着。有一道",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "想象中的街口，行人的脚步渐渐稀了。檐"
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "摊位上的布被抚平，桌角还留着原来的小"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "可以把那幅桌面的画面留得模糊些。木头"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "布角偶尔被微风带起，轻轻动过，又重新"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "屋内也很安静。擦桌的布已经折好，搭在"
+  },
+  {
+   "id": "036",
+   "mood": "fade",
+   "text": "曾经悬起的盘子，此刻有了平稳的依靠。"
+  },
+  {
+   "id": "037",
+   "mood": "fade",
+   "text": "晚色落在布面。门内的灯光向外铺开一点"
+  },
+  {
+   "id": "038",
+   "mood": "fade",
+   "text": "收好的摊子留在檐下。木勺、空盘和秤杆"
+  }
+ ]
+}

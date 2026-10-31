@@ -1,0 +1,332 @@
+{
+ "content_id": "dialogue-debate-books-01",
+ "script_sha256": "1b9c94331a56c90a2a10a43ab254b219135405a459854f9b9c8138619339df38",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "我把旧车票夹进书里当书签，对面这位朋",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期节目由人工智能撰写，对谈角色均为",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "chat",
+   "text": "这里是眠屿的睡前慢辩。今晚聊聊床头那",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "004",
+   "mood": "chat",
+   "text": "我也喜欢纸书，只是书架放满了。后来开",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "005",
+   "mood": "chat",
+   "text": "那先从你放进包里的书，和我手里的这本",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "006",
+   "mood": "chat",
+   "text": "那我先说吧。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "007",
+   "mood": "chat",
+   "text": "我喜欢纸质书，最先喜欢的，是它的手感",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "chat",
+   "text": "还有气味。新书有一股淡淡的油墨味，旧",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "009",
+   "mood": "chat",
+   "text": "这些我都认。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "010",
+   "mood": "curious",
+   "text": "我喜欢电子书，最先是因为轻。一个小小",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "chat",
+   "text": "还有，睡前躺着读，我可以一只手拿着它",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "012",
+   "mood": "chat",
+   "text": "这一点，我得承认，你说得对。厚一点的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "chat",
+   "text": "不过，纸质书有一个地方，我觉得电子书",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "014",
+   "mood": "chat",
+   "text": "电子书也有进度，屏幕下面会显示，读到",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "chat",
+   "text": "不过我同意，一个数字，确实不如捏在手",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "tender",
+   "text": "那我也替电子书说一个好处吧。碰到不认",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "017",
+   "mood": "chat",
+   "text": "这个确实方便。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "018",
+   "mood": "curious",
+   "text": "可是睡前读书，我倒不太想查东西。睡前",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "019",
+   "mood": "chat",
+   "text": "这个我同意。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "020",
+   "mood": "chat",
+   "text": "说到慢下来，我想替电子书再说一句。现",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "021",
+   "mood": "curious",
+   "text": "那我也替纸质书说一句。纸质书没有电量",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "022",
+   "mood": "chat",
+   "text": "说得对。所以我睡前读书的时候，都会把",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "chat",
+   "text": "我开了飞行模式以后，往往一坐就是一会",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "024",
+   "mood": "chat",
+   "text": "是的。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "025",
+   "mood": "chat",
+   "text": "还有一件小事，我也很喜欢。纸质书会留",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "chat",
+   "text": "有时候，我还会把书借给朋友。书还回来",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "027",
+   "mood": "chat",
+   "text": "电子书里划的线、写的笔记，也都存着，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "curious",
+   "text": "不过，我得承认，屏幕上的划线，不会泛",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "029",
+   "mood": "chat",
+   "text": "你看，聊着聊着，你都快被我说动了。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "030",
+   "mood": "chat",
+   "text": "那倒没有。我只是觉得，你说的那些，我",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "reveal",
+   "text": "只不过，我住的房子很小，书架早就放满",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "032",
+   "mood": "reveal",
+   "text": "这个我懂。我的书架也早就满了，书只好",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "033",
+   "mood": "chat",
+   "text": "不过，每次看着那几摞书，我都觉得，它",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "034",
+   "mood": "curious",
+   "text": "聊到这里，我发现，我们俩喜欢的，其实",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "035",
+   "mood": "curious",
+   "text": "是什么？",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "036",
+   "mood": "chat",
+   "text": "是睡前那一小段，只属于自己的时间。灯",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "037",
+   "mood": "chat",
+   "text": "嗯。读什么，用什么读，都好。只要读着",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "038",
+   "mood": "tender",
+   "text": "那今晚，就聊到这里吧。",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "039",
+   "mood": "tender",
+   "text": "最后，我们各自说说，自己睡前读书的那",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "040",
+   "mood": "fade",
+   "text": "我的角落，在床头。一盏小台灯，灯罩是"
+  },
+  {
+   "id": "041",
+   "mood": "fade",
+   "text": "床头柜上，摞着三四本书。最上面那一本"
+  },
+  {
+   "id": "042",
+   "mood": "fade",
+   "text": "被子是刚晒过的，有一股太阳的味道。我"
+  },
+  {
+   "id": "043",
+   "mood": "fade",
+   "text": "有时候读到一句喜欢的话，我会停下来，"
+  },
+  {
+   "id": "044",
+   "mood": "fade",
+   "text": "我读几页，就把书合上，轻轻放回去。"
+  },
+  {
+   "id": "045",
+   "mood": "fade",
+   "text": "灯一关，屋里只剩下窗帘缝里，一点点月"
+  },
+  {
+   "id": "046",
+   "mood": "fade",
+   "text": "我的角落，也在床头。"
+  },
+  {
+   "id": "047",
+   "mood": "fade",
+   "text": "阅读器的前光，我调得很暗，暗到只够看"
+  },
+  {
+   "id": "048",
+   "mood": "fade",
+   "text": "窗外偶尔有车开过，声音很远，很轻。"
+  },
+  {
+   "id": "049",
+   "mood": "fade",
+   "text": "我喜欢读那种没有什么情节的书。写一座"
+  },
+  {
+   "id": "050",
+   "mood": "fade",
+   "text": "我读着读着，字就开始变得有一点模糊，"
+  },
+  {
+   "id": "051",
+   "mood": "fade",
+   "text": "我就把阅读器扣在枕头边上。屏幕停在那"
+  },
+  {
+   "id": "052",
+   "mood": "fade",
+   "text": "书合上了。"
+  },
+  {
+   "id": "053",
+   "mood": "fade",
+   "text": "屏幕暗了。"
+  },
+  {
+   "id": "054",
+   "mood": "fade",
+   "text": "今晚的慢辩，没有输赢。"
+  },
+  {
+   "id": "055",
+   "mood": "fade",
+   "text": "只有一点点困意。"
+  },
+  {
+   "id": "056",
+   "mood": "fade",
+   "text": "晚安。"
+  },
+  {
+   "id": "057",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

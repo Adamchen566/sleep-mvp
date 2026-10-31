@@ -1,0 +1,294 @@
+{
+ "content_id": "batch50-mystery-15",
+ "script_sha256": "1ed81acc19f4a783e2e85fc7695e943d17794f0ecdbd8b5310fc65ef05df342f",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "那只重新回到座位上的蓝布袋里，少了一",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本篇由人工智能撰写，播放时使用人工智",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "阿穗坐在靠窗的位置，把花手帕放回袋口",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "她原本带着一只木头燕子去看望外婆。燕",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "curious",
+   "text": "刚才去接热水时，袋子放在车厢尽头的小",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "她没有打开纸盒。那是别人的东西。她只",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "乘务员把袋子放在灯下。袋面上有一小片",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "chat",
+   "text": "“也许车上还有一片叶子。”乘务员笑着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "他们没有挨个叫醒乘客，只看了看车厢里",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "乘务员先问阿穗能否说出袋里原有的东西",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "她看见乘务员手里的袋子，先低头看了自",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "chat",
+   "text": "“我像是也拿错了。我还在想，家里什么",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "reveal",
+   "text": "阿姨姓林，刚才也在小桌旁接过热水。小",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "014",
+   "mood": "curious",
+   "text": "阿穗听见纸盒，已经放下心来。林姨却没",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "阿穗揭开围巾的一角。木头燕子安安稳稳",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "两人把布袋并排放在空座上。远看几乎相",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "reveal",
+   "text": "原来林姨也参加过那次手作活动，不过去",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "018",
+   "mood": "reveal",
+   "text": "林姨还记得活动那天，自己忘记带眼镜，",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "019",
+   "mood": "chat",
+   "text": "“怪不得认不出来。”阿穗说，“我一直",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "她们交换布袋，请乘务员帮忙确认桌上没",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "reveal",
+   "text": "林姨解开自己的纸盒，拿出一块边角齐整",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "阿穗把燕子托在掌心，让她看木头上不太",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "外婆家的窗台很宽，放着浅口花盆，也常",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "tense",
+   "text": "阿穗说，木工课上可以照着图样做盒子，",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "她试过把它立在桌上，站不稳，最后加了",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "林姨的杯垫也改过。最初她在角上缝了小",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "她们把东西重新收好，这次都把袋子放在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "reveal",
+   "text": "乘务员折返时，顺便带来了刚才放在小桌",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "空托盘还回去时，上面干干净净，只有灯",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "narrate",
+   "text": "窗外经过一处小站。站台上有人提着保温",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "林姨带了一只小水杯，杯盖旋紧时，手指",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "她们不再讲布袋的事。林姨将开衫搭在膝",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "阿穗想起刚上车时，她把燕子包得很紧，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "narrate",
+   "text": "杯子里的热气渐渐淡了。车厢另一头有人",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "035",
+   "mood": "tender",
+   "text": "蓝布袋靠着椅脚，袋底很平。木头燕子躺",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "036",
+   "mood": "tender",
+   "text": "阅读灯照着座位前面的小桌。杯子的影子",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "037",
+   "mood": "fade",
+   "text": "窗玻璃很凉，离开玻璃的地方很暖。阿穗"
+  },
+  {
+   "id": "038",
+   "mood": "fade",
+   "text": "过道安静下来。报纸收好了，纸盒也收好"
+  },
+  {
+   "id": "039",
+   "mood": "fade",
+   "text": "小桌下面的空隙里，只看得见柔和的暗影"
+  },
+  {
+   "id": "040",
+   "mood": "fade",
+   "text": "车轮的声音均匀地经过脚下。座椅轻轻承"
+  },
+  {
+   "id": "041",
+   "mood": "fade",
+   "text": "外面的田野融在夜色里，树影低低地靠着"
+  },
+  {
+   "id": "042",
+   "mood": "fade",
+   "text": "杯盖下的水已经温了。小桌擦得干净，手"
+  },
+  {
+   "id": "043",
+   "mood": "fade",
+   "text": "那片白叶子留在蓝布上。叶尖的线收在布"
+  },
+  {
+   "id": "044",
+   "mood": "fade",
+   "text": "围巾带着熟悉的棉线气味。木头躺在里面"
+  },
+  {
+   "id": "045",
+   "mood": "fade",
+   "text": "窗上的倒影浅了些。小桌和杯沿浮在深深"
+  },
+  {
+   "id": "046",
+   "mood": "fade",
+   "text": "椅旁的蓝布轻轻凹下去，留下木头底座平"
+  },
+  {
+   "id": "047",
+   "mood": "fade",
+   "text": "灯下的小桌，椅旁的布袋，杯边淡淡的影"
+  },
+  {
+   "id": "048",
+   "mood": "fade",
+   "text": "夜车继续向前。阅读灯的光停在原处，温"
+  },
+  {
+   "id": "049",
+   "mood": "fade",
+   "text": "手掌放松下来，肩头也贴住椅背。布袋安"
+  },
+  {
+   "id": "050",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

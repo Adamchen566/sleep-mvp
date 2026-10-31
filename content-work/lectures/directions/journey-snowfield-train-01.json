@@ -1,0 +1,320 @@
+{
+ "content_id": "journey-snowfield-train-01",
+ "script_sha256": "18d32b5258b105b86a341459404653d0050440811b1ad1d9a89e0d6a9d4e6ccc",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "这趟穿过雪原的夜车，给你留的是一张铺",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "你已经站在有顶棚的站台上，雪落在棚外",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "行李很轻，车票已经收好。进去以后，可",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "如果你已经躺好了，就保持现在的姿势。",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "你沿着站台，慢慢走向敞开的车门。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "tender",
+   "text": "门边的扶手擦得很干净，握上去，表面光",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "列车员站在过道旁，确认过你的房间，便",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "你点点头，提着小小的行李，走进过道。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "过道一侧是窗，另一侧是卧铺房间的门。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "很快，你找到自己的房间。门向一旁滑开",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "你把行李放到床下。包的拉链已经拉好，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "床单洁净，边角塞得很平。你用手掌在枕",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "curious",
+   "text": "窗帘拉到一半，外面还能看到站台。顶棚",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "reveal",
+   "text": "桌边放着一块叠好的小方巾。你把它展开",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "016",
+   "mood": "reveal",
+   "text": "你先坐在床边，把鞋换成室内拖鞋。脚底",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "这时，车门已经合拢。列车平缓地动起来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "你没有急着躺下，准备去餐车坐一会儿。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "过道里的扶手连成平滑的线，指尖轻轻搭",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "餐车离得很近。推开门，是几张靠窗的小",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "你选了一个位置坐下。桌上的菜单只有简",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "tender",
+   "text": "杯子送来时，放在厚厚的桌垫上。你把手",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "你吃得很慢。窗外的房屋逐渐少了，远处",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "curious",
+   "text": "列车经过时，近处的树影缓缓向后。更远",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "你不去分辨这里是什么地方。今晚的地图",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "tender",
+   "text": "坐在这个位置，车窗刚好框住远处的坡地",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "一段低矮的篱笆从雪里露出来。上面的横",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "餐车里有人低声交谈，声音听不清，也不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "你将最后一点面包吃完，纸巾折好，放在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "narrate",
+   "text": "远处有几扇亮着灯的窗。它们分散在深色",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "你起身，把椅子轻轻归位，沿着来时的过",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "外套还挂在墙边，行李也稳稳地放在床下",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "被子落到床单上，发出轻轻的布料声。你",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "tender",
+   "text": "一切都准备妥当了。你躺下来，把被子拉",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "枕边留着空位，随手的小物件已经放进墙",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "036",
+   "mood": "tender",
+   "text": "枕头慢慢承住头的重量。脸颊贴着枕套，",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "037",
+   "mood": "tender",
+   "text": "你把手放进被子，手指自然地松开。被角",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "038",
+   "mood": "fade",
+   "text": "车轮的声音从下面传来，低低的，均匀地"
+  },
+  {
+   "id": "039",
+   "mood": "fade",
+   "text": "房间随列车轻轻晃动。幅度很小，你不用"
+  },
+  {
+   "id": "040",
+   "mood": "fade",
+   "text": "窗帘之间的窄缝透着暗色。偶尔有浅浅的"
+  },
+  {
+   "id": "041",
+   "mood": "fade",
+   "text": "外套挂好了，围巾也收好了。床下的行李"
+  },
+  {
+   "id": "042",
+   "mood": "fade",
+   "text": "那张折叠桌已经收起。桌边的杯托空着，"
+  },
+  {
+   "id": "043",
+   "mood": "fade",
+   "text": "挂好的布巾垂在暗处，边角没有碰到床铺"
+  },
+  {
+   "id": "044",
+   "mood": "fade",
+   "text": "你闭上眼睛，房间的轮廓就淡了。窗帘、"
+  },
+  {
+   "id": "045",
+   "mood": "fade",
+   "text": "列车仍在前行。经过的雪地平坦而宽阔，"
+  },
+  {
+   "id": "046",
+   "mood": "fade",
+   "text": "被子里渐渐有了身体的暖意。脚底放松，"
+  },
+  {
+   "id": "047",
+   "mood": "fade",
+   "text": "你可以稍微侧一侧身，也可以就这样躺着"
+  },
+  {
+   "id": "048",
+   "mood": "fade",
+   "text": "过道里偶尔有很轻的脚步，走过房门，便"
+  },
+  {
+   "id": "049",
+   "mood": "fade",
+   "text": "外面的雪落在雪地上。"
+  },
+  {
+   "id": "050",
+   "mood": "fade",
+   "text": "车轮的声音平稳地延续。"
+  },
+  {
+   "id": "051",
+   "mood": "fade",
+   "text": "餐车的门已经合上，行李也放好了。你让"
+  },
+  {
+   "id": "052",
+   "mood": "fade",
+   "text": "你已经在自己的床上。"
+  },
+  {
+   "id": "053",
+   "mood": "fade",
+   "text": "手暖着，脚也暖着。"
+  },
+  {
+   "id": "054",
+   "mood": "fade",
+   "text": "夜车沿着安排好的方向，慢慢走。"
+  },
+  {
+   "id": "055",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

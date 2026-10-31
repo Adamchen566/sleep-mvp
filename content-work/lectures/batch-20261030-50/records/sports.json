@@ -1,0 +1,74 @@
+[
+  {
+    "content_id": "batch50-sports-15",
+    "title": "老体育馆里的清晨",
+    "kind": "journey",
+    "field": "sports",
+    "field_label": "G 体育与运动",
+    "clc": "G",
+    "clc_name": "体育与运动",
+    "genre": "体育场馆导览",
+    "target_minutes": 15,
+    "script_path": "scripts/G-体育/batch50-sports-15.txt",
+    "facts_path": "scripts/G-体育/batch50-sports-15.facts.md",
+    "han_chars": 2801,
+    "estimated_minutes": 15.1,
+    "estimate_note": "按正文净汉字数（排除三段结构标记）除以整体186汉字/分粗估；渐弱约四分之一字数，实际停顿与时长须待TTS生成后试听核实。",
+    "hook_first_sentence": "门还没有完全推开，木地板上的篮球就慢慢滚到了你脚边。",
+    "tags": [
+      "慢旅行",
+      "体育馆",
+      "器材",
+      "清晨"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://springfield.edu/about/birthplace-of-basketball",
+      "https://www.fivb.com/volleyball/the-game/history/",
+      "https://badminton.dk/wp-content/uploads/2025/11/Section-4.1-Laws-of-Badminton-26-April-2025-V5.0-1-.pdf"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex AI 原创撰写，2026-10-31；使用已检索并打开的机构资料，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
+    "sha256": "e561fd5f12b3b1a4f89658594aa19fb9c52ac50a829310687c1601c8dd267099"
+  },
+  {
+    "content_id": "batch50-sports-60",
+    "title": "从木拍到球场：器物展厅慢行",
+    "kind": "journey",
+    "field": "sports",
+    "field_label": "G 体育与运动",
+    "clc": "G",
+    "clc_name": "体育与运动",
+    "genre": "体育器物导览",
+    "target_minutes": 60,
+    "script_path": "scripts/G-体育/batch50-sports-60.txt",
+    "facts_path": "scripts/G-体育/batch50-sports-60.facts.md",
+    "han_chars": 11010,
+    "estimated_minutes": 59.2,
+    "estimate_note": "按正文净汉字数（排除三段结构标记）除以整体186汉字/分粗估；渐弱约四分之一字数，实际停顿与时长须待TTS生成后试听核实。",
+    "hook_first_sentence": "那把看起来完整的木球拍，侧面露出了书页般细细的层纹。",
+    "tags": [
+      "慢旅行",
+      "运动器材",
+      "球拍",
+      "展厅"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www.itftennis.com/media/2176/rackets-and-strings-history-of-rackets-and-strings.pdf",
+      "https://www.itftennis.com/media/2154/equipment-rackets.pdf",
+      "https://olympic-museum-artefacts.zetcom.net/en/collection/item/110711/",
+      "https://badminton.dk/wp-content/uploads/2025/11/Section-4.1-Laws-of-Badminton-26-April-2025-V5.0-1-.pdf",
+      "https://www.itftennis.com/en/about-us/organisation/tennis-glossary/"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex AI 原创撰写，2026-10-31；使用已检索并打开的机构资料，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
+    "sha256": "bd7164b3546acbf9faec6dcc500e5344c2befa2c88692572674d4805b971fbee"
+  }
+]

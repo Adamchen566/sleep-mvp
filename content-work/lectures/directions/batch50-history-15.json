@@ -1,0 +1,203 @@
+{
+ "content_id": "batch50-history-15",
+ "script_sha256": "04b64929a643cdedcbd53096149ca2158923afe5b33ca95409ba1b4f37952297",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "第一个字还没有落下，抄书人灯下的空白",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这段内容由人工智能撰写，并将使用合成",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "桌面上，摊开的底本稍稍高些，等待书写",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "页的颜色有些暖，边缘未必处处一样齐。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "reveal",
+   "text": "来到抄书桌上时，这些准备已经完成。我",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "抄书人面对的书页，也未必像印好格子的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "开头那几道淡线，就是这样有了用处。它",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "想象中的抄书人把页放稳，手指没有急着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "英国图书馆保存的一幅中世纪抄写图，也",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "我们的桌边也照着这个关系布置。抄书人",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "这支笔取自鸟的羽毛。鹅羽和天鹅羽都曾",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "修笔时，书写暂时停下来。抄书人把笔转",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "把目光放近些，便可以只跟着笔尖看。羽",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "curious",
+   "text": "笔旁边为什么还放着一把小刀，也有实物",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "刮去字迹，是与这种书页材料有关的改正",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "tender",
+   "text": "墨水也有不同配方。中世纪欧洲常用过铁",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "写到需要装饰的地方，页面可能先留出空",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "在想象的桌面上，那处预留的地方像一扇",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "reveal",
+   "text": "抄写这一页，只是制书过程中的一部分。",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "020",
+   "mood": "reveal",
+   "text": "盖蒂博物馆演示过一种装订过程：结实的",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "现在再回到这张桌子。灯下已经不只有淡",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "核对时，手暂时不动，目光把写好的内容",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "今晚的想象到这里便收好了。底本合拢，",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "024",
+   "mood": "tender",
+   "text": "灯光落在页边，靠近墨迹的地方稍亮，向",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "025",
+   "mood": "tender",
+   "text": "可以把目光放得松些。墨迹不必逐字辨认",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "026",
+   "mood": "fade",
+   "text": "合拢的底本搁在稍远处，封面平平地盖着"
+  },
+  {
+   "id": "027",
+   "mood": "fade",
+   "text": "羽毛笔斜斜地靠在原处，羽枝的影子贴着"
+  },
+  {
+   "id": "028",
+   "mood": "fade",
+   "text": "灯光从页边经过，照到木纹，又在远处淡"
+  },
+  {
+   "id": "029",
+   "mood": "fade",
+   "text": "眼前的字已经写好，手也离开了笔。把这"
+  },
+  {
+   "id": "030",
+   "mood": "fade",
+   "text": "慢慢地，墨迹和淡线都退远了。页的颜色"
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "桌边没有新的动作。书在原处，笔在原处"
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "视线可以停在桌沿，也可以慢慢离开。亮"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "让那片柔和的光，慢慢淡下去。"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

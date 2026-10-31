@@ -1,0 +1,358 @@
+{
+ "content_id": "lecture-history-textile-01",
+ "script_sha256": "58263962033b14db93b006a4c45e37f80c7d8fb24ac1ccf2ecf3024092839b2d",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "plain",
+   "text": "这里是眠屿睡前讲堂。本期内容由人工智",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "002",
+   "mood": "hook",
+   "text": "请先把肩膀放松下来。今天，我们去两百",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "这一路上没有什么需要着急的事。我们只",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "想象一条安静的乡间小路。路边是低矮的",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "在很长的时间里，英格兰最重要的布料是",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "curious",
+   "text": "棉花则是后来才多起来的。英格兰本地不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "那时候，大部分的布不是在工厂里做出来",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "过一段时间，商人回来，收走做好的布，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "curious",
+   "text": "你可以想象，一位商人牵着马，马背上驮",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "我们走进那间小屋看看。屋里有一个壁炉",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "纺好的线，一圈一圈地绕在锭子上，越绕",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "在纺纱之前，还要先梳理。人们用两块带",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "织布机要大得多，通常放在屋子的另一头",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "这种节奏，持续了很久很久。直到一些小",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "一七三三年，一位叫约翰·凯的人，发明",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "curious",
+   "text": "可是，织布快了，纱线就不够用了。一架",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "十八世纪六十年代，一位叫詹姆斯·哈格",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "018",
+   "mood": "curious",
+   "text": "至于为什么叫\"珍妮\"，有不同的说法，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "curious",
+   "text": "又过了几年，一位叫理查德·阿克赖特的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "一七七一年，阿克赖特在英格兰中部德比",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "每一层楼里，都排着一行一行的机器，许",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "克罗姆福德原本只是一个很小的村子。工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "那条街上的房子，有一些在顶层开着一排",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "如今，克罗姆福德的老厂房还在。连同德",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "后来，塞缪尔·克朗普顿把前面两种机器",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "再往后，詹姆斯·瓦特改良过的蒸汽机被",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "要让城市里的工厂一直转下去，就需要源",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "028",
+   "mood": "curious",
+   "text": "你可以想象这样的画面：窄窄的运河上，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "棉花大多是从海港上岸的。离曼彻斯特不",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "030",
+   "mood": "narrate",
+   "text": "蒸汽火车拉着一节一节的车厢，冒着白烟",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "曼彻斯特，慢慢成了一座以棉纺织闻名的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "curious",
+   "text": "这些变化，让布变得越来越便宜，越来越",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "英国议会后来陆续通过了一些法律，比如",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "034",
+   "mood": "tender",
+   "text": "现在，让我们回到那间小屋吧。",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "035",
+   "mood": "tender",
+   "text": "天已经黑了。",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "036",
+   "mood": "fade",
+   "text": "壁炉里的火还在烧。木柴偶尔发出一声轻"
+  },
+  {
+   "id": "037",
+   "mood": "fade",
+   "text": "纺车已经停了。轮子不再转动，静静地立"
+  },
+  {
+   "id": "038",
+   "mood": "fade",
+   "text": "织布机上，还挂着一段没织完的布。经线"
+  },
+  {
+   "id": "039",
+   "mood": "fade",
+   "text": "窗外，下起了小雨。雨点轻轻敲在玻璃上"
+  },
+  {
+   "id": "040",
+   "mood": "fade",
+   "text": "远处的溪水还在流。水轮已经停了，只有"
+  },
+  {
+   "id": "041",
+   "mood": "fade",
+   "text": "运河上也静了。平底船停在岸边，拉船的"
+  },
+  {
+   "id": "042",
+   "mood": "fade",
+   "text": "山坡上的羊，挤在一起，睡着了。"
+  },
+  {
+   "id": "043",
+   "mood": "fade",
+   "text": "桌上放着一只陶碗，碗里的汤已经喝完了"
+  },
+  {
+   "id": "044",
+   "mood": "fade",
+   "text": "墙角的篮子里，堆着明天要纺的棉花。白"
+  },
+  {
+   "id": "045",
+   "mood": "fade",
+   "text": "炉火的光，在墙上轻轻地晃。晃一下，又"
+  },
+  {
+   "id": "046",
+   "mood": "fade",
+   "text": "窗台上，放着一只小小的油灯，灯已经吹"
+  },
+  {
+   "id": "047",
+   "mood": "fade",
+   "text": "屋外的石墙，被雨打湿了，颜色变得深了"
+  },
+  {
+   "id": "048",
+   "mood": "fade",
+   "text": "羊圈里的羊，偶尔动一动，又安静下来。"
+  },
+  {
+   "id": "049",
+   "mood": "fade",
+   "text": "小路上没有人。"
+  },
+  {
+   "id": "050",
+   "mood": "fade",
+   "text": "山谷里没有人。"
+  },
+  {
+   "id": "051",
+   "mood": "fade",
+   "text": "只有雨，一点一点地落下来，落在屋顶上"
+  },
+  {
+   "id": "052",
+   "mood": "fade",
+   "text": "你听着雨声，慢慢地吸一口气。"
+  },
+  {
+   "id": "053",
+   "mood": "fade",
+   "text": "再慢慢地，呼出来。"
+  },
+  {
+   "id": "054",
+   "mood": "fade",
+   "text": "肩膀放下来，手放下来，整个人，一点一"
+  },
+  {
+   "id": "055",
+   "mood": "fade",
+   "text": "门口的小路上，白天留下的车辙里，积了"
+  },
+  {
+   "id": "056",
+   "mood": "fade",
+   "text": "屋里的灯，一盏一盏地熄了。只剩下壁炉"
+  },
+  {
+   "id": "057",
+   "mood": "fade",
+   "text": "被子是用自己织的布做的。厚厚的，软软"
+  },
+  {
+   "id": "058",
+   "mood": "fade",
+   "text": "你也可以像他们一样，把今天的事情，先"
+  },
+  {
+   "id": "059",
+   "mood": "fade",
+   "text": "就像那一段没织完的布。"
+  },
+  {
+   "id": "060",
+   "mood": "fade",
+   "text": "明天，再继续。"
+  },
+  {
+   "id": "061",
+   "mood": "fade",
+   "text": "现在，只需要听着雨声。"
+  },
+  {
+   "id": "062",
+   "mood": "fade",
+   "text": "慢慢地，休息。"
+  },
+  {
+   "id": "063",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

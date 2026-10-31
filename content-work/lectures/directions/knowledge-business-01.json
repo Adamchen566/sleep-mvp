@@ -1,0 +1,97 @@
+{
+ "content_id": "knowledge-business-01",
+ "script_sha256": "3c5a3aa1d89e1bec28dc1d80a86a38699a5da1d8caba2f6c1c4ca8606f014434",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "002",
+   "mood": "hook",
+   "text": "一件商品经过收银台，包装上的一行黑白",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "这里讲的是超市里常见的商品条码，以 ",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "具体能够找到什么，取决于系统保存了什",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "curious",
+   "text": "为了理解这个关系，可以把编号想成书架",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "一九七四年六月二十六日，美国俄亥俄州",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "这里特意限定为这种系统的零售应用，不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "扫描设备的发明只是其中一环。生产商需",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "标准的意义，就体现在这种协作里。它像",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "从商业运作的角度，扫描还可以为库存记",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "reveal",
+   "text": "这一点也能解释为什么改进常常藏在不起",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "想象一家并不存在的小店，店主给两种不",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "013",
+   "mood": "tender",
+   "text": "编号的一致性，也方便不同岗位交接。收",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "014",
+   "mood": "tender",
+   "text": "有时，商业技术的价值就在这种接续里。",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "015",
+   "mood": "fade",
+   "text": "我们可以把注意力留在那一行细线上。它"
+  }
+ ]
+}

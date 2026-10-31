@@ -1,0 +1,62 @@
+[
+  {
+    "content_id": "batch50-bulletin-15",
+    "title": "群岛海区的夜间记录",
+    "kind": "bulletin",
+    "field": "bulletin",
+    "field_label": "Z 夜间播报",
+    "clc": "Z",
+    "clc_name": "特色形态",
+    "form": "夜间播报",
+    "target_minutes": 15,
+    "script_path": "scripts/Z-特色/夜间播报/batch50-bulletin-15.txt",
+    "review_path": "scripts/Z-特色/夜间播报/batch50-bulletin-15.review.md",
+    "han_chars": 2780,
+    "estimated_minutes": 14.95,
+    "estimate_note": "186汉字/分粗估；实际以TTS试听时长为准",
+    "hook_first_sentence": "海湾里最后一条小船已经系好，岸上的值守册，还要再写一页。",
+    "tags": [
+      "原创虚构",
+      "海区播报",
+      "近岸收工"
+    ],
+    "stimulation": 1,
+    "source_urls": [],
+    "status": "draft_awaiting_editorial_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex原创，2026-10-31；按Humanizer-zh校订；未配音",
+    "sha256": "b1809d9d4c26370132e3be7c16e7f890ec0c7b1a8382ce612c8048d34bc07414"
+  },
+  {
+    "content_id": "batch50-bulletin-60",
+    "title": "山间小站一夜的值守播报",
+    "kind": "bulletin",
+    "field": "bulletin",
+    "field_label": "Z 夜间播报",
+    "clc": "Z",
+    "clc_name": "特色形态",
+    "form": "夜间播报",
+    "target_minutes": 60,
+    "script_path": "scripts/Z-特色/夜间播报/batch50-bulletin-60.txt",
+    "review_path": "scripts/Z-特色/夜间播报/batch50-bulletin-60.review.md",
+    "han_chars": 10947,
+    "estimated_minutes": 58.85,
+    "estimate_note": "按186汉字/分粗估；实际以TTS配音和试听验证为准",
+    "hook_first_sentence": "山间小站的末班车已经走远，值守册上，却还留着一盏要亮到收工的灯。",
+    "tags": [
+      "原创虚构",
+      "夜间播报",
+      "山间小站"
+    ],
+    "stimulation": 1,
+    "source_urls": [],
+    "status": "draft_awaiting_editorial_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex原创，2026-10-31；按Humanizer-zh审校，未配音",
+    "sha256": "9be25305d37640baaf08cd062ca342f674a9c1e84357f7103dd7b72cb019e747"
+  }
+]

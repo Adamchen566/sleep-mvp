@@ -90,7 +90,7 @@ class NarrationTest(unittest.TestCase):
 DIALOGUE="""[入场]
 
 【主持】
-晚上好，这里是深夜对谈，今晚请来了一位守灯塔的老人。
+晚上好，这里是深夜对谈，本期由人工智能撰写，今晚请来了一位守灯塔的老人。
 
 【嘉宾】
 晚上好。这么晚了还有人愿意听我说话，挺好的。
@@ -110,6 +110,29 @@ DIALOGUE="""[入场]
 【主持】
 今晚就聊到这里，晚安。
 """
+
+
+class AutoDirectionTest(unittest.TestCase):
+ ALL={'hook','plain','narrate','curious','young','elder','letter','reveal','tender','fade','tense','chat'}
+
+ def doc(self,*rows,**kw):
+  return dict(content_id='x',script_sha256='0',segments=[dict(id=f'{i+1:03d}',paragraph=i+1,part=p,text=t,han_chars=len(t)) for i,(p,t) in enumerate(rows)],**kw)
+
+ def test_story_moods(self):
+  d=self.doc(('intro','窗边的灯多亮了一分钟。'),('intro','本期内容由人工智能撰写。'),('body','她发现里面夹着一只信封。'),('body','信上写着：等你。'),('body','原来信早就送到了。'),('body','他把书放好。'),('fade','茶还温着。'),('fade','窗外的雨小了。'),('fade','晚安。'))
+  x=d and __import__('auto_direction').build(d,lambda sp:self.ALL)
+  self.assertEqual([r['mood'] for r in x['segments']],['hook','plain','curious','letter','reveal','narrate','tender','tender','fade'])
+  self.assertEqual(x['author'],'auto-rules');self.assertNotIn('pause_after_s',x['segments'][-1])
+
+ def test_missing_mood_falls_back(self):
+  d=self.doc(('intro','开头一句。'),('body','“真的吗？”她问。'))
+  x=__import__('auto_direction').build(d,lambda sp:self.ALL-{'young'})
+  self.assertEqual(x['segments'][1]['mood'],'curious')
+
+ def test_calm_keeps_scene_pauses(self):
+  d=self.doc(('intro','开头一句。'),('body','一只白瓷杯。'),('body','铅笔横放。'))
+  x=__import__('auto_direction').build(d,lambda sp:self.ALL,calm=True,scenes=['一只白瓷杯。'],scene_pause=10.12)
+  self.assertEqual(x['segments'][1]['mood'],'fade');self.assertEqual(x['segments'][1]['pause_after_s'],10.12)
 
 
 class DialogueTest(unittest.TestCase):
@@ -173,6 +196,14 @@ class CastingTest(unittest.TestCase):
  def test_dialogue_casting_errors(self):
   for bad in [(str(self.v/'御姐音'),),(f'主持={self.v/"御姐音"}',),(f'主持={self.v/"御姐音"}',f'嘉宾={self.v/"御姐音"}'),(f'主持={self.v/"御姐音"}',f'客人={self.v/"老教授音"}')]:
    with self.assertRaises(SystemExit):self.t.cast(self.args(*bad),self.script)
+
+ def test_direction_applies_mood_and_pause(self):
+  (self.v/'御姐音'/'moods').mkdir();(self.v/'御姐音'/'moods'/'moods.json').write_text(json.dumps(dict(hook=dict(max_cpm=250))),encoding='utf-8')
+  casting={None:(self.v/'御姐音',{})};doc=dict(segments=[dict(id='001',text='那封信没有名字。',pause_after_s=2.5)])
+  self.t.apply_direction(doc,{'001':dict(mood='hook',text='那封信',pause_after_s=1.4)},casting)
+  self.assertEqual((doc['segments'][0]['mood'],doc['segments'][0]['pause_after_s']),('hook',1.4))
+  for bad in ({'001':dict(mood='hook',text='别的字')},{'001':dict(mood='没有这种',text='那封信')},{'002':dict(mood='hook',text='那封信')}):
+   with self.assertRaises(SystemExit):self.t.apply_direction(doc,bad,casting)
 
  def test_mono_casting(self):
   c,voices=self.t.cast(self.args(str(self.v/'御姐音')),self.mono)

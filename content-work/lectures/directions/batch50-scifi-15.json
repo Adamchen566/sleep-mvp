@@ -1,0 +1,264 @@
+{
+ "content_id": "batch50-scifi-15",
+ "script_sha256": "4a6338d88759bae2fbd73b9ca03fcbbf1ddf8d9b3f870acdbe5232e3de0824c2",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "闭馆以后，图书馆在空着的阅览桌上，投",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本篇由人工智能撰写，播放时使用人工智",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "curious",
+   "text": "邵宁是图书馆的晚班管理员。那晚，她已",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "桌旁的小屏幕写着，梦稿，还缺可以停船",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "图书馆没有把真正的水搬进来。桌面仍是",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "白天来过的读者，有人投进一张画着曲线",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "那天的盒子装得不满。邵宁看见一张画着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "curious",
+   "text": "图书馆先将蓝线排成长长的弯，再把小船",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "邵宁伸手碰了一下桌边的木框，梦稿便停",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "她没有重新画一幅完整的风景，先从自己",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "curious",
+   "text": "淡褐的纸成了河岸。小船靠过去，船底碰",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "reveal",
+   "text": "那张褐纸原来是给纸盒垫底的，靠近边缘",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "013",
+   "mood": "reveal",
+   "text": "她用窄灰纸余下的那截比了比，发现桥太",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "她又想起，创作盒里还有那扇窗。如果图",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "这些是邵宁在夜间补上的画面，不属于白",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "河岸画好以后，邵宁才取出小船卡。卡上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "她将卡放回浅槽，船便换上浅绿的边。再",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "铅笔盒旁还有一张浅绿的余纸。邵宁从前",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "curious",
+   "text": "它和梦稿里的船并不完全相同。纸船的边",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "邵宁闭上眼睛听了一会儿。馆里的风道有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "平日里，夜间梦稿有时是一面摆着杯子的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "桌边有一本专门留白的册子，给管理员存",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "印好的图比桌面上的光更淡，蓝线在纸上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "reveal",
+   "text": "邵宁让装置记住纸图的轮廓，桌面便可以",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "纸船下方的白纸有个很浅的卷边。邵宁把",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "那条缺少河岸的小河，到这里便有了可以",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "最后，邵宁把桌面的光调淡，椅子推回稍",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "她绕到桌子的另一头，确认册子放在容易",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "她在靠墙的椅子上坐下，膝头盖着自己的",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "030",
+   "mood": "tender",
+   "text": "阅览桌的木边摸起来光滑，玻璃下面有柔",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "031",
+   "mood": "tender",
+   "text": "纸的弯边已经折好，收在纸袋里面。窄角",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "小船的浅绿留在蓝色旁边，船篷空着，安"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "图里的窗照着浅淡的颜色，台阶贴在窗下"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "纸袋收在桌侧，袋口松松地合着。里面的"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "浅木盘留在桌旁，白纸托住折好的船。船"
+  },
+  {
+   "id": "036",
+   "mood": "fade",
+   "text": "留白册靠在低架上，纸页合拢，纸角都收"
+  },
+  {
+   "id": "037",
+   "mood": "fade",
+   "text": "外套盖着膝头，衣摆顺着椅面垂下。肩头"
+  },
+  {
+   "id": "038",
+   "mood": "fade",
+   "text": "木盘离桌沿还有宽宽的空处，伸手不会碰"
+  },
+  {
+   "id": "039",
+   "mood": "fade",
+   "text": "外套的折角停在膝旁，手掌轻轻压着，便"
+  },
+  {
+   "id": "040",
+   "mood": "fade",
+   "text": "书架的深色藏在暖光后面，排列的轮廓依"
+  },
+  {
+   "id": "041",
+   "mood": "fade",
+   "text": "风道的声音很轻，隔着桌子听，已经只剩"
+  },
+  {
+   "id": "042",
+   "mood": "fade",
+   "text": "梦稿里的小河缓缓经过。蓝色靠着褐色，"
+  },
+  {
+   "id": "043",
+   "mood": "fade",
+   "text": "桌边的屏幕已经暗下去，没有新的字。木"
+  },
+  {
+   "id": "044",
+   "mood": "fade",
+   "text": "邵宁坐在熟悉的地方，外套柔软，椅背平"
+  },
+  {
+   "id": "045",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

@@ -34,7 +34,8 @@ class ContentOverviewTest(unittest.TestCase):
         for x in self.items('spoken'):
             script = next(d for d in x['docs'] if d['label'] == '讲稿')
             self.assertTrue(script['exists'], x['id'])
-            self.assertIn('人工智能', self.data['texts'][script['path']][:200], x['id'])
+            if not x['id'].startswith('knowledge-'):  # 早期知识短稿的 AI 声明由配音工具补在音频开头，不改稿子
+                self.assertIn('人工智能', self.data['texts'][script['path']][:200], x['id'])
 
     def test_audio_flags_match_disk(self):
         for x in self.data['items']:

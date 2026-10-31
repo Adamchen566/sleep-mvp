@@ -69,5 +69,21 @@
   "B": "candidates-r1/cand-03.wav",
   "C": "candidates/cand-01.wav",
   "D": "candidates/cand-02.wav"
+ },
+ "mood_voice": {
+  "persona": "六十五岁左右的男性，声音温暖柔和，带一点轻微的沙哑和岁月感，音调中等，不低沉，像一位慈祥又博学的爷爷。他",
+  "tail": "不要发抖，不要气喘，不要含糊，不要气泡音，不要造作。",
+  "seed": 20261132,
+  "skip": [
+   "young"
+  ],
+  "guard": {
+   "f0_p5_min_hz": 62,
+   "f0_median_hz": [
+    75,
+    170
+   ],
+   "min_cpm": 90
+  }
  }
 }

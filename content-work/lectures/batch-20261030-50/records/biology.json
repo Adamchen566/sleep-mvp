@@ -1,0 +1,37 @@
+[
+  {
+    "content_id": "batch50-biology-15",
+    "title": "一棵树把春天藏在哪里",
+    "kind": "lecture",
+    "field": "biology",
+    "field_label": "Q 生物科学",
+    "clc": "Q",
+    "clc_name": "生物科学",
+    "target_minutes": 15,
+    "script_path": "scripts/Q-生物/batch50-biology-15.txt",
+    "facts_path": "scripts/Q-生物/batch50-biology-15.facts.md",
+    "han_chars": 2797,
+    "estimated_minutes": 15.0,
+    "estimate_note": "按正文净汉字数（排除三段结构标记）除以整体186汉字/分粗估；末尾渐弱约四分之一字数，最终以TTS生成后的实测及试听为准。",
+    "hook_first_sentence": "树枝还没有长出绿叶，枝端那枚褐色的小芽已经鼓起了一点。",
+    "tags": [
+      "生物",
+      "树芽",
+      "预成叶",
+      "季节节律"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://arboretum.harvard.edu/arnoldia-stories/bud-morphology/",
+      "https://forestry.extension.wisc.edu/learn/tree-identification/",
+      "https://www.kew.org/read-and-watch/why-are-blossoms-early",
+      "https://extension.umn.edu/about/our-stories/news/yard-and-garden-news/how-does-a-warm-winter-affect-my-plants"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex AI 原创撰写，2026-10-31；已检索并实际打开来源，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
+    "sha256": "df18025a5b85fcc5fb31632a89cb2570f75314a734c0e81f0e84d710d94bf3b8"
+  }
+]

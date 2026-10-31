@@ -1,0 +1,400 @@
+{
+ "content_id": "batch50-poetry-15",
+ "script_sha256": "2a157bb4b91e280e6a803a23bbd25fc82594c7f573afaf536ba89bb870ce4cbf",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "书页上的月光，先照着江面，后来又安静",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，声音由人工智",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "想象一册书已经在桌上摊开。窗边有柔和",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "tender",
+   "text": "每首只读一遍，不需要跟着背诵，也不必",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "reveal",
+   "text": "先读张若虚的《春江花月夜》。我们让整",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "春江潮水连海平，海上明月共潮生。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "curious",
+   "text": "滟滟随波千万里，何处春江无月明？",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "江流宛转绕芳甸，月照花林皆似霰。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "空里流霜不觉飞，汀上白沙看不见。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "江天一色无纤尘，皎皎空中孤月轮。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "curious",
+   "text": "江畔何人初见月，江月何年初照人？",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "人生代代无穷已，江月年年望相似。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "curious",
+   "text": "不知江月待何人？但见长江送流水。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "白云一片去悠悠，青枫浦上不胜愁。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "curious",
+   "text": "谁家今夜扁舟子，何处相思明月楼？",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "可怜楼上月徘徊，应照离人妆镜台。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "玉户帘中卷不去，捣衣砧上拂还来。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "此时相望不相闻，愿逐月华流照君。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "鸿雁长飞光不度，鱼龙潜跃水成文。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "昨夜闲潭梦落花，可怜春半不还家。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "江水流春去欲尽，江潭落月复西斜。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "斜月沉沉藏海雾，碣石潇湘无限路。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "不知乘月几人归，落月摇情满江树。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "诗已经读完，我们在想象的岸边停一会儿",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "岸边有低低的树影，枝条伸到较暗的地方",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "curious",
+   "text": "再往岸边看，石阶的边缘接住淡淡的银白",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "想象有人把书页轻轻抬起，整首诗仍留在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "下一首是李白《月下独酌四首》中的其一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "花间一壶酒，独酌无相亲。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "030",
+   "mood": "narrate",
+   "text": "举杯邀明月，对影成三人。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "月既不解饮，影徒随我身。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "暂伴月将影，行乐须及春。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "我歌月徘徊，我舞影零乱。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "034",
+   "mood": "narrate",
+   "text": "醒时同交欢，醉后各分散。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "永结无情游，相期邈云汉。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "036",
+   "mood": "narrate",
+   "text": "庭院只是我们的想象，没有一个需要辨认",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "reveal",
+   "text": "人在这里可以不说话。抬手时，身旁的影",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "038",
+   "mood": "curious",
+   "text": "庭院边的桌面只接到很薄的光，靠外的边",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "039",
+   "mood": "narrate",
+   "text": "书放在身旁，读过的那一页已经平整。诗",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "040",
+   "mood": "reveal",
+   "text": "接着读张九龄的《望月怀远》。这首诗把",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "041",
+   "mood": "narrate",
+   "text": "海上生明月，天涯共此时。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "042",
+   "mood": "narrate",
+   "text": "情人怨遥夜，竟夕起相思。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "043",
+   "mood": "narrate",
+   "text": "灭烛怜光满，披衣觉露滋。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "044",
+   "mood": "narrate",
+   "text": "不堪盈手赠，还寝梦佳期。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "045",
+   "mood": "tender",
+   "text": "想象一扇已经打开的窗，窗内没有急着收",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "046",
+   "mood": "narrate",
+   "text": "窗沿有一小片亮处，轻轻挨着里面的暗色",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "047",
+   "mood": "narrate",
+   "text": "把书再翻过一面，刚才的字渐渐藏到纸后",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "048",
+   "mood": "narrate",
+   "text": "最后读王维的《山居秋暝》。诗里有新雨",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "049",
+   "mood": "narrate",
+   "text": "空山新雨后，天气晚来秋。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "050",
+   "mood": "narrate",
+   "text": "明月松间照，清泉石上流。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "051",
+   "mood": "narrate",
+   "text": "竹喧归浣女，莲动下渔舟。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "052",
+   "mood": "narrate",
+   "text": "随意春芳歇，王孙自可留。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "053",
+   "mood": "narrate",
+   "text": "这首诗也已经读完。想象水从平缓的石面",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "054",
+   "mood": "reveal",
+   "text": "松枝上还停着细小的水珠，月光照到时，",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "055",
+   "mood": "narrate",
+   "text": "身后的书轻轻合拢，几首诗各自留在自己",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "056",
+   "mood": "tender",
+   "text": "松影在地上铺着，边缘很柔和。枝叶之间",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "057",
+   "mood": "tender",
+   "text": "书在旁边，封面已经合好。纸的边缘细细",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "058",
+   "mood": "fade",
+   "text": "水声从稍远处过来，平缓地响了一会儿，"
+  },
+  {
+   "id": "059",
+   "mood": "fade",
+   "text": "枝叶偶尔轻轻相触，松影便挪开一点。过"
+  },
+  {
+   "id": "060",
+   "mood": "fade",
+   "text": "衣角贴着座位，布面柔软，折痕松松地落"
+  },
+  {
+   "id": "061",
+   "mood": "fade",
+   "text": "书角那片光更淡了，纸边也渐渐看不清。"
+  },
+  {
+   "id": "062",
+   "mood": "fade",
+   "text": "远处没有新的脚步，山路也已经安静。水"
+  },
+  {
+   "id": "063",
+   "mood": "fade",
+   "text": "月色从枝间落下，不必把每一处都照亮。"
+  },
+  {
+   "id": "064",
+   "mood": "fade",
+   "text": "身旁的温度柔和，座位平稳。松影变淡了"
+  },
+  {
+   "id": "065",
+   "mood": "fade",
+   "text": "松枝间的亮处渐渐相近，较清楚的轮廓也"
+  },
+  {
+   "id": "066",
+   "mood": "fade",
+   "text": "合好的书靠着身旁，书脊平平，纸页平平"
+  },
+  {
+   "id": "067",
+   "mood": "fade",
+   "text": "最后的光停在枝叶之间，轻轻地，安静地"
+  }
+ ]
+}

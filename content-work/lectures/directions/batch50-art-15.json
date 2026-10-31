@@ -1,0 +1,209 @@
+{
+ "content_id": "batch50-art-15",
+ "script_sha256": "890d293cb0b1e617a43deaab0e1a5aac2da68fa0fdb5b9241d85fe815a0b5c43",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "窗外那块湖石没有移动，你向旁边挪了一",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，并将使用人工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "想象廊下有一面白墙，墙上开着素净的窗",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "tender",
+   "text": "今晚就留在这扇窗附近。我们看窗怎样让",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "园林的景与画，当然不是同一种东西。画",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "联合国教科文组织介绍苏州古典园林时，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "先把想象里的窗看得简单一点。窗框在近",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "苏州市园林管理部门的建筑资料，明确说",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "画框里的湖石偏向一侧，另一侧便能留给",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "窗框的外形也会改变这一小幅景。横向较",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "在想象里，再把窗洞边缘收成柔和的圆。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "reveal",
+   "text": "你向窗边挪一点，近处的框与稍远的竹枝",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "013",
+   "mood": "letter",
+   "text": "这和在纸上重画一张不同。园中只要站位",
+   "pause_after_s": 1.9
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "再到旁边有花纹的窗前。它与中间敞开的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "curious",
+   "text": "这样的窗仍然分隔空间，却让隔开的两边",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "tender",
+   "text": "想象漏窗中间是简洁的菱格。格子的线在",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "如果窗芯换成柔和的弧线，画面的感觉也",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "漏窗自己的影子，还会落到墙上或地面。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "苏州园林常见的白墙，在这种观看里有自",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "在想象的廊下，竹叶的影落到白墙上，比",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "木窗的工艺资料也让我们看见，窗并非只",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "回到最初的素窗洞，中间没有花纹，湖石",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "至于常听到的借景，可以先从“把别处的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "现在，关于窗里的画，我们已经看过一圈",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "025",
+   "mood": "tender",
+   "text": "窗框留在近处，木色柔和。湖石的轮廓已",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "026",
+   "mood": "tender",
+   "text": "白墙上有轻轻的影。叶子的边缘慢慢散开",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "027",
+   "mood": "fade",
+   "text": "窗沿的木纹在光里看得见一点，到了背光"
+  },
+  {
+   "id": "028",
+   "mood": "fade",
+   "text": "隔壁漏窗的花纹已经看过。直线、弧线与"
+  },
+  {
+   "id": "029",
+   "mood": "fade",
+   "text": "影子落在廊下的地面，贴得很平。坐处安"
+  },
+  {
+   "id": "030",
+   "mood": "fade",
+   "text": "木框下沿有一小段光滑的亮，向里便暗了"
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "石头与它的影安静靠着，水面与岸边的颜"
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "风轻轻经过窗边，竹叶略动，远处的水光"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "漏窗的影也不再分明。小格与弧线渐渐贴"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "可以把视线停在窗下那片浅色上。那里没"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "窗里的画已经完整，不需要补一笔，也不"
+  }
+ ]
+}

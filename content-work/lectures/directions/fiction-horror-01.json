@@ -1,0 +1,102 @@
+{
+ "content_id": "fiction-horror-01",
+ "script_sha256": "4df08d64818adf510fe69e722db90cdaf984be3cc7da4a2a0db99f78aad0a9b0",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "沈舟走惯了三十步的走廊，那个雨夜，却",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "山里的旧旅馆只开了一层客房。每天十点",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "curious",
+   "text": "一个落雨的晚上，他走到第二十九步时停",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "tense",
+   "text": "第二晚，他没有数。走到窗前，身后却传",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "他问住客有没有夜里出门。大家都说没有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "curious",
+   "text": "沈舟翻了旧平面图。图纸的角落确实画着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "第三晚，他在地毯接缝处放了一片薄纸。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "curious",
+   "text": "那行字没有署名。沈舟把本子合上，起身",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "curious",
+   "text": "以后每晚，沈舟仍然巡楼，只在倒数第二",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "旅馆进入淡季，老人退了房，走廊越发安",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "reveal",
+   "text": "又一个雨夜，他站在倒数第二盏灯下，看",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "013",
+   "mood": "tender",
+   "text": "白天，那段走廊没有任何异常。清洁员推",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "014",
+   "mood": "tender",
+   "text": "他没有在墙上留下新记号，只把旧图纸收",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "015",
+   "mood": "fade",
+   "text": "有一回，同事问为什么最后一盏灯一直关"
+  },
+  {
+   "id": "016",
+   "mood": "fade",
+   "text": "沈舟关好值班室的门，把台灯调暗。走廊"
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "A-现状": [
+  {
+   "mood": "hook",
+   "f0": 189,
+   "range": 8.2,
+   "cpm": 218,
+   "rms": -18.8
+  },
+  {
+   "mood": "narrate",
+   "f0": 186,
+   "range": 7.4,
+   "cpm": 248,
+   "rms": -18.4
+  },
+  {
+   "mood": "curious",
+   "f0": 196,
+   "range": 6.4,
+   "cpm": 245,
+   "rms": -18.6
+  },
+  {
+   "mood": "curious",
+   "f0": 190,
+   "range": 7.9,
+   "cpm": 207,
+   "rms": -19.5
+  },
+  {
+   "mood": "young",
+   "f0": 186,
+   "range": 6.1,
+   "cpm": 247,
+   "rms": -19.8
+  },
+  {
+   "mood": "letter",
+   "f0": 188,
+   "range": 8.4,
+   "cpm": 205,
+   "rms": -21.3
+  },
+  {
+   "mood": "elder",
+   "f0": 192,
+   "range": 8.0,
+   "cpm": 238,
+   "rms": -18.9
+  },
+  {
+   "mood": "reveal",
+   "f0": 198,
+   "range": 6.7,
+   "cpm": 228,
+   "rms": -18.3
+  },
+  {
+   "mood": "tender",
+   "f0": 216,
+   "range": 8.3,
+   "cpm": 222,
+   "rms": -20.5
+  },
+  {
+   "mood": "fade",
+   "f0": 198,
+   "range": 7.5,
+   "cpm": 190,
+   "rms": -21.1
+  },
+  {
+   "mood": "fade",
+   "f0": 198,
+   "range": 6.9,
+   "cpm": 240,
+   "rms": -20.7
+  }
+ ],
+ "B-情绪克隆-统一音色": [
+  {
+   "mood": "hook",
+   "f0": 208,
+   "range": 20.9,
+   "cpm": 296,
+   "rms": -19.0
+  },
+  {
+   "mood": "narrate",
+   "f0": 193,
+   "range": 9.7,
+   "cpm": 260,
+   "rms": -21.6
+  },
+  {
+   "mood": "curious",
+   "f0": 250,
+   "range": 14.1,
+   "cpm": 276,
+   "rms": -17.7
+  },
+  {
+   "mood": "curious",
+   "f0": 229,
+   "range": 13.3,
+   "cpm": 243,
+   "rms": -18.5
+  },
+  {
+   "mood": "young",
+   "f0": 228,
+   "range": 12.7,
+   "cpm": 259,
+   "rms": -19.2
+  },
+  {
+   "mood": "letter",
+   "f0": 159,
+   "range": 16.2,
+   "cpm": 235,
+   "rms": -19.7
+  },
+  {
+   "mood": "elder",
+   "f0": 224,
+   "range": 11.5,
+   "cpm": 258,
+   "rms": -19.6
+  },
+  {
+   "mood": "reveal",
+   "f0": 178,
+   "range": 18.3,
+   "cpm": 245,
+   "rms": -20.2
+  },
+  {
+   "mood": "tender",
+   "f0": 175,
+   "range": 23.5,
+   "cpm": 172,
+   "rms": -19.7
+  },
+  {
+   "mood": "fade",
+   "f0": 193,
+   "range": 8.9,
+   "cpm": 164,
+   "rms": -21.9
+  },
+  {
+   "mood": "fade",
+   "f0": 173,
+   "range": 19.9,
+   "cpm": 188,
+   "rms": -21.7
+  }
+ ],
+ "C-直接设计": [
+  {
+   "mood": "hook",
+   "f0": 208,
+   "range": 9.6,
+   "cpm": 202,
+   "rms": -19.7
+  },
+  {
+   "mood": "narrate",
+   "f0": 218,
+   "range": 12.4,
+   "cpm": 245,
+   "rms": -20.6
+  },
+  {
+   "mood": "curious",
+   "f0": 193,
+   "range": 13.7,
+   "cpm": 303,
+   "rms": -20.0
+  },
+  {
+   "mood": "curious",
+   "f0": 237,
+   "range": 13.8,
+   "cpm": 242,
+   "rms": -20.1
+  },
+  {
+   "mood": "young",
+   "f0": 276,
+   "range": 17.1,
+   "cpm": 210,
+   "rms": -21.2
+  },
+  {
+   "mood": "letter",
+   "f0": 158,
+   "range": 7.0,
+   "cpm": 167,
+   "rms": -21.1
+  },
+  {
+   "mood": "elder",
+   "f0": 197,
+   "range": 11.1,
+   "cpm": 162,
+   "rms": -20.2
+  },
+  {
+   "mood": "reveal",
+   "f0": 194,
+   "range": 11.6,
+   "cpm": 205,
+   "rms": -17.8
+  },
+  {
+   "mood": "tender",
+   "f0": 167,
+   "range": 7.1,
+   "cpm": 109,
+   "rms": -13.5
+  },
+  {
+   "mood": "fade",
+   "f0": 211,
+   "range": 10.0,
+   "cpm": 248,
+   "rms": -16.3
+  },
+  {
+   "mood": "fade",
+   "f0": 149,
+   "range": 15.7,
+   "cpm": 205,
+   "rms": -21.0
+  }
+ ],
+ "D-情绪克隆-情绪音色": [
+  {
+   "mood": "hook",
+   "f0": 209,
+   "range": 8.7,
+   "cpm": 296,
+   "rms": -20.8
+  },
+  {
+   "mood": "narrate",
+   "f0": 202,
+   "range": 10.8,
+   "cpm": 279,
+   "rms": -20.3
+  },
+  {
+   "mood": "curious",
+   "f0": 231,
+   "range": 11.0,
+   "cpm": 302,
+   "rms": -17.9
+  },
+  {
+   "mood": "curious",
+   "f0": 257,
+   "range": 15.5,
+   "cpm": 248,
+   "rms": -18.7
+  },
+  {
+   "mood": "young",
+   "f0": 290,
+   "range": 14.6,
+   "cpm": 269,
+   "rms": -20.5
+  },
+  {
+   "mood": "letter",
+   "f0": 160,
+   "range": 13.7,
+   "cpm": 237,
+   "rms": -20.0
+  },
+  {
+   "mood": "elder",
+   "f0": 217,
+   "range": 14.8,
+   "cpm": 256,
+   "rms": -20.3
+  },
+  {
+   "mood": "reveal",
+   "f0": 163,
+   "range": 13.6,
+   "cpm": 280,
+   "rms": -19.9
+  },
+  {
+   "mood": "tender",
+   "f0": 207,
+   "range": 23.6,
+   "cpm": 149,
+   "rms": -20.6
+  },
+  {
+   "mood": "fade",
+   "f0": 196,
+   "range": 8.8,
+   "cpm": 172,
+   "rms": -23.2
+  },
+  {
+   "mood": "fade",
+   "f0": 173,
+   "range": 16.9,
+   "cpm": 226,
+   "rms": -21.7
+  }
+ ]
+}

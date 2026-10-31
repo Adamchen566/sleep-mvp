@@ -1,0 +1,102 @@
+{
+ "content_id": "knowledge-technology-02",
+ "script_sha256": "94fb8b4e482c4a005700f2c7906efaf02d5076899ff5bd988afae6c9b9f0f905",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "002",
+   "mood": "hook",
+   "text": "夜里的街道逐渐安静下来。有人看一眼手",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "这里以 GPS 为例。它是全球卫星导",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "其中最关键的线索是时间。无线电信号以",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "这个说法是对原理的简化；真实系统还要",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "可以想象远处有几座报时塔，它们都按照",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "一颗卫星给出的距离，通常还不能把位置",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "这里的四颗，既帮助确定空间位置，也帮",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "卫星上装有很精确的原子钟，地面系统也",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "定位偶尔会在高楼之间或室内变得不稳定",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "手机显示的位置还可能综合其他信息，例",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "时间为何需要如此仔细，可以用一次普通",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "013",
+   "mood": "tender",
+   "text": "不同方向的卫星，也像在帮助我们从不同",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "014",
+   "mood": "tender",
+   "text": "定位与导航还可以暂时分开理解。定位回",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "015",
+   "mood": "fade",
+   "text": "这层区分可以帮助我们看清，那次看似简"
+  },
+  {
+   "id": "016",
+   "mood": "fade",
+   "text": "下一次想起卫星定位，可以先不想经纬度"
+  }
+ ]
+}

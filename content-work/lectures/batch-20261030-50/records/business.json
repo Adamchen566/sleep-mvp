@@ -1,0 +1,90 @@
+[
+  {
+    "content_id": "batch50-business-15",
+    "title": "老茶馆开门以前",
+    "kind": "lecture",
+    "field": "business",
+    "field_label": "F 商业",
+    "clc": "F",
+    "clc_name": "商业",
+    "target_minutes": 15,
+    "script_path": "scripts/F-商业/batch50-business-15.txt",
+    "facts_path": "scripts/F-商业/batch50-business-15.facts.md",
+    "han_chars": 2759,
+    "estimated_minutes": 14.83,
+    "estimate_note": "按净汉字数除以整体约186汉字/分粗估，不含结构标记；渐弱按制作规范增加停顿，以未来TTS实测为准。",
+    "hook_first_sentence": "老茶馆还没有开门，柜台上的茶盏已经先坐好了位置。",
+    "tags": [
+      "茶馆",
+      "宋代市井",
+      "商业文化史",
+      "茶具",
+      "平静"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://zh.wikisource.org/wiki/夢粱錄/卷16",
+      "https://zh.wikisource.org/wiki/茶錄",
+      "https://zh.wikisource.org/wiki/東京夢華錄/卷三"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创撰写，2026-10-31；本轮检索并实际打开所列来源，依humanizer-zh规范通读；人工事实核查及试听待进行。",
+    "sha256": "52100e6053399afe90e13178c727af6ca28d088fbe10a133ab3189528ce3967c",
+    "phase_han_chars": {
+      "入场": 266,
+      "主体": 1738,
+      "渐弱": 755
+    },
+    "fade_han_share": 0.2736,
+    "human_reviewer": null,
+    "human_review_date": null
+  },
+  {
+    "content_id": "batch50-business-60",
+    "title": "一份邮购目录怎样来到农场",
+    "kind": "lecture",
+    "field": "business",
+    "field_label": "F 商业",
+    "clc": "F",
+    "clc_name": "商业",
+    "target_minutes": 60,
+    "script_path": "scripts/F-商业/batch50-business-60.txt",
+    "facts_path": "scripts/F-商业/batch50-business-60.facts.md",
+    "han_chars": 11013,
+    "estimated_minutes": 59.21,
+    "estimate_note": "按净汉字数除以整体约186汉字/分粗估，不含结构标记；渐弱按制作规范增加停顿，以未来TTS实测为准。",
+    "hook_first_sentence": "一副还在远处仓库里的合页，先以小小的图画，来到农场的桌上。",
+    "tags": [
+      "邮购",
+      "目录",
+      "乡村投递",
+      "商业史",
+      "平静"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://archive.org/details/ourspecialcatalo00sear",
+      "https://about.usps.com/who/profile/history/rural-free-delivery.htm",
+      "https://about.usps.com/who/profile/history/universal-service-postal-monopoly-history.htm",
+      "https://about.usps.com/who/profile/history/pdf/curbside-mailboxes-size-chronology.pdf",
+      "https://npgallery.nps.gov/GetAsset/abffcd1b-27a3-4fb2-bc75-cdeecdeb96f6/"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创撰写，2026-10-31；本轮检索并实际打开所列来源，依humanizer-zh规范通读；人工事实核查及试听待进行。",
+    "sha256": "1e8ef527b88004518d463ef0260c3ef747746752f1b14515542ed8223f40d649",
+    "phase_han_chars": {
+      "入场": 285,
+      "主体": 7992,
+      "渐弱": 2736
+    },
+    "fade_han_share": 0.2484,
+    "human_reviewer": null,
+    "human_review_date": null
+  }
+]

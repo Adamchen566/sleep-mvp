@@ -1,0 +1,353 @@
+{
+ "content_id": "lecture-history-buddhism-01",
+ "script_sha256": "da4d57262b84b1c51047cfeec90c97f3d681dc5345fefbbebcdf2634796b0a1a",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "plain",
+   "text": "这里是眠屿睡前讲堂。本期内容由人工智",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "002",
+   "mood": "hook",
+   "text": "请把身体放松下来，让呼吸变得平稳。今",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "003",
+   "mood": "tender",
+   "text": "今天的内容不需要记住什么。你可以听得",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "想象一条从西方延伸过来的长路。路上有",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "佛教起源于古代印度。它的创立者，后来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "从印度到中国，中间隔着高耸的山脉、广",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "curious",
+   "text": "佛教最早是什么时候传入中国的？这个问",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "有一个流传很广的故事，说的是东汉的汉",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "朝廷在洛阳城外建了一座寺院安置他们，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "这是一个很美的故事。不过，历史学家们",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "佛教是跟着往来的使者和商人，一点一点",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "真正让佛教在中国站稳脚跟的，是翻译。",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "差不多同一时期，还有一位来自月氏的僧",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "那时候的翻译非常不容易。很多佛教里的",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "它像一座临时搭起来的桥，让两种不同的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "到了东晋十六国的时候，出现了一位非常",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "他翻译的《金刚经》《妙法莲华经》等经",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "curious",
+   "text": "我们可以想象那时的译场。屋子很大，点",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "夜深了，灯芯偶尔轻轻跳一下，毛笔在纸",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "curious",
+   "text": "有人从西域来到中原，也有人从中原出发",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "回程时，他搭上商船，经过狮子国，也就",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "两百多年后的唐代，又有一位更为人熟知",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "路过高昌的时候，高昌的国王很敬重他，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "回到长安以后，为了妥善保存带回来的经",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "他口述西行的见闻，由弟子整理成《大唐",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "佛教还在中国留下了许多看得见的痕迹。",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "北魏的时候，一位叫昙曜的僧人主持开凿",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "它的面容圆润、安详，微微低着头，好像",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "curious",
+   "text": "这些石窟，是许多代工匠一锤一凿做出来",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "030",
+   "mood": "narrate",
+   "text": "一天过去了，佛像的衣褶，又清楚了一点",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "佛教也慢慢变得越来越有中国的样子。寺",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "唐代诗人杜牧写过：\"南朝四百八十寺，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "寺院里的日子，常常是很有规律的。早晨",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "034",
+   "mood": "tender",
+   "text": "讲到这里，我们就慢慢停下来吧。",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "035",
+   "mood": "tender",
+   "text": "想象一下，你走在一座山间的寺院里。",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "036",
+   "mood": "fade",
+   "text": "天已经暗了。石阶很长，一级一级地向上"
+  },
+  {
+   "id": "037",
+   "mood": "fade",
+   "text": "你走得很慢。不用着急。"
+  },
+  {
+   "id": "038",
+   "mood": "fade",
+   "text": "两边是高高的竹子。风吹过来，竹叶沙沙"
+  },
+  {
+   "id": "039",
+   "mood": "fade",
+   "text": "雨很细。细得几乎听不见，只有屋檐上的"
+  },
+  {
+   "id": "040",
+   "mood": "fade",
+   "text": "石阶旁边有一条小小的水沟，雨水顺着它"
+  },
+  {
+   "id": "041",
+   "mood": "fade",
+   "text": "走到殿前，廊下点着一盏灯。灯光是暖黄"
+  },
+  {
+   "id": "042",
+   "mood": "fade",
+   "text": "你在廊下坐下来。木头的长凳有一点凉，"
+  },
+  {
+   "id": "043",
+   "mood": "fade",
+   "text": "有人端来一杯热茶，放在你的手边。茶的"
+  },
+  {
+   "id": "044",
+   "mood": "fade",
+   "text": "你把茶杯捧在手里。杯子是粗粗的陶，暖"
+  },
+  {
+   "id": "045",
+   "mood": "fade",
+   "text": "廊外的院子里，有一棵很老的树。雨落在"
+  },
+  {
+   "id": "046",
+   "mood": "fade",
+   "text": "一切都很慢。雨很慢，风很慢，灯光也很"
+  },
+  {
+   "id": "047",
+   "mood": "fade",
+   "text": "远处传来一声钟响。很低，很长。声音在"
+  },
+  {
+   "id": "048",
+   "mood": "fade",
+   "text": "钟声过后，山里更安静了。"
+  },
+  {
+   "id": "049",
+   "mood": "fade",
+   "text": "你听见雨落在瓦上。"
+  },
+  {
+   "id": "050",
+   "mood": "fade",
+   "text": "你听见风穿过竹林。"
+  },
+  {
+   "id": "051",
+   "mood": "fade",
+   "text": "你听见自己的呼吸，一下，一下，越来越"
+  },
+  {
+   "id": "052",
+   "mood": "fade",
+   "text": "茶已经不烫了，温温的，刚刚好。你把它"
+  },
+  {
+   "id": "053",
+   "mood": "fade",
+   "text": "灯光还亮着，暖暖的，小小的一圈。"
+  },
+  {
+   "id": "054",
+   "mood": "fade",
+   "text": "今天的事情，就留在山门外面吧。这里只"
+  },
+  {
+   "id": "055",
+   "mood": "fade",
+   "text": "廊檐下，有一只小鸟缩着翅膀躲雨，一动"
+  },
+  {
+   "id": "056",
+   "mood": "fade",
+   "text": "院子里的老树，叶子上挂满了水珠，在灯"
+  },
+  {
+   "id": "057",
+   "mood": "fade",
+   "text": "雨还在下。细细的，轻轻的。"
+  },
+  {
+   "id": "058",
+   "mood": "fade",
+   "text": "竹叶沙沙地响。屋檐上的水，一滴，一滴"
+  },
+  {
+   "id": "059",
+   "mood": "fade",
+   "text": "远处的山，已经看不清了，只剩下一道淡"
+  },
+  {
+   "id": "060",
+   "mood": "fade",
+   "text": "你什么也不需要想。"
+  },
+  {
+   "id": "061",
+   "mood": "fade",
+   "text": "就听着雨声，慢慢地，放松下来。"
+  },
+  {
+   "id": "062",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

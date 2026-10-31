@@ -1,0 +1,204 @@
+{
+ "content_id": "batch50-biology-15",
+ "script_sha256": "df18025a5b85fcc5fb31632a89cb2570f75314a734c0e81f0e84d710d94bf3b8",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "树枝还没有长出绿叶，枝端那枚褐色的小",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，并将使用人工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "reveal",
+   "text": "院墙旁有一根伸得不高的细枝。我们站在",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "004",
+   "mood": "curious",
+   "text": "枝上没有绿叶，天空便从细枝之间完整地",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "curious",
+   "text": "许多温带落叶树的芽，并不是在春天展叶",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "在一些芽里，可以找到尚未展开的叶。这",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "想象一枚芽在研究者的观察镜下被放大。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "因此，春天并非每次都从一片毫无形状的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "但一根枝条的所有叶子，也未必都预先藏",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "两种叶的区别，让枝条的时间有了层次。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "再把目光移回芽的外面。不同树种的芽，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "芽表面常能看见重叠的芽鳞，像几片彼此",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "tender",
+   "text": "例如，糖槭的芽常是褐色而尖的，重叠的",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "比较时还可以留意芽的位置。枝条顶端的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "curious",
+   "text": "枝条上另有一种小痕迹，是叶片脱落后留",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "这根枝条于是有了可以慢慢读的表面。旧",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "curious",
+   "text": "接下来，再说芽为什么没有在冬天某个暖",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "curious",
+   "text": "对许多温带树木来说，冬季经历的一段低",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "不同树种、不同品种所需的条件并不完全",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "tender",
+   "text": "想象庭院里另有一根枝条，芽仍显得紧一",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "021",
+   "mood": "reveal",
+   "text": "到了条件适宜的时候，芽逐渐变大，原来",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "022",
+   "mood": "curious",
+   "text": "不过，这个过程不需要在我们站着的片刻",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "一棵树把春天藏在哪里，已经有了一个具",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "现在不再朝芽的更深处找了。我们已经从",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "025",
+   "mood": "tender",
+   "text": "院墙仍在枝条后面。墙面颜色很淡，几根",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "026",
+   "mood": "tender",
+   "text": "眼前的小芽不需要再放大。褐色的边缘合",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "027",
+   "mood": "fade",
+   "text": "沿着枝条往下，表面由细到粗，颜色也稍"
+  },
+  {
+   "id": "028",
+   "mood": "fade",
+   "text": "庭院里没有急着完成的变化。芽可以保留"
+  },
+  {
+   "id": "029",
+   "mood": "fade",
+   "text": "若还记着芽里未展的叶，就让它保持小小"
+  },
+  {
+   "id": "030",
+   "mood": "fade",
+   "text": "院墙的一角收在暗处，另一边仍有淡光。"
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "褐色的小芽仍在枝端，像刚才那样连着细"
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "说到这里，声音也不再贴着每一个细节。"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "最后仍有那一小段枝端，安静地停在原来"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

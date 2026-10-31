@@ -1,0 +1,342 @@
+{
+ "content_id": "story-folklore-oldhouse-piano-01",
+ "script_sha256": "fee1a9374cdd5fbfc46ee1a6b394b4f8100254d7d43af7186730c48aa5896323",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "钢琴已经搬走了，老宅里却仍在傍晚响起",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "curious",
+   "text": "许清来老宅帮忙整理照片。第一晚听见琴",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "曲子隔着窗传过来，轻轻的。有一处弹得",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "tender",
+   "text": "你可以在舒服的姿势里听着。两个人会沿",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "许清第一次听见琴声，是搬进老宅客房的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "她来这里住些日子，帮房东整理旧照片。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "房东姓杜，住在前院。许清的客房在回廊",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "曲子很短，弹得很慢。有个地方，总会稍",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "curious",
+   "text": "许清以为杜阿姨在弹琴，没有多想。吃饭",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "chat",
+   "text": "“不过，你听见的，大概就是大家说的老",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "杜阿姨说，以前来住的客人也听过。有的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "她自己常在这个时候到前街取东西，倒没",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "tender",
+   "text": "许清点点头，把这件事记在心里。饭后，",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "杜阿姨认照片的时候，喜欢先看院子里的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "其中一张照片里，回廊还没装现在的灯。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "young",
+   "text": "“这架琴还在吗？”许清问。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "杜阿姨说，琴早些时候搬到隔壁姐姐家了",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "许清去看了一眼。那面墙现在靠着书柜，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "她把照片放回纸盒，没有急着再找。屋里",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "隔天傍晚，许清将照片整理好，特意在回",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "水壶里的水沿着盆边落下。杜阿姨浇完，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "仍然是那段缓慢的曲子，仍然在熟悉的地",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "reveal",
+   "text": "杜阿姨放下水壶，也坐到竹椅上。两人听",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "许清抬头，看见书柜上方还有一扇高高的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "透过那扇窗，能看到隔壁小屋的屋檐。屋",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "tender",
+   "text": "杜阿姨看了一眼，笑了。她拿起手机，给",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "很快，隔壁的琴声停住了。姐姐回了一段",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "她还说，刚学会的这支曲子，总有一处接",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "reveal",
+   "text": "原来，琴声来自隔壁的小屋。两边开着的",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "031",
+   "mood": "reveal",
+   "text": "许清再看那扇高窗，终于认出了声音走过",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "姐姐请她们过去坐坐。杜阿姨提上茶壶，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "那架琴靠墙摆着，深色的盖布叠在旁边。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "curious",
+   "text": "姐姐接过照片，指给她们看琴边磨浅的地",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "她没有再弹，让琴也歇着。几个人坐下来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "reveal",
+   "text": "姐姐看了一会儿照片，想起琴上那只花瓶",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "037",
+   "mood": "letter",
+   "text": "回去以后，杜阿姨在住客留言本里添了一",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "038",
+   "mood": "tender",
+   "text": "回廊里的竹椅还在原处。许清坐下，靠着",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "039",
+   "mood": "tender",
+   "text": "院子里的叶面已经干了，宽宽的绿叶垂着",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "040",
+   "mood": "fade",
+   "text": "杜阿姨收好水壶，将回廊的灯调暗。光落"
+  },
+  {
+   "id": "041",
+   "mood": "fade",
+   "text": "琴声没有再响。隔壁的人也在休息，窗里"
+  },
+  {
+   "id": "042",
+   "mood": "fade",
+   "text": "许清抬头看了一会儿，又把目光放回院子"
+  },
+  {
+   "id": "043",
+   "mood": "fade",
+   "text": "竹椅的扶手很光滑，指尖沿着边缘轻轻移"
+  },
+  {
+   "id": "044",
+   "mood": "fade",
+   "text": "回廊下的地面已经干了。晾过的布巾收进"
+  },
+  {
+   "id": "045",
+   "mood": "fade",
+   "text": "竹椅旁边留着放脚的空处。许清将脚往前"
+  },
+  {
+   "id": "046",
+   "mood": "fade",
+   "text": "窗帘向里垂着，布面柔软。灯光穿过帘边"
+  },
+  {
+   "id": "047",
+   "mood": "fade",
+   "text": "杜阿姨把空茶杯端回屋，杯子放到托盘里"
+  },
+  {
+   "id": "048",
+   "mood": "fade",
+   "text": "许清坐了一会儿，便回到自己的客房。纸"
+  },
+  {
+   "id": "049",
+   "mood": "fade",
+   "text": "她把外衣挂起，坐到床沿。床边的小灯照"
+  },
+  {
+   "id": "050",
+   "mood": "fade",
+   "text": "被子展开以后，铺满了床面。她慢慢躺下"
+  },
+  {
+   "id": "051",
+   "mood": "fade",
+   "text": "透过窗帘，可以看见回廊里一点淡光。光"
+  },
+  {
+   "id": "052",
+   "mood": "fade",
+   "text": "她闭上眼睛。老房子的木窗关得妥当，房"
+  },
+  {
+   "id": "053",
+   "mood": "fade",
+   "text": "院里的叶子安静地垂着。"
+  },
+  {
+   "id": "054",
+   "mood": "fade",
+   "text": "旧琴盖好了，琴凳放回了墙边。"
+  },
+  {
+   "id": "055",
+   "mood": "fade",
+   "text": "那张照片平平地放在桌角，不需要再翻看"
+  },
+  {
+   "id": "056",
+   "mood": "fade",
+   "text": "这里的人们，已经互相说过晚安，各自在"
+  },
+  {
+   "id": "057",
+   "mood": "fade",
+   "text": "许清的手指渐渐松开。枕头托着头，被子"
+  },
+  {
+   "id": "058",
+   "mood": "fade",
+   "text": "窗外没有琴声了。她将脸颊贴着枕套，手"
+  },
+  {
+   "id": "059",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

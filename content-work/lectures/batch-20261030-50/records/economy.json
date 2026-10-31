@@ -1,0 +1,71 @@
+[
+  {
+    "content_id": "batch50-economy-15",
+    "title": "古代集市的一杆秤",
+    "kind": "lecture",
+    "field": "economy",
+    "field_label": "F 经济",
+    "clc": "F",
+    "clc_name": "经济",
+    "target_minutes": 15,
+    "script_path": "scripts/F-经济/batch50-economy-15.txt",
+    "facts_path": "scripts/F-经济/batch50-economy-15.facts.md",
+    "han_chars": 2799,
+    "estimated_minutes": 15.0,
+    "estimate_note": "按正文汉字数（不含结构标记）除以整体186汉字/分粗估；渐弱约四分之一字数，配音停顿需试听核实，以实际音频时长为准。",
+    "hook_first_sentence": "摊主还没有往秤盘里添豆子，秤杆就先轻轻抬起了头。",
+    "tags": [
+      "经济史",
+      "古代集市",
+      "计量器物"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www.chnmuseum.cn/zp/zpml/kgfjp/202110/t20211027_251864.shtml",
+      "https://www.chnmuseum.cn/zp/zpml/csp/202008/t20200826_247418.shtml",
+      "https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33255.shtml"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex AI 原创撰写，2026-10-31；已实际检索并打开来源，按 Humanizer-zh 规则审稿；待人工事实核查与试听。",
+    "sha256": "06f7ce96dc1b95a3f20893836c86a3380f9b146e0222b5bdfcffd498c27d5504"
+  },
+  {
+    "content_id": "batch50-economy-60",
+    "title": "茶叶沿水路经过的城镇",
+    "kind": "lecture",
+    "field": "economy",
+    "field_label": "F 经济",
+    "clc": "F",
+    "clc_name": "经济",
+    "target_minutes": 60,
+    "script_path": "scripts/F-经济/batch50-economy-60.txt",
+    "facts_path": "scripts/F-经济/batch50-economy-60.facts.md",
+    "han_chars": 11023,
+    "estimated_minutes": 59.3,
+    "estimate_note": "按正文汉字数（不含结构标记）除以整体186汉字/分粗估；渐弱约四分之一字数，配音停顿需试听核实，以实际音频时长为准。",
+    "hook_first_sentence": "那只茶箱已经换过搬运它的手，箱盖上的封记却还稳稳留着。",
+    "tags": [
+      "经济史",
+      "茶叶贸易",
+      "集散",
+      "水陆运输"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://wysgjgy.fujian.gov.cn/gygk/gygl/wlcx/201711/t20171114_5511798.htm",
+      "https://hbww.org.cn/lszl/p/6063.html",
+      "https://www.wuhan.gov.cn/sy/whyw/202605/t20260522_2767424.shtml",
+      "https://whc.unesco.org/en/tentativelists/6817",
+      "https://www.cdstm.cn/gallery/media/mkjx/bkzs/art/2016/art_f1dbc9f3649847a2b72dbff79e31cd79.html"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex AI 原创撰写，2026-10-31；已实际检索并打开来源，按 Humanizer-zh 规则审稿；待人工事实核查与试听。",
+    "sha256": "c0f8d7323df9c27b008fbdffef6c717e7e8ccbfa7bf04a22a1e57e1f14c49a0d"
+  }
+]

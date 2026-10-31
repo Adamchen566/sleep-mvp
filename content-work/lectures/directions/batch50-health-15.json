@@ -1,0 +1,208 @@
+{
+ "content_id": "batch50-health-15",
+ "script_sha256": "dc0851a0cb78589658ba2f8bded8cac29efc6bb54accf1e0408c49c0dd37c772",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "房间里已经没有人说话，屏幕上记录眼动",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这段内容由人工智能撰写，并将使用合成",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "我们站在观察室里，看桌上的睡眠示意图",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "在睡眠研究中，传感器可以记录脑电活动",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "头部表面的电极所记录的脑电，是与脑内",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "letter",
+   "text": "桌上的示意图，把漫长的夜晚放在同一张",
+   "pause_after_s": 1.9
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "睡眠通常分成非快速眼动睡眠和快速眼动",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "非快速眼动睡眠的第一阶段，是从清醒走",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "reveal",
+   "text": "到了第二阶段，脑电的背景活动较慢，其",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "快和慢，在这里说的是波形随时间变化的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "第三阶段也叫深睡眠，或慢波睡眠。名字",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "curious",
+   "text": "开头摆动的眼动曲线，在快速眼动睡眠这",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "快速眼动睡眠期间，手臂和腿部肌肉的活",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "curious",
+   "text": "人们也常把快速眼动睡眠与梦联系起来。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "一轮非快速眼动与快速眼动睡眠之后，还",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "在阶段之间，有时还会短暂醒来。所以示",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "我们顺着示意图往后看，深睡的部分逐渐",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "这些夜间轮换之外，身体还有跨度更长的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "身体里许多组织和器官，都有自己的昼夜",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "此外，清醒持续较久，身体对睡眠的需要",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "在不同年龄，这些睡眠阶段所占的时间还",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "现在，图上的前后已经连起来了。入睡的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "工作人员把示意图收进文件夹，合上封面",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "024",
+   "mood": "tender",
+   "text": "文件夹合着，桌面露出的地方宽了些。刚",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "025",
+   "mood": "tender",
+   "text": "帘子垂在原处，折痕从上面安静地落下。",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "026",
+   "mood": "fade",
+   "text": "灯光的范围没有改变，观看它的目光却可"
+  },
+  {
+   "id": "027",
+   "mood": "fade",
+   "text": "椅子仍在桌旁，帘子仍在窗前。留在房间"
+  },
+  {
+   "id": "028",
+   "mood": "fade",
+   "text": "封面压着纸页，露出的边角齐整而平缓。"
+  },
+  {
+   "id": "029",
+   "mood": "fade",
+   "text": "可以把这间房间想得更模糊些。灯下的亮"
+  },
+  {
+   "id": "030",
+   "mood": "fade",
+   "text": "刚才的话也可以留远一些。记得的，不必"
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "房间的远处暗些，桌旁温和些。亮与暗相"
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "灯照不到的地方，轮廓也淡了。椅背的颜"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "现在只留下安静的桌边，合着的文件夹，"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "让房间的轮廓，慢慢退远。"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

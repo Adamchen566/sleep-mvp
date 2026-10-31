@@ -1,0 +1,102 @@
+{
+ "content_id": "fiction-suspense-01",
+ "script_sha256": "4745b4b5d9d6b9c2f836035d7ee66bad07433cc7dd1946be890f7b483bed09b7",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "三张不同年份、不同姓名的借书卡，背面",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "curious",
+   "text": "林遥是在整理旧书时发现它们的。三张卡",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "她先检查登记册。三张卡分别属于不同年",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "curious",
+   "text": "当天闭馆前，有位戴灰帽子的读者来找一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "读者看见日期，慢慢摘下帽子。他问，今",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "curious",
+   "text": "第二天，老馆员回来。她看过卡片，说以",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "tender",
+   "text": "林遥找到那张长桌。桌脚下面垫着一块折",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "009",
+   "mood": "reveal",
+   "text": "通知的后半段被折在里面。那上面没有名",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "她把事情告诉老馆员。两人商量，在原本",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "tender",
+   "text": "十月十七日下午，灰帽子的读者来了，手",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "012",
+   "mood": "curious",
+   "text": "后来他们才说，借书卡上的日期，是当年",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "013",
+   "mood": "tender",
+   "text": "那天下午，两位读者还想起一件小事。读",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "014",
+   "mood": "tender",
+   "text": "林遥从储物架上找到一只空罐，洗净以后",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "015",
+   "mood": "fade",
+   "text": "灰帽子的读者翻到铁路书最后一页，里面"
+  },
+  {
+   "id": "016",
+   "mood": "fade",
+   "text": "闭馆时，桌上多了两本书。借书卡背后终"
+  }
+ ]
+}

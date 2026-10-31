@@ -1,0 +1,785 @@
+{
+ "content_id": "batch50-philosophy-60",
+ "script_sha256": "9de02a63f678aa0a150778d7113eb48bc91efc289b9e32cedfe7d6a0dbdf5e60",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "古希腊有一派哲学，把一段遮雨的柱廊留",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，声音由人工智",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "我们要借一个白日的缓慢变化，走过几个",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "tender",
+   "text": "柱廊这个名字先带来一幅很容易理解的形",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "005",
+   "mood": "curious",
+   "text": "这不是一张必须逐项完成的参观清单。每",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "那张石凳只是为想象设置的座位，没有铭",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "清晨，我们先在广场边看一看屋顶投下的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "curious",
+   "text": "雅典古代广场常被叫作阿哥拉。负责这里",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "我们今夜只取其中与行走、停留和交谈有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "tender",
+   "text": "在屋顶下，走路和停步可以挨得很近。向",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "如果想象中有人开始谈话，声音不一定从",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "柱子也影响人们看见彼此的方式。在我们",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "curious",
+   "text": "请把这个比方留在想象里，不必赋予石柱",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "tender",
+   "text": "一处与哲学文本相连的实际场所，是通常",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "柏拉图的一篇对话，就把相遇安排在王执",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "curious",
+   "text": "我们可以另作一个不属于古代史料的小例",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "这场想象的谈话不用得出哲学结论。陶杯",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "如果我们在远处听，只听得到声音的高低",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "遗址与文字给我们的材料也各有范围。遗",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "想象中的参观者因此带着很少的东西。一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "curious",
+   "text": "走到明处时，柱子的侧面显得清楚；回到",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "再看一眼廊下的距离。靠近柱子时，人要",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "同伴说话时，我们也能看见他的手势。他",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "请在这里把刚才的小例子收好。陶杯已经",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "tender",
+   "text": "这一段参观只留下几个简单的关系：广场",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "日光往屋顶边沿挪去，石头上的亮面比刚",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "等到光落在柱身中段，我们就在廊边翻开",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "curious",
+   "text": "柏拉图的《欧绪弗洛篇》，用两个人的问",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "对话里，苏格拉底没有满足于几件虔敬行",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "curious",
+   "text": "为了听清这种问法，可以离开原文，另拿",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "curious",
+   "text": "举出东西，与说明一个词的意思，是相连",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "reveal",
+   "text": "在想象的廊下，那块布被折回原来的样子",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "读对话时，耳朵有时会把回答当作目的地",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "narrate",
+   "text": "书页不会自动替每句话配上同样的语气。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "我们也不把对话当成未经加工的现场笔记",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "narrate",
+   "text": "可以想象一位读者坐在柱边，手上没有笔",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "tender",
+   "text": "如果另一位读者加入，他也许对相同的词",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "038",
+   "mood": "reveal",
+   "text": "现在再编一个很短的廊下场景。两位同行",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "039",
+   "mood": "reveal",
+   "text": "这个场景的事情已经解决。我们从它看见",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "040",
+   "mood": "curious",
+   "text": "在柱廊里听话，也会听见沉默。回答之前",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "041",
+   "mood": "narrate",
+   "text": "从朗读的角度说，对话与一整段连续陈述",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "042",
+   "mood": "narrate",
+   "text": "古代哲学当然并不只是一种说话的礼貌，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "043",
+   "mood": "narrate",
+   "text": "还可以想象他们在陶杯旁边放下一片圆圆",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "044",
+   "mood": "curious",
+   "text": "这样的日常活动很轻，几乎不需要准备，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "045",
+   "mood": "reveal",
+   "text": "随后，叶子被风翻了一下，不再平贴着石",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "046",
+   "mood": "tender",
+   "text": "眼前的纸页翻过一面，未读的部分仍在那",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "047",
+   "mood": "narrate",
+   "text": "把布折好，把杯子挪到不会碰落的地方，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "048",
+   "mood": "narrate",
+   "text": "廊外传来轻一些的脚步声。脚步在石面上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "049",
+   "mood": "narrate",
+   "text": "午后的路暂时离开柱廊，沿着一卷文字走",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "050",
+   "mood": "narrate",
+   "text": "换一个阅读场景，仍翻开柏拉图的作品。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "051",
+   "mood": "curious",
+   "text": "开篇还有一个很适合缓慢聆听的小细节。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "052",
+   "mood": "letter",
+   "text": "我们不继续讲那篇演说的内容，只停在书",
+   "pause_after_s": 1.9
+  },
+  {
+   "id": "053",
+   "mood": "narrate",
+   "text": "想象一卷简单的纸张放在手上。这个具体",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "054",
+   "mood": "curious",
+   "text": "同一句话，写着时可以保存次序，读出时",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "055",
+   "mood": "tender",
+   "text": "河岸的树在文本里提供了坐下的地方。与",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "056",
+   "mood": "narrate",
+   "text": "请想象书卷旁边留着空处。没有一堆需要",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "057",
+   "mood": "curious",
+   "text": "《斐德若篇》后来还谈到书写与当面问答",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "058",
+   "mood": "narrate",
+   "text": "我们可以用另一件想象的小事，听清这个",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "059",
+   "mood": "narrate",
+   "text": "这个例子没有判定书写好或不好。便条让",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "060",
+   "mood": "narrate",
+   "text": "想象那位读便条的人先看了看周围，随后",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "061",
+   "mood": "reveal",
+   "text": "在原来的古代作品中，书写的讨论还有更",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "062",
+   "mood": "narrate",
+   "text": "河岸上的场景也提醒我们，思想史里的地",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "063",
+   "mood": "curious",
+   "text": "我们的想象也停在动作能够支持的地方。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "064",
+   "mood": "curious",
+   "text": "你不必把这些边界记成条目。听见“书里",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "065",
+   "mood": "narrate",
+   "text": "坐在树下的听者，若想再听一遍某句话，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "066",
+   "mood": "reveal",
+   "text": "还有一种情况，是听者只记得一句话的意",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "067",
+   "mood": "narrate",
+   "text": "现在把注意力放在书卷合拢的过程上。未",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "068",
+   "mood": "tender",
+   "text": "河水沿着岸边经过，树影落在草上。这些",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "069",
+   "mood": "narrate",
+   "text": "我们带着卷好的书，慢慢回到来时的方向",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "070",
+   "mood": "narrate",
+   "text": "等到屋顶的阴影重新伸长，我们便回到另",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "071",
+   "mood": "narrate",
+   "text": "这一段换到较晚的雅典。我们要听见的学",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "072",
+   "mood": "narrate",
+   "text": "这位古代作者生活的年代晚于芝诺，他汇",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "073",
+   "mood": "narrate",
+   "text": "绘画柱廊的名称，与廊中绘画有关。这个",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "074",
+   "mood": "narrate",
+   "text": "负责广场发掘的考古报告，也讨论过被认",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "075",
+   "mood": "narrate",
+   "text": "想象我们在柱边看到一张简化的图。实线",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "076",
+   "mood": "narrate",
+   "text": "芝诺边走边讲的记述，把思考放到了身体",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "077",
+   "mood": "reveal",
+   "text": "这不是说只有走路才能谈哲学。坐着的人",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "078",
+   "mood": "tender",
+   "text": "今夜不把斯多葛思想转写成面对当代烦恼",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "079",
+   "mood": "narrate",
+   "text": "可以想象有个初次来听的人，站在廊外一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "080",
+   "mood": "curious",
+   "text": "听了一会儿，他发现自己不熟悉其中一个",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "081",
+   "mood": "tender",
+   "text": "我们也能想象另一位听者坐在靠边处，只",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "082",
+   "mood": "narrate",
+   "text": "把这样的动作放进场景，是为了听见讲学",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "083",
+   "mood": "narrate",
+   "text": "现在想象讲论暂歇，廊下没有人立刻另起",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "084",
+   "mood": "narrate",
+   "text": "如果听者想稍后再回忆，可能会先记住一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "085",
+   "mood": "reveal",
+   "text": "柱廊的名字还有一种朴素的作用。当一个",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "086",
+   "mood": "curious",
+   "text": "这与我们在纸上读到人物名字的感觉略有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "087",
+   "mood": "narrate",
+   "text": "从清晨到这里，我们见过广场边的屋顶，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "088",
+   "mood": "tender",
+   "text": "现在可以回到开头的石凳了。它一直只是",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "089",
+   "mood": "narrate",
+   "text": "这里不再需要判断哪一种问法最好，哪一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "090",
+   "mood": "narrate",
+   "text": "屋顶的影子伸到凳前，墙上的亮面变得柔",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "091",
+   "mood": "tender",
+   "text": "石凳的表面平稳，靠外的边缘接着一点淡",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "092",
+   "mood": "tender",
+   "text": "柱身投下的影子斜过地面，明暗相接的地",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "093",
+   "mood": "fade",
+   "text": "廊外偶尔还有脚步，轻轻经过，渐渐走远"
+  },
+  {
+   "id": "094",
+   "mood": "fade",
+   "text": "风沿着柱间经过，衣袖的边缘微微动了一"
+  },
+  {
+   "id": "095",
+   "mood": "fade",
+   "text": "书卷没有展开。那些曾经读出声音的地方"
+  },
+  {
+   "id": "096",
+   "mood": "fade",
+   "text": "屋顶下的颜色慢慢靠近。墙面不再显得很"
+  },
+  {
+   "id": "097",
+   "mood": "fade",
+   "text": "凳边有一小片亮处，光停在边沿，慢慢淡"
+  },
+  {
+   "id": "098",
+   "mood": "fade",
+   "text": "脚边的地面很平。衣角垂下来，落在膝旁"
+  },
+  {
+   "id": "099",
+   "mood": "fade",
+   "text": "可以让眼前的柱子不再那么清楚。它的轮"
+  },
+  {
+   "id": "100",
+   "mood": "fade",
+   "text": "远处又有一点声音经过，像衣料轻轻擦过"
+  },
+  {
+   "id": "101",
+   "mood": "fade",
+   "text": "书卷旁的空处还留着。我们不往那里放更"
+  },
+  {
+   "id": "102",
+   "mood": "fade",
+   "text": "风再来时，只动了衣袖外侧。布边翻起一"
+  },
+  {
+   "id": "103",
+   "mood": "fade",
+   "text": "廊外的光变得很淡，远近的边界也模糊了"
+  },
+  {
+   "id": "104",
+   "mood": "fade",
+   "text": "墙边没有翻动的纸，地上也没有需要拾起"
+  },
+  {
+   "id": "105",
+   "mood": "fade",
+   "text": "空气从前方缓缓流进来，经过身旁，再向"
+  },
+  {
+   "id": "106",
+   "mood": "fade",
+   "text": "书卷收拢的那一端，已经看不见文字。纸"
+  },
+  {
+   "id": "107",
+   "mood": "fade",
+   "text": "石凳把身体稳稳托住。靠着的地方没有挪"
+  },
+  {
+   "id": "108",
+   "mood": "fade",
+   "text": "柱子与墙之间的空处渐渐柔和，没有人从"
+  },
+  {
+   "id": "109",
+   "mood": "fade",
+   "text": "衣袖里留着一点温暖，手背接到一点凉。"
+  },
+  {
+   "id": "110",
+   "mood": "fade",
+   "text": "廊外的地面向远处延伸，远处又慢慢融进"
+  },
+  {
+   "id": "111",
+   "mood": "fade",
+   "text": "偶尔有风经过屋顶边沿，轻微的声响在上"
+  },
+  {
+   "id": "112",
+   "mood": "fade",
+   "text": "我们把今天的路留在今天。每一处停步，"
+  },
+  {
+   "id": "113",
+   "mood": "fade",
+   "text": "夜色停在廊边。靠外的柱影与更深的暗处"
+  },
+  {
+   "id": "114",
+   "mood": "fade",
+   "text": "书卷偶尔被风轻轻碰到，却没有展开。它"
+  },
+  {
+   "id": "115",
+   "mood": "fade",
+   "text": "凳前的那片光终于柔和得不必再辨认。明"
+  },
+  {
+   "id": "116",
+   "mood": "fade",
+   "text": "停留不需要更多安排。衣角放好，手掌放"
+  },
+  {
+   "id": "117",
+   "mood": "fade",
+   "text": "耳边的声音渐渐变少。有时能听见风，有"
+  },
+  {
+   "id": "118",
+   "mood": "fade",
+   "text": "石凳的边缘贴着暗处，不再有清楚的亮线"
+  },
+  {
+   "id": "119",
+   "mood": "fade",
+   "text": "稍远的地方，柱身的轮廓融在夜色里。近"
+  },
+  {
+   "id": "120",
+   "mood": "fade",
+   "text": "让最后一点光停在原来的地方。它淡一些"
+  },
+  {
+   "id": "121",
+   "mood": "fade",
+   "text": "靠着凳面的衣料已经平顺。原先行走时留"
+  },
+  {
+   "id": "122",
+   "mood": "fade",
+   "text": "石凳外缘有一点浅浅的起伏。光很淡的时"
+  },
+  {
+   "id": "123",
+   "mood": "fade",
+   "text": "廊外的空地铺在夜色里，看不到很远。近"
+  },
+  {
+   "id": "124",
+   "mood": "fade",
+   "text": "纸张卷起的地方，留下弧形的轮廓。它不"
+  },
+  {
+   "id": "125",
+   "mood": "fade",
+   "text": "肩旁的布面微微垂下，挡住了一点凉。空"
+  },
+  {
+   "id": "126",
+   "mood": "fade",
+   "text": "屋顶下面，声音比光更早淡下来。远处偶"
+  },
+  {
+   "id": "127",
+   "mood": "fade",
+   "text": "书放在凳上，手放在身旁。书与手之间留"
+  },
+  {
+   "id": "128",
+   "mood": "fade",
+   "text": "地面的轮廓逐渐看不清了，脚掌却仍能感"
+  },
+  {
+   "id": "129",
+   "mood": "fade",
+   "text": "暗色轻轻围住柱身，柱身仍旧立在那里。"
+  },
+  {
+   "id": "130",
+   "mood": "fade",
+   "text": "此刻，纸的边缘、石的边缘，都不再那么"
+  },
+  {
+   "id": "131",
+   "mood": "fade",
+   "text": "最后的声音也可以轻一些。说到这里，停"
+  },
+  {
+   "id": "132",
+   "mood": "fade",
+   "text": "身旁的衣料已经不再摆动。只有露在外面"
+  },
+  {
+   "id": "133",
+   "mood": "fade",
+   "text": "廊外与廊内的暗色慢慢相接。曾经分开的"
+  },
+  {
+   "id": "134",
+   "mood": "fade",
+   "text": "书卷的弧形还在，石凳平直的边也还在。"
+  },
+  {
+   "id": "135",
+   "mood": "fade",
+   "text": "很远的轻响也散尽了。空气经过柱间，轻"
+  },
+  {
+   "id": "136",
+   "mood": "fade",
+   "text": "书合好了，路走完了。石凳稳稳地留在廊"
+  },
+  {
+   "id": "137",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

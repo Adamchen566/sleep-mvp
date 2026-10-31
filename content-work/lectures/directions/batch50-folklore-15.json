@@ -1,0 +1,270 @@
+{
+ "content_id": "batch50-folklore-15",
+ "script_sha256": "f73ad153cde0a8aa14433f4538c5dae1f791aaafa2c64f38d62ae884fec642a5",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "末班车的那张座位明明空着，雨湿的车窗",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本篇由人工智能撰写，播放时使用人工智",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "小满坐在后门旁边，怀里抱着装画纸的硬",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "tense",
+   "text": "帽檐是圆的，下面连着深色的肩头。座椅",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "她托稳膝上的纸筒，转头看了一眼车厢后",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "小满先将视线从雨水移到车厢里。前面只",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "她又看向窗玻璃。这回，帽檐像是向边上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "curious",
+   "text": "阿姨将雨伞收进塑料套，顺着她的目光看",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "她白天刚画过屋里摆着的竹篮，记得竹条",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "下一站在小广场旁。陈叔将车停稳，拉好",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "tender",
+   "text": "陈叔听完笑了，说自己知道车里有个容易",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "灯罩外沿包了白布边，圆圆地伸着。下面",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "陈叔走到布袋旁，将它稍稍转了个方向。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "reveal",
+   "text": "刚才转弯时，松着口的布袋晃了一下，灯",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "015",
+   "mood": "reveal",
+   "text": "陈叔把灯罩放平，垫好布袋口，又将雨披",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "她还认出了那个像衣领的尖角。雨披的帽",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "灯罩是河口小屋借来的，白天有人替它重",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "curious",
+   "text": "“搭在椅背上的布也是给它垫的？”她问",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "陈叔说，那是多带的干布，准备到站时盖",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "小满回去拿纸筒，顺手将那块布折平，递",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "布上还缝着小屋留下的记号，是用浅线围",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "车厢下面传来低低的嗡声。陈叔回到驾驶",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "河口小屋就在小满要下车的那站附近。她",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "到站以后，等在屋檐下的陶姨撑开伞，来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "陶姨早已把屋门打开，门内亮着柔和的灯",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "陶姨听了笑起来，也将灯罩侧过来，看那",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "纸筒的带子在车上打了个松结。陶姨托着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "桌上还有白天画课留下的竹篮，小满指了",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "盖布上落过的雨点很少，顺着布面轻轻一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "narrate",
+   "text": "末班车从小屋前驶过，尾灯缓缓转到路口",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "031",
+   "mood": "tender",
+   "text": "灯罩安安稳稳放在空桌上。干布盖住竹编",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "032",
+   "mood": "tender",
+   "text": "小满的纸筒已经擦干。纸面的颜色比刚才",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "长椅的扶手很宽，衣袖搭在上面，顺着木"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "门内的灯映着浅色的布。光没有直接落进"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "雨声停在屋檐外。雨丝经过灯下，亮起淡"
+  },
+  {
+   "id": "036",
+   "mood": "fade",
+   "text": "石阶边的光很淡，浅浅地贴在水面上。雨"
+  },
+  {
+   "id": "037",
+   "mood": "fade",
+   "text": "竹编的灯罩不再晃动。袋子叠在桌边，提"
+  },
+  {
+   "id": "038",
+   "mood": "fade",
+   "text": "纸筒靠着衣襟，随着呼吸轻轻起伏。衣服"
+  },
+  {
+   "id": "039",
+   "mood": "fade",
+   "text": "远处的尾灯早已转过去了。路口只剩平和"
+  },
+  {
+   "id": "040",
+   "mood": "fade",
+   "text": "干布的边缘垂在桌旁，线环藏在较亮的地"
+  },
+  {
+   "id": "041",
+   "mood": "fade",
+   "text": "木扶手摸起来光滑，靠近手心的地方留着"
+  },
+  {
+   "id": "042",
+   "mood": "fade",
+   "text": "长椅轻轻托着身体。肩头靠住椅背，手掌"
+  },
+  {
+   "id": "043",
+   "mood": "fade",
+   "text": "筒带折成自然的弯，贴着膝头，不再往下"
+  },
+  {
+   "id": "044",
+   "mood": "fade",
+   "text": "浅色的光落在鞋尖前面，也落在椅脚旁边"
+  },
+  {
+   "id": "045",
+   "mood": "fade",
+   "text": "竹灯罩在干布下面歇着，画纸在纸筒里面"
+  },
+  {
+   "id": "046",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

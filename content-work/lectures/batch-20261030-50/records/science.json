@@ -1,0 +1,36 @@
+[
+  {
+    "content_id": "batch50-science-15",
+    "title": "雪花留在窗边的六个角",
+    "kind": "lecture",
+    "field": "science",
+    "field_label": "N/O 自然科学与数理",
+    "clc": "N/O",
+    "clc_name": "自然科学与数理",
+    "target_minutes": 15,
+    "script_path": "scripts/N-数理/batch50-science-15.txt",
+    "facts_path": "scripts/N-数理/batch50-science-15.facts.md",
+    "han_chars": 2812,
+    "estimated_minutes": 15.1,
+    "estimate_note": "按正文净汉字数（不含三段结构标记）除以整体186汉字/分粗估；渐弱需较多停顿，最终以TTS生成后的实测和试听为准。",
+    "hook_first_sentence": "窗外冷台面上的那枚雪晶，细枝围着中心，像一颗小小的六角星。",
+    "tags": [
+      "自然科学",
+      "雪晶",
+      "晶体结构",
+      "形状"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www.its.caltech.edu/~atomic/snowcrystals/faceting/faceting.htm",
+      "https://www.its.caltech.edu/~atomic/snowcrystals/faqs/faqs.htm",
+      "https://scied.ucar.edu/learning-zone/storms/snowflakes"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex AI 原创撰写，2026-10-31；已实际检索打开来源，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
+    "sha256": "c9622e5985346f2d46ced4279daf01f88241a80da4458093cae591f1591c260c"
+  }
+]

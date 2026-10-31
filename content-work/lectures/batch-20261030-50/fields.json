@@ -1,0 +1,277 @@
+[
+  {
+    "field": "philosophy",
+    "label": "B 哲学、宗教",
+    "folder": "B-哲学宗教",
+    "kind": "lecture",
+    "titles": {
+      "15": "庄子树下的一段闲谈",
+      "60": "古希腊柱廊里的一天"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "economy",
+    "label": "F 经济",
+    "folder": "F-经济",
+    "kind": "lecture",
+    "titles": {
+      "15": "古代集市的一杆秤",
+      "60": "茶叶沿水路经过的城镇"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "business",
+    "label": "F 商业",
+    "folder": "F-商业",
+    "kind": "lecture",
+    "titles": {
+      "15": "老茶馆开门以前",
+      "60": "一份邮购目录怎样来到农场"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "sports",
+    "label": "G 体育与运动",
+    "folder": "G-体育",
+    "kind": "journey",
+    "titles": {
+      "15": "老体育馆里的清晨",
+      "60": "从木拍到球场：器物展厅慢行"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "culture",
+    "label": "G 文化与教育",
+    "folder": "G-文化教育",
+    "kind": "lecture",
+    "titles": {
+      "15": "图书馆里的借书卡",
+      "60": "书页的住处：图书馆里的四段时光"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "language",
+    "label": "H 语言文字",
+    "folder": "H-语言文字",
+    "kind": "lecture",
+    "titles": {
+      "15": "字典里一个字的位置",
+      "60": "从甲骨到纸页：字形的慢旅"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "poetry",
+    "label": "I 诗文慢读",
+    "folder": "I-文学/诗文",
+    "kind": "poetry",
+    "titles": {
+      "15": "唐诗里的一轮月亮",
+      "60": "宋词里的江南雨与旧庭院"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "mystery",
+    "label": "I 悬疑",
+    "folder": "I-文学/悬疑",
+    "kind": "story",
+    "titles": {
+      "15": "夜车上找回的失物",
+      "60": "海边修表铺里的三封旧信"
+    },
+    "stimulation": 2
+  },
+  {
+    "field": "folklore",
+    "label": "I 恐怖与怪谈",
+    "folder": "I-文学/怪谈",
+    "kind": "story",
+    "titles": {
+      "15": "雨夜末班车的空座位",
+      "60": "老院回廊里的脚步声"
+    },
+    "stimulation": 3
+  },
+  {
+    "field": "scifi",
+    "label": "I 科幻",
+    "folder": "I-文学/科幻",
+    "kind": "story",
+    "titles": {
+      "15": "会做梦的图书馆",
+      "60": "森林机器人漫长的休息日"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "healing",
+    "label": "I 奇幻与治愈",
+    "folder": "I-文学/治愈",
+    "kind": "story",
+    "titles": {
+      "15": "云上邮局的一封慢信",
+      "60": "海边小镇修钟人的四季"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "art",
+    "label": "J 艺术",
+    "folder": "J-艺术",
+    "kind": "lecture",
+    "titles": {
+      "15": "园林窗里的一幅画",
+      "60": "展开山水长卷的一夜"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "history",
+    "label": "K 历史",
+    "folder": "K-历史",
+    "kind": "lecture",
+    "titles": {
+      "15": "抄书人桌上的一盏灯",
+      "60": "宋代市井的一天：桥、茶与夜灯"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "geography",
+    "label": "K9 地理",
+    "folder": "K9-地理",
+    "kind": "lecture",
+    "titles": {
+      "15": "一条河怎样绕过弯道",
+      "60": "从山谷到河口的缓慢旅程"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "science",
+    "label": "N/O 自然科学与数理",
+    "folder": "N-数理",
+    "kind": "lecture",
+    "titles": {
+      "15": "雪花留在窗边的六个角",
+      "60": "光、影与水的安静实验室"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "astronomy",
+    "label": "P 天文与地球科学",
+    "folder": "P-天文地球",
+    "kind": "lecture",
+    "titles": {
+      "15": "月亮换了一半的光",
+      "60": "太阳系外窗的一次慢旅行"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "biology",
+    "label": "Q 生物科学",
+    "folder": "Q-生物",
+    "kind": "lecture",
+    "titles": {
+      "15": "一棵树把春天藏在哪里",
+      "60": "树下的一年：叶、花与种子"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "health",
+    "label": "R 医药卫生",
+    "folder": "R-医药卫生",
+    "kind": "lecture",
+    "titles": {
+      "15": "入睡以后，夜晚怎样换班",
+      "60": "睡眠实验室里的一夜观察"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "agriculture",
+    "label": "S 农业",
+    "folder": "S-农业",
+    "kind": "lecture",
+    "titles": {
+      "15": "一片茶叶离开枝头以后",
+      "60": "田埂上的四季农事"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "technology",
+    "label": "T 工业技术",
+    "folder": "T-工业技术",
+    "kind": "lecture",
+    "titles": {
+      "15": "一张纸从水里升起来",
+      "60": "泥土、火与釉：瓷器的一段旅程"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "transport",
+    "label": "U 交通运输",
+    "folder": "U-交通",
+    "kind": "lecture",
+    "titles": {
+      "15": "帆船怎样借风转个弯",
+      "60": "沿着铁路走进一座老车站"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "aerospace",
+    "label": "V 航空航天",
+    "folder": "V-航空航天",
+    "kind": "lecture",
+    "titles": {
+      "15": "一架滑翔机等待的风",
+      "60": "从地面到舷窗：飞行过程慢讲"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "journey",
+    "label": "Z 慢旅行",
+    "folder": "Z-特色/慢旅行",
+    "kind": "journey",
+    "titles": {
+      "15": "闭馆后的博物馆长廊",
+      "60": "江南古镇从傍晚到入夜"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "shuffle",
+    "label": "Z 认知洗牌",
+    "folder": "Z-特色/认知洗牌",
+    "kind": "shuffle",
+    "titles": {
+      "15": "文具盒里的中性小物",
+      "60": "森林、纸页与海边的中性画面"
+    },
+    "stimulation": 1
+  },
+  {
+    "field": "bulletin",
+    "label": "Z 夜间播报",
+    "folder": "Z-特色/夜间播报",
+    "kind": "bulletin",
+    "titles": {
+      "15": "群岛海区的夜间记录",
+      "60": "山间小站一夜的值守播报"
+    },
+    "stimulation": 1
+  }
+]

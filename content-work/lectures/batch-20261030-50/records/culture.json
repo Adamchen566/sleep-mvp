@@ -1,0 +1,90 @@
+[
+  {
+    "content_id": "batch50-culture-15",
+    "title": "图书馆里的借书卡",
+    "kind": "lecture",
+    "field": "culture",
+    "field_label": "G 文化与教育",
+    "clc": "G",
+    "clc_name": "文化与教育",
+    "target_minutes": 15,
+    "script_path": "scripts/G-文化教育/batch50-culture-15.txt",
+    "facts_path": "scripts/G-文化教育/batch50-culture-15.facts.md",
+    "han_chars": 2805,
+    "estimated_minutes": 15.08,
+    "estimate_note": "按净汉字数除以整体约186汉字/分粗估，不含结构标记；渐弱按制作规范增加停顿，以未来TTS实测为准。",
+    "hook_first_sentence": "书跟着读者出了门，一张比书小得多的卡片却留在柜台后面。",
+    "tags": [
+      "图书馆",
+      "借书卡",
+      "借阅史",
+      "纸卡",
+      "平静"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www.gutenberg.org/files/15327/15327-h/15327-h.htm",
+      "https://guides.loc.gov/card-catalog/card-catalog-history",
+      "https://libraries.usc.edu/locations/special-collections/books-care-handling-guidelines"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创撰写，2026-10-31；本轮检索并实际打开所列来源，依humanizer-zh规范通读；人工事实核查与试听待进行。",
+    "sha256": "4f47dcf12fef9add0832f431c24bc863b859eb1d905b379c2a54df79a2486503",
+    "phase_han_chars": {
+      "入场": 262,
+      "主体": 1806,
+      "渐弱": 737
+    },
+    "fade_han_share": 0.2627,
+    "human_reviewer": null,
+    "human_review_date": null
+  },
+  {
+    "content_id": "batch50-culture-60",
+    "title": "书页的住处：图书馆里的四段时光",
+    "kind": "lecture",
+    "field": "culture",
+    "field_label": "G 文化与教育",
+    "clc": "G",
+    "clc_name": "文化与教育",
+    "target_minutes": 60,
+    "script_path": "scripts/G-文化教育/batch50-culture-60.txt",
+    "facts_path": "scripts/G-文化教育/batch50-culture-60.facts.md",
+    "han_chars": 11003,
+    "estimated_minutes": 59.16,
+    "estimate_note": "按净汉字数除以整体约186汉字/分粗估，不含结构标记；渐弱按制作规范增加停顿，以未来TTS实测为准。",
+    "hook_first_sentence": "在这排旧书架上，朝外的是书页的边缘，书脊却安静地朝着里面。",
+    "tags": [
+      "图书馆",
+      "阅览空间",
+      "目录卡",
+      "书页保护",
+      "平静"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www.gutenberg.org/cache/epub/79115/pg79115-images.html",
+      "https://www.bpl.org/central-library-points-of-interest/",
+      "https://guides.loc.gov/card-catalog/card-catalog-history",
+      "https://www.gutenberg.org/files/15327/15327-h/15327-h.htm",
+      "https://libraries.usc.edu/locations/special-collections/books-care-handling-guidelines"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创撰写，2026-10-31；本轮检索并实际打开所列来源，依humanizer-zh规范通读；人工事实核查与试听待进行。",
+    "sha256": "0b6857d3c087c3e9d07f04ad1a953cea9c83053f99875daa13a00e4c3164cd91",
+    "phase_han_chars": {
+      "入场": 287,
+      "主体": 7958,
+      "渐弱": 2758
+    },
+    "fade_han_share": 0.2507,
+    "human_reviewer": null,
+    "human_review_date": null
+  }
+]

@@ -1,0 +1,854 @@
+{
+ "content_id": "batch50-economy-60",
+ "script_sha256": "c0f8d7323df9c27b008fbdffef6c717e7e8ccbfa7bf04a22a1e57e1f14c49a0d",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "那只茶箱已经换过搬运它的手，箱盖上的",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，并将使用人工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "我们把目光放在茶叶经过的地方。先是山",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "开头那只箱子，是帮助理解的虚构货物。",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "先到山里的集散处，看看还没远行的货物",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "reveal",
+   "text": "武夷山国家公园网站保存的资料，介绍了",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "我们借下梅这个真实地点，安排一座想象",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "开头并不是船启行的宏大场面，只是东西",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "把许多小批货聚到一起，是集散的一部分",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "可以把眼前的茶包想得很朴素。一个靠近",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "011",
+   "mood": "reveal",
+   "text": "物品一旦离开原来的主人，原来靠记忆就",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "012",
+   "mood": "reveal",
+   "text": "我们在想象中给其中一包加上普通记号。",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "有时候谈贸易，很容易只想到远方买的人",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "假如不同人送来同一种东西，装运者就能",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "包裹虽然可以接着送来，岸边的空间与船",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "现在把画面留在棚里的桌旁。桌上有展平",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "curious",
+   "text": "等候也有不同的样子。已经准备妥当的茶",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "地上的摆放与手上的记录，便在同一件小",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "curious",
+   "text": "若装运的人一时没有来，棚里的人仍然可",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "我们可以在这座安静的货棚里，看见两种",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "reveal",
+   "text": "一件货物越过熟悉的院门，原来围着它的",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "我们的想象货棚里，去处与件数先被说明",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "码头并不等于宽阔的大港。小溪边的装卸",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "在这里，我们不把山脉想成可以由船直接",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "再看看虚构货棚里的装载。小船边留着能",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "curious",
+   "text": "货物的形状也会参与安排。圆滚的东西容",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "这里不涉及神奇的技巧，只有眼睛看过、",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "tender",
+   "text": "我们还可以想象，一包刚到的茶暂时没有",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "029",
+   "mood": "curious",
+   "text": "这一段要看的事情已经很完整。茶从分散",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "narrate",
+   "text": "让这处山边货棚先安静下来。放下扁担的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "离开山边以后，再到河镇看一看换运。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "江西铅山的河口，是茶路上可以登船的地",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "此刻安排的仍是虚构场景。茶包经过一段",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "narrate",
+   "text": "换运看起来像同一件东西被搬来搬去，其",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "留在岸上的空处，让人可以把前后两种摆",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "narrate",
+   "text": "想象几个茶包靠着仓门摆开，外面还有行",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "narrate",
+   "text": "如果清单上记的是包件，交接的人就要确",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "038",
+   "mood": "narrate",
+   "text": "这是在帮助我们理解核对所面对的问题，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "039",
+   "mood": "narrate",
+   "text": "还可以把箱子放在这里想一想。箱子本身",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "040",
+   "mood": "narrate",
+   "text": "器物并不是在货物外面无关紧要的装饰。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "041",
+   "mood": "narrate",
+   "text": "临河的街之所以值得停下来，不只是因为",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "042",
+   "mood": "narrate",
+   "text": "我们的想象镜头沿仓门往里移。外间让人",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "043",
+   "mood": "reveal",
+   "text": "货物进入同一间仓，并不意味着都要去同",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "044",
+   "mood": "tender",
+   "text": "我们不必记下每件货的去处，只看动作怎",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "045",
+   "mood": "reveal",
+   "text": "原来的包裹也不一定要全部打开重装。有",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "046",
+   "mood": "tender",
+   "text": "动作少一些或多一些，取决于眼前需要完",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "047",
+   "mood": "tender",
+   "text": "河镇因此还容纳着不同速度。已经安排好",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "048",
+   "mood": "curious",
+   "text": "这个功能没有水面的船那么醒目，却可以",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "049",
+   "mood": "reveal",
+   "text": "若同一批送来的茶只有一部分先走，仓里",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "050",
+   "mood": "curious",
+   "text": "否则，已经搬走的那部分虽然交清了，纸",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "051",
+   "mood": "tender",
+   "text": "待这点说明做完，桌上的纸便可以轻轻压",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "052",
+   "mood": "narrate",
+   "text": "为了让这个过程更清楚，想象仓内有靠门",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "053",
+   "mood": "narrate",
+   "text": "船来到岸边以后，水面与岸并不是同一块",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "054",
+   "mood": "narrate",
+   "text": "靠在岸边的船，也像一处短暂的工作场所",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "055",
+   "mood": "narrate",
+   "text": "许多人各做一段，也让这段旅程具有接力",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "056",
+   "mood": "curious",
+   "text": "临河的店屋，也因此可以从另一种角度理",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "057",
+   "mood": "narrate",
+   "text": "河道上的行进也不会永远处于同样的节奏",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "058",
+   "mood": "narrate",
+   "text": "眼前的这批虚构茶货已经核过，交给了船",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "059",
+   "mood": "tender",
+   "text": "让河镇在这一刻收住声音。仓门仍开着一",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "060",
+   "mood": "narrate",
+   "text": "接下来，换到汉口，看看不同来路怎样在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "061",
+   "mood": "narrate",
+   "text": "我们现在变换的是观察地点，并不声称刚",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "062",
+   "mood": "narrate",
+   "text": "比起山边最初汇集的地方，港口适合让我",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "063",
+   "mood": "narrate",
+   "text": "我们把想象中的茶仓安在港口附近，门外",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "064",
+   "mood": "curious",
+   "text": "有时，一件东西换过许多人保管，最初装",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "065",
+   "mood": "narrate",
+   "text": "博览馆负责人介绍过一种历史茶箱的做法",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "066",
+   "mood": "reveal",
+   "text": "这就回应了开场的箱子。换了搬运的手，",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "067",
+   "mood": "narrate",
+   "text": "可以把那枚封记想得很小。它挨着封口，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "068",
+   "mood": "narrate",
+   "text": "在仓门处点收时，看到箱子外形完整，与",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "069",
+   "mood": "narrate",
+   "text": "我们没有详细重建某家茶行的验货制度，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "070",
+   "mood": "curious",
+   "text": "港口把货聚到一处，也把消息聚到一处。",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "071",
+   "mood": "narrate",
+   "text": "若没有说清楚，即使箱子已经到了门口，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "072",
+   "mood": "narrate",
+   "text": "想象仓里的人拿着纸，停在茶箱旁边。他",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "073",
+   "mood": "reveal",
+   "text": "还有一个容易忽略的分别，是存放与拥有",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "074",
+   "mood": "narrate",
+   "text": "照管的人需要知道哪些可以搬动，哪些仍",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "075",
+   "mood": "tender",
+   "text": "同样，搬运的人、储放的人和安排下一程",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "076",
+   "mood": "tender",
+   "text": "我们不据此宣称某个城市一定有固定不变",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "077",
+   "mood": "narrate",
+   "text": "想象一张长桌，纸在桌的这一边，门在另",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "078",
+   "mood": "narrate",
+   "text": "记录本身也需要能被后来的人理解。刚刚",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "079",
+   "mood": "narrate",
+   "text": "纸上的信息与眼前的物件这样相认，交接",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "080",
+   "mood": "tender",
+   "text": "看过以后，接收者把纸放回桌面。搬运的",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "081",
+   "mood": "narrate",
+   "text": "与此相近，港口的便利也不只是水面宽。",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "082",
+   "mood": "narrate",
+   "text": "今晚的观察只贴近茶仓，留在这些可以慢",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "083",
+   "mood": "narrate",
+   "text": "忙碌的图像容易让人只记住堆积如山的货",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "084",
+   "mood": "narrate",
+   "text": "现在，这座虚构茶仓已经完成当天这批货",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "085",
+   "mood": "reveal",
+   "text": "在仓门外站一站，水声比屋里的动作更容",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "086",
+   "mood": "narrate",
+   "text": "最后，把目光放回仓内，看看货物停下以",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "087",
+   "mood": "narrate",
+   "text": "茶叶之路之所以称为路，当然离不开移动",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "088",
+   "mood": "narrate",
+   "text": "这里不展开北方路段，也不把水路与驼队",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "089",
+   "mood": "narrate",
+   "text": "这是功能上的比较，不是把它们当作同一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "090",
+   "mood": "curious",
+   "text": "我们熟悉的这座虚构茶仓，正好可以用来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "091",
+   "mood": "narrate",
+   "text": "从经济生活的角度看，距离带来的并不只",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "092",
+   "mood": "narrate",
+   "text": "今晚不把这些归成必须记住的术语，只让",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "093",
+   "mood": "narrate",
+   "text": "茶还可以留下一些与运输本身不同的实物",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "094",
+   "mood": "tender",
+   "text": "把茶具和茶箱放在心里相邻的位置，会出",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "095",
+   "mood": "reveal",
+   "text": "我们的虚构观察到仓房为止，不替某个远",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "096",
+   "mood": "narrate",
+   "text": "这里不借茶谈健康，也不把饮茶描述成今",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "097",
+   "mood": "curious",
+   "text": "在历史展览里，体量很小的东西也能留下",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "098",
+   "mood": "narrate",
+   "text": "展柜里的器物与仓里的货，受到关注的地",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "099",
+   "mood": "reveal",
+   "text": "曾经贴在大箱旁边的小东西，离开原来的",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "100",
+   "mood": "narrate",
+   "text": "所以我们没有必要把一只箱子想得知道一",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "101",
+   "mood": "narrate",
+   "text": "今夜选出的只是其中很小的一段观察，像",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "102",
+   "mood": "narrate",
+   "text": "回到开场那只箱子，封记的作用已经说清",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "103",
+   "mood": "narrate",
+   "text": "还有些细节来自讲堂中的想象，不能反过",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "104",
+   "mood": "narrate",
+   "text": "两边各自安放好，讲堂便可以慢慢变轻。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "105",
+   "mood": "curious",
+   "text": "让仓里的人完成收工。点收过的货不再搬",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "106",
+   "mood": "narrate",
+   "text": "有人把窗边的纸摞齐，先使纸边相靠，再",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "107",
+   "mood": "tender",
+   "text": "再往外，是空下来的装卸处。岸边没有悬",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "108",
+   "mood": "narrate",
+   "text": "这段关于茶叶贸易的观察，在仓门轻轻合",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "109",
+   "mood": "narrate",
+   "text": "人在门口站稳，把手从门框上收回。里面",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "110",
+   "mood": "tender",
+   "text": "现在，仓门留着窄窄的缝。光从那里经过",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "111",
+   "mood": "tender",
+   "text": "木箱在里面，箱面是温和的暗色。看近些",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "112",
+   "mood": "fade",
+   "text": "箱盖上的封记仍在。现在不必查看，也不"
+  },
+  {
+   "id": "113",
+   "mood": "fade",
+   "text": "收起的绳子靠在墙边。松开的绳头向内搭"
+  },
+  {
+   "id": "114",
+   "mood": "fade",
+   "text": "桌上留下干净的空面。纸已经摞好，木片"
+  },
+  {
+   "id": "115",
+   "mood": "fade",
+   "text": "那支笔安放在旁边。我们不看笔上的颜色"
+  },
+  {
+   "id": "116",
+   "mood": "fade",
+   "text": "桌沿有被手扶得光滑的地方，晚色照过来"
+  },
+  {
+   "id": "117",
+   "mood": "fade",
+   "text": "仓内的走道没有脚步。光铺在地上，靠门"
+  },
+  {
+   "id": "118",
+   "mood": "fade",
+   "text": "地面上有曾被物件遮住的浅色。搬开以后"
+  },
+  {
+   "id": "119",
+   "mood": "fade",
+   "text": "门外有木栏，手扶过的地方颜色略深。掌"
+  },
+  {
+   "id": "120",
+   "mood": "fade",
+   "text": "岸边的水轻轻起伏，亮色在水面上铺开，"
+  },
+  {
+   "id": "121",
+   "mood": "fade",
+   "text": "船停在熟悉的地方。船侧挨近水，影子也"
+  },
+  {
+   "id": "122",
+   "mood": "fade",
+   "text": "把目光停在船边的木板上。木面留着使用"
+  },
+  {
+   "id": "123",
+   "mood": "fade",
+   "text": "屋檐下的凳面很平。有人坐过，又起身离"
+  },
+  {
+   "id": "124",
+   "mood": "fade",
+   "text": "那块擦过桌面的布已经折起来，柔软地搭"
+  },
+  {
+   "id": "125",
+   "mood": "fade",
+   "text": "布边与木头挨着，接触的地方没有声音。"
+  },
+  {
+   "id": "126",
+   "mood": "fade",
+   "text": "门内与门外的声音渐渐分不开。近处安静"
+  },
+  {
+   "id": "127",
+   "mood": "fade",
+   "text": "可以在想象里沿门槛看过去，木头与石面"
+  },
+  {
+   "id": "128",
+   "mood": "fade",
+   "text": "纸在桌上安静地相叠。最上面的纸角靠着"
+  },
+  {
+   "id": "129",
+   "mood": "fade",
+   "text": "木片旁有一小段桌面没有放东西，光从那"
+  },
+  {
+   "id": "130",
+   "mood": "fade",
+   "text": "仓门被轻轻扶住，缓缓向里收一点。门缝"
+  },
+  {
+   "id": "131",
+   "mood": "fade",
+   "text": "门边的箱角最后亮了一会儿，然后也归入"
+  },
+  {
+   "id": "132",
+   "mood": "fade",
+   "text": "外面的空气温和。屋檐的影子从头顶垂下"
+  },
+  {
+   "id": "133",
+   "mood": "fade",
+   "text": "水面还留着晚色，光不强，颜色也很淡。"
+  },
+  {
+   "id": "134",
+   "mood": "fade",
+   "text": "倒影接近岸边时，颜色略深，离开一点，"
+  },
+  {
+   "id": "135",
+   "mood": "fade",
+   "text": "沿岸的装卸处空下来了。木板横在原来的"
+  },
+  {
+   "id": "136",
+   "mood": "fade",
+   "text": "不远的窗里还有一点光，隔着木框，显得"
+  },
+  {
+   "id": "137",
+   "mood": "fade",
+   "text": "窗框靠里的地方仍能看见木色，靠外的地"
+  },
+  {
+   "id": "138",
+   "mood": "fade",
+   "text": "我们已经站了片刻，衣袖垂得很平。手不"
+  },
+  {
+   "id": "139",
+   "mood": "fade",
+   "text": "船侧轻轻贴近自己的影子，水面有很小的"
+  },
+  {
+   "id": "140",
+   "mood": "fade",
+   "text": "再望向那扇门，里面已经看不见细节。白"
+  },
+  {
+   "id": "141",
+   "mood": "fade",
+   "text": "绳圈松松相靠的样子，也留在记忆里。没"
+  },
+  {
+   "id": "142",
+   "mood": "fade",
+   "text": "晚光从石面上缓缓退去，靠墙的地方先暗"
+  },
+  {
+   "id": "143",
+   "mood": "fade",
+   "text": "屋檐下有淡淡的木头气息。近岸的水仍旧"
+  },
+  {
+   "id": "144",
+   "mood": "fade",
+   "text": "桌面的画面也可以慢慢模糊。纸边像浅色"
+  },
+  {
+   "id": "145",
+   "mood": "fade",
+   "text": "木凳的影子挨着墙，坐人的地方安静空着"
+  },
+  {
+   "id": "146",
+   "mood": "fade",
+   "text": "收工后的茶仓没有未完的动作。门已经合"
+  },
+  {
+   "id": "147",
+   "mood": "fade",
+   "text": "留下木色，留下淡光，留下水面轻轻移动"
+  }
+ ]
+}

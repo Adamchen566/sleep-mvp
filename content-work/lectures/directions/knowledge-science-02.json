@@ -1,0 +1,96 @@
+{
+ "content_id": "knowledge-science-02",
+ "script_sha256": "93ae6998400dffe2cdaccc2883b13bbdc2277a71a60204ba7deb16f21fdcf13e",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "002",
+   "mood": "hook",
+   "text": "同一扇窗，夏天和冬天收到的阳光可能不",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "地球一边绕太阳运行，一边自转。我们说",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "在一年的过程中，北半球有一段时间更朝",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "可以拿一束手电筒的光来作比喻。光直着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "北半球与南半球的季节大致相反。当北半",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "地球轨道确实不是正圆，但它与太阳距离",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "一年里还有春分、秋分和两次至日。春分",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "季节的天文背景，并不保证每天的天气按",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "tender",
+   "text": "我们不必把一整年的太阳路径都画出来。",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "011",
+   "mood": "curious",
+   "text": "一年的变化还有一个不显眼的特点：它是",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "012",
+   "mood": "tender",
+   "text": "想象有人每天在同一时间观察窗边的光，",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "013",
+   "mood": "tender",
+   "text": "这样的想象可以帮助我们理解尺度。同一",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "014",
+   "mood": "fade",
+   "text": "把两层变化并排放好，我们既不必用一场"
+  },
+  {
+   "id": "015",
+   "mood": "fade",
+   "text": "窗台上的书不需要翻页，也能等到下一季"
+  }
+ ]
+}

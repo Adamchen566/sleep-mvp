@@ -1,0 +1,341 @@
+{
+ "content_id": "lecture-history-silkroad-01",
+ "script_sha256": "acabe49998b5dbe57652659abacd36a6c44d4f1a095871256cb86080ec9346e8",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "plain",
+   "text": "这里是眠屿睡前讲堂。本期内容由人工智",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "002",
+   "mood": "hook",
+   "text": "你可以把灯调暗一点，找一个舒服的姿势",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "003",
+   "mood": "tender",
+   "text": "如果今天有什么事情还在心里转，没关系",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "想象一个干燥而晴朗的清晨。一队骆驼正",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "curious",
+   "text": "这个名字其实来得很晚。一八七七年，德",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "是一段又一段的山口、河谷、绿洲和沙地",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "reveal",
+   "text": "在中国的史书里，人们常常从张骞讲起。",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "司马迁在《史记》里，把他的这次远行称",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "过了几年，张骞又一次奉命出使，这一次",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "汉武帝很喜欢西域出产的良马。他得到乌",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "reveal",
+   "text": "当然，在张骞之前，东西方之间也有往来",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "出了长安，路渐渐进入河西走廊。这是一",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "这些名字，像一串挂在走廊上的灯，一盏",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "在走廊的北边和西边，汉朝修筑了长城，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "不过，大多数的日子里，烽燧上并没有烟",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "走廊最西端，是一大片绿洲，叫作敦煌。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "走在这条路上，需要水，需要草料，需要",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "悬泉\"这个名字，来自附近山谷里的一眼",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "这些木简记下的，大多是很平常的事。今",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "tender",
+   "text": "你可以想象，在两千年前的某个傍晚，一",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "驿站里的日子，大概也有它自己的节奏。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "再往西，就是玉门关和阳关。玉门关的名",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "curious",
+   "text": "关外的路，要穿过绿洲和沙漠。在这样的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "向西去的货物里，最有名的当然是丝绸。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "后来的几百年里，这条路上来来往往的人",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "他们会说好几种语言，在不同的城市之间",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "tender",
+   "text": "到了唐代，长安城里有两个大市场，东市",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "不同口音的人在街上走来走去，讨价还价",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "从城门口出发的驼队，有一天也会回到这",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "curious",
+   "text": "很多人一辈子只走过这条路的一小段，很",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "它们像水一样，沿着这条长长的路，慢慢",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "032",
+   "mood": "tender",
+   "text": "今晚，就让我们跟着一支商队，走完这一",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "033",
+   "mood": "tender",
+   "text": "太阳已经偏西了。风变得很轻。骆驼的步",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "远处，出现了一道低低的土墙。那是今晚"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "商队慢慢走进院子。骆驼一峰一峰地跪下"
+  },
+  {
+   "id": "036",
+   "mood": "fade",
+   "text": "天一点一点暗了。"
+  },
+  {
+   "id": "037",
+   "mood": "fade",
+   "text": "院子中间生起了一小堆火。火苗不大，刚"
+  },
+  {
+   "id": "038",
+   "mood": "fade",
+   "text": "骆驼闭上了眼睛。马也不再嚼草料了。"
+  },
+  {
+   "id": "039",
+   "mood": "fade",
+   "text": "院墙外面，是安静的沙地。白天走过的脚"
+  },
+  {
+   "id": "040",
+   "mood": "fade",
+   "text": "有人在火边铺开一张毛毡，躺了下来。毛"
+  },
+  {
+   "id": "041",
+   "mood": "fade",
+   "text": "夜里的风有一点凉。你把毯子往上拉一拉"
+  },
+  {
+   "id": "042",
+   "mood": "fade",
+   "text": "沙地上的热气，已经散尽了。远处的沙丘"
+  },
+  {
+   "id": "043",
+   "mood": "fade",
+   "text": "火光慢慢变暗，只剩下一点点红色的炭。"
+  },
+  {
+   "id": "044",
+   "mood": "fade",
+   "text": "抬起头，是很清楚的星空。星星又多又亮"
+  },
+  {
+   "id": "045",
+   "mood": "fade",
+   "text": "你看着那些星星。它们好像离得很远，又"
+  },
+  {
+   "id": "046",
+   "mood": "fade",
+   "text": "铃铛不再响了。院子里很安静。"
+  },
+  {
+   "id": "047",
+   "mood": "fade",
+   "text": "只有风，偶尔从墙头轻轻吹过。"
+  },
+  {
+   "id": "048",
+   "mood": "fade",
+   "text": "只有火堆里，偶尔一声很轻的噼啪。"
+  },
+  {
+   "id": "049",
+   "mood": "fade",
+   "text": "只有身边的人，慢慢的，长长的呼吸声。"
+  },
+  {
+   "id": "050",
+   "mood": "fade",
+   "text": "你也跟着他们，慢慢地吸一口气。"
+  },
+  {
+   "id": "051",
+   "mood": "fade",
+   "text": "再慢慢地，呼出来。"
+  },
+  {
+   "id": "052",
+   "mood": "fade",
+   "text": "身体沉沉的，暖暖的，靠在厚厚的毛毡上"
+  },
+  {
+   "id": "053",
+   "mood": "fade",
+   "text": "今天走过的路，已经走完了。"
+  },
+  {
+   "id": "054",
+   "mood": "fade",
+   "text": "那些山口，那些河谷，那些绿洲，都留在"
+  },
+  {
+   "id": "055",
+   "mood": "fade",
+   "text": "骆驼睡了。马睡了。远处的沙丘，也像是"
+  },
+  {
+   "id": "056",
+   "mood": "fade",
+   "text": "整个院子，被一层薄薄的星光盖着，安安"
+  },
+  {
+   "id": "057",
+   "mood": "fade",
+   "text": "明天的路，明天再走。"
+  },
+  {
+   "id": "058",
+   "mood": "fade",
+   "text": "现在，只需要慢慢地呼吸。"
+  },
+  {
+   "id": "059",
+   "mood": "fade",
+   "text": "慢慢地，休息。"
+  },
+  {
+   "id": "060",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

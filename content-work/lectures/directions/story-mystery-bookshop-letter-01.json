@@ -1,0 +1,394 @@
+{
+ "content_id": "story-mystery-bookshop-letter-01",
+ "script_sha256": "dcb65ccfae95e777482eb89c584f218ceec8c4977699316e0afb5f40ce153571",
+ "note": "配音导演表：每段的情绪和段后停顿。只影响配音，不改稿子；稿子改过后要重新核对。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "那封夹在旧书里的信，没有写收信人的名",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本期内容由人工智能撰写，并由合成语音",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "陈叔的书店已经打烊。雨水沿着窗玻璃往",
+   "pause_after_s": 1.2
+  },
+  {
+   "id": "004",
+   "mood": "curious",
+   "text": "窗边只有一把陈叔常坐的藤椅。可他看过",
+   "pause_after_s": 1.5
+  },
+  {
+   "id": "005",
+   "mood": "tender",
+   "text": "你可以舒服地靠着，听他们慢慢认出这张",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "陈叔把最后一摞书搬到灯下时，雨水正沿",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "这批书，是他下午从楼上储藏室拿下来的",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "小禾在柜台另一头帮忙。她把卷起的书角",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "009",
+   "mood": "curious",
+   "text": "翻到一本讲草木的旧书时，她发现里面夹",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "010",
+   "mood": "curious",
+   "text": "信封没有封口，也没有邮票。正面写着一",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "小禾看了看窗边。那里摆着陈叔常坐的藤",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "young",
+   "text": "“是给您的信吗？”她把信封递过去。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "陈叔擦净手，借着灯光看了看，说，这倒",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "014",
+   "mood": "curious",
+   "text": "纸上只有几句话。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "015",
+   "mood": "letter",
+   "text": "“窗边的座位，已经替你留好了。下雨也",
+   "pause_after_s": 1.9
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "下面没有署名，只有一片小小的叶子，是",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "陈叔笑了笑。他开书店这些年，收过不少",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "018",
+   "mood": "curious",
+   "text": "小禾把那本草木书翻回扉页。右下角印着",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "019",
+   "mood": "elder",
+   "text": "“这是店里以前的借阅书。”陈叔说，“",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "tender",
+   "text": "他伸手扶了一下藤椅的靠背。藤条的边缘",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "021",
+   "mood": "reveal",
+   "text": "小禾把信放回桌上。纸摊开以后，底下露",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "叶柄只勾了轮廓，叶面涂到一半就停了。",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "023",
+   "mood": "curious",
+   "text": "小禾把纸放在书页旁边。书上也画着相似",
+   "pause_after_s": 1.2
+  },
+  {
+   "id": "024",
+   "mood": "young",
+   "text": "“您以前在店里教人画过画？”",
+   "pause_after_s": 0.5
+  },
+  {
+   "id": "025",
+   "mood": "elder",
+   "text": "“没有。不过，那时每逢周末，总有人在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "陈叔拉开柜台下的抽屉，从旧相片里取出",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "相片上的书店，还没换现在的窗帘。藤椅",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "elder",
+   "text": "“这是梁阿姨。那会儿，她常来画画。最",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "小禾认识她。傍晚的时候，她有时会撑着",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "030",
+   "mood": "young",
+   "text": "“她现在还画吗？”小禾问。",
+   "pause_after_s": 0.6
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "陈叔说，还画。前几天来时，她提着一个",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "陈叔给她发了一张信纸的照片。等回复的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "curious",
+   "text": "消息不久就回来了。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "034",
+   "mood": "reveal",
+   "text": "梁阿姨说，信是她写的，给当时刚搬到附",
+   "pause_after_s": 0.9
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "那位邻居想来画画，又怕来晚了没有座位",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "tender",
+   "text": "那阵子，她们都喜欢画叶子。画不好的地",
+   "pause_after_s": 1.2
+  },
+  {
+   "id": "037",
+   "mood": "reveal",
+   "text": "“她当然看到了。”梁阿姨又写道，“还",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "038",
+   "mood": "narrate",
+   "text": "陈叔把回复念给小禾听。",
+   "pause_after_s": 0.8
+  },
+  {
+   "id": "039",
+   "mood": "tender",
+   "text": "信早就送到了。那位被留了座位的人，也",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "040",
+   "mood": "tender",
+   "text": "小禾再看那张相片。窗边有人削铅笔，有",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "041",
+   "mood": "narrate",
+   "text": "陈叔找出一只干净的纸袋，把信和相片收",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "042",
+   "mood": "narrate",
+   "text": "桌上只剩那本草木书。小禾把书页抚平，",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "043",
+   "mood": "young",
+   "text": "“今晚我坐窗边，可以吗？”她说。",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "044",
+   "mood": "narrate",
+   "text": "陈叔把自己的茶杯挪开，给她腾出地方。",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "045",
+   "mood": "elder",
+   "text": "“坐吧。椅子一直空着呢。”",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "046",
+   "mood": "tender",
+   "text": "小禾坐进藤椅，把薄毯搭在膝上。椅背稳",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "047",
+   "mood": "tender",
+   "text": "茶杯就放在手边。杯里的水不再那么烫了",
+   "pause_after_s": 2.4
+  },
+  {
+   "id": "048",
+   "mood": "fade",
+   "text": "陈叔坐在台灯旁，继续擦拭剩下的书。软"
+  },
+  {
+   "id": "049",
+   "mood": "fade",
+   "text": "小禾翻开草木书。纸页有些厚，翻动时，"
+  },
+  {
+   "id": "050",
+   "mood": "fade",
+   "text": "她看了片刻，把书放回膝头。手指还搭在"
+  },
+  {
+   "id": "051",
+   "mood": "fade",
+   "text": "窗外的雨渐渐小了。屋檐下，水滴落进浅"
+  },
+  {
+   "id": "052",
+   "mood": "fade",
+   "text": "隔着玻璃，雨声很轻。"
+  },
+  {
+   "id": "053",
+   "mood": "fade",
+   "text": "屋里暖和，窗角蒙着一层淡淡的水汽。小"
+  },
+  {
+   "id": "054",
+   "mood": "fade",
+   "text": "陈叔把软布叠好，放到桌边。手上的事做"
+  },
+  {
+   "id": "055",
+   "mood": "fade",
+   "text": "没有人再谈起信的事情。信收好了，书也"
+  },
+  {
+   "id": "056",
+   "mood": "fade",
+   "text": "薄毯沿着膝盖垂下来，盖住了小禾的脚踝"
+  },
+  {
+   "id": "057",
+   "mood": "fade",
+   "text": "台灯照着矮桌，也照着藤椅的扶手。再往"
+  },
+  {
+   "id": "058",
+   "mood": "fade",
+   "text": "宽宽的椅背略微弯着，薄毯的边角垂在扶"
+  },
+  {
+   "id": "059",
+   "mood": "fade",
+   "text": "小禾合上书，放到手边。"
+  },
+  {
+   "id": "060",
+   "mood": "fade",
+   "text": "茶还温着。她喝了一小口，把杯子轻轻放"
+  },
+  {
+   "id": "061",
+   "mood": "fade",
+   "text": "玻璃上挂着的雨珠，缓缓往下走。走过亮"
+  },
+  {
+   "id": "062",
+   "mood": "fade",
+   "text": "她往椅背里靠了靠，眼皮松下来。灯光隔"
+  },
+  {
+   "id": "063",
+   "mood": "fade",
+   "text": "屋檐还在滴水。"
+  },
+  {
+   "id": "064",
+   "mood": "fade",
+   "text": "软毯盖在膝上。"
+  },
+  {
+   "id": "065",
+   "mood": "fade",
+   "text": "书就在手边，停在已经合好的那一页。"
+  },
+  {
+   "id": "066",
+   "mood": "fade",
+   "text": "信和相片收在柜台里，书合在手边。"
+  },
+  {
+   "id": "067",
+   "mood": "fade",
+   "text": "就在这里，安静地歇一会儿。"
+  },
+  {
+   "id": "068",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}
