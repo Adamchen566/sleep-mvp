@@ -15,7 +15,9 @@ import androidx.media3.common.MediaMetadata
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
+import androidx.media3.datasource.DataSource
 import androidx.media3.exoplayer.ExoPlayer
+import androidx.media3.exoplayer.source.ProgressiveMediaSource
 import java.io.File
 import com.getcapacitor.JSArray
 import com.getcapacitor.JSObject
@@ -23,7 +25,7 @@ import kotlin.math.pow
 
 @UnstableApi
 class MixController(private val context: Context, private val changed: (JSObject) -> Unit) {
-    data class Sound(val id: String, val title: String, val uri: String, val loop: Boolean)
+    data class Sound(val id: String, val title: String, val uri: String, val loop: Boolean, val durationMs: Long)
     data class Layer(val contentId: String, var gain: Float, val loop: Boolean)
     private val handler = Handler(Looper.getMainLooper())
     private val audioManager = context.getSystemService(Context.AUDIO_SERVICE) as AudioManager
@@ -42,6 +44,7 @@ class MixController(private val context: Context, private val changed: (JSObject
     private var loadingPercent = 0
     private var previewToken = 0
     private val store = AudioStore(File(context.filesDir, "audio"), { handler.post(it) })
+    private val sources = ProgressiveMediaSource.Factory(DataSource.Factory { GrowingDataSource(store::track) })
     private val headroom = (10.0.pow(-1.0 / 20.0) / 3).toFloat()
     private val attributes = AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_MUSIC).build()
     private val idlePlayer = player()
@@ -88,17 +91,26 @@ class MixController(private val context: Context, private val changed: (JSObject
         .put("progress", if (status == "loading") loadingPercent else org.json.JSONObject.NULL)
         .put("layers", JSArray().apply { layers.forEach { put(JSObject().put("contentId", it.contentId).put("gain", it.gain).put("loop", it.loop)) } })
     fun select(next: List<Layer>, trigger: String, success: (JSObject) -> Unit, failure: (String) -> Unit) {
-        if (next.size > 12 || next.map { it.contentId }.distinct().size != next.size || next.any { !it.gain.isFinite() || it.gain !in 0f..1f || !catalog.containsKey(it.contentId) }) {
-            failure("最多12种声音，请检查声音和音量。"); return
+        if (next.size > 5 || next.count { !it.loop } > 1 || next.map { it.contentId }.distinct().size != next.size || next.any { !it.gain.isFinite() || it.gain !in 0f..1f || !catalog.containsKey(it.contentId) }) {
+            failure("最多5种声音，其中人声一条，请检查声音和音量。"); return
         }
         cancelPending?.invoke(); cancelPending = null
         cancelPreview(); val id = ++revision
-        if (next.isEmpty()) { stop(); layers = emptyList(); success(snapshot()); return }
+        if (next.isEmpty()) {
+            stop(); layers = emptyList()
+            onSessionPlayer?.invoke(MixPlayer(idlePlayer, this))
+            players.values.forEach { it.release() }; players.clear(); store.hold(emptyList())
+            success(snapshot()); return
+        }
         val wasPlaying = status == "playing"
         val oldStatus = status
+        // A sound staying in the mix keeps its player, so adding rain does not send a lecture back to the start. A player that has failed gets replaced.
+        val kept = next.mapNotNull { layer -> players[layer.contentId]?.takeIf { it.playbackState != Player.STATE_IDLE }?.let { layer.contentId to it } }.toMap()
+        val added = next.filter { it.contentId !in kept }
         val prepared = linkedMapOf<String, ExoPlayer>()
         val ready = mutableSetOf<String>()
         var completed = false
+        var cancelFetch: () -> Unit = {}
         status = "loading"; error = null; loadingPercent = 0; emit()
         val keep = if (wasPlaying) "原播放已保留。" else "请点播放重试。"
         fun fail(message: String) {
@@ -108,13 +120,16 @@ class MixController(private val context: Context, private val changed: (JSObject
             cancelPending = null; failure(message)
         }
         cancelPending = {
-            if (!completed) { completed = true; prepared.values.forEach { it.release() }; status = if (wasPlaying) "playing" else oldStatus; applyVolumes(); success(snapshot()) }
+            if (!completed) { completed = true; cancelFetch(); prepared.values.forEach { it.release() }; status = if (wasPlaying) "playing" else oldStatus; applyVolumes(); success(snapshot()) }
         }
         fun commit() {
             if (completed || id != revision) return
             completed = true; cancelPending = null
-            players.values.forEach { it.pause(); it.release() }; players.clear()
-            layers = next.map { it.copy() }; players.putAll(prepared)
+            val mix = next.map { it.contentId to (kept[it.contentId] ?: prepared.getValue(it.contentId)) }
+            players.values.filter { old -> mix.none { it.second === old } }.forEach { it.pause(); it.release() }
+            players.clear(); players.putAll(mix)
+            layers = next.map { it.copy() }
+            store.hold(next.map { catalog.getValue(it.contentId).uri })
             onSessionPlayer?.invoke(MixPlayer(players.values.first(), this))
             if (wasPlaying) {
                 if (trigger == "manual") timer.start()
@@ -126,30 +141,37 @@ class MixController(private val context: Context, private val changed: (JSObject
         }
         fun startPlayers(files: List<File>) {
             if (completed || id != revision) return
-            next.forEachIndexed { index, layer ->
+            added.forEachIndexed { index, layer ->
                 val sound = catalog.getValue(layer.contentId)
                 val p = player(); prepared[layer.contentId] = p; p.volume = 0f
                 p.repeatMode = if (layer.loop) Player.REPEAT_MODE_ONE else Player.REPEAT_MODE_OFF
+                // Still downloading during the night, so the Wi-Fi has to stay awake with the screen off.
+                if (!files[index].exists()) p.setWakeMode(C.WAKE_MODE_NETWORK)
+                players[layer.contentId]?.let { p.seekTo(it.currentPosition) }
                 p.addListener(object : Player.Listener {
                     override fun onPlaybackStateChanged(playbackState: Int) {
                         if (playbackState == Player.STATE_READY && !completed) {
                             ready.add(layer.contentId)
-                            if (ready.size == next.size) commit()
+                            if (ready.size == added.size) commit()
                         }
                     }
                     override fun onPlayerError(error: PlaybackException) { if (!completed) fail("声音加载失败，$keep") else if (players[layer.contentId] === p) { this@MixController.error = "声音播放中断，请重试。"; pause() } }
                 })
-                p.setMediaItem(MediaItem.Builder().setUri(Uri.fromFile(files[index])).setMediaMetadata(MediaMetadata.Builder().setTitle(sound.title).setArtist("眠屿").build()).build())
+                p.setMediaSource(sources.createMediaSource(MediaItem.Builder().setUri(Uri.fromFile(files[index])).setMediaMetadata(MediaMetadata.Builder().setTitle(sound.title).setArtist("眠屿").build()).build()))
                 p.prepare()
             }
             handler.postDelayed({ if (!completed && id == revision) fail("声音加载超时，$keep") }, 15_000)
         }
-        store.fetch(next.map { catalog.getValue(it.contentId).uri }, { if (!completed && id == revision && it != loadingPercent) { loadingPercent = it; emit() } }, { if (id == revision) fail("声音下载失败，请检查网络。$keep") }, { startPlayers(it) })
+        if (added.isEmpty()) { commit(); return }
+        val sounds = added.map { catalog.getValue(it.contentId) }
+        cancelFetch = store.fetch(sounds.map { it.uri }, sounds.map { it.durationMs }, { if (!completed && id == revision && it != loadingPercent) { loadingPercent = it; emit() } }, { if (id == revision) fail("声音下载失败，请检查网络。$keep") }, { startPlayers(it) })
     }
     private fun applyVolumes() { val fade = timer.gain(); for (layer in layers) players[layer.contentId]?.volume = (layer.gain * headroom * 3f / maxOf(3, layers.size) * fade).coerceIn(0f, 1f) }
     fun resume() {
         cancelPreview(); resumeAfterFocus = false
         if (layers.isEmpty()) { error = "先选择一种声音。"; emit(); return }
+        // A sound cut off by a failed download has to be set up again; it picks up where it stopped.
+        if (players.values.any { it.playbackState == Player.STATE_IDLE }) { select(layers.map { it.copy() }, "auto", { resume() }, {}); return }
         if (resetOnResume || timer.remaining() == 0L || status == "ended") { timer.start(); resetOnResume = false; if (status == "ended") players.values.forEach { it.seekTo(0) } }
         if (!requestFocus()) { error = "其他应用正在使用声音，稍后点播放。"; status = "paused"; emit(); return }
         status = "playing"; error = null; applyVolumes(); players.values.forEach { it.play() }; emit()
@@ -172,7 +194,7 @@ class MixController(private val context: Context, private val changed: (JSObject
         val sound = catalog[id] ?: throw IllegalArgumentException("样音不可用。")
         val restore = status == "playing"; pause(); previewing = true; emit()
         val token = previewToken
-        store.fetch(listOf(sound.uri), {}, { if (token == previewToken) { previewing = false; error = "试听加载失败，请重试。"; emit() } }) { files ->
+        store.fetch(listOf(sound.uri), emptyList(), {}, { if (token == previewToken) { previewing = false; error = "试听加载失败，请重试。"; emit() } }) { files ->
             if (token != previewToken) return@fetch
             if (!requestFocus()) { previewing = false; error = "暂时无法试听，请稍后重试。"; emit(); return@fetch }
             val p = player(); previewPlayer = p

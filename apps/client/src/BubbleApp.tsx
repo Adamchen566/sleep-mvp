@@ -1,7 +1,7 @@
 import React,{useEffect,useLayoutEffect,useRef,useState} from 'react';
 import type {AudioEngine,Content,Layer,PlaybackSnapshot} from '@sleep/contracts';
 import {catalog,recipes,recipeLayers,manuscripts} from './data/catalog';
-import {categoryKey,clamp,decodeWeights,defaults,encodeWeight,prefLabel,validateScene,visual,type BubbleItem,type BubbleScene,type Point} from './data/bubble-design';
+import {categoryKey,clamp,decodeWeights,defaults,encodeWeight,fitMix,isSpoken,prefLabel,validateScene,visual,type BubbleItem,type BubbleScene,type Point} from './data/bubble-design';
 import {getLocal,setLocal} from './storage/local';
 import {AccountController,type AccountState,type SavedCombo} from './services/account';
 import {BubbleStage} from './components/BubbleStage';
@@ -48,11 +48,12 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
   const close=()=>setPanel(null);
   const open=(next:Exclude<Panel,null>)=>setPanel(next);
   // Changing the mix while paused only changes the mix (AC-03b); `play` is for an explicit request to hear it.
-  const apply=async(active:BubbleItem[],play=false)=>{const version=++sequence.current,before=sceneRef.current,stayPaused=!play&&audioRef.current.status==='paused'&&!needsUnlock.current;const next={version:1 as const,active};commitScene(next);try{await engine.switchTo(active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop})),'manual');if(version!==sequence.current)return false;if(active.length&&!stayPaused)await engine.resume();needsUnlock.current=false;return true;}catch(error){if(version===sequence.current){commitScene(before);notify(error);}return false;}};
+  const apply=async(requested:BubbleItem[],play=false)=>{const active=fitMix(requested),version=++sequence.current,before=sceneRef.current,stayPaused=!play&&audioRef.current.status==='paused'&&!needsUnlock.current;const next={version:1 as const,active};commitScene(next);try{await engine.switchTo(active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop})),'manual');if(version!==sequence.current)return false;if(active.length&&!stayPaused)await engine.resume();needsUnlock.current=false;return true;}catch(error){if(version===sequence.current){commitScene(before);notify(error);}return false;}};
   const setVolume=(id:string,value:number)=>{const volume=Math.round(clamp(value,0,100));commitScene({...sceneRef.current,active:sceneRef.current.active.map(item=>item.id===id?{...item,volume}:item)});void run(()=>engine.setGain(id,volume/100));};
   const setPosition=(id:string,position:Point)=>commitScene({...sceneRef.current,active:sceneRef.current.active.map(item=>item.id===id?{...item,position}:item)});
   const setPreference=(c:Content,value:number)=>{editRevision.current++;const next=encodeWeight(tokensRef.current,categoryKey(c),value);preferenceDirty.current=true;tokensRef.current=next;setTokens(next);};
-  const toggle=(id:string)=>{const active=sceneRef.current.active;if(active.some(item=>item.id===id)){void apply(active.filter(item=>item.id!==id));return;}if(active.length>=MAX_LAYERS){notify('最多同时播放'+MAX_LAYERS+'种声音，先移出一种');return;}void apply([...active,{id,volume:catalog.find(c=>c.id===id)?.loop===false?85:45,position:null}]);};
+  // Only one voice can be followed at a time, so picking another spoken item takes the place of the current one.
+  const toggle=(id:string)=>{const active=sceneRef.current.active,spoken=isSpoken(id);if(active.some(item=>item.id===id)){void apply(active.filter(item=>item.id!==id));return;}const replaced=spoken?active.find(item=>isSpoken(item.id)):undefined;if(!replaced&&active.length>=MAX_LAYERS){notify('最多同时播放'+MAX_LAYERS+'种声音，先移出一种');return;}void apply([...active.filter(item=>item!==replaced),{id,volume:spoken?85:45,position:null}]).then(applied=>{if(applied&&replaced)setToast('人声一次一条，已换成《'+catalog.find(c=>c.id===id)?.title+'》');});};
   const recommend=async()=>{const epoch=++recommendEpoch.current,mixRevision=sequence.current,userRevision=editRevision.current,prefVersion=JSON.stringify(tokensRef.current),current=sceneRef.current.active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop}));setRecommending(true);try{const result=await requestRecommendation(catalog,{weights:decodeWeights(tokensRef.current),favorites,current,recentIds:recentRecommendations.current,mood:moodRef.current});if(epoch!==recommendEpoch.current||mixRevision!==sequence.current||userRevision!==editRevision.current||prefVersion!==JSON.stringify(tokensRef.current)){setToast('已保留刚刚的调整');return;}recentRecommendations.current=[...new Set([...result.layers.map(l=>l.contentId),...recentRecommendations.current])].slice(0,12);const applied=await apply(result.layers.map(layer=>({id:layer.contentId,volume:Math.round(layer.gain*100),position:null})));if(applied){setToast(result.source==='deepseek'?'已用DeepSeek按偏好组合':'AI暂不可用，已按本地偏好组合');}}finally{if(epoch===recommendEpoch.current)setRecommending(false);}};
   const favorite=(id:string)=>{editRevision.current++;const next=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];setFavorites(next);void run(()=>account.persist('favorites',next));};
   const saveCombo=()=>{if(!scene.active.length)return;const name=scene.active.map(item=>visual(catalog.find(c=>c.id===item.id)!).label).join(' · ');const next=[...combos,{id:crypto.randomUUID(),name,layers:scene.active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop}))}];setCombos(next);void run(()=>account.persist('combos',next));setToast('组合已保存');};
@@ -167,7 +168,7 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
       {panel==='update'&&<UpdatePane found={update} onFound={setUpdate}/>}
       {panel==='notice'&&<div className="notice-sheet">
         <p>这是邀请制内测。账号、同步、推荐和反馈由开发者的家用电脑提供，停电或断网时会暂停；已经下载过的声音仍能播放。</p>
-        <p>声音第一次播放时下载到手机，会用一些流量；之后不再下载。</p>
+        <p>声音第一次播放时会边下载边播放，用一些流量；下载完后不再用流量，断网也能听。</p>
         <p>登录后会保存用户名和加密后的密码，以及收藏、组合和声音偏好。提交反馈或早晨评价时，还会保存反馈内容，以及当晚听过的声音、时长和今晚状态。</p>
         <p>账号开通 AI 推荐后，点推荐时会把声音偏好、收藏、今晚状态和当前组合发给 DeepSeek，不包含用户名和密码。</p>
         <p>想注销账号、删除数据，在“使用反馈”里告诉我们，会人工处理。</p>

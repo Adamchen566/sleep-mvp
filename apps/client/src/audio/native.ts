@@ -1,9 +1,9 @@
 import {registerPlugin} from '@capacitor/core';
 import type {AudioEngine,Layer,PlaybackSnapshot,Trigger} from '@sleep/contracts';
-type NativePlugin={configure(input:{catalog:{id:string;title:string;url:string;loop:boolean}[]}):Promise<void>;switchTo(input:{layers:Layer[];trigger:Trigger}):Promise<PlaybackSnapshot>;pause():Promise<void>;resume():Promise<void>;stop():Promise<void>;setGain(input:{contentId:string;gain:number}):Promise<void>;setTimer(input:{minutes:number}):Promise<void>;preview(input:{assetId:string}):Promise<void>;snapshot():Promise<PlaybackSnapshot>;addListener(name:string,callback:(state:PlaybackSnapshot)=>void):Promise<{remove():Promise<void>}>};
+type NativePlugin={configure(input:{catalog:{id:string;title:string;url:string;loop:boolean;durationMs:number}[]}):Promise<void>;switchTo(input:{layers:Layer[];trigger:Trigger}):Promise<PlaybackSnapshot>;pause():Promise<void>;resume():Promise<void>;stop():Promise<void>;setGain(input:{contentId:string;gain:number}):Promise<void>;setTimer(input:{minutes:number}):Promise<void>;preview(input:{assetId:string}):Promise<void>;snapshot():Promise<PlaybackSnapshot>;addListener(name:string,callback:(state:PlaybackSnapshot)=>void):Promise<{remove():Promise<void>}>};
 const plugin=registerPlugin<NativePlugin>('SleepAudio');
 export class NativeAudioEngine implements AudioEngine {
-  constructor(catalog:{id:string;title:string;assetUrl:string;loop:boolean}[]){this.ready=plugin.configure({catalog:catalog.map(c=>({id:c.id,title:c.title,url:import.meta.env.VITE_AUDIO_URLS[c.assetUrl]??c.assetUrl,loop:c.loop}))});}
+  constructor(catalog:{id:string;title:string;assetUrl:string;loop:boolean;durationMs:number}[]){this.ready=plugin.configure({catalog:catalog.map(c=>({id:c.id,title:c.title,url:import.meta.env.VITE_AUDIO_URLS[c.assetUrl]??c.assetUrl,loop:c.loop,durationMs:c.durationMs}))});}
   private ready:Promise<void>;
   async switchTo(layers:Layer[],trigger:Trigger){await this.ready;return plugin.switchTo({layers,trigger});}
   async pause(){await this.ready;await plugin.pause();}async resume(){await this.ready;await plugin.resume();}async stop(){await this.ready;await plugin.stop();}

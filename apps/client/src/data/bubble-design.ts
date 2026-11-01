@@ -1,12 +1,14 @@
 import {catalog} from './catalog';
 import type {Content} from '@sleep/contracts';
-import {MAX_LAYERS} from '@sleep/playback';
+import {fitLayers} from '@sleep/playback';
 export type Point={x:number;y:number};
 export type BubbleItem={id:string;volume:number;position:Point|null};
 export type BubbleScene={version:1;active:BubbleItem[]};
 export const clamp=(n:number,min:number,max:number)=>Math.min(max,Math.max(min,n));
 export const defaults:BubbleScene={version:1,active:[{id:'nature-rain-01',volume:64,position:null},{id:'nature-fire-01',volume:46,position:null},{id:'asmr-pages-01',volume:30,position:null}]};
-export function validateScene(value:unknown):BubbleScene{if(!value||typeof value!=='object'||!Array.isArray((value as BubbleScene).active))return structuredClone(defaults);const seen=new Set<string>();return{version:1,active:(value as BubbleScene).active.filter(x=>x&&catalog.some(c=>c.id===x.id)&&!seen.has(x.id)&&seen.add(x.id)).slice(0,MAX_LAYERS).map(x=>({id:x.id,volume:clamp(Number.isFinite(x.volume)?x.volume:50,0,100),position:x.position&&Number.isFinite(x.position.x)&&Number.isFinite(x.position.y)?{x:clamp(x.position.x,0,1),y:clamp(x.position.y,0,1)}:null}))};}
+export const isSpoken=(id:string)=>catalog.find(c=>c.id===id)?.loop===false;
+export const fitMix=(items:BubbleItem[])=>fitLayers(items,item=>isSpoken(item.id));
+export function validateScene(value:unknown):BubbleScene{if(!value||typeof value!=='object'||!Array.isArray((value as BubbleScene).active))return structuredClone(defaults);const seen=new Set<string>();return{version:1,active:fitMix((value as BubbleScene).active.filter(x=>x&&catalog.some(c=>c.id===x.id)&&!seen.has(x.id)&&seen.add(x.id))).map(x=>({id:x.id,volume:clamp(Number.isFinite(x.volume)?x.volume:50,0,100),position:x.position&&Number.isFinite(x.position.x)&&Number.isFinite(x.position.y)?{x:clamp(x.position.x,0,1),y:clamp(x.position.y,0,1)}:null}))};}
 export const categoryKey=(c:Content)=>c.kind+'/'+(c.category??c.id);
 export const prefLabel=(v:number)=>v<20?'少推荐':v<45?'偶尔听':v<70?'喜欢':v<90?'很喜欢':'最常听';
 export function decodeWeights(tokens:string[]){const out:Record<string,number>={};for(const token of tokens){const match=/^w:([^:]+):(\d{1,3})$/.exec(token);if(match)out[match[1]]=clamp(Number(match[2]),0,100);}return out;}
