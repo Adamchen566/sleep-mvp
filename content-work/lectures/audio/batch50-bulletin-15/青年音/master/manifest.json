@@ -1,0 +1,395 @@
+{
+ "content_id": "batch50-bulletin-15",
+ "voice": "青年音",
+ "script_sha256": "b1809d9d4c26370132e3be7c16e7f890ec0c7b1a8382ce612c8048d34bc07414",
+ "segments_total": 44,
+ "segments_missing": [],
+ "duration_seconds": 718.5,
+ "duration_minutes": 11.98,
+ "speech_seconds": 639.8,
+ "median_chars_per_min": 258,
+ "part_median_chars_per_min": {
+  "body/reveal": 281,
+  "fade/tender": 251,
+  "body/narrate": 262,
+  "intro/plain": 257,
+  "body/tender": 250,
+  "intro/hook": 274,
+  "body/curious": 276,
+  "fade/fade": 244,
+  "intro/narrate": 264
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -5.5,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 3.8,
+  "true_peak_dbtp": -7.9
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-bulletin-15/青年音/master/batch50-bulletin-15-青年音.wav",
+  "sha256": "0ae58a7b5d96319d7cd27f05d6dd202596a6333ca21ab04f5f4afd6398142b53"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-bulletin-15/青年音/master/batch50-bulletin-15-青年音.mp3",
+  "sha256": "db1f7e3c244bd4f975cbc439ff612c7f48dae8f67c032438e63ebbcbf768367c",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/001.wav",
+   "source_sha256": "290deb76f650f91c8e3d435546f7834a98c0f55f126b831f90d582c0f15b7220",
+   "speech_seconds": 5.48,
+   "chars_per_min": 274,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/002.wav",
+   "source_sha256": "2387aedde3792a2cb13125e598fe454c939bb984ddcbc504d1dbeab7e1106d51",
+   "speech_seconds": 16.1,
+   "chars_per_min": 257,
+   "start_s": 8.38
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/003.wav",
+   "source_sha256": "7dedd69b70625628158704bd31f4b2261a46eaf7bd55942ce1b835bceaf6fdb7",
+   "speech_seconds": 17.0,
+   "chars_per_min": 279,
+   "start_s": 25.48
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/004.wav",
+   "source_sha256": "afe0d6c8f103a0e644c4a506e5ff973de3610caca7bb380cb5fc675602da11e2",
+   "speech_seconds": 4.34,
+   "chars_per_min": 249,
+   "start_s": 43.48
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/005.wav",
+   "source_sha256": "7b33c3e69f5aeb65b4aa1b5a32ba5a892a845512e509b6371c0c3a11c454765b",
+   "speech_seconds": 19.98,
+   "chars_per_min": 258,
+   "start_s": 49.62
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/006.wav",
+   "source_sha256": "caf43e1ac6f0973779bc3ae0eb07a651f506a7057d318dd7fea2d60af95bec42",
+   "speech_seconds": 19.38,
+   "chars_per_min": 276,
+   "start_s": 70.6
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/007.wav",
+   "source_sha256": "3045fd8a071870ffbf59aab27771118200d395c1d1057690c4c0cec071b83804",
+   "speech_seconds": 4.9,
+   "chars_per_min": 245,
+   "start_s": 90.98
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/008.wav",
+   "source_sha256": "cd634e8622fa647833af9c7c91e1229a9413614011300172015d8cbb329ddef7",
+   "speech_seconds": 19.98,
+   "chars_per_min": 246,
+   "start_s": 96.88
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/009.wav",
+   "source_sha256": "616aba27da16dc9154ff0aed5672f7abe7249d27f8027b77eb2d58fe9bd00a03",
+   "speech_seconds": 19.74,
+   "chars_per_min": 274,
+   "start_s": 117.86
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/010.wav",
+   "source_sha256": "a1879cb6305f71a78f1aa4a300d327a5d7c2a16a8d19cdf7920f67d9c6b29d89",
+   "speech_seconds": 4.58,
+   "chars_per_min": 275,
+   "start_s": 138.6
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/011.wav",
+   "source_sha256": "b2172f8275f6d2ecb63e78faf53bb6b68d9784fe52c4da1afd4011538fff4328",
+   "speech_seconds": 20.66,
+   "chars_per_min": 256,
+   "start_s": 144.18
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/012.wav",
+   "source_sha256": "8261b2dfd1f0a02119e3eec7d8d0d7fe638bac9fafb7baffdd43295f0c26ea63",
+   "speech_seconds": 20.42,
+   "chars_per_min": 273,
+   "start_s": 165.84
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/013.wav",
+   "source_sha256": "289491afa6127a0ee5df3baadc358300342e52a6758d26fecc9f3212873672dd",
+   "speech_seconds": 4.02,
+   "chars_per_min": 254,
+   "start_s": 187.26
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/014.wav",
+   "source_sha256": "526733e1d6a72055fe6071b3f24b0434bd8c53e8ff736065987d38a11f53479f",
+   "speech_seconds": 20.44,
+   "chars_per_min": 244,
+   "start_s": 192.28
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/015.wav",
+   "source_sha256": "647e13a05d352e76c4c80abe65859da0ae22a2ad2a62c40ecbcb54ca6d6e1a04",
+   "speech_seconds": 21.3,
+   "chars_per_min": 276,
+   "start_s": 213.72
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/016.wav",
+   "source_sha256": "53d255f10deb53a0d5c7638c74e88f388f2f06a47ade3d37ce60993a9c9c5c99",
+   "speech_seconds": 4.94,
+   "chars_per_min": 243,
+   "start_s": 236.02
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/017.wav",
+   "source_sha256": "e6f57418c2e5e2bfdce99e6c0835948cff2a71031b76fabf32725b4bdcc4e4ec",
+   "speech_seconds": 20.4,
+   "chars_per_min": 250,
+   "start_s": 241.96
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/018.wav",
+   "source_sha256": "ff65675465cbe118c77430da5595455e28cf49000ade9eaaa3cabd8d3ce4f042",
+   "speech_seconds": 20.36,
+   "chars_per_min": 262,
+   "start_s": 263.66
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/019.wav",
+   "source_sha256": "54970bfaddf07a8560a4486b2d7ef2514b5a1abe52fad4dd81aa08c987e274f5",
+   "speech_seconds": 6.12,
+   "chars_per_min": 275,
+   "start_s": 285.02
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/020.wav",
+   "source_sha256": "29bacf66933aa3e74311b0f50e8955645250ec4b101e2adc79631eea7d744480",
+   "speech_seconds": 20.76,
+   "chars_per_min": 246,
+   "start_s": 292.14
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/021.wav",
+   "source_sha256": "29f6c9891148eeafe64c80f04c9755ee81f71be403a3e19cf604b7ebe684577e",
+   "speech_seconds": 21.38,
+   "chars_per_min": 281,
+   "start_s": 313.9
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/022.wav",
+   "source_sha256": "b2a2a14d9bff37ac8db06fab0caca5c5afba0b7fcd28e9af85f40c1dc3493df9",
+   "speech_seconds": 6.28,
+   "chars_per_min": 268,
+   "start_s": 336.38
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/023.wav",
+   "source_sha256": "f96b3a736fba312dc08293bdc3f0f34a39291b9d702ebb8c3cbec2675080fea1",
+   "speech_seconds": 21.78,
+   "chars_per_min": 248,
+   "start_s": 343.66
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/024.wav",
+   "source_sha256": "93dec78e08d28db759b52a8c2c1297b0cac0c5393da3f5ae821110ead91204ae",
+   "speech_seconds": 19.7,
+   "chars_per_min": 280,
+   "start_s": 366.44
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/025.wav",
+   "source_sha256": "ef8a153e8b0742b4784bea2f992a4b88a590300310e884e29273e66faa557754",
+   "speech_seconds": 19.78,
+   "chars_per_min": 264,
+   "start_s": 387.14
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/026.wav",
+   "source_sha256": "5e6836be7d0904d09d6a5c8d0d8d35db7981f0fbd2377d61164a37634f69d9e5",
+   "speech_seconds": 21.98,
+   "chars_per_min": 262,
+   "start_s": 407.92
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/027.wav",
+   "source_sha256": "710f4ee8a475915cd44a1d04c7d8d8689dab7bc9c651aa08942bea4ab19a56ed",
+   "speech_seconds": 19.36,
+   "chars_per_min": 301,
+   "start_s": 430.9
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/028.wav",
+   "source_sha256": "1e513fe2699de96009459729cac42f921c3ad1f6f2d894dfa7a8b99b254bb80e",
+   "speech_seconds": 20.28,
+   "chars_per_min": 263,
+   "start_s": 451.26
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/029.wav",
+   "source_sha256": "bc60ecdcc3c6384356c72779024776a5045612ac011d1dc69a697719e00135a1",
+   "speech_seconds": 19.18,
+   "chars_per_min": 288,
+   "start_s": 472.54
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/030.wav",
+   "source_sha256": "609dc87906e82ea494eb2620190329bd3dfdc7aa0adc45914f934e523505c934",
+   "speech_seconds": 4.3,
+   "chars_per_min": 251,
+   "start_s": 492.72
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/031.wav",
+   "source_sha256": "e7eab5d1236a4ff9bd32b0313228af19d2eb74ac0e627d527c3d371c4dd425ab",
+   "speech_seconds": 21.54,
+   "chars_per_min": 279,
+   "start_s": 498.02
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/032.wav",
+   "source_sha256": "99933bfcc8de55ccfb0b075ded024f0f716a7377daa0b29a98bd85306a05ad3c",
+   "speech_seconds": 6.24,
+   "chars_per_min": 260,
+   "start_s": 520.26
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/033.wav",
+   "source_sha256": "91db3705063ddf9d640896516e1f39c6b9f5b39c61e54d8579e4118f6337ee01",
+   "speech_seconds": 15.4,
+   "chars_per_min": 265,
+   "start_s": 529.3
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/034.wav",
+   "source_sha256": "3d232d04dce6ccc8008f77a7f40f375970dbe9ca19a221d8dd5bb9acea5a846e",
+   "speech_seconds": 16.74,
+   "chars_per_min": 237,
+   "start_s": 546.9
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/035.wav",
+   "source_sha256": "4d938bbca7b525ab963a1a636d1fb52e3b06e09e7d0b81abef80bcd3c3aaeb77",
+   "speech_seconds": 16.96,
+   "chars_per_min": 237,
+   "start_s": 565.84
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/036.wav",
+   "source_sha256": "86dbd1cd20cdeae52943154a900392e26fee0ec7172a9093006ccf7a0dfa1e2a",
+   "speech_seconds": 16.24,
+   "chars_per_min": 244,
+   "start_s": 586.55
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/037.wav",
+   "source_sha256": "be95aa6834c91ac816c285675f1a2be5242e723c6c234bc938cb0408f77bf0f6",
+   "speech_seconds": 15.94,
+   "chars_per_min": 256,
+   "start_s": 606.54
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/038.wav",
+   "source_sha256": "aa70ad3b3221448ce06beb397fc39640eacde876124a9968077aa94d2e675a8f",
+   "speech_seconds": 16.38,
+   "chars_per_min": 231,
+   "start_s": 626.23
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/039.wav",
+   "source_sha256": "b9a1f9ea2a592ec04873116da60f197aea624a224ae59ec05917d319989f00f5",
+   "speech_seconds": 17.46,
+   "chars_per_min": 244,
+   "start_s": 646.36
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/040.wav",
+   "source_sha256": "a953e0cbe3a6ba0995a3ac8050333f10d1fd0939594d395e280c7672a69e4c74",
+   "speech_seconds": 20.66,
+   "chars_per_min": 267,
+   "start_s": 667.57
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/041.wav",
+   "source_sha256": "5ddd053a2cfd0fcfb752490aec7d8ccfc18f8217490c7019ebb1ef409d6e7a63",
+   "speech_seconds": 4.22,
+   "chars_per_min": 242,
+   "start_s": 691.98
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/042.wav",
+   "source_sha256": "9f357c82b7e3d729299251cfe0d55098ee763747ecace36c5034492f1d4a38ec",
+   "speech_seconds": 3.34,
+   "chars_per_min": 198,
+   "start_s": 699.95
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/043.wav",
+   "source_sha256": "5a08afa92a000c246255f6d806ae8b81331d84d9e8d172080e63dd77833e6a35",
+   "speech_seconds": 3.12,
+   "chars_per_min": 154,
+   "start_s": 707.04
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-bulletin-15/青年音/segments/044.wav",
+   "source_sha256": "a87eb950b66d320111ff14f0a9f33dc702a00df2b831b1b2c49ceb476a84edda",
+   "speech_seconds": 0.6,
+   "chars_per_min": 200,
+   "start_s": 713.91
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

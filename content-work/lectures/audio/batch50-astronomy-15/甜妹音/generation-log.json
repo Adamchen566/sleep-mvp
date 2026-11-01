@@ -310,5 +310,101 @@
   "mood": "fade",
   "takes": 3,
   "penalty": 0.08
+ },
+ "027": {
+  "seed": 1256,
+  "seconds": 15.76,
+  "generated_at": "2026-10-31T15:41:48+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "8cc32e2f85288d9f1cde1f0eb71fb5035f77d16fcca05baee561064ca5729e83",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "mode": "clone",
+  "mood": "fade",
+  "takes": 3,
+  "penalty": 0.053
+ },
+ "028": {
+  "seed": 1157,
+  "seconds": 19.36,
+  "generated_at": "2026-10-31T15:43:22+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "8cc32e2f85288d9f1cde1f0eb71fb5035f77d16fcca05baee561064ca5729e83",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "mode": "clone",
+  "mood": "fade",
+  "takes": 3,
+  "penalty": 0.093
+ },
+ "029": {
+  "seed": 1058,
+  "seconds": 14.88,
+  "generated_at": "2026-10-31T15:44:33+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "8cc32e2f85288d9f1cde1f0eb71fb5035f77d16fcca05baee561064ca5729e83",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "mode": "clone",
+  "mood": "fade",
+  "takes": 3,
+  "penalty": 0.053
+ },
+ "030": {
+  "seed": 1259,
+  "seconds": 14.72,
+  "generated_at": "2026-10-31T15:45:48+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "8cc32e2f85288d9f1cde1f0eb71fb5035f77d16fcca05baee561064ca5729e83",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "mode": "clone",
+  "mood": "fade",
+  "takes": 3,
+  "penalty": 0.067
+ },
+ "031": {
+  "seed": 1060,
+  "seconds": 15.04,
+  "generated_at": "2026-10-31T15:47:12+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "8cc32e2f85288d9f1cde1f0eb71fb5035f77d16fcca05baee561064ca5729e83",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "mode": "clone",
+  "mood": "fade",
+  "takes": 3,
+  "penalty": 0.111
+ },
+ "032": {
+  "seed": 1061,
+  "seconds": 14.32,
+  "generated_at": "2026-10-31T15:48:44+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "8cc32e2f85288d9f1cde1f0eb71fb5035f77d16fcca05baee561064ca5729e83",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "mode": "clone",
+  "mood": "fade",
+  "takes": 3,
+  "penalty": 0.053
+ },
+ "033": {
+  "seed": 1262,
+  "seconds": 18.32,
+  "generated_at": "2026-10-31T15:50:17+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "8cc32e2f85288d9f1cde1f0eb71fb5035f77d16fcca05baee561064ca5729e83",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "mode": "clone",
+  "mood": "fade",
+  "takes": 3,
+  "penalty": 0.124
+ },
+ "034": {
+  "seed": 1063,
+  "seconds": 14.08,
+  "generated_at": "2026-10-31T15:50:42+11:00",
+  "voice": "甜妹音",
+  "identity_sha256": "8cc32e2f85288d9f1cde1f0eb71fb5035f77d16fcca05baee561064ca5729e83",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base",
+  "mode": "clone",
+  "mood": "fade",
+  "takes": 1,
+  "penalty": 0.0
  }
 }
