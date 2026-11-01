@@ -1,0 +1,412 @@
+{
+ "content_id": "batch50-folklore-15",
+ "voice": "青年音",
+ "script_sha256": "f73ad153cde0a8aa14433f4538c5dae1f791aaafa2c64f38d62ae884fec642a5",
+ "segments_total": 46,
+ "segments_missing": [],
+ "duration_seconds": 736.1,
+ "duration_minutes": 12.27,
+ "speech_seconds": 644.0,
+ "median_chars_per_min": 262,
+ "part_median_chars_per_min": {
+  "intro/plain": 274,
+  "intro/narrate": 266,
+  "intro/hook": 277,
+  "body/curious": 281,
+  "fade/tender": 235,
+  "body/reveal": 259,
+  "body/narrate": 270,
+  "intro/tense": 262,
+  "body/tender": 266,
+  "fade/fade": 244
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -5.5,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 4.0,
+  "true_peak_dbtp": -7.6
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-folklore-15/青年音/master/batch50-folklore-15-青年音.wav",
+  "sha256": "e4d8026c799f5f0408382f5d4571556ac87186a4ffda7608a82b2b42a7f7523f"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-folklore-15/青年音/master/batch50-folklore-15-青年音.mp3",
+  "sha256": "d69c0d297f094a96e105d95c35dc8d934ea8d28ce2fcc79f655a1b4b2360d565",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/001.wav",
+   "source_sha256": "114405cd1862810fcb113041b1863a90e6cc8f349119935184aca387d74374ca",
+   "speech_seconds": 6.94,
+   "chars_per_min": 277,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/002.wav",
+   "source_sha256": "77975bc20bbec745417810b23574160da9ddd44885f9ead7b02b52e14d3f7076",
+   "speech_seconds": 17.94,
+   "chars_per_min": 274,
+   "start_s": 9.84
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/003.wav",
+   "source_sha256": "f4572e242e03b2aa7d17bf056da0b22e208a0bb4294d460c715960e6526a7d4c",
+   "speech_seconds": 15.82,
+   "chars_per_min": 258,
+   "start_s": 28.78
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/004.wav",
+   "source_sha256": "d6a975d4fc7424feaf345e3c976079c27c9843d2f33fae0b90e143c4849b3add",
+   "speech_seconds": 12.12,
+   "chars_per_min": 262,
+   "start_s": 45.6
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/005.wav",
+   "source_sha256": "23419c65233876925b0af319b8329b870dd1b8407120b53c12ccf96e58cc1c78",
+   "speech_seconds": 13.38,
+   "chars_per_min": 274,
+   "start_s": 59.02
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/006.wav",
+   "source_sha256": "afcfb7e00495ed065f55498f535a2c8f4b35e8963b7ef1dcee95b668622c3291",
+   "speech_seconds": 16.66,
+   "chars_per_min": 267,
+   "start_s": 74.2
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/007.wav",
+   "source_sha256": "71d8c01a0d1dc695bb208468a948080f62c9efbf5db981c4f22d2a88c98566c9",
+   "speech_seconds": 16.06,
+   "chars_per_min": 265,
+   "start_s": 91.86
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/008.wav",
+   "source_sha256": "7d44679384abe69f08863087e934759f754e3571400c97d54ff65fda7a78f9d3",
+   "speech_seconds": 18.3,
+   "chars_per_min": 262,
+   "start_s": 108.92
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/009.wav",
+   "source_sha256": "d82d41967325118e7444149a1f3f1be1f747d685511869e5e72b0b2bd155692f",
+   "speech_seconds": 22.9,
+   "chars_per_min": 283,
+   "start_s": 128.22
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/010.wav",
+   "source_sha256": "f9d66e5c9e5d1d56dc84e0d96dbff0e3bd6f34882734e8af1b261b11f441a072",
+   "speech_seconds": 13.9,
+   "chars_per_min": 255,
+   "start_s": 152.12
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/011.wav",
+   "source_sha256": "632def3f864979df62dc5f2af89852f222d0544e3456b27e89378750c72bfe01",
+   "speech_seconds": 15.58,
+   "chars_per_min": 266,
+   "start_s": 167.02
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/012.wav",
+   "source_sha256": "1d7f340dbcdc5037491fddb98902b2310c68fbf56c9b7ba8939cf86e2edabbca",
+   "speech_seconds": 15.94,
+   "chars_per_min": 282,
+   "start_s": 183.9
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/013.wav",
+   "source_sha256": "6a31ccdcf21c3acc54829cc51d639b6605caf46b4383218b779abe05a69aae6a",
+   "speech_seconds": 14.5,
+   "chars_per_min": 265,
+   "start_s": 200.84
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/014.wav",
+   "source_sha256": "6025f2d461b552d4d0285da68a4d5b07022cd735f9d68623f25a49fbf6d85c70",
+   "speech_seconds": 20.84,
+   "chars_per_min": 259,
+   "start_s": 216.34
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/015.wav",
+   "source_sha256": "3dbe812c92e1a53c03bfb81c43e732398f273338dea9801247bbd7e153c5203b",
+   "speech_seconds": 19.94,
+   "chars_per_min": 259,
+   "start_s": 238.28
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/016.wav",
+   "source_sha256": "dfb0d02bfe6995cd6112dcd878c8bc9853f421272b1a526de778411c03e53047",
+   "speech_seconds": 21.32,
+   "chars_per_min": 281,
+   "start_s": 259.32
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/017.wav",
+   "source_sha256": "d1ad93e68e5ab6e68eed7b301ad80868676a5dfef6efc9c37476c6172ef02ebd",
+   "speech_seconds": 17.32,
+   "chars_per_min": 281,
+   "start_s": 281.64
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/018.wav",
+   "source_sha256": "f7ee225d554b87d70d5cf5e33cb6aa8303d37bff14309bef8b176755a4486819",
+   "speech_seconds": 3.0,
+   "chars_per_min": 300,
+   "start_s": 299.96
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/019.wav",
+   "source_sha256": "68492da665061afb783283da05730d6ed1d05e4ea0ddf351854b23735ba1646b",
+   "speech_seconds": 14.62,
+   "chars_per_min": 279,
+   "start_s": 303.96
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/020.wav",
+   "source_sha256": "b6a3d82fac9f3fcfa2ca4e142ae0941983e836f5c77ac4f0bd758562a72f8eca",
+   "speech_seconds": 13.96,
+   "chars_per_min": 262,
+   "start_s": 319.58
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/021.wav",
+   "source_sha256": "80d5893ab6f2c850ad3f708c8849c4fabd8983e71d6a85630346459ac4259372",
+   "speech_seconds": 18.2,
+   "chars_per_min": 284,
+   "start_s": 334.54
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/022.wav",
+   "source_sha256": "a8a36ccaaad29bdeeeb91981df10b1751b5e85d9f1bdb08cb128339da689dc37",
+   "speech_seconds": 15.38,
+   "chars_per_min": 265,
+   "start_s": 353.74
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/023.wav",
+   "source_sha256": "9dabe3bfc0f71cdc307a5ad90d132f53e232ddf7ed9f65329b7fdfb3e58bbc77",
+   "speech_seconds": 16.04,
+   "chars_per_min": 288,
+   "start_s": 370.12
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/024.wav",
+   "source_sha256": "368ac2e7a237d574523ac6b024ff4f858c7a747ba1cee1fc673897c89e881be9",
+   "speech_seconds": 15.42,
+   "chars_per_min": 268,
+   "start_s": 387.16
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/025.wav",
+   "source_sha256": "b792d72fa77f56898dbf2dbec26b809bb9d8b52f1bd9156b6d248bdced66f4b7",
+   "speech_seconds": 18.12,
+   "chars_per_min": 265,
+   "start_s": 403.58
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/026.wav",
+   "source_sha256": "1c868b06899bac97a2143dcc2b15d8fbf3feeb98e115fd3610171bd639de614d",
+   "speech_seconds": 15.56,
+   "chars_per_min": 258,
+   "start_s": 422.7
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/027.wav",
+   "source_sha256": "3b71ff1f57f42428d400c7092df88a7a962ecd09f5d548262488fc5c1eea6c50",
+   "speech_seconds": 14.4,
+   "chars_per_min": 271,
+   "start_s": 439.26
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/028.wav",
+   "source_sha256": "9c9fcb5bae476272fec9b42c826c5c3511d004b2b23cba99a739a74d0f458cf0",
+   "speech_seconds": 18.64,
+   "chars_per_min": 283,
+   "start_s": 454.66
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/029.wav",
+   "source_sha256": "ff37cea24f1034c615682804079e85326949e0ed3b9af6bdc75b1e1ee96d7415",
+   "speech_seconds": 10.04,
+   "chars_per_min": 275,
+   "start_s": 474.0
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/030.wav",
+   "source_sha256": "bba51c915fda9e4e1d39857f84085bac2e02761a45d1b7c61c54798d3ccde3ad",
+   "speech_seconds": 13.76,
+   "chars_per_min": 262,
+   "start_s": 485.04
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/031.wav",
+   "source_sha256": "1c603574d7f3c926e2ce1ec120750a25284723006b10ec40f498c7fa554afc2f",
+   "speech_seconds": 10.48,
+   "chars_per_min": 223,
+   "start_s": 501.6
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/032.wav",
+   "source_sha256": "5cd8bcf11c8154a2cd3630c298113433c2e9d26a28682252902890ea549d5f71",
+   "speech_seconds": 13.14,
+   "chars_per_min": 247,
+   "start_s": 514.28
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/033.wav",
+   "source_sha256": "1823b3d5f5243a8ebe8a1b9c15ad8eb79c3c1759cc460e3548baff6406abfa40",
+   "speech_seconds": 9.76,
+   "chars_per_min": 252,
+   "start_s": 529.62
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/034.wav",
+   "source_sha256": "d1fd8fa55c800bde62f2c658a7329c2e032d9596c4d02cfbe0d28034e7c3014f",
+   "speech_seconds": 8.82,
+   "chars_per_min": 265,
+   "start_s": 543.13
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/035.wav",
+   "source_sha256": "7ef1b9114512ab8c97affef532e41cad2b55cc84ddda0aa0f909e5069010f9c4",
+   "speech_seconds": 12.42,
+   "chars_per_min": 232,
+   "start_s": 555.7
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/036.wav",
+   "source_sha256": "ea02f8da830fd6744a015c03c12b1c5c4978b343848f5f29be1a86036f00fce6",
+   "speech_seconds": 15.1,
+   "chars_per_min": 226,
+   "start_s": 571.87
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/037.wav",
+   "source_sha256": "f1e2f87d34bb64798a206e6fdab67785834919b8df3f754f5eb3a361219ac613",
+   "speech_seconds": 10.88,
+   "chars_per_min": 237,
+   "start_s": 590.72
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/038.wav",
+   "source_sha256": "b2d7274630ec5dea677d876ec1f4180bc1407f97b331ab151abe60df639177c8",
+   "speech_seconds": 11.14,
+   "chars_per_min": 237,
+   "start_s": 605.35
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/039.wav",
+   "source_sha256": "633eace77d676c20b5dc88dc9e7af04f29c40182212f89f61dee5e15033ed48c",
+   "speech_seconds": 10.48,
+   "chars_per_min": 246,
+   "start_s": 620.24
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/040.wav",
+   "source_sha256": "7b822d7d9cd584fb0183169063cd6cbee96d554f9bb3f1138de62df51f4e72c6",
+   "speech_seconds": 10.02,
+   "chars_per_min": 240,
+   "start_s": 634.47
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/041.wav",
+   "source_sha256": "45d0653de4b9593896dbe5b1bc5ed71ce4634a682f7924d713ddc2ce0cca62dc",
+   "speech_seconds": 13.78,
+   "chars_per_min": 244,
+   "start_s": 648.24
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/042.wav",
+   "source_sha256": "4f07cd6b85458719619d49d05bc0da37fc76085879cbe9a90e14122efdc16940",
+   "speech_seconds": 11.66,
+   "chars_per_min": 247,
+   "start_s": 665.77
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/043.wav",
+   "source_sha256": "b737e86f9cc8c6ba1b67e77a484485eeea5e0c513e1e18742149d8df5b54d7a9",
+   "speech_seconds": 14.06,
+   "chars_per_min": 252,
+   "start_s": 681.18
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/044.wav",
+   "source_sha256": "5ee354c5cee644160e3c408fb92b0eea7d0b08acca6a249da5bb06808585052c",
+   "speech_seconds": 12.88,
+   "chars_per_min": 219,
+   "start_s": 698.99
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/045.wav",
+   "source_sha256": "e903ad51ba07d45e50f4fe3256a0881a5ad77e4c293d50b4f78f8ea9c5dde605",
+   "speech_seconds": 12.14,
+   "chars_per_min": 257,
+   "start_s": 715.62
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-folklore-15/青年音/segments/046.wav",
+   "source_sha256": "4d13c55bea1a2f654c262b1e540c4c9f53a1fc5bcb6b339662b37e5f0f7dcf2a",
+   "speech_seconds": 0.64,
+   "chars_per_min": 188,
+   "start_s": 731.51
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

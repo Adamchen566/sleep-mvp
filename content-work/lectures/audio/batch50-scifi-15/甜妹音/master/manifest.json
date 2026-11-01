@@ -1,0 +1,403 @@
+{
+ "content_id": "batch50-scifi-15",
+ "voice": "甜妹音",
+ "script_sha256": "4a6338d88759bae2fbd73b9ca03fcbbf1ddf8d9b3f870acdbe5232e3de0824c2",
+ "segments_total": 45,
+ "segments_missing": [],
+ "duration_seconds": 782.7,
+ "duration_minutes": 13.04,
+ "speech_seconds": 691.7,
+ "median_chars_per_min": 241,
+ "part_median_chars_per_min": {
+  "intro/plain": 283,
+  "intro/narrate": 238,
+  "intro/hook": 275,
+  "body/curious": 252,
+  "fade/tender": 229,
+  "body/reveal": 250,
+  "body/narrate": 246,
+  "fade/fade": 226,
+  "intro/curious": 270
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -6.8,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 4.4,
+  "true_peak_dbtp": -10.8
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-scifi-15/甜妹音/master/batch50-scifi-15-甜妹音.wav",
+  "sha256": "d8e0d5f99054b81d07031bfd6c2df8f4ca8d9778ddd879ff29891be83d028f46"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-scifi-15/甜妹音/master/batch50-scifi-15-甜妹音.mp3",
+  "sha256": "b302e8222c1a305dcc354075ff86705fcbcaf23b739798cb8a02e21a3e69e079",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/001.wav",
+   "source_sha256": "7c66aa4126fe864c5439dc7e8fbeb98dee6252a7fd5005ba93d20d04f6c370e7",
+   "speech_seconds": 6.12,
+   "chars_per_min": 275,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/002.wav",
+   "source_sha256": "7a4a4ff4204ac035b623c1b6f81cd4c44637d7b05d932b5b76e934c038238ea0",
+   "speech_seconds": 18.42,
+   "chars_per_min": 283,
+   "start_s": 9.02
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/003.wav",
+   "source_sha256": "4456dee0a8adfe48c540a6d2607a61c2631baf345ceafd9232e6a34dc7648ed7",
+   "speech_seconds": 16.42,
+   "chars_per_min": 270,
+   "start_s": 28.44
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/004.wav",
+   "source_sha256": "3197c9e775a2a98e417bc39356a50546590131a6fcbac48b80c2b24e68b2d16f",
+   "speech_seconds": 15.42,
+   "chars_per_min": 222,
+   "start_s": 45.86
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/005.wav",
+   "source_sha256": "499c3b49a05d28c4ef75da1e0f920511422b64ceec7d48c4b7f256f5de2a9ab3",
+   "speech_seconds": 16.76,
+   "chars_per_min": 254,
+   "start_s": 62.28
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/006.wav",
+   "source_sha256": "1752b5bb3d2643df257593f5f686bb0745af54db715b2bb1987001be23932dd2",
+   "speech_seconds": 16.24,
+   "chars_per_min": 266,
+   "start_s": 80.84
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/007.wav",
+   "source_sha256": "bbf8671c1c7fd7e4be19366f73e6e43d6af96d9719175d1f6713f663a036e614",
+   "speech_seconds": 20.7,
+   "chars_per_min": 241,
+   "start_s": 98.08
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/008.wav",
+   "source_sha256": "278f0c218f7f7437818de1a8487bfe44e185446c50dcadef143b597a7f0e0d42",
+   "speech_seconds": 15.5,
+   "chars_per_min": 263,
+   "start_s": 119.78
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/009.wav",
+   "source_sha256": "0b69cf755eaad7071fc82a0c149dd2b2b336d8d1b90d5ec873b4147263e41294",
+   "speech_seconds": 13.72,
+   "chars_per_min": 232,
+   "start_s": 136.28
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/010.wav",
+   "source_sha256": "182b3dd9ca9434a0fee6c84725bdd0ee56a652b99969cd65ebb6eeb9a584074e",
+   "speech_seconds": 17.18,
+   "chars_per_min": 258,
+   "start_s": 151.0
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/011.wav",
+   "source_sha256": "bb20a8674de7a4905c3501419c09761c32c2ff608179b46cae1f25f988d2e073",
+   "speech_seconds": 15.26,
+   "chars_per_min": 252,
+   "start_s": 169.18
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/012.wav",
+   "source_sha256": "8ba5fadde7cb7f4759d38bc4e647b6c26686f2e8712e7f30e59378ade3cd0b08",
+   "speech_seconds": 19.48,
+   "chars_per_min": 253,
+   "start_s": 185.44
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/013.wav",
+   "source_sha256": "197cf48e9354d2b60106744cbefb8d2fd744cd1c43601bc4d7cae4a4432943c0",
+   "speech_seconds": 20.94,
+   "chars_per_min": 249,
+   "start_s": 206.02
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/014.wav",
+   "source_sha256": "c8118a1a4945e20d006b14bef8fcf8f3acfb95484142f933a131efd1dcbb9149",
+   "speech_seconds": 21.16,
+   "chars_per_min": 233,
+   "start_s": 228.06
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/015.wav",
+   "source_sha256": "0aaf53ddab98cabdacc824ac9f4213ea6d7349e6c866a4aacec8e652ede1cfa1",
+   "speech_seconds": 19.56,
+   "chars_per_min": 255,
+   "start_s": 250.22
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/016.wav",
+   "source_sha256": "1d9d66f28b911569d5d2a7955c7569ecfd3e7ab211676695bc2685d20559009c",
+   "speech_seconds": 18.5,
+   "chars_per_min": 240,
+   "start_s": 270.78
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/017.wav",
+   "source_sha256": "19382ad6707b484e30c4b3148d360a55a01038246e8a94b8e61dca5efd7d6d9f",
+   "speech_seconds": 16.64,
+   "chars_per_min": 234,
+   "start_s": 290.28
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/018.wav",
+   "source_sha256": "8e6dbdcf2c4642f7fbd3ac63a066c811257716e7e5f4639e5dbfc268628a682d",
+   "speech_seconds": 19.68,
+   "chars_per_min": 256,
+   "start_s": 307.92
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/019.wav",
+   "source_sha256": "394bf5e1872515a9f2344446d757700c425942119db2867ab8bc855b490537ea",
+   "speech_seconds": 20.22,
+   "chars_per_min": 252,
+   "start_s": 328.6
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/020.wav",
+   "source_sha256": "283a6aa05486ae65658f78eb52305ad6c80ef826763a7b47f1ec979ba4dc13c9",
+   "speech_seconds": 16.58,
+   "chars_per_min": 242,
+   "start_s": 349.82
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/021.wav",
+   "source_sha256": "fdac4c732dcb65790a03ca339b159b0dced10ad9f4916eff268b109f8101b783",
+   "speech_seconds": 18.82,
+   "chars_per_min": 255,
+   "start_s": 367.4
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/022.wav",
+   "source_sha256": "98b8e1d709a455069d391d4563d1ef9e0969b8cd2b4835612d554d45d81590c5",
+   "speech_seconds": 18.62,
+   "chars_per_min": 261,
+   "start_s": 387.22
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/023.wav",
+   "source_sha256": "96d04542e98bc89a7842e5a6e7a63750927cbe36882cd62730f8e0d465dd19f0",
+   "speech_seconds": 25.5,
+   "chars_per_min": 247,
+   "start_s": 406.84
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/024.wav",
+   "source_sha256": "340b9d8ebe5aab8517022c6436bab8378bb5cfc6cd8c993d82bca9b4dfa4c717",
+   "speech_seconds": 21.34,
+   "chars_per_min": 250,
+   "start_s": 433.34
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/025.wav",
+   "source_sha256": "575a833c206e6c3a75f8760358c8def6a62f083d79a00d80700e2630692f8934",
+   "speech_seconds": 20.3,
+   "chars_per_min": 245,
+   "start_s": 455.78
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/026.wav",
+   "source_sha256": "b24e281b5c1701c094cf87db38cb510b02191542271c93a10c3aa605ae2747f5",
+   "speech_seconds": 16.0,
+   "chars_per_min": 251,
+   "start_s": 477.08
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/027.wav",
+   "source_sha256": "1f726c973f11cfe39b3bd601a91ab5cde51cb590bd754724a101dd33f0142940",
+   "speech_seconds": 15.04,
+   "chars_per_min": 235,
+   "start_s": 494.08
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/028.wav",
+   "source_sha256": "706e2ff86a06c1c12048b1e7c8deb71a47f4e13574676cbe1f10a94f905e0591",
+   "speech_seconds": 13.12,
+   "chars_per_min": 256,
+   "start_s": 510.12
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/029.wav",
+   "source_sha256": "ca6ffdee3bcece173de55fc05b79144ad3cfee93c5270c85abd382c3970fc9e7",
+   "speech_seconds": 16.46,
+   "chars_per_min": 241,
+   "start_s": 524.24
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/030.wav",
+   "source_sha256": "733ff12f9ef3919b356fae8a188d6cfcfec2e94445112f9183561b44f5d0232e",
+   "speech_seconds": 10.8,
+   "chars_per_min": 239,
+   "start_s": 543.5
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/031.wav",
+   "source_sha256": "43ca06af00f39ba672630a7d7227e35b16d9b1e490cad11dd520007aa3672ec9",
+   "speech_seconds": 11.24,
+   "chars_per_min": 219,
+   "start_s": 556.5
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/032.wav",
+   "source_sha256": "bdd083dd3c9557a98e71be215ef16243dd6e9b236968a9027c1b7dd55debcafb",
+   "speech_seconds": 11.68,
+   "chars_per_min": 216,
+   "start_s": 569.94
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/033.wav",
+   "source_sha256": "d4a6b13e0aa0a3bc551f7e7c3ee8cbd85b387e6defe198f27e4c768bc9894316",
+   "speech_seconds": 10.0,
+   "chars_per_min": 240,
+   "start_s": 585.37
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/034.wav",
+   "source_sha256": "9c589b0e41b7b7234f51e8aee1c541be3e135d90e7fd3c8edd43d7efb8fc6b7c",
+   "speech_seconds": 11.18,
+   "chars_per_min": 231,
+   "start_s": 599.12
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/035.wav",
+   "source_sha256": "e59e2d53ae05facba6b8b217c6e8dfacf1ed2110d74f493712cb2aa453d789cf",
+   "speech_seconds": 15.72,
+   "chars_per_min": 233,
+   "start_s": 614.05
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/036.wav",
+   "source_sha256": "379faca5231ca8db77c3521b2d7564efb10e8a98c1fab858f97e525016f416e9",
+   "speech_seconds": 11.18,
+   "chars_per_min": 220,
+   "start_s": 633.52
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/037.wav",
+   "source_sha256": "ce1c28657cff225264e6b9bf42b385a7a6c86e8f6a46f98d9399f1ca0a7bb5b9",
+   "speech_seconds": 10.08,
+   "chars_per_min": 226,
+   "start_s": 648.45
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/038.wav",
+   "source_sha256": "735671cddc25b243ec1a4621c49f84eacc0f95f1a003a82a4c5f6c76eb106252",
+   "speech_seconds": 13.86,
+   "chars_per_min": 238,
+   "start_s": 662.28
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/039.wav",
+   "source_sha256": "77c74d328a134dd431d9f76d6175e19e1eb28634e96443a776aa0c974abf3d77",
+   "speech_seconds": 16.38,
+   "chars_per_min": 220,
+   "start_s": 679.89
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/040.wav",
+   "source_sha256": "1ec2b52208041f301917759fd576750caa8fec2f918def8d777797ea591b975d",
+   "speech_seconds": 11.38,
+   "chars_per_min": 227,
+   "start_s": 700.02
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/041.wav",
+   "source_sha256": "870497ccba5a2d6fae945d66d0308c5ccf096b463172e7b4be120b27acf33966",
+   "speech_seconds": 12.72,
+   "chars_per_min": 236,
+   "start_s": 715.15
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/042.wav",
+   "source_sha256": "9a5b2dd94dc8b94611a9e66a61663f05957edf9e8b128062d5684f00f440b4c7",
+   "speech_seconds": 11.56,
+   "chars_per_min": 218,
+   "start_s": 731.62
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/043.wav",
+   "source_sha256": "b240ba91531f6698dab008ad839ac72c74c0ceb165e7293179eed294a69ca0a2",
+   "speech_seconds": 12.04,
+   "chars_per_min": 214,
+   "start_s": 746.93
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/044.wav",
+   "source_sha256": "8a758de5270559665f30b019bdc52c3dbb2da65812a24253b22df13cd57d4836",
+   "speech_seconds": 11.5,
+   "chars_per_min": 224,
+   "start_s": 762.72
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-scifi-15/甜妹音/segments/045.wav",
+   "source_sha256": "3d9fa164f2bed60091d84ed2692595e2079dcad833c43cd1ac60995837c5ef83",
+   "speech_seconds": 0.72,
+   "chars_per_min": 167,
+   "start_s": 777.97
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}
