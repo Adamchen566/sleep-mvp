@@ -1,0 +1,2025 @@
+{
+ "content_id": "dialogue-life-librarian-canal-01",
+ "voice": "甜妹音+老奶奶音",
+ "script_sha256": "346f8df7d39f60b841056071a7a71e1658c543443737f7d600d1c7d8636cd294",
+ "segments_total": 201,
+ "segments_missing": [],
+ "duration_seconds": 2794.3,
+ "duration_minutes": 46.57,
+ "speech_seconds": 2529.6,
+ "median_chars_per_min": 148,
+ "part_median_chars_per_min": {
+  "fade/主持/tender": 224,
+  "fade/嘉宾/fade": 118,
+  "body/主持/curious": 260,
+  "intro/主持/tender": 227,
+  "body/嘉宾/chat": 140,
+  "intro/主持/plain": 256,
+  "intro/主持/hook": 257,
+  "fade/主持/fade": 259,
+  "intro/主持/chat": 284,
+  "body/主持/chat": 258,
+  "intro/嘉宾/chat": 139,
+  "body/嘉宾/reveal": 134,
+  "body/嘉宾/curious": 145,
+  "body/嘉宾/tender": 132
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -5.7,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 10.6,
+  "true_peak_dbtp": -6.7
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/master/dialogue-life-librarian-canal-01-甜妹音+老奶奶音.wav",
+  "sha256": "8a9b87b8910eacd1b882a6f2f6f2368ba9978ff66bf2b68515580ca06634be67"
+ },
+ "distribution": {
+  "path": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/master/dialogue-life-librarian-canal-01-甜妹音+老奶奶音.mp3",
+  "sha256": "b952c10d8cc02ce0dc87258c30658a937f4c9adc353186fb98dec250221f00cd",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [
+  {
+   "id": "013",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/013.wav",
+   "source_sha256": "17c5fc2b9d092047ab9e773b5d85418e72ae3ef7802ea30ed559b80016cac158",
+   "speech_seconds": 8.68,
+   "chars_per_min": 180,
+   "speaker": "嘉宾",
+   "start_s": 149.06,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 140
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/035.wav",
+   "source_sha256": "7ff72969c8aa0d7e9f54f6f12c1e8782ba130be2a17eef2c2ba3cc9242f6900f",
+   "speech_seconds": 7.6,
+   "chars_per_min": 189,
+   "speaker": "嘉宾",
+   "start_s": 462.72,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 145
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/036.wav",
+   "source_sha256": "05b4755148340b8245a483e2ea8481fe495e4a111c77118e16719bd43e50c28d",
+   "speech_seconds": 2.04,
+   "chars_per_min": 353,
+   "speaker": "主持",
+   "start_s": 471.22,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 258
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/068.wav",
+   "source_sha256": "03f63df126bb3a8eb92032e8c388a7a0a1ce0e173473ccbc3fe1edae7085cd97",
+   "speech_seconds": 7.2,
+   "chars_per_min": 200,
+   "speaker": "嘉宾",
+   "start_s": 954.76,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 145
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/085.wav",
+   "source_sha256": "d7eb75c099c71450c17e07c572223e28615489c67c46e9ab0794580118735492",
+   "speech_seconds": 12.72,
+   "chars_per_min": 179,
+   "speaker": "嘉宾",
+   "start_s": 1175.9,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 140
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/133.wav",
+   "source_sha256": "21e2426edea79bc798e6f75b85fdacd76108d915401f9f57ff2c70c541c90a62",
+   "speech_seconds": 16.84,
+   "chars_per_min": 100,
+   "speaker": "嘉宾",
+   "start_s": 1854.1,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 140
+  },
+  {
+   "id": "183",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/183.wav",
+   "source_sha256": "1d6c5d580e5d0715da08c06909ee9c78b75c5be5a8d3f8cac323a88ec92caa86",
+   "speech_seconds": 27.92,
+   "chars_per_min": 45,
+   "speaker": "嘉宾",
+   "start_s": 2556.31,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 118
+  },
+  {
+   "id": "186",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/186.wav",
+   "source_sha256": "ab2553c7e66440a55bcb3e9ae003a113758a7d19ff394f0e48643ac32de3c816",
+   "speech_seconds": 13.56,
+   "chars_per_min": 84,
+   "speaker": "嘉宾",
+   "start_s": 2625.1,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 118
+  },
+  {
+   "id": "187",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/187.wav",
+   "source_sha256": "251a7ece7ebd0f69cb50fd09a067acd375ae6704b1b2960ac8f9f4f5b9d24e5e",
+   "speech_seconds": 9.1,
+   "chars_per_min": 165,
+   "speaker": "嘉宾",
+   "start_s": 2642.41,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 118
+  }
+ ],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/001.wav",
+   "source_sha256": "3cfcb688407aea879ec652b613816bdbb9e42e8cd797d6eea0bec53d570ff981",
+   "speech_seconds": 7.46,
+   "chars_per_min": 257,
+   "speaker": "主持",
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/002.wav",
+   "source_sha256": "adadcef32e8a0e74711b832ead9ec225180b8d7683f52f52d81e2b047f44d3ea",
+   "speech_seconds": 8.44,
+   "chars_per_min": 256,
+   "speaker": "主持",
+   "start_s": 10.36
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/003.wav",
+   "source_sha256": "842025e99f35932975f0f28ad0d9b5f9b7e1cc376604ca284568a06232980586",
+   "speech_seconds": 14.1,
+   "chars_per_min": 255,
+   "speaker": "主持",
+   "start_s": 19.8
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/004.wav",
+   "source_sha256": "1727db427daf40d927c0ef944dd0f2714bd2943f6b842ef8f77e06209061dcf9",
+   "speech_seconds": 10.32,
+   "chars_per_min": 227,
+   "speaker": "主持",
+   "start_s": 34.9
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/005.wav",
+   "source_sha256": "6d23f66bc6f9118cb08dead392e176c995f98129bbe6a55a4b270fb5523e80f4",
+   "speech_seconds": 1.52,
+   "chars_per_min": 237,
+   "speaker": "主持",
+   "start_s": 46.52
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/006.wav",
+   "source_sha256": "676eb98abc154d7281728496c36cb034aeaf567b269a1f8b305305f7bc7fdcdc",
+   "speech_seconds": 12.92,
+   "chars_per_min": 139,
+   "speaker": "嘉宾",
+   "start_s": 48.94
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/007.wav",
+   "source_sha256": "def2f196295e969faa4c2f5d31f537f3c55fc075bf3130d04a671f9156fcf7ad",
+   "speech_seconds": 3.26,
+   "chars_per_min": 313,
+   "speaker": "主持",
+   "start_s": 62.76
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/008.wav",
+   "source_sha256": "5abdacc7407a7aa17b8c8d499b534309ed1fa3169634ee46103c875c77c94d72",
+   "speech_seconds": 6.28,
+   "chars_per_min": 248,
+   "speaker": "主持",
+   "start_s": 67.82
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/009.wav",
+   "source_sha256": "13aca66108fb7f023963e457cfc12dd9aa2bd1bd2ae375d082b0a4060569fbd2",
+   "speech_seconds": 7.52,
+   "chars_per_min": 112,
+   "speaker": "嘉宾",
+   "start_s": 75.0
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/010.wav",
+   "source_sha256": "6afe1b126bfb55904d2187fc6f6ac99fae82651b7224275bbb57823453738aa9",
+   "speech_seconds": 20.42,
+   "chars_per_min": 132,
+   "speaker": "嘉宾",
+   "start_s": 83.52
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/011.wav",
+   "source_sha256": "70f4eb9b9d0719e5c3e6f96622abc98eeca5a9fcfae4c0b8e4c8129936609717",
+   "speech_seconds": 20.46,
+   "chars_per_min": 167,
+   "speaker": "嘉宾",
+   "start_s": 104.94
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/012.wav",
+   "source_sha256": "96921f635d75db754e0a32b5cec4d1634d8d815f2f4a117a0f907b9a151ef7b5",
+   "speech_seconds": 21.66,
+   "chars_per_min": 122,
+   "speaker": "嘉宾",
+   "start_s": 126.4
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/013.wav",
+   "source_sha256": "17c5fc2b9d092047ab9e773b5d85418e72ae3ef7802ea30ed559b80016cac158",
+   "speech_seconds": 8.68,
+   "chars_per_min": 180,
+   "speaker": "嘉宾",
+   "start_s": 149.06,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 140
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/014.wav",
+   "source_sha256": "7eb176af04863ba4327647f42fc86f515004a6658af0ed23f73a4292cacdd9d8",
+   "speech_seconds": 1.3,
+   "chars_per_min": 369,
+   "speaker": "主持",
+   "start_s": 158.64
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/015.wav",
+   "source_sha256": "e90780e7f080cba11a198997379098e68ce7ef955aa5607302e618186c42f130",
+   "speech_seconds": 26.84,
+   "chars_per_min": 134,
+   "speaker": "嘉宾",
+   "start_s": 160.84
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/016.wav",
+   "source_sha256": "f5dcb6f3ed873e32309bb8f2a6ec52aa26633b6a809648a9a31695755739eb13",
+   "speech_seconds": 16.52,
+   "chars_per_min": 160,
+   "speaker": "嘉宾",
+   "start_s": 188.78
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/017.wav",
+   "source_sha256": "b3a9c244bf9d10dead2d2438a529f6f0ccb17403b4f08fb08996a96a55553254",
+   "speech_seconds": 3.02,
+   "chars_per_min": 278,
+   "speaker": "主持",
+   "start_s": 206.2
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/018.wav",
+   "source_sha256": "33a946c3262302ea4479cf1742df4398138ce43ad2d4bf08ca238d8ac202fd71",
+   "speech_seconds": 15.82,
+   "chars_per_min": 167,
+   "speaker": "嘉宾",
+   "start_s": 210.12
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/019.wav",
+   "source_sha256": "3af01d8bcd44af574f456d30e9101ac40dee6b0b31a625049bc1c7a231716951",
+   "speech_seconds": 27.82,
+   "chars_per_min": 116,
+   "speaker": "嘉宾",
+   "start_s": 226.94
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/020.wav",
+   "source_sha256": "33730c4a0c1c1c2cf9e1c1d714d44d7d0f1d5e2f856dbb255358fc789a66823f",
+   "speech_seconds": 15.3,
+   "chars_per_min": 141,
+   "speaker": "嘉宾",
+   "start_s": 255.86
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/021.wav",
+   "source_sha256": "3471e5081e388c5d28a2e0a7f910f3842f3de519f3fbb6422725b780bd79da08",
+   "speech_seconds": 1.0,
+   "chars_per_min": 300,
+   "speaker": "主持",
+   "start_s": 272.06
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/022.wav",
+   "source_sha256": "9a867edb2ef2f673dc0afd77267535be493d1b4bd64dc99f54be2d8ee010cb98",
+   "speech_seconds": 19.42,
+   "chars_per_min": 127,
+   "speaker": "嘉宾",
+   "start_s": 273.96
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/023.wav",
+   "source_sha256": "0550f7882d132314d7bc2bfea6dfcff78c9d8a47060bf76571ae55a5c5e04dc6",
+   "speech_seconds": 26.44,
+   "chars_per_min": 150,
+   "speaker": "嘉宾",
+   "start_s": 294.38
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/024.wav",
+   "source_sha256": "d30aec8f83cf428b6751d99f9e405ed7dce76c7ad82a610ad240e968b6a375c9",
+   "speech_seconds": 10.3,
+   "chars_per_min": 140,
+   "speaker": "嘉宾",
+   "start_s": 321.82
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/025.wav",
+   "source_sha256": "4bcb408fe55adc15861fa55f2b73afec021cbc15042bd4f9670738cc635d1d51",
+   "speech_seconds": 1.78,
+   "chars_per_min": 303,
+   "speaker": "主持",
+   "start_s": 333.02
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/026.wav",
+   "source_sha256": "e2498d0f605ff001d6a5db7ea2807d9a4c00c0f7a47a5ac8333519f39466c175",
+   "speech_seconds": 19.28,
+   "chars_per_min": 156,
+   "speaker": "嘉宾",
+   "start_s": 335.7
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/027.wav",
+   "source_sha256": "8ce69460d310ec05eba02a6c4a7cb2853108ee83332bb09863f5739607b37aa7",
+   "speech_seconds": 11.58,
+   "chars_per_min": 161,
+   "speaker": "嘉宾",
+   "start_s": 355.98
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/028.wav",
+   "source_sha256": "a75938edcf772696db39586bef496185d440243419b4a3fa746f16e15c098cdd",
+   "speech_seconds": 6.26,
+   "chars_per_min": 173,
+   "speaker": "嘉宾",
+   "start_s": 368.56
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/029.wav",
+   "source_sha256": "b679507202343fd9ab40a8c1f893abeef7bad5be009e019f64c01f3c89aaf928",
+   "speech_seconds": 1.76,
+   "chars_per_min": 341,
+   "speaker": "主持",
+   "start_s": 375.72
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/030.wav",
+   "source_sha256": "61d7f1f6425b5716f024662716eee29d6868d7e08d78ef4ef9566eef3057af16",
+   "speech_seconds": 6.42,
+   "chars_per_min": 159,
+   "speaker": "嘉宾",
+   "start_s": 378.38
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/031.wav",
+   "source_sha256": "39a95b982df0b19570816ef973213e3ac3d5841e9ead14fa029d36e3ea2e225c",
+   "speech_seconds": 5.02,
+   "chars_per_min": 251,
+   "speaker": "主持",
+   "start_s": 385.7
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/032.wav",
+   "source_sha256": "96aace162ed5daa01dffa1c49659ed9f43e7d05401458beab32bd9442a4e9235",
+   "speech_seconds": 11.8,
+   "chars_per_min": 127,
+   "speaker": "嘉宾",
+   "start_s": 391.62
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/033.wav",
+   "source_sha256": "cd6c4744bd25e211e401b7ae8fc0acd8ac5a50943b5fe424b304053941b41edb",
+   "speech_seconds": 32.6,
+   "chars_per_min": 136,
+   "speaker": "嘉宾",
+   "start_s": 404.42
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/034.wav",
+   "source_sha256": "25aeaee0672f6c11de266e38414ff7a17199def5c3a90e9a2d8da0da92476627",
+   "speech_seconds": 23.7,
+   "chars_per_min": 147,
+   "speaker": "嘉宾",
+   "start_s": 438.02
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/035.wav",
+   "source_sha256": "7ff72969c8aa0d7e9f54f6f12c1e8782ba130be2a17eef2c2ba3cc9242f6900f",
+   "speech_seconds": 7.6,
+   "chars_per_min": 189,
+   "speaker": "嘉宾",
+   "start_s": 462.72,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 145
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/036.wav",
+   "source_sha256": "05b4755148340b8245a483e2ea8481fe495e4a111c77118e16719bd43e50c28d",
+   "speech_seconds": 2.04,
+   "chars_per_min": 353,
+   "speaker": "主持",
+   "start_s": 471.22,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 258
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/037.wav",
+   "source_sha256": "e4805d7f77f33c0a88969ffd7afcbff36aa21cee2b940786d25070a0dcf3f027",
+   "speech_seconds": 15.12,
+   "chars_per_min": 139,
+   "speaker": "嘉宾",
+   "start_s": 474.16
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/038.wav",
+   "source_sha256": "edfda9bc061e262d5f2ef278a00b3d869affd9816b6eb094247233941150310d",
+   "speech_seconds": 2.76,
+   "chars_per_min": 261,
+   "speaker": "主持",
+   "start_s": 490.18
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/039.wav",
+   "source_sha256": "8a1cc41ee26dcdceaad379e931cec41c7385c0c50e0bb55d25c19964bc5c19bc",
+   "speech_seconds": 20.08,
+   "chars_per_min": 125,
+   "speaker": "嘉宾",
+   "start_s": 493.84
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/040.wav",
+   "source_sha256": "611c7ac609868d7a1bed3f0dc86b20b90aac40aad797924967daa6fba3f3bd1b",
+   "speech_seconds": 15.94,
+   "chars_per_min": 139,
+   "speaker": "嘉宾",
+   "start_s": 514.92
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/041.wav",
+   "source_sha256": "a2aa3614b401c177caa3f00f2ee9ab973a0718fd2496e8988e8f2d9eb5cd922f",
+   "speech_seconds": 15.26,
+   "chars_per_min": 145,
+   "speaker": "嘉宾",
+   "start_s": 531.86
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/042.wav",
+   "source_sha256": "2acabc1b40974fe88ab1bb2f3b3de5ae333bc964528c5670fca4c0ccccb3894a",
+   "speech_seconds": 13.16,
+   "chars_per_min": 132,
+   "speaker": "嘉宾",
+   "start_s": 548.12
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/043.wav",
+   "source_sha256": "7e321b028ffe07626b45d1e4b7fa349fcce3747d63be01a4e3a8aeb5f620963c",
+   "speech_seconds": 7.36,
+   "chars_per_min": 253,
+   "speaker": "主持",
+   "start_s": 562.18
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/044.wav",
+   "source_sha256": "651a1e8e79d9e353db1efd286dbc1fcc395c5f2125edfbd8111068982a600671",
+   "speech_seconds": 5.28,
+   "chars_per_min": 227,
+   "speaker": "主持",
+   "start_s": 570.54
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/045.wav",
+   "source_sha256": "c407d0f6ba7d74db14be49b61f8d04570e3dfba45fa30d489521006500f59ab5",
+   "speech_seconds": 21.16,
+   "chars_per_min": 145,
+   "speaker": "嘉宾",
+   "start_s": 576.72
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/046.wav",
+   "source_sha256": "d30ccf815001bfa1b69b6e08622c0dd8b45748858f74747ff056a42120a49760",
+   "speech_seconds": 6.42,
+   "chars_per_min": 112,
+   "speaker": "嘉宾",
+   "start_s": 598.88
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/047.wav",
+   "source_sha256": "793cefa54993fc655628e5bb00b206c1c11df8267f7b2919945e120097f7e3a1",
+   "speech_seconds": 3.1,
+   "chars_per_min": 252,
+   "speaker": "主持",
+   "start_s": 606.2
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/048.wav",
+   "source_sha256": "817ff843c71ad026fb794e8e6af5d9af5dc7518ec7e898da0990f2ffb0df598c",
+   "speech_seconds": 21.84,
+   "chars_per_min": 148,
+   "speaker": "嘉宾",
+   "start_s": 610.2
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/049.wav",
+   "source_sha256": "4d17df29b1d11b3a05b4cac86439474393af30a3a87509ebddf17453110aaa9f",
+   "speech_seconds": 29.5,
+   "chars_per_min": 140,
+   "speaker": "嘉宾",
+   "start_s": 633.04
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/050.wav",
+   "source_sha256": "6d60f703a70a2cfd1bb18b68fd61a24df1d9f0a39fd5db5ec8aa05030dc61ff1",
+   "speech_seconds": 2.24,
+   "chars_per_min": 268,
+   "speaker": "主持",
+   "start_s": 663.44
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/051.wav",
+   "source_sha256": "fb60846a9b80eb2068cf082c41f1ff1e3ccaa69afb0744f6c4a7761a7d7814cb",
+   "speech_seconds": 12.78,
+   "chars_per_min": 160,
+   "speaker": "嘉宾",
+   "start_s": 666.58
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/052.wav",
+   "source_sha256": "a47921e00d71c2a0f12f48d043d1a6bf2b95a0b8df21dfbd54d50b9186af519b",
+   "speech_seconds": 33.8,
+   "chars_per_min": 138,
+   "speaker": "嘉宾",
+   "start_s": 680.36
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/053.wav",
+   "source_sha256": "dfce9705054879f830e3b07387e2d4c4407618618de14722e61974451ef5af5b",
+   "speech_seconds": 19.2,
+   "chars_per_min": 159,
+   "speaker": "嘉宾",
+   "start_s": 715.16
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/054.wav",
+   "source_sha256": "d8c226ed7a8ec97b348ffa70de90f23eb2b771e99cf1c60b09104f9e43c9dd08",
+   "speech_seconds": 3.22,
+   "chars_per_min": 224,
+   "speaker": "主持",
+   "start_s": 735.26
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/055.wav",
+   "source_sha256": "494455205b98ed7b80b0e9c4bb8e47d0c4c8f7713150e33d0bc2e03e02f9c78d",
+   "speech_seconds": 17.68,
+   "chars_per_min": 143,
+   "speaker": "嘉宾",
+   "start_s": 739.38
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/056.wav",
+   "source_sha256": "b5ec13262938108182badb744785962f58456c7e2c6822547c04b510b8731d0d",
+   "speech_seconds": 22.76,
+   "chars_per_min": 132,
+   "speaker": "嘉宾",
+   "start_s": 758.06
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/057.wav",
+   "source_sha256": "7b73ab9f8d18c2612827d23c31da6854289d58c1f93e85c1b24b917007fb65e9",
+   "speech_seconds": 2.86,
+   "chars_per_min": 231,
+   "speaker": "主持",
+   "start_s": 781.72
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/058.wav",
+   "source_sha256": "9bea13a5a97104e7c1d64ab1cb44e41cae0df510d4209daa782ce8024c954463",
+   "speech_seconds": 16.04,
+   "chars_per_min": 165,
+   "speaker": "嘉宾",
+   "start_s": 785.48
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/059.wav",
+   "source_sha256": "e6d9c24891fc6b6c3b02366dac65afaefe66141733bc248ed59744a0c4100d7d",
+   "speech_seconds": 28.7,
+   "chars_per_min": 155,
+   "speaker": "嘉宾",
+   "start_s": 802.52
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/060.wav",
+   "source_sha256": "d49efd8f8ac721f83f2b75871c2eb3a255b4b1ebee4e5c6e6cc54bfbb1df65f8",
+   "speech_seconds": 15.88,
+   "chars_per_min": 170,
+   "speaker": "嘉宾",
+   "start_s": 832.22
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/061.wav",
+   "source_sha256": "71bbbc2c93377dbba03b672d888443ecc8cec70ff211293f0cc1386884b54995",
+   "speech_seconds": 1.36,
+   "chars_per_min": 265,
+   "speaker": "主持",
+   "start_s": 849.0
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/062.wav",
+   "source_sha256": "d1daeadccaf6527e7ccd6363042b24a2dcbab6db011025e9f5cbc6ea937a8934",
+   "speech_seconds": 16.66,
+   "chars_per_min": 133,
+   "speaker": "嘉宾",
+   "start_s": 851.26
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/063.wav",
+   "source_sha256": "338aa0f1ff36b131f5ec35e91773b590941ffb6400a4b4fc94edc1cc3eba87d7",
+   "speech_seconds": 4.22,
+   "chars_per_min": 256,
+   "speaker": "主持",
+   "start_s": 868.82
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/064.wav",
+   "source_sha256": "7299d2417fe1f6f1fc17aafdcec6144b487829a288fbab5334a4b510d32ca3bb",
+   "speech_seconds": 4.1,
+   "chars_per_min": 117,
+   "speaker": "嘉宾",
+   "start_s": 873.94
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/065.wav",
+   "source_sha256": "1a0ac743ef672274a7096f7832c82692cff89010967ccffa995ef5cff4457ed4",
+   "speech_seconds": 29.54,
+   "chars_per_min": 126,
+   "speaker": "嘉宾",
+   "start_s": 878.84
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/066.wav",
+   "source_sha256": "11d47ceaf7a8546715bc18c769877f42e7a90e2db1f31bfb8f97f4e25d2fdcd3",
+   "speech_seconds": 13.56,
+   "chars_per_min": 168,
+   "speaker": "嘉宾",
+   "start_s": 909.38
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/067.wav",
+   "source_sha256": "b38fea1eb3c43ed4b92105d739963410fff4961d2e0b8a47b95579a034ed435e",
+   "speech_seconds": 29.52,
+   "chars_per_min": 128,
+   "speaker": "嘉宾",
+   "start_s": 923.94
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/068.wav",
+   "source_sha256": "03f63df126bb3a8eb92032e8c388a7a0a1ce0e173473ccbc3fe1edae7085cd97",
+   "speech_seconds": 7.2,
+   "chars_per_min": 200,
+   "speaker": "嘉宾",
+   "start_s": 954.76,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 145
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/069.wav",
+   "source_sha256": "0e62e8027dc0193f3b3e5878d87240b8d9b7b8f27415a4a4a21932787ed7f6a4",
+   "speech_seconds": 1.1,
+   "chars_per_min": 218,
+   "speaker": "主持",
+   "start_s": 962.86
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/070.wav",
+   "source_sha256": "a31bf190cd12f0f3d09f825c587dc4c680e265c457a9412f9e0d58410d9c5427",
+   "speech_seconds": 13.02,
+   "chars_per_min": 138,
+   "speaker": "嘉宾",
+   "start_s": 964.86
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/071.wav",
+   "source_sha256": "ed5163634674743a599de81f660bfe9f663a4b843e9b41705e00bb32bd52a80b",
+   "speech_seconds": 15.04,
+   "chars_per_min": 160,
+   "speaker": "嘉宾",
+   "start_s": 978.88
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/072.wav",
+   "source_sha256": "69c1321bba0d9728d336d03da038c1992ed906f5fa7365d793f252a1f73c1320",
+   "speech_seconds": 11.24,
+   "chars_per_min": 165,
+   "speaker": "嘉宾",
+   "start_s": 994.92
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/073.wav",
+   "source_sha256": "b841a7e2d9a0d2a5ed0abaf9a41334684573d1722000aebb546de1d727de00a5",
+   "speech_seconds": 19.34,
+   "chars_per_min": 133,
+   "speaker": "嘉宾",
+   "start_s": 1007.16
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/074.wav",
+   "source_sha256": "c9315147c5a743de0b7c26e1cd1e6919c34ca16173180134861f4f730f40628e",
+   "speech_seconds": 2.66,
+   "chars_per_min": 226,
+   "speaker": "主持",
+   "start_s": 1027.4
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/075.wav",
+   "source_sha256": "bb37faffb3b4003ec9d9a0ac3d7f29953353ce7417e43e55c30778ccee9f8f48",
+   "speech_seconds": 8.84,
+   "chars_per_min": 156,
+   "speaker": "嘉宾",
+   "start_s": 1030.96
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/076.wav",
+   "source_sha256": "c19f84cfd9ba32e8a7283e45800bbea6b9c581f01f8362549cd61c242d8e4862",
+   "speech_seconds": 20.0,
+   "chars_per_min": 159,
+   "speaker": "嘉宾",
+   "start_s": 1040.8
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/077.wav",
+   "source_sha256": "a6ac2dcb29b5a243a70c19ab321462a78a41b7535a2634ee30551e6a7f47c671",
+   "speech_seconds": 15.32,
+   "chars_per_min": 133,
+   "speaker": "嘉宾",
+   "start_s": 1061.8
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/078.wav",
+   "source_sha256": "a299444502c4137d64985e60cfc540fccb44a3ef8d19ec0ff6cd8edeb0244cc9",
+   "speech_seconds": 20.46,
+   "chars_per_min": 173,
+   "speaker": "嘉宾",
+   "start_s": 1078.12
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/079.wav",
+   "source_sha256": "f05337c2c24717edef5b78bf152f02b4de3c5fda48cd7efdfb7d4e9d11f978e4",
+   "speech_seconds": 4.48,
+   "chars_per_min": 281,
+   "speaker": "主持",
+   "start_s": 1099.48
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/080.wav",
+   "source_sha256": "2303ceb55ba207a2ee7fbe2402d8e6e6aa1bca6c100b317251f47b08226df5f4",
+   "speech_seconds": 13.76,
+   "chars_per_min": 113,
+   "speaker": "嘉宾",
+   "start_s": 1104.86
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/081.wav",
+   "source_sha256": "12b8a7d2462aa5e3bb54a329367674ea3b4b468c8560ca3e68f7df1e823117bc",
+   "speech_seconds": 19.76,
+   "chars_per_min": 140,
+   "speaker": "嘉宾",
+   "start_s": 1119.62
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/082.wav",
+   "source_sha256": "5be3c2beac877618017ba2b79b2c3373094b84555bb17d6f2be08ee1092e8bd2",
+   "speech_seconds": 27.9,
+   "chars_per_min": 142,
+   "speaker": "嘉宾",
+   "start_s": 1140.38
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/083.wav",
+   "source_sha256": "3fe305f09e488880e5bf164d1c2c0456d0e86b67cb6a63ab011ee2088160c106",
+   "speech_seconds": 3.48,
+   "chars_per_min": 259,
+   "speaker": "主持",
+   "start_s": 1169.18
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/084.wav",
+   "source_sha256": "22361cea2ebcea67de0ccbe11769568b84ae9eb79c6941da4aa9ba43c0aab6f6",
+   "speech_seconds": 1.54,
+   "chars_per_min": 117,
+   "speaker": "嘉宾",
+   "start_s": 1173.56
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/085.wav",
+   "source_sha256": "d7eb75c099c71450c17e07c572223e28615489c67c46e9ab0794580118735492",
+   "speech_seconds": 12.72,
+   "chars_per_min": 179,
+   "speaker": "嘉宾",
+   "start_s": 1175.9,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 140
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/086.wav",
+   "source_sha256": "63b75db2cc3ef81f048e518c4b0917660689fb23eb82ccb0cf78021e7e0ee815",
+   "speech_seconds": 16.06,
+   "chars_per_min": 112,
+   "speaker": "嘉宾",
+   "start_s": 1189.62
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/087.wav",
+   "source_sha256": "2dbb8d67e033f842f608615d9e335b77722cb9f7cbec26924d194bc1c4153cf4",
+   "speech_seconds": 17.88,
+   "chars_per_min": 158,
+   "speaker": "嘉宾",
+   "start_s": 1206.68
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/088.wav",
+   "source_sha256": "04f6bf65bcb4e3f191355b762e6e9752cd82cc3b81738e34311c9a3d4f81273c",
+   "speech_seconds": 21.84,
+   "chars_per_min": 118,
+   "speaker": "嘉宾",
+   "start_s": 1225.56
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/089.wav",
+   "source_sha256": "97fd1637c6fe73fa30ee7557cea19286e231de973d7ce53dcf4d72d4740b6457",
+   "speech_seconds": 4.22,
+   "chars_per_min": 313,
+   "speaker": "主持",
+   "start_s": 1248.3
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/090.wav",
+   "source_sha256": "8ea39f59a867a5d775af328fc6251df8e189775fe769f26da2f014ae8b7fe178",
+   "speech_seconds": 6.3,
+   "chars_per_min": 219,
+   "speaker": "主持",
+   "start_s": 1253.52
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/091.wav",
+   "source_sha256": "c243d8a95eb054432fd775e11351e28192aae6de0f7fac897f30ab753c90bf18",
+   "speech_seconds": 20.02,
+   "chars_per_min": 123,
+   "speaker": "嘉宾",
+   "start_s": 1260.72
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/092.wav",
+   "source_sha256": "85cc45c7d1ab705e4276f460a3a5d73518e275b2965873a056e3681630e918b8",
+   "speech_seconds": 21.44,
+   "chars_per_min": 157,
+   "speaker": "嘉宾",
+   "start_s": 1281.74
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/093.wav",
+   "source_sha256": "34576b7519bd64f6effa6b99a02db1c4f85d7891ae08fb97210fd08211ae067e",
+   "speech_seconds": 1.24,
+   "chars_per_min": 290,
+   "speaker": "主持",
+   "start_s": 1304.08
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/094.wav",
+   "source_sha256": "7bd4cd9d3073cd8f4267cf3265882881a6d6adca33e7f61d58fc87b63ea4c03f",
+   "speech_seconds": 10.42,
+   "chars_per_min": 144,
+   "speaker": "嘉宾",
+   "start_s": 1306.22
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/095.wav",
+   "source_sha256": "eb195dbb0a9cc55840281dcb1ec9e9ef4737968fa5fcc629754af1211717bfb7",
+   "speech_seconds": 14.02,
+   "chars_per_min": 124,
+   "speaker": "嘉宾",
+   "start_s": 1317.64
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/096.wav",
+   "source_sha256": "5430732e72099e80235e616beefbb279742aed95ae4812b7312022298c24c2b9",
+   "speech_seconds": 9.9,
+   "chars_per_min": 158,
+   "speaker": "嘉宾",
+   "start_s": 1332.66
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/097.wav",
+   "source_sha256": "7b7d27acfc8580568a02faa1d4f4107a81ab62876b66a4c3fe2336ab45fb77a0",
+   "speech_seconds": 3.02,
+   "chars_per_min": 219,
+   "speaker": "主持",
+   "start_s": 1343.46
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/098.wav",
+   "source_sha256": "fc124b13ba4c5858caefc2110854e102b7c492333b782c157bce77233c47159e",
+   "speech_seconds": 15.5,
+   "chars_per_min": 135,
+   "speaker": "嘉宾",
+   "start_s": 1347.38
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/099.wav",
+   "source_sha256": "8e1dab557d36d7ea0703c3f682fdce84671a42ed00ad0b27d57e46bd84a45558",
+   "speech_seconds": 21.82,
+   "chars_per_min": 132,
+   "speaker": "嘉宾",
+   "start_s": 1363.88
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/100.wav",
+   "source_sha256": "b0d5a9c23a675638c42718ae3f39c0de6e7d5926aee51402c130dacbbae04123",
+   "speech_seconds": 16.88,
+   "chars_per_min": 135,
+   "speaker": "嘉宾",
+   "start_s": 1386.7
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/101.wav",
+   "source_sha256": "5ffe8a4f361373c407d2da085b5cc2396b2e5a199e008809a12766f27572ad5e",
+   "speech_seconds": 3.72,
+   "chars_per_min": 290,
+   "speaker": "主持",
+   "start_s": 1404.48
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/102.wav",
+   "source_sha256": "7ea012aa013f372c06e7a78918b901ecb91f12bda07c9355b46e28971a813e72",
+   "speech_seconds": 14.14,
+   "chars_per_min": 165,
+   "speaker": "嘉宾",
+   "start_s": 1409.1
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/103.wav",
+   "source_sha256": "5013712c463591bd587f84ed878c7f129cccf0fba2f75cf4dd7a75aa82d83baf",
+   "speech_seconds": 32.0,
+   "chars_per_min": 163,
+   "speaker": "嘉宾",
+   "start_s": 1424.24
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/104.wav",
+   "source_sha256": "d48810bbe61142f37c141d4590d97a8b5c27f260d83a68c96b9c2b54d243dcb5",
+   "speech_seconds": 13.56,
+   "chars_per_min": 128,
+   "speaker": "嘉宾",
+   "start_s": 1457.24
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/105.wav",
+   "source_sha256": "0d3e3ab91cf69fd79c1ab81073222ef478da96dfe79bde6f7cf02dd1618573ba",
+   "speech_seconds": 3.54,
+   "chars_per_min": 237,
+   "speaker": "主持",
+   "start_s": 1471.7
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/106.wav",
+   "source_sha256": "dfdcdcb9db83ace1f5082acd7cdd98376f9ab9c288c364551f7465eaf041eac8",
+   "speech_seconds": 2.2,
+   "chars_per_min": 109,
+   "speaker": "嘉宾",
+   "start_s": 1476.14
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/107.wav",
+   "source_sha256": "dde5d9c3cece902e7adbc4ca12edd138b9a98c0d05f948a33d1001680b47dbf1",
+   "speech_seconds": 29.18,
+   "chars_per_min": 132,
+   "speaker": "嘉宾",
+   "start_s": 1479.14
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/108.wav",
+   "source_sha256": "8018e9e5e8b1881c224a61d28f8166b7641dfc129ea9d4aa0c1ba43f93454c47",
+   "speech_seconds": 8.36,
+   "chars_per_min": 129,
+   "speaker": "嘉宾",
+   "start_s": 1509.32
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/109.wav",
+   "source_sha256": "2191bcf51db1494913667bea58500c2dfe3ee6c5b7214ba3d0b0065b24ed774d",
+   "speech_seconds": 9.44,
+   "chars_per_min": 140,
+   "speaker": "嘉宾",
+   "start_s": 1518.78
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/110.wav",
+   "source_sha256": "40c1f155e3e766f13f7fb62ac2856416587211a01ba121d9a966b6c1404fbd34",
+   "speech_seconds": 2.22,
+   "chars_per_min": 270,
+   "speaker": "主持",
+   "start_s": 1529.12
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/111.wav",
+   "source_sha256": "1287eb81b1e5c7237a337119d542c43f18145b78e440138bdbd4e184fd1d5825",
+   "speech_seconds": 11.96,
+   "chars_per_min": 120,
+   "speaker": "嘉宾",
+   "start_s": 1532.24
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/112.wav",
+   "source_sha256": "0e646514f388e59735087ac306d00037beb6cb93668cd9ccb94b5b74db546439",
+   "speech_seconds": 8.6,
+   "chars_per_min": 126,
+   "speaker": "嘉宾",
+   "start_s": 1545.2
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/113.wav",
+   "source_sha256": "9f69097d9f41cba004d0c6d0d6d777225cdd5b8053298fb33716150110530e07",
+   "speech_seconds": 0.98,
+   "chars_per_min": 245,
+   "speaker": "主持",
+   "start_s": 1554.7
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/114.wav",
+   "source_sha256": "6ce1637ea9071bbc903e13c3ba3339fc6e1bfcd3d07fc82fa085035d3e94ebc5",
+   "speech_seconds": 13.54,
+   "chars_per_min": 151,
+   "speaker": "嘉宾",
+   "start_s": 1556.58
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/115.wav",
+   "source_sha256": "4b1745654d183dbf4bc1b51895f8b1cf17757efc8029287c6e5494f7a120f8c5",
+   "speech_seconds": 31.28,
+   "chars_per_min": 136,
+   "speaker": "嘉宾",
+   "start_s": 1571.12
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/116.wav",
+   "source_sha256": "c61d209d8432171b09f26f98e9925b3cb4220655fd1d7f222a070ad9a6ab3109",
+   "speech_seconds": 15.44,
+   "chars_per_min": 136,
+   "speaker": "嘉宾",
+   "start_s": 1603.4
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/117.wav",
+   "source_sha256": "1ff90baa28916a66ac039b05cf33b0216827a42ab43b2b22aeacbb362d607f47",
+   "speech_seconds": 2.94,
+   "chars_per_min": 265,
+   "speaker": "主持",
+   "start_s": 1619.74
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/118.wav",
+   "source_sha256": "a6a4c4a42ba001796eff47c8af2388613abb6387d62e3885291431b71f305e48",
+   "speech_seconds": 9.0,
+   "chars_per_min": 153,
+   "speaker": "嘉宾",
+   "start_s": 1623.58
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/119.wav",
+   "source_sha256": "416fb4dd9aae1f48850856f5a73ae72a0b0cb0aa27c768926b88d9eb619e722a",
+   "speech_seconds": 4.52,
+   "chars_per_min": 239,
+   "speaker": "主持",
+   "start_s": 1633.48
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/120.wav",
+   "source_sha256": "1f4c00d112b042f1218c329b94af138a29b8429f10a71d2334d1f428c695250e",
+   "speech_seconds": 18.98,
+   "chars_per_min": 123,
+   "speaker": "嘉宾",
+   "start_s": 1638.9
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/121.wav",
+   "source_sha256": "d40d1df13392226084b0f2d8877c92f87a1a2b6a940ed2e44988b4a04c335c5b",
+   "speech_seconds": 22.58,
+   "chars_per_min": 151,
+   "speaker": "嘉宾",
+   "start_s": 1658.88
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/122.wav",
+   "source_sha256": "f65922f7afb4eac0e5a4005ac0391fd43eb742ba41588ef944ddc3962862cfe2",
+   "speech_seconds": 18.46,
+   "chars_per_min": 133,
+   "speaker": "嘉宾",
+   "start_s": 1682.46
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/123.wav",
+   "source_sha256": "413cb7277b3919a1022aca9c7fe7d58d90b2a963adc3757afa25734a0f0e6a96",
+   "speech_seconds": 3.78,
+   "chars_per_min": 317,
+   "speaker": "主持",
+   "start_s": 1701.82
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/124.wav",
+   "source_sha256": "8e627ce5584e12f59779d9bfbc4b6f59f2970a7ee46ece29122513e8d1d0eca6",
+   "speech_seconds": 1.48,
+   "chars_per_min": 81,
+   "speaker": "嘉宾",
+   "start_s": 1706.5
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/125.wav",
+   "source_sha256": "104e499e0542fcdd437ca47edff11323c2bdb546d7234afc9b36b04bdd8386fc",
+   "speech_seconds": 16.24,
+   "chars_per_min": 159,
+   "speaker": "嘉宾",
+   "start_s": 1708.78
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/126.wav",
+   "source_sha256": "21ce6a15dcd251f421090c70283d91b7632b323ca6dbe065ceb8946b31411449",
+   "speech_seconds": 28.54,
+   "chars_per_min": 153,
+   "speaker": "嘉宾",
+   "start_s": 1726.02
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/127.wav",
+   "source_sha256": "2587f276e818a3c6dc60a562ac7b3c034be26b29d314d427c2d3c25dc3d14ee6",
+   "speech_seconds": 18.88,
+   "chars_per_min": 124,
+   "speaker": "嘉宾",
+   "start_s": 1755.56
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/128.wav",
+   "source_sha256": "01f89352e380e6177e7a9b2b0afcdd6fef942f69bf1817709cc3141c76901624",
+   "speech_seconds": 17.64,
+   "chars_per_min": 129,
+   "speaker": "嘉宾",
+   "start_s": 1775.44
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/129.wav",
+   "source_sha256": "f4f7defe712385b8c53f0ac31a47776931a868131fb3d9ec4ade4a33d41879d9",
+   "speech_seconds": 26.3,
+   "chars_per_min": 105,
+   "speaker": "嘉宾",
+   "start_s": 1794.08
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/130.wav",
+   "source_sha256": "615e6a569aa5494e3226dba993b139bcc9bc4adf19d40f511e2ff6f28cdc4bfe",
+   "speech_seconds": 2.8,
+   "chars_per_min": 257,
+   "speaker": "主持",
+   "start_s": 1821.28
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/131.wav",
+   "source_sha256": "6c539549206d67abc5e8db492ea7e965807d00ff67b41bb5dda2abfbb3bfd7b1",
+   "speech_seconds": 8.0,
+   "chars_per_min": 60,
+   "speaker": "嘉宾",
+   "start_s": 1824.98
+  },
+  {
+   "id": "132",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/132.wav",
+   "source_sha256": "e95c5f7f396f3cf0fa1128fced2ca6db8946b2ec7144765d1339284bc51c5412",
+   "speech_seconds": 19.32,
+   "chars_per_min": 127,
+   "speaker": "嘉宾",
+   "start_s": 1833.78
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/133.wav",
+   "source_sha256": "21e2426edea79bc798e6f75b85fdacd76108d915401f9f57ff2c70c541c90a62",
+   "speech_seconds": 16.84,
+   "chars_per_min": 100,
+   "speaker": "嘉宾",
+   "start_s": 1854.1,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 140
+  },
+  {
+   "id": "134",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/134.wav",
+   "source_sha256": "1730b2b2b8a99cb839294608b9b6a201a1db70492431300778955ee34568ac3a",
+   "speech_seconds": 18.64,
+   "chars_per_min": 145,
+   "speaker": "嘉宾",
+   "start_s": 1871.94
+  },
+  {
+   "id": "135",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/135.wav",
+   "source_sha256": "295ac1b4233b067d1358bfdb59a685675b9d913d163b91d32a16f02026d1e0b3",
+   "speech_seconds": 1.56,
+   "chars_per_min": 308,
+   "speaker": "主持",
+   "start_s": 1891.48
+  },
+  {
+   "id": "136",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/136.wav",
+   "source_sha256": "277fc64508d5f5365e508667a5c3c89a79af852068d870bb051663456cf6b143",
+   "speech_seconds": 15.84,
+   "chars_per_min": 140,
+   "speaker": "嘉宾",
+   "start_s": 1893.94
+  },
+  {
+   "id": "137",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/137.wav",
+   "source_sha256": "ebb3be5ae2340be2b6bbe16972b41a3a0994262ecba6c17bff2c1cd0b736ace6",
+   "speech_seconds": 3.78,
+   "chars_per_min": 302,
+   "speaker": "主持",
+   "start_s": 1910.68
+  },
+  {
+   "id": "138",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/138.wav",
+   "source_sha256": "dede826b769201d6996af112915a66906e5cd1b5c3c0677a40ab90585ac25344",
+   "speech_seconds": 16.96,
+   "chars_per_min": 131,
+   "speaker": "嘉宾",
+   "start_s": 1915.36
+  },
+  {
+   "id": "139",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/139.wav",
+   "source_sha256": "72ad2b10b30587dbb79405707696f5c7624f2a0c2778ace6f7da7ca2a4ce750e",
+   "speech_seconds": 10.68,
+   "chars_per_min": 163,
+   "speaker": "嘉宾",
+   "start_s": 1933.32
+  },
+  {
+   "id": "140",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/140.wav",
+   "source_sha256": "05ee746b7a6f0c4f6031907168f78cb7153d4439294c95e7e2fa9549c6446aa2",
+   "speech_seconds": 20.78,
+   "chars_per_min": 153,
+   "speaker": "嘉宾",
+   "start_s": 1945.0
+  },
+  {
+   "id": "141",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/141.wav",
+   "source_sha256": "3ce1263a1f424af5a07cc0117761d042b84935573a5263c586825606444e2756",
+   "speech_seconds": 3.84,
+   "chars_per_min": 297,
+   "speaker": "主持",
+   "start_s": 1966.68
+  },
+  {
+   "id": "142",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/142.wav",
+   "source_sha256": "27631412db8724f7463f2a0a503967885b678d590e5d3896055002c734951187",
+   "speech_seconds": 4.32,
+   "chars_per_min": 69,
+   "speaker": "嘉宾",
+   "start_s": 1971.42
+  },
+  {
+   "id": "143",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/143.wav",
+   "source_sha256": "2241ad68aa65ade4f1acccda3d4944608137fc27b019fda1371c7ab8de4df74d",
+   "speech_seconds": 17.08,
+   "chars_per_min": 123,
+   "speaker": "嘉宾",
+   "start_s": 1976.54
+  },
+  {
+   "id": "144",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/144.wav",
+   "source_sha256": "562647a846a44ea41229d7deaa58b655241ea70e0fc983e2fbd989f6384572f1",
+   "speech_seconds": 27.44,
+   "chars_per_min": 129,
+   "speaker": "嘉宾",
+   "start_s": 1994.62
+  },
+  {
+   "id": "145",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/145.wav",
+   "source_sha256": "59312f045ed2dad56b67c76af154ac87c3ce1f25afe42125974e0271601f59c6",
+   "speech_seconds": 20.38,
+   "chars_per_min": 124,
+   "speaker": "嘉宾",
+   "start_s": 2023.06
+  },
+  {
+   "id": "146",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/146.wav",
+   "source_sha256": "e859f81c8a6b943f5e35164e7d64a3f76b77e943107378ae98794493ffd36984",
+   "speech_seconds": 24.86,
+   "chars_per_min": 152,
+   "speaker": "嘉宾",
+   "start_s": 2044.44
+  },
+  {
+   "id": "147",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/147.wav",
+   "source_sha256": "4be38632d0ddc1d34ddb76ca2f4bb3d024115a20cb3914c3a4002b9149fa3d04",
+   "speech_seconds": 6.98,
+   "chars_per_min": 258,
+   "speaker": "主持",
+   "start_s": 2070.2
+  },
+  {
+   "id": "148",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/148.wav",
+   "source_sha256": "94d8096f73c5cdfbbf7b9684a8ccedf7f0842e1972708b09dc9231692f68523b",
+   "speech_seconds": 4.9,
+   "chars_per_min": 233,
+   "speaker": "主持",
+   "start_s": 2078.18
+  },
+  {
+   "id": "149",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/149.wav",
+   "source_sha256": "739492277c559b364a2fef282f458b03d9013269dafce7f876e6493da4286600",
+   "speech_seconds": 5.16,
+   "chars_per_min": 140,
+   "speaker": "嘉宾",
+   "start_s": 2083.98
+  },
+  {
+   "id": "150",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/150.wav",
+   "source_sha256": "4bd1365997a7a42a9b8d17557dfc344eac7d78ce1985afba545ecd425044fefb",
+   "speech_seconds": 16.36,
+   "chars_per_min": 161,
+   "speaker": "嘉宾",
+   "start_s": 2090.14
+  },
+  {
+   "id": "151",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/151.wav",
+   "source_sha256": "cdd625aa6b170ef6aeeae0d3d2e18adce2970172b1ad68994af70eb8a23259f1",
+   "speech_seconds": 2.74,
+   "chars_per_min": 263,
+   "speaker": "主持",
+   "start_s": 2107.4
+  },
+  {
+   "id": "152",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/152.wav",
+   "source_sha256": "f815e544cfa983a31e3c4925158df1bc6ec5982dbd9f269518ccbd351ef07967",
+   "speech_seconds": 11.58,
+   "chars_per_min": 150,
+   "speaker": "嘉宾",
+   "start_s": 2111.04
+  },
+  {
+   "id": "153",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/153.wav",
+   "source_sha256": "7938d989043beccae3d499801dc5fe1908b76344d32c2113ebf1b718b752c5be",
+   "speech_seconds": 22.42,
+   "chars_per_min": 145,
+   "speaker": "嘉宾",
+   "start_s": 2123.62
+  },
+  {
+   "id": "154",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/154.wav",
+   "source_sha256": "4e8c1ca5ee9218d6e1e63c1fc79bec615f846f854196eaa97b8015dd8edb4cd0",
+   "speech_seconds": 20.54,
+   "chars_per_min": 143,
+   "speaker": "嘉宾",
+   "start_s": 2147.04
+  },
+  {
+   "id": "155",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/155.wav",
+   "source_sha256": "47768dddb8c1b642ea07166cf7c886d07b57fbc154c560803419372c6ae4d8ed",
+   "speech_seconds": 3.28,
+   "chars_per_min": 274,
+   "speaker": "主持",
+   "start_s": 2168.48
+  },
+  {
+   "id": "156",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/156.wav",
+   "source_sha256": "b54eaae76c80b052208ee6fe2a787f4b943d18a83384d3583e8eaa00489f9dbd",
+   "speech_seconds": 10.62,
+   "chars_per_min": 130,
+   "speaker": "嘉宾",
+   "start_s": 2172.66
+  },
+  {
+   "id": "157",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/157.wav",
+   "source_sha256": "08e254204cabfb1d5a4674e9d3c001df0c37556ff2c03e1a9d53008a92b6eec5",
+   "speech_seconds": 29.94,
+   "chars_per_min": 160,
+   "speaker": "嘉宾",
+   "start_s": 2184.28
+  },
+  {
+   "id": "158",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/158.wav",
+   "source_sha256": "1f16316e4e0567b7449ba2931411ea7889870a5b1c3f9e365d01f3c88979b07a",
+   "speech_seconds": 20.6,
+   "chars_per_min": 108,
+   "speaker": "嘉宾",
+   "start_s": 2215.22
+  },
+  {
+   "id": "159",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/159.wav",
+   "source_sha256": "fa161bb9f1159920a0f3fdd91cdc67e381c15d2a22e7cec486ccd475f19b6bf6",
+   "speech_seconds": 15.58,
+   "chars_per_min": 139,
+   "speaker": "嘉宾",
+   "start_s": 2236.82
+  },
+  {
+   "id": "160",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/160.wav",
+   "source_sha256": "2269edbb8dac23ab30a3d76f0f3d6853434b104a0a6ec4ba10b1f75339bc3c88",
+   "speech_seconds": 2.84,
+   "chars_per_min": 296,
+   "speaker": "主持",
+   "start_s": 2253.3
+  },
+  {
+   "id": "161",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/161.wav",
+   "source_sha256": "e880ea2605c219d3072c82a73de4f3d2df595165ff11da5e2be28feeafaa1c16",
+   "speech_seconds": 18.38,
+   "chars_per_min": 144,
+   "speaker": "嘉宾",
+   "start_s": 2257.04
+  },
+  {
+   "id": "162",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/162.wav",
+   "source_sha256": "36f7bb2fb49f2a68459f0be1419fd8dd9d088edc516b38e2c654bf640a41392b",
+   "speech_seconds": 17.18,
+   "chars_per_min": 150,
+   "speaker": "嘉宾",
+   "start_s": 2276.42
+  },
+  {
+   "id": "163",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/163.wav",
+   "source_sha256": "162d676a742588ba73d1bc2dc9fd8baca39ea10730e90902b11044eccf72baf4",
+   "speech_seconds": 11.44,
+   "chars_per_min": 126,
+   "speaker": "嘉宾",
+   "start_s": 2294.6
+  },
+  {
+   "id": "164",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/164.wav",
+   "source_sha256": "8e0d8152df922e66cd35d157ba2526a5bd8e9210f4e90aa7699f23ed218989f0",
+   "speech_seconds": 1.3,
+   "chars_per_min": 323,
+   "speaker": "主持",
+   "start_s": 2306.94
+  },
+  {
+   "id": "165",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/165.wav",
+   "source_sha256": "40bcc153bfe251f35fe769a97a45bcf538051b9fd6eca322a0bd01b8dcddb86f",
+   "speech_seconds": 6.68,
+   "chars_per_min": 117,
+   "speaker": "嘉宾",
+   "start_s": 2309.14
+  },
+  {
+   "id": "166",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/166.wav",
+   "source_sha256": "1b3cfc39facc91c295757c238b1eb8eaef4f88a729f6b8eed2064a6eb62aa456",
+   "speech_seconds": 12.86,
+   "chars_per_min": 135,
+   "speaker": "嘉宾",
+   "start_s": 2316.82
+  },
+  {
+   "id": "167",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/167.wav",
+   "source_sha256": "35350d3df9be6143479fcb29471e98b30cb093af9b57b32507cc0b9a508de833",
+   "speech_seconds": 5.54,
+   "chars_per_min": 227,
+   "speaker": "主持",
+   "start_s": 2330.58
+  },
+  {
+   "id": "168",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/168.wav",
+   "source_sha256": "e979475bdcc9c5e215d00f0b188da4412693f09240d4d9d46dfe43cd4fd4d807",
+   "speech_seconds": 3.8,
+   "chars_per_min": 95,
+   "speaker": "嘉宾",
+   "start_s": 2337.02
+  },
+  {
+   "id": "169",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/169.wav",
+   "source_sha256": "8958da3fa3c84832519ebfc361210291393c0fbfcd2066fb6e523c0230b83b0e",
+   "speech_seconds": 27.22,
+   "chars_per_min": 117,
+   "speaker": "嘉宾",
+   "start_s": 2341.62
+  },
+  {
+   "id": "170",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/170.wav",
+   "source_sha256": "76022de6362ff8f7941ba8d3d63cf7ac4f0fad33716365131b1620d84c727472",
+   "speech_seconds": 2.92,
+   "chars_per_min": 185,
+   "speaker": "嘉宾",
+   "start_s": 2369.84
+  },
+  {
+   "id": "171",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/171.wav",
+   "source_sha256": "b90aa8eb429dfeafb6b2ebce22b834529a71d11072b92f2523c462d28ad6b747",
+   "speech_seconds": 5.9,
+   "chars_per_min": 295,
+   "speaker": "主持",
+   "start_s": 2373.66
+  },
+  {
+   "id": "172",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/172.wav",
+   "source_sha256": "2ed714450e279d6e626f6dfa65ad3fa282bd1de4eba3ad58bfc4690ac2cc6bba",
+   "speech_seconds": 10.96,
+   "chars_per_min": 148,
+   "speaker": "嘉宾",
+   "start_s": 2380.46
+  },
+  {
+   "id": "173",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/173.wav",
+   "source_sha256": "d18e96fba415b4a6dcdbe61c94688cdf5717b06ea3232d84b87df7c2f45b40e0",
+   "speech_seconds": 6.84,
+   "chars_per_min": 123,
+   "speaker": "嘉宾",
+   "start_s": 2392.42
+  },
+  {
+   "id": "174",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/174.wav",
+   "source_sha256": "f92ac352b5d3be59262fd85ccf54c9680d96d2f2cb6e81f9abc12d127f262cc2",
+   "speech_seconds": 14.18,
+   "chars_per_min": 224,
+   "speaker": "主持",
+   "start_s": 2400.16
+  },
+  {
+   "id": "175",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/175.wav",
+   "source_sha256": "17a6be75564b202cf780ee55af455899a4a4264759c24089c6facf66bc34900d",
+   "speech_seconds": 1.34,
+   "chars_per_min": 45,
+   "speaker": "嘉宾",
+   "start_s": 2416.54
+  },
+  {
+   "id": "176",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/176.wav",
+   "source_sha256": "71328d62f5e52e3e34f77ed3e6e0084b142c1c386e0914f051c65c30493b237e",
+   "speech_seconds": 7.2,
+   "chars_per_min": 100,
+   "speaker": "嘉宾",
+   "start_s": 2420.08
+  },
+  {
+   "id": "177",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/177.wav",
+   "source_sha256": "fc4ef881460bfa8fe6bb28f4cc6acc0675e2ebfdb53d81592e6663c423892632",
+   "speech_seconds": 15.96,
+   "chars_per_min": 120,
+   "speaker": "嘉宾",
+   "start_s": 2431.03
+  },
+  {
+   "id": "178",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/178.wav",
+   "source_sha256": "86c8814c2f1653756ccbf2c13ccefe456fb563e7a481c82db546c2af73af1f9a",
+   "speech_seconds": 18.72,
+   "chars_per_min": 112,
+   "speaker": "嘉宾",
+   "start_s": 2450.74
+  },
+  {
+   "id": "179",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/179.wav",
+   "source_sha256": "e1000c8cf6fcbc52a561862c32597a70ab93c325c742326926b30910c49ba3ab",
+   "speech_seconds": 10.44,
+   "chars_per_min": 138,
+   "speaker": "嘉宾",
+   "start_s": 2473.21
+  },
+  {
+   "id": "180",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/180.wav",
+   "source_sha256": "bcf5838202c0ba85d71506500a13c6418e4d554c89ed541249c51ebb13e1eedc",
+   "speech_seconds": 24.96,
+   "chars_per_min": 125,
+   "speaker": "嘉宾",
+   "start_s": 2487.4
+  },
+  {
+   "id": "181",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/181.wav",
+   "source_sha256": "2dd321580d21c83f39331b2bad004d503f8c8aed0b8c950514f5b89514ce923b",
+   "speech_seconds": 12.26,
+   "chars_per_min": 113,
+   "speaker": "嘉宾",
+   "start_s": 2516.11
+  },
+  {
+   "id": "182",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/182.wav",
+   "source_sha256": "6a1d41067875fabc5e91fc2a7c919aba1dbbc74f3b027ea3f8907782ef253e2d",
+   "speech_seconds": 20.44,
+   "chars_per_min": 126,
+   "speaker": "嘉宾",
+   "start_s": 2532.12
+  },
+  {
+   "id": "183",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/183.wav",
+   "source_sha256": "1d6c5d580e5d0715da08c06909ee9c78b75c5be5a8d3f8cac323a88ec92caa86",
+   "speech_seconds": 27.92,
+   "chars_per_min": 45,
+   "speaker": "嘉宾",
+   "start_s": 2556.31,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 118
+  },
+  {
+   "id": "184",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/184.wav",
+   "source_sha256": "e6ab9a49d66175b2fb8f6c441d46e8d628ecd8687701c1189da3832bfdd12d1a",
+   "speech_seconds": 13.88,
+   "chars_per_min": 121,
+   "speaker": "嘉宾",
+   "start_s": 2587.98
+  },
+  {
+   "id": "185",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/185.wav",
+   "source_sha256": "0046165df8aedb51c0cdc99535a85766df357060d20b125050bf2168b826cde0",
+   "speech_seconds": 15.74,
+   "chars_per_min": 145,
+   "speaker": "嘉宾",
+   "start_s": 2605.61
+  },
+  {
+   "id": "186",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/186.wav",
+   "source_sha256": "ab2553c7e66440a55bcb3e9ae003a113758a7d19ff394f0e48643ac32de3c816",
+   "speech_seconds": 13.56,
+   "chars_per_min": 84,
+   "speaker": "嘉宾",
+   "start_s": 2625.1,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 118
+  },
+  {
+   "id": "187",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/187.wav",
+   "source_sha256": "251a7ece7ebd0f69cb50fd09a067acd375ae6704b1b2960ac8f9f4f5b9d24e5e",
+   "speech_seconds": 9.1,
+   "chars_per_min": 165,
+   "speaker": "嘉宾",
+   "start_s": 2642.41,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 118
+  },
+  {
+   "id": "188",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/188.wav",
+   "source_sha256": "c99a2db0889c113573f727bb55a57db5463727efdb87b465705d8d6f891a1345",
+   "speech_seconds": 9.68,
+   "chars_per_min": 105,
+   "speaker": "嘉宾",
+   "start_s": 2655.26
+  },
+  {
+   "id": "189",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/189.wav",
+   "source_sha256": "6290dad56fb81966819f11b1cdaa608aeb8f4c3e42f8bf7ab36d2f384d69a30d",
+   "speech_seconds": 21.2,
+   "chars_per_min": 119,
+   "speaker": "嘉宾",
+   "start_s": 2668.69
+  },
+  {
+   "id": "190",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/190.wav",
+   "source_sha256": "42e358335972ca8401c251ef147026d1d9ac9ad661bd8f276cc1fe32c5da8924",
+   "speech_seconds": 7.3,
+   "chars_per_min": 107,
+   "speaker": "嘉宾",
+   "start_s": 2693.64
+  },
+  {
+   "id": "191",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/191.wav",
+   "source_sha256": "4d960f5218d979c70da92bf7e83ac5792135edea281cfb1c0e972c4ae0ecc0df",
+   "speech_seconds": 17.36,
+   "chars_per_min": 145,
+   "speaker": "嘉宾",
+   "start_s": 2704.69
+  },
+  {
+   "id": "192",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/192.wav",
+   "source_sha256": "ebc272d85d53f9919de91ebedf00fa6345f4fcc36505b082283110b2229a5352",
+   "speech_seconds": 3.54,
+   "chars_per_min": 153,
+   "speaker": "嘉宾",
+   "start_s": 2725.8
+  },
+  {
+   "id": "193",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/193.wav",
+   "source_sha256": "a67557a08df61111d50b87906845f753e5270affd9a1b65d25a3e256b881af53",
+   "speech_seconds": 2.24,
+   "chars_per_min": 161,
+   "speaker": "嘉宾",
+   "start_s": 2733.09
+  },
+  {
+   "id": "194",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/194.wav",
+   "source_sha256": "4a51c56863616dffd67de029d6dbd955625f7d438a0e23888fa728ffd7fab327",
+   "speech_seconds": 8.8,
+   "chars_per_min": 116,
+   "speaker": "嘉宾",
+   "start_s": 2739.08
+  },
+  {
+   "id": "195",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/195.wav",
+   "source_sha256": "ae78f86a477ba2af83e2b1b01d1bc59d11471cdc3ba2266fd0cb32b99fb875db",
+   "speech_seconds": 6.64,
+   "chars_per_min": 117,
+   "speaker": "嘉宾",
+   "start_s": 2751.63
+  },
+  {
+   "id": "196",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/196.wav",
+   "source_sha256": "bdfb3b3ac7bea6844d9477267b0b8e18140cf18868110baa68844c2a0040e532",
+   "speech_seconds": 1.12,
+   "chars_per_min": 268,
+   "speaker": "主持",
+   "start_s": 2759.92
+  },
+  {
+   "id": "197",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/197.wav",
+   "source_sha256": "a127fe37a2de88dc6c2e514f35372425c2950d91049c1f95b61ba29126a692c7",
+   "speech_seconds": 3.48,
+   "chars_per_min": 259,
+   "speaker": "主持",
+   "start_s": 2764.79
+  },
+  {
+   "id": "198",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/198.wav",
+   "source_sha256": "37c25f74a264309d4cf5d23c5dba875a02726dae420d04485f39b805d734955e",
+   "speech_seconds": 3.64,
+   "chars_per_min": 165,
+   "speaker": "主持",
+   "start_s": 2772.02
+  },
+  {
+   "id": "199",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/199.wav",
+   "source_sha256": "4fa021d8f465e01e11613651a518ff77002cab8cd957093d74fbbcc91f2a96bf",
+   "speech_seconds": 1.38,
+   "chars_per_min": 348,
+   "speaker": "主持",
+   "start_s": 2779.41
+  },
+  {
+   "id": "200",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/200.wav",
+   "source_sha256": "5b0881def8e48d946b71b30e532f14b8a5e075f32249aa610d3685d74ee5d20b",
+   "speech_seconds": 0.58,
+   "chars_per_min": 207,
+   "speaker": "主持",
+   "start_s": 2784.54
+  },
+  {
+   "id": "201",
+   "file": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/segments/201.wav",
+   "source_sha256": "f5dfd54060ceb06452b66c15e9da538020e207b6b747fa27da4e8b90864abbdc",
+   "speech_seconds": 3.54,
+   "chars_per_min": 34,
+   "speaker": "嘉宾",
+   "start_s": 2786.77
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过",
+ "voices": {
+  "主持": "甜妹音",
+  "嘉宾": "老奶奶音"
+ },
+ "speaker_loudness": {
+  "主持": {
+   "before_lufs": -19.9,
+   "gain_db": -1.35
+  },
+  "嘉宾": {
+   "before_lufs": -22.6,
+   "gain_db": 1.35
+  }
+ }
+}

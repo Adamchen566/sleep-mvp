@@ -1,0 +1,1511 @@
+{
+ "content_id": "batch50-shuffle-60",
+ "voice": "甜妹音",
+ "script_sha256": "5c929a259bdb85fc36828d3ba22bfe011544442e7681214d11578d69d3a58772",
+ "segments_total": 184,
+ "segments_missing": [],
+ "duration_seconds": 3736.5,
+ "duration_minutes": 62.27,
+ "speech_seconds": 1841.4,
+ "median_chars_per_min": 224,
+ "part_median_chars_per_min": {
+  "intro/plain": 250,
+  "body/fade": 224,
+  "intro/hook": 245,
+  "intro/fade": 243,
+  "fade/fade": 224
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -8.6,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 6.3,
+  "true_peak_dbtp": -11.5
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-shuffle-60/甜妹音/master/batch50-shuffle-60-甜妹音.wav",
+  "sha256": "47d3c3d963acad1a3c46a6671023444e9377283c574c76be8d3d07936d58c62c"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-shuffle-60/甜妹音/master/batch50-shuffle-60-甜妹音.mp3",
+  "sha256": "ace52513695f0dc7eae893da44500fbf2aa656b0fdec1e75ab192c92fa4f46fc",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/001.wav",
+   "source_sha256": "1b78d13a241a9fb2c7d8f187832e6ff66dc0b6f7fe7e61fe5610bfe5df4e3b5c",
+   "speech_seconds": 8.82,
+   "chars_per_min": 245,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/002.wav",
+   "source_sha256": "be0beae5926f46598c794311ee2f26d66fd0c2c2ec2f36975419f764f1d36125",
+   "speech_seconds": 13.7,
+   "chars_per_min": 250,
+   "start_s": 11.72
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/003.wav",
+   "source_sha256": "114aaa52bf86f77cc7cf1a25fbf4311048ba05e305f4585a0baa9d57af29cbc0",
+   "speech_seconds": 13.6,
+   "chars_per_min": 260,
+   "start_s": 26.42
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/004.wav",
+   "source_sha256": "9503b6eb3be2dcdf1f34fdec200945e08f8e76f013987b44f2f0d7e89b8dce6b",
+   "speech_seconds": 17.46,
+   "chars_per_min": 251,
+   "start_s": 41.02
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/005.wav",
+   "source_sha256": "12778c8611596969a76cb85dbfd6dddb1e708499cb4eb01ace336019eb0ba9e1",
+   "speech_seconds": 14.0,
+   "chars_per_min": 223,
+   "start_s": 59.48
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/006.wav",
+   "source_sha256": "a6c0cc450465f9480cb1958ffa215d92da2afc5ebbe7efa0da12b83ce7c4c65b",
+   "speech_seconds": 14.1,
+   "chars_per_min": 243,
+   "start_s": 74.48
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/007.wav",
+   "source_sha256": "3db1a4de528bb1de7d7e698da1011e510650e9a0cc5df09a3f2f0a6553dfd239",
+   "speech_seconds": 12.94,
+   "chars_per_min": 236,
+   "start_s": 89.58
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/008.wav",
+   "source_sha256": "7be965b47e258defc2c3c4ade38e1fad1b7f2675e9b4adff8aacfd7e3fef3cb3",
+   "speech_seconds": 11.06,
+   "chars_per_min": 228,
+   "start_s": 104.32
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/009.wav",
+   "source_sha256": "26060e09b0f8471df3e0876377be9cee0eea2652cbc720379f55eade0f2110e9",
+   "speech_seconds": 10.56,
+   "chars_per_min": 216,
+   "start_s": 126.4
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/010.wav",
+   "source_sha256": "001b78d237a6cc86f65b35fda0ab02730d2990cb5940d219ba45c823d0031b92",
+   "speech_seconds": 9.8,
+   "chars_per_min": 220,
+   "start_s": 147.98
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/011.wav",
+   "source_sha256": "ac180d0c1583c1cec9c0486bd762534249ee90eac9567de7c26c050b5ddd42b1",
+   "speech_seconds": 10.46,
+   "chars_per_min": 235,
+   "start_s": 168.8
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/012.wav",
+   "source_sha256": "4a50f601db261a46edf39ed5adb22a4d89ece859b6599dc168d17fc4834cef6e",
+   "speech_seconds": 9.42,
+   "chars_per_min": 229,
+   "start_s": 190.28
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/013.wav",
+   "source_sha256": "1715fd70d201dac7980f628409dbf1078b80d840554565a5a43d301857d90df0",
+   "speech_seconds": 10.4,
+   "chars_per_min": 237,
+   "start_s": 210.72
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/014.wav",
+   "source_sha256": "ddd1bf41f7794fe42233b4aa3a182cf69dfd80441406249c2e62af923bd72cce",
+   "speech_seconds": 9.94,
+   "chars_per_min": 229,
+   "start_s": 232.14
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/015.wav",
+   "source_sha256": "d48da5ad3fccdf18ff695bf589add3c1ee672ffb27a2f2b3e389af752dc9799c",
+   "speech_seconds": 9.76,
+   "chars_per_min": 221,
+   "start_s": 253.1
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/016.wav",
+   "source_sha256": "7a931277e4b89aa87d03167d0521c1cafcd1d19441610755943016069ff3b8a8",
+   "speech_seconds": 10.22,
+   "chars_per_min": 235,
+   "start_s": 273.88
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/017.wav",
+   "source_sha256": "c498c0a36de04ccb76a61c937cb9d06aa367d709f0cc090c0873bff3a8c2790d",
+   "speech_seconds": 10.58,
+   "chars_per_min": 221,
+   "start_s": 295.12
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/018.wav",
+   "source_sha256": "551ad07445b886716c76cae75c53010f4ab1c00669e73fa3cc29e3d8505f71ef",
+   "speech_seconds": 10.5,
+   "chars_per_min": 229,
+   "start_s": 316.72
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/019.wav",
+   "source_sha256": "ca13b95e518e672652fd61f2e6746c4ade61ea2192e62e9cdad741b9a967a9ae",
+   "speech_seconds": 9.26,
+   "chars_per_min": 240,
+   "start_s": 338.24
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/020.wav",
+   "source_sha256": "3bfd5eb8d55795dcfdc689c8be21f14840c27ecb9634652819d5f5d244da0369",
+   "speech_seconds": 10.48,
+   "chars_per_min": 218,
+   "start_s": 358.52
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/021.wav",
+   "source_sha256": "baa06efca7d1a265c66894e7f46e61c2a8ca5ef33ab0cc91096c726386e6494c",
+   "speech_seconds": 9.9,
+   "chars_per_min": 218,
+   "start_s": 380.02
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/022.wav",
+   "source_sha256": "ce96c5e1c4093f1aca38879f795093f61a4378896818eb11a51c88d9430bb06e",
+   "speech_seconds": 10.14,
+   "chars_per_min": 225,
+   "start_s": 400.94
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/023.wav",
+   "source_sha256": "71ca1bb93ec998f3e3bd6652d8de28185bc56176c087cab0891a8e42e0cb450c",
+   "speech_seconds": 9.68,
+   "chars_per_min": 229,
+   "start_s": 422.1
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/024.wav",
+   "source_sha256": "4aafca19e59407f5846edefadff429580baf7f3b426f101a03f12283998d327a",
+   "speech_seconds": 10.18,
+   "chars_per_min": 218,
+   "start_s": 442.8
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/025.wav",
+   "source_sha256": "5f769c7fc5e24c82f96b802e10dc25e5fc242f46bfdb835862afb80280d61da5",
+   "speech_seconds": 10.56,
+   "chars_per_min": 233,
+   "start_s": 464.0
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/026.wav",
+   "source_sha256": "4e8bac895e3de3d43a3119b8e657c7f9b9ac1287c134ee7245d6778436079710",
+   "speech_seconds": 10.74,
+   "chars_per_min": 212,
+   "start_s": 485.58
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/027.wav",
+   "source_sha256": "67239e7313213416ba0ce87cb24933351ea7069c60ae232e5b93465d77e3e392",
+   "speech_seconds": 9.94,
+   "chars_per_min": 217,
+   "start_s": 507.34
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/028.wav",
+   "source_sha256": "5fd0e1ad0e0bfbe16fa4cbfcf50f10ceef6c9153e722fbf5d44ee2bc852ce3a1",
+   "speech_seconds": 9.6,
+   "chars_per_min": 231,
+   "start_s": 528.3
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/029.wav",
+   "source_sha256": "77c5c8e09b38e99c0830c6e8e956f9684b03dbfe56d5b93ebe1777ae0b205ef1",
+   "speech_seconds": 9.84,
+   "chars_per_min": 238,
+   "start_s": 548.92
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/030.wav",
+   "source_sha256": "6c9a42febe0bc69302c418b217857612669007060831ade6044d22b2cffbf94d",
+   "speech_seconds": 9.76,
+   "chars_per_min": 234,
+   "start_s": 569.78
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/031.wav",
+   "source_sha256": "f4d6c8b96e5e52e557aa6cb6a0b3d8283a5a471cf3b7b3f60138c80084dd8b7a",
+   "speech_seconds": 11.24,
+   "chars_per_min": 203,
+   "start_s": 590.56
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/032.wav",
+   "source_sha256": "a8ad8ee8f9aa6a38b5dc94f2cbcc77e2f0aceda0566830d47a437c20e8875877",
+   "speech_seconds": 9.42,
+   "chars_per_min": 255,
+   "start_s": 612.82
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/033.wav",
+   "source_sha256": "177980b1d6876dee84034fd473bac938a64419a6eda97cf1b7587b7158b64af5",
+   "speech_seconds": 10.66,
+   "chars_per_min": 220,
+   "start_s": 633.26
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/034.wav",
+   "source_sha256": "5d3486e495e2d181ce811a7a2e64f7406664c44fcd9b64b10be87c4387c2a2fd",
+   "speech_seconds": 10.18,
+   "chars_per_min": 224,
+   "start_s": 654.94
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/035.wav",
+   "source_sha256": "f509eb4ae7bebc1dd9aa5fff786f7f92b7084a8756626f05338d8a01017db84e",
+   "speech_seconds": 9.94,
+   "chars_per_min": 235,
+   "start_s": 676.14
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/036.wav",
+   "source_sha256": "54ee7e64dbd6d1ad9618528ff86b3ac5f8f137c75554508cfd5b9e040e5e36cb",
+   "speech_seconds": 10.82,
+   "chars_per_min": 222,
+   "start_s": 697.1
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/037.wav",
+   "source_sha256": "71943ac9d4b7b2e3ec4d6f92101c5dc82c810e21ea9df3b86e529fa05b760be3",
+   "speech_seconds": 10.06,
+   "chars_per_min": 221,
+   "start_s": 718.94
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/038.wav",
+   "source_sha256": "6ea17de2f8db6079d890efab6d66187e0ec5e3aadbea99ad6b031382a1323ba9",
+   "speech_seconds": 10.28,
+   "chars_per_min": 222,
+   "start_s": 740.02
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/039.wav",
+   "source_sha256": "73271e76b63b2ad28e309e1ce1b3b294e119e67d1499e62d5b24785897626426",
+   "speech_seconds": 9.84,
+   "chars_per_min": 238,
+   "start_s": 761.32
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/040.wav",
+   "source_sha256": "0ce8e7dc6ffa3855caf67102dcfbd26ffda60e426f986eb09aed72f45e17a611",
+   "speech_seconds": 11.0,
+   "chars_per_min": 213,
+   "start_s": 782.18
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/041.wav",
+   "source_sha256": "49a190b5febd0fc6f2e1c6a803b154046440b6483ea75ae57e7958ee10000bff",
+   "speech_seconds": 10.74,
+   "chars_per_min": 212,
+   "start_s": 804.2
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/042.wav",
+   "source_sha256": "e227498a94bce25bbfc53af7a6d914ec0efd7aedc541e558ac49d92a95995504",
+   "speech_seconds": 10.5,
+   "chars_per_min": 223,
+   "start_s": 825.96
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/043.wav",
+   "source_sha256": "6bc51e07f21a5df8bb2f738e4f05d6134b659cda1e127f32c8cb5605d5b8932f",
+   "speech_seconds": 9.74,
+   "chars_per_min": 234,
+   "start_s": 847.48
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/044.wav",
+   "source_sha256": "6b1326aa2ab9fc4346dc35d2b3bf0418e42c38ac24e5f15a3299a626bd81127d",
+   "speech_seconds": 9.38,
+   "chars_per_min": 230,
+   "start_s": 868.24
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/045.wav",
+   "source_sha256": "3c80793215e2715247e1a3af75176cdab359e13c86b516712e8fcbf045ee3f25",
+   "speech_seconds": 10.12,
+   "chars_per_min": 219,
+   "start_s": 888.64
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/046.wav",
+   "source_sha256": "dfcca7450abf24e98bc4f2299a7ee5c309469812821e30987338f8f91865d6bc",
+   "speech_seconds": 9.7,
+   "chars_per_min": 235,
+   "start_s": 909.78
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/047.wav",
+   "source_sha256": "49bf992ec4d00de27a9857b58303cd68965b6be21d8324f84a3ac84aa0108659",
+   "speech_seconds": 10.6,
+   "chars_per_min": 226,
+   "start_s": 930.5
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/048.wav",
+   "source_sha256": "883e68e0b88b2babeca7f248cb8c75f817629707046b6e46b3bf59f2327da1ca",
+   "speech_seconds": 11.0,
+   "chars_per_min": 196,
+   "start_s": 952.12
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/049.wav",
+   "source_sha256": "181cdbae6ef0fad4a35e4457ad8d4396d94cad03196229fa12966ac7bb997ad8",
+   "speech_seconds": 10.2,
+   "chars_per_min": 224,
+   "start_s": 974.14
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/050.wav",
+   "source_sha256": "86bc6329848a13ef696dd342d68a5c35ce3395f52b8bb2d045977f13c2669c67",
+   "speech_seconds": 10.34,
+   "chars_per_min": 215,
+   "start_s": 995.36
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/051.wav",
+   "source_sha256": "b8ca8cf80243fc4bbcad83c357d119f804bf1bead4f0738d1bf0a17ac9715dc4",
+   "speech_seconds": 10.16,
+   "chars_per_min": 224,
+   "start_s": 1016.72
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/052.wav",
+   "source_sha256": "3b249984adc06e562ab41aeff30f47f8f83eb389d7ebbbe968dbde03c7309a3d",
+   "speech_seconds": 9.3,
+   "chars_per_min": 226,
+   "start_s": 1037.9
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/053.wav",
+   "source_sha256": "87fee0e6c5edc2a0a849e76457f0ace94158ed197f8cd42808938b48d7bbe0e1",
+   "speech_seconds": 10.12,
+   "chars_per_min": 219,
+   "start_s": 1058.22
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/054.wav",
+   "source_sha256": "19a4d831b3f0fd1be736dfb5043e55411a6f8119b191c8616cefab128cee9eb3",
+   "speech_seconds": 10.1,
+   "chars_per_min": 232,
+   "start_s": 1079.36
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/055.wav",
+   "source_sha256": "3152400088466ac6d3a0576364f0f5a55c182b0258a0b52da47f83f85abaa618",
+   "speech_seconds": 10.58,
+   "chars_per_min": 221,
+   "start_s": 1100.48
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/056.wav",
+   "source_sha256": "430738cb86b9075c6523366394918fd1f7386583364afb4fc033f217f30a53ca",
+   "speech_seconds": 9.86,
+   "chars_per_min": 237,
+   "start_s": 1122.08
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/057.wav",
+   "source_sha256": "a7cbe8d14c1dab9580b5b2584e141b45c5542e9768cfd043d899089e43151c55",
+   "speech_seconds": 10.88,
+   "chars_per_min": 221,
+   "start_s": 1142.96
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/058.wav",
+   "source_sha256": "2c0782424e9f7969cdd7259b3e081bb3169f73aa6c0d7404fc8259bc09558f7c",
+   "speech_seconds": 10.62,
+   "chars_per_min": 226,
+   "start_s": 1164.86
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/059.wav",
+   "source_sha256": "70f003dbaa06b1d49c6b89d8f8701fcb45dd186df7e9d351445beaeda9c22fb6",
+   "speech_seconds": 10.14,
+   "chars_per_min": 225,
+   "start_s": 1186.5
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/060.wav",
+   "source_sha256": "f9be59d9ddf6b01bfbc674d7f29f38c1661b276823ecf60afe4f7d19b994882e",
+   "speech_seconds": 9.2,
+   "chars_per_min": 222,
+   "start_s": 1207.66
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/061.wav",
+   "source_sha256": "e0284b891df56004dad0ca07c2a5411551468f572f3d98c79b09f6b4b7f9c242",
+   "speech_seconds": 11.1,
+   "chars_per_min": 211,
+   "start_s": 1227.88
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/062.wav",
+   "source_sha256": "2ea2190d856cc87a152131cd7befb5483a5f129aefdf09c6b133ad84401df5c3",
+   "speech_seconds": 10.56,
+   "chars_per_min": 216,
+   "start_s": 1250.0
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/063.wav",
+   "source_sha256": "39e30b27d8c444467fbaf9c73fd220d0927e8e5095ab994f7ddacf2bd8bcc038",
+   "speech_seconds": 9.84,
+   "chars_per_min": 226,
+   "start_s": 1271.58
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/064.wav",
+   "source_sha256": "e96f6553c7f1977b95dc77362f259e9ea87ef5a697ccf34fd87144f0167fd139",
+   "speech_seconds": 10.62,
+   "chars_per_min": 220,
+   "start_s": 1292.44
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/065.wav",
+   "source_sha256": "1094886271fedf435c0d69f08e3549200fd53eded8b11ceaab5762c0922d821d",
+   "speech_seconds": 10.68,
+   "chars_per_min": 219,
+   "start_s": 1314.08
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/066.wav",
+   "source_sha256": "2a30b6a53642b714d6f5944505e4c09458300cad7474c92a6ba71e9a35f9be7f",
+   "speech_seconds": 9.98,
+   "chars_per_min": 222,
+   "start_s": 1335.78
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/067.wav",
+   "source_sha256": "0ee3de8a5ec963f5ce1fab04ac4f2ef39b355b028b5d90063ecd719692ed2482",
+   "speech_seconds": 9.7,
+   "chars_per_min": 223,
+   "start_s": 1356.78
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/068.wav",
+   "source_sha256": "8fb7bf6ad9d5b57487a655316b8acacff6d744e3f34fe02f9bdb29c27536988d",
+   "speech_seconds": 10.12,
+   "chars_per_min": 231,
+   "start_s": 1377.5
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/069.wav",
+   "source_sha256": "a7e4927f3b29a128a039a818b62ab1f243c8ad2b03569046f808fe1c7e71fc00",
+   "speech_seconds": 10.2,
+   "chars_per_min": 229,
+   "start_s": 1398.64
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/070.wav",
+   "source_sha256": "17c778676d38e74b034fc2133acc3558c3dbdee4ef83eb7a733a1ea176c67799",
+   "speech_seconds": 10.7,
+   "chars_per_min": 224,
+   "start_s": 1419.86
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/071.wav",
+   "source_sha256": "dc582a2a188834440e0291504adf946b921b948c9354564c89874482f82f5728",
+   "speech_seconds": 10.24,
+   "chars_per_min": 229,
+   "start_s": 1441.58
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/072.wav",
+   "source_sha256": "76214cf62e75ad3c8406f00373b56042e7e90b716ec7c448edaa74c61bb3b681",
+   "speech_seconds": 9.92,
+   "chars_per_min": 230,
+   "start_s": 1462.84
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/073.wav",
+   "source_sha256": "93a2084ba4772995f5b8a9203589508bd58d3a77381e069b913f214a38c2d761",
+   "speech_seconds": 10.66,
+   "chars_per_min": 231,
+   "start_s": 1483.78
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/074.wav",
+   "source_sha256": "ee39c6fb205f7b77fb8b70928c48958c1504c338aaa4057abc62d8c3880e5331",
+   "speech_seconds": 9.62,
+   "chars_per_min": 231,
+   "start_s": 1505.46
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/075.wav",
+   "source_sha256": "650cfdd04f1b6575888fa2c6c84a9918fe9a32b68a520339cda4f2aebf9b20d0",
+   "speech_seconds": 10.6,
+   "chars_per_min": 226,
+   "start_s": 1526.1
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/076.wav",
+   "source_sha256": "f901dc28c5f12d43cdc8f2414c736381880d5299a348bb799c5336062ef3a917",
+   "speech_seconds": 11.52,
+   "chars_per_min": 219,
+   "start_s": 1547.72
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/077.wav",
+   "source_sha256": "b9e281b8742e1121fda44991f0cd92166a7c9773279bce19e51a3647f1190528",
+   "speech_seconds": 10.2,
+   "chars_per_min": 229,
+   "start_s": 1570.26
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/078.wav",
+   "source_sha256": "4476e71222ba889a9fa2b5c4f4ade1d9ed408ceaab7968a94e2ef5bee2449c1d",
+   "speech_seconds": 10.22,
+   "chars_per_min": 229,
+   "start_s": 1591.48
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/079.wav",
+   "source_sha256": "88560506a646f668a30cb8dc388071801a80311460187084c915a876fd137092",
+   "speech_seconds": 10.34,
+   "chars_per_min": 238,
+   "start_s": 1612.72
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/080.wav",
+   "source_sha256": "8d3f5de8e23c4e0a14b502f5e82d5916713fad804533741a7ec1e1a382d93295",
+   "speech_seconds": 9.64,
+   "chars_per_min": 243,
+   "start_s": 1634.08
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/081.wav",
+   "source_sha256": "73ca65a7fe3b985adb95477a764e3c3d1949f2169a4ae07b743770dcb9c20098",
+   "speech_seconds": 10.8,
+   "chars_per_min": 217,
+   "start_s": 1654.74
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/082.wav",
+   "source_sha256": "a0cb75ebf9be3cb4ad9aa605b1cd68523ac77d607114b445b48d08c9f4e1bd7d",
+   "speech_seconds": 9.98,
+   "chars_per_min": 228,
+   "start_s": 1676.56
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/083.wav",
+   "source_sha256": "c663881088432f8d633edda0bbc5b36b18e6820fa64c251cec4b00bb13495d33",
+   "speech_seconds": 9.84,
+   "chars_per_min": 232,
+   "start_s": 1697.56
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/084.wav",
+   "source_sha256": "c9083be55a47b56dc7582911f4156b0797f5ec1e57d3014ad1e99c1905d95d2a",
+   "speech_seconds": 10.36,
+   "chars_per_min": 208,
+   "start_s": 1718.42
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/085.wav",
+   "source_sha256": "5b9870751c172dc8398e1d1e0947b4973ba4fcdde0b2193bf5ba217e5dfc9213",
+   "speech_seconds": 9.98,
+   "chars_per_min": 240,
+   "start_s": 1739.8
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/086.wav",
+   "source_sha256": "0857264a476fb5498d3a83cd48985f3347081ea5d50b02d41c741a05842ffb88",
+   "speech_seconds": 10.72,
+   "chars_per_min": 229,
+   "start_s": 1760.8
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/087.wav",
+   "source_sha256": "969f32a49e4196929c862bdbf8c64600b724422372db00e70478cf6ad9089610",
+   "speech_seconds": 10.36,
+   "chars_per_min": 237,
+   "start_s": 1782.54
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/088.wav",
+   "source_sha256": "0f5bf5ad9a8283975cf995b6f87833cb17af985aad7920490a1b68437abe7104",
+   "speech_seconds": 10.28,
+   "chars_per_min": 222,
+   "start_s": 1803.92
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/089.wav",
+   "source_sha256": "14faa4121f2ce88b71804de5de9fd10ef3e9c6f8b2e56f1039c9c8728729791e",
+   "speech_seconds": 9.42,
+   "chars_per_min": 223,
+   "start_s": 1825.22
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/090.wav",
+   "source_sha256": "cf77b9daa30056db158e8135087fed83439e16a60244d8a2c8f283d087b4af67",
+   "speech_seconds": 10.98,
+   "chars_per_min": 213,
+   "start_s": 1845.66
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/091.wav",
+   "source_sha256": "a4f40d132a58046cef406b91ce148c1dc37032cdfb2de0042349fa895c79bc58",
+   "speech_seconds": 9.72,
+   "chars_per_min": 241,
+   "start_s": 1867.66
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/092.wav",
+   "source_sha256": "c0f898f3e4255e6737527294e67f5b47ccbe282307e90b28949480fda0374304",
+   "speech_seconds": 10.58,
+   "chars_per_min": 216,
+   "start_s": 1888.4
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/093.wav",
+   "source_sha256": "2f8d5220eb5a7bd6284834758302a9a73f58c53074f449fc1174c4c6e325bd03",
+   "speech_seconds": 9.94,
+   "chars_per_min": 211,
+   "start_s": 1910.0
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/094.wav",
+   "source_sha256": "c2ab3b839eb4c5156d2b1a084f445349533932ba318f5fed2a544483643ab837",
+   "speech_seconds": 11.1,
+   "chars_per_min": 216,
+   "start_s": 1930.96
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/095.wav",
+   "source_sha256": "da8fc15d75e92a1b23ad2297ac7abbd66f543c5b4e7b7af13156a57b2fbe547d",
+   "speech_seconds": 11.44,
+   "chars_per_min": 205,
+   "start_s": 1953.08
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/096.wav",
+   "source_sha256": "e167470bc6ef3bb905babf573dee92461f45cba2da37569c3c93a292bb2c8bc5",
+   "speech_seconds": 10.28,
+   "chars_per_min": 222,
+   "start_s": 1975.54
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/097.wav",
+   "source_sha256": "fd38d61d0645c16d95d44b6a8b8461b23fbe268e2ed6f664fe09f0ffcfbf8e88",
+   "speech_seconds": 10.26,
+   "chars_per_min": 228,
+   "start_s": 1996.84
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/098.wav",
+   "source_sha256": "9eb31fbc4ddf9fc467414651c7de317afaae01d5cf98fe3272a22c76a7e15116",
+   "speech_seconds": 10.48,
+   "chars_per_min": 223,
+   "start_s": 2018.12
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/099.wav",
+   "source_sha256": "912373083d592f1d15ba2d1cf13d74733f11487055fa321ecc894c7f6dbeb990",
+   "speech_seconds": 9.68,
+   "chars_per_min": 236,
+   "start_s": 2039.62
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/100.wav",
+   "source_sha256": "0b608b21e13aa53a1d9bc4df08e02d109728586cdee5e4e114affb6998e48bc4",
+   "speech_seconds": 8.98,
+   "chars_per_min": 241,
+   "start_s": 2060.32
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/101.wav",
+   "source_sha256": "a5ece6eb9b258b144941fcd1a32d73f11de4474634afd23bf8ec284d215d6313",
+   "speech_seconds": 10.02,
+   "chars_per_min": 251,
+   "start_s": 2080.32
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/102.wav",
+   "source_sha256": "4921aec58eb2772c6cb0d784999f1e846833a5bcac9131f1969f0c20494b60b6",
+   "speech_seconds": 10.76,
+   "chars_per_min": 217,
+   "start_s": 2101.36
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/103.wav",
+   "source_sha256": "a017d0b6fcf11aa0b573dd22005d8dae304f0bb6e71739f13289347145497175",
+   "speech_seconds": 9.6,
+   "chars_per_min": 231,
+   "start_s": 2123.14
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/104.wav",
+   "source_sha256": "346b9d3f514bc978a14419b5d635fadf3b7084760431481e8c625576545be039",
+   "speech_seconds": 10.12,
+   "chars_per_min": 231,
+   "start_s": 2143.76
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/105.wav",
+   "source_sha256": "baee535d7c629ae819819a1e20f3d204de059b13937bee5fd6cbc136c9707b9c",
+   "speech_seconds": 9.64,
+   "chars_per_min": 224,
+   "start_s": 2164.9
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/106.wav",
+   "source_sha256": "49a601ff1df6da25fc222ae4ea655568ddca3d4c886ebb4288e5a145ef33b693",
+   "speech_seconds": 10.62,
+   "chars_per_min": 232,
+   "start_s": 2185.56
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/107.wav",
+   "source_sha256": "a4e6d767993a26aecc31c9c023c52f8877e3e3202a71153732b39dcdf880783b",
+   "speech_seconds": 11.06,
+   "chars_per_min": 217,
+   "start_s": 2207.2
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/108.wav",
+   "source_sha256": "8d6cf1fb6f3bdcbb66593edbce43e505c00d70ba29e594f270dd767671afab2a",
+   "speech_seconds": 10.76,
+   "chars_per_min": 217,
+   "start_s": 2229.28
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/109.wav",
+   "source_sha256": "195002ee13b67cfbe690b5090128fb095531c2992524c5a01e2cd7610d4c2071",
+   "speech_seconds": 10.9,
+   "chars_per_min": 209,
+   "start_s": 2251.06
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/110.wav",
+   "source_sha256": "5a308a536b6256b39f5582977c1aee0a932df3bc5a9a4c5cb75fa8177ccc613f",
+   "speech_seconds": 10.0,
+   "chars_per_min": 222,
+   "start_s": 2272.98
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/111.wav",
+   "source_sha256": "48224a808949006eb3ffb30f0f8bf9a45b44e8b2457ee8d1b3685b1e1a6e5589",
+   "speech_seconds": 10.46,
+   "chars_per_min": 224,
+   "start_s": 2294.0
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/112.wav",
+   "source_sha256": "8b4ceb3396b8510998b3890a72f6db0f4e5ca1cf0c59c51be5e9fbce1377b1e7",
+   "speech_seconds": 9.86,
+   "chars_per_min": 219,
+   "start_s": 2315.48
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/113.wav",
+   "source_sha256": "09c215c32e63d72a1cebd3bd07fea50cede7c1377cce31fbfa66b2a48d587356",
+   "speech_seconds": 10.22,
+   "chars_per_min": 223,
+   "start_s": 2336.36
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/114.wav",
+   "source_sha256": "e84fa670acdd595cd2d6d2a93d3228e9921f1d5a5f7fefcf4dd3d9b5edf471fe",
+   "speech_seconds": 10.72,
+   "chars_per_min": 218,
+   "start_s": 2357.6
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/115.wav",
+   "source_sha256": "a01f424bd08ee4d651fb35e739e98ab6f9d7f311040f6845155f4cfa0af82886",
+   "speech_seconds": 10.4,
+   "chars_per_min": 219,
+   "start_s": 2379.34
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/116.wav",
+   "source_sha256": "beea26d5f01eb4473af1b2aa0f4e16ffea5f1ca82c9ac8aa79be03ecc6124c96",
+   "speech_seconds": 11.36,
+   "chars_per_min": 222,
+   "start_s": 2400.76
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/117.wav",
+   "source_sha256": "e14f4d70961db1c8618f2044083c61a69e5fba967f87f85ce83f79a1a2cf1cb1",
+   "speech_seconds": 9.96,
+   "chars_per_min": 217,
+   "start_s": 2423.14
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/118.wav",
+   "source_sha256": "121ad35d2ffa946bb70bc6f753bc45807868e05fd58ee8ac94162983c8bfe216",
+   "speech_seconds": 10.58,
+   "chars_per_min": 227,
+   "start_s": 2444.12
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/119.wav",
+   "source_sha256": "9c67e03047518b309838a0e04ddb04916a07251b77a8ad7e8e34b5ff888198e4",
+   "speech_seconds": 10.18,
+   "chars_per_min": 230,
+   "start_s": 2465.72
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/120.wav",
+   "source_sha256": "4bbc8a5b8faf2931d5e1525391d3021e4f5b6349b806c22a7c95bf91062eae73",
+   "speech_seconds": 9.54,
+   "chars_per_min": 220,
+   "start_s": 2486.92
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/121.wav",
+   "source_sha256": "7dbc92158810928c0c357d2a9718ae14ace546dd0e0558a522c25d9226d1a02a",
+   "speech_seconds": 10.82,
+   "chars_per_min": 216,
+   "start_s": 2507.48
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/122.wav",
+   "source_sha256": "ea55bb76eef63e20f03274eb3a4744d256dc75f392575dee306d9cad37cd26e0",
+   "speech_seconds": 9.88,
+   "chars_per_min": 231,
+   "start_s": 2529.32
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/123.wav",
+   "source_sha256": "7b1eef0d44d542af9bcc9a4caf16a569c6d30115f2d2fb17a50616c6cc00516c",
+   "speech_seconds": 10.62,
+   "chars_per_min": 220,
+   "start_s": 2550.22
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/124.wav",
+   "source_sha256": "d1f7c2f819fab58c7d0f15365b354fdc9a1b387c4029268bed9787dadc950b17",
+   "speech_seconds": 10.76,
+   "chars_per_min": 217,
+   "start_s": 2571.86
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/125.wav",
+   "source_sha256": "e2ecd5ef4cc62be03f32d6351efbf38706cb649a4293094d15e6aee6c68311a8",
+   "speech_seconds": 9.9,
+   "chars_per_min": 224,
+   "start_s": 2593.64
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/126.wav",
+   "source_sha256": "d5a9e5b1be6d7094324f34be89b74638e8c9b3462cb31dc6743e30522d58bed3",
+   "speech_seconds": 10.04,
+   "chars_per_min": 221,
+   "start_s": 2614.56
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/127.wav",
+   "source_sha256": "ad867fad94a6d0cef24cdf186c8b55e1a457ade5e26659bfe6aa4b6d5c65e7bc",
+   "speech_seconds": 10.44,
+   "chars_per_min": 213,
+   "start_s": 2635.62
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/128.wav",
+   "source_sha256": "54fa2b6e25f6fd28453a73a429a51208e69118bb7d01f2ff4f50a0778b2bfe07",
+   "speech_seconds": 9.82,
+   "chars_per_min": 220,
+   "start_s": 2657.08
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/129.wav",
+   "source_sha256": "ef8e0c493f1e2fbbabbf176e7cf5a10ad8df088beb0adfac9c55c1927c9c9235",
+   "speech_seconds": 10.42,
+   "chars_per_min": 225,
+   "start_s": 2677.92
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/130.wav",
+   "source_sha256": "562a203c237d9888cab6ca096855e8a70b6ca258bd39f69dbcc2a81305be78a3",
+   "speech_seconds": 9.74,
+   "chars_per_min": 228,
+   "start_s": 2699.36
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/131.wav",
+   "source_sha256": "79a592bc64778937ec748fe7e64f83eb80904ac56c6583b309c4479537405533",
+   "speech_seconds": 10.54,
+   "chars_per_min": 222,
+   "start_s": 2720.12
+  },
+  {
+   "id": "132",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/132.wav",
+   "source_sha256": "c7dddce6f9ca0d588499929d6aa9f0b397c7559ee553737c98ce8e380e7a8840",
+   "speech_seconds": 10.22,
+   "chars_per_min": 223,
+   "start_s": 2741.68
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/133.wav",
+   "source_sha256": "d838fcc93b416a588526b3557a373e3663dc96d10c6c12f31b607a40d4db5477",
+   "speech_seconds": 10.36,
+   "chars_per_min": 214,
+   "start_s": 2762.92
+  },
+  {
+   "id": "134",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/134.wav",
+   "source_sha256": "5392a89f62cdfbcf64ad25b4472bb1a9333e178078d9ca3bb41f07ea669ad963",
+   "speech_seconds": 10.42,
+   "chars_per_min": 213,
+   "start_s": 2784.3
+  },
+  {
+   "id": "135",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/135.wav",
+   "source_sha256": "9f89124ca743421084fecd49f0738f9f32574959d78280184ef5bfc00ad0425d",
+   "speech_seconds": 10.68,
+   "chars_per_min": 219,
+   "start_s": 2805.74
+  },
+  {
+   "id": "136",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/136.wav",
+   "source_sha256": "628587945f4930b81875528f3a65e941a6ff96d9f3ba044f846613f35e339cf5",
+   "speech_seconds": 10.76,
+   "chars_per_min": 212,
+   "start_s": 2827.44
+  },
+  {
+   "id": "137",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/137.wav",
+   "source_sha256": "24347a86cfc0305359bb7adfc36631edafb3103ba2df50107a7615a14f6813d5",
+   "speech_seconds": 10.26,
+   "chars_per_min": 216,
+   "start_s": 2849.22
+  },
+  {
+   "id": "138",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/138.wav",
+   "source_sha256": "700b4c992d1ed2eeb1e18900769c527bd189f4a37a94ff00d82f5b34799cea13",
+   "speech_seconds": 9.9,
+   "chars_per_min": 224,
+   "start_s": 2870.5
+  },
+  {
+   "id": "139",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/139.wav",
+   "source_sha256": "199adb608fdce2850250b149434b7208ad9b937d522048b5a113261607c43c3f",
+   "speech_seconds": 10.46,
+   "chars_per_min": 218,
+   "start_s": 2891.42
+  },
+  {
+   "id": "140",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/140.wav",
+   "source_sha256": "9a21fc17d31cc5e0c075005c714bd9443a604ea3cbb1e3849e7fed08d75fd4fe",
+   "speech_seconds": 10.56,
+   "chars_per_min": 222,
+   "start_s": 2912.9
+  },
+  {
+   "id": "141",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/141.wav",
+   "source_sha256": "1b42e9cd0b15d5b8a0bbcf149dafcfc8f91af1da0958248350f9646f1078e091",
+   "speech_seconds": 9.92,
+   "chars_per_min": 230,
+   "start_s": 2934.48
+  },
+  {
+   "id": "142",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/142.wav",
+   "source_sha256": "2ce0047c7202b3ed0d153669f74acf03609ef7ccd6591f8a5e544b2b6b62cce7",
+   "speech_seconds": 9.82,
+   "chars_per_min": 226,
+   "start_s": 2955.42
+  },
+  {
+   "id": "143",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/143.wav",
+   "source_sha256": "6740448d0c48ad4b25970f84d2f1b844e6c2f9234644d405546765c301a7a95d",
+   "speech_seconds": 9.74,
+   "chars_per_min": 246,
+   "start_s": 2976.26
+  },
+  {
+   "id": "144",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/144.wav",
+   "source_sha256": "706e39b460cee7255331e4b943fecfe710159e6be3dcabc511b733749fd21f89",
+   "speech_seconds": 10.1,
+   "chars_per_min": 220,
+   "start_s": 2997.02
+  },
+  {
+   "id": "145",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/145.wav",
+   "source_sha256": "22fa13ce965cd21ebf155461fe910631b1583aa51cc372792a6f6aabdb5a60fc",
+   "speech_seconds": 9.66,
+   "chars_per_min": 230,
+   "start_s": 3018.14
+  },
+  {
+   "id": "146",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/146.wav",
+   "source_sha256": "9bfc3bca93d3c92d6626c5ec6853c216f87e86ba86fd9a75a3acc4835a113a06",
+   "speech_seconds": 9.88,
+   "chars_per_min": 231,
+   "start_s": 3038.82
+  },
+  {
+   "id": "147",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/147.wav",
+   "source_sha256": "c3325c9f9bb9a3d4af17258bb7b9a055bff71bb09149c1e85b70cc6aa76519c3",
+   "speech_seconds": 11.08,
+   "chars_per_min": 211,
+   "start_s": 3059.72
+  },
+  {
+   "id": "148",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/148.wav",
+   "source_sha256": "fd298f07399eea3a77e518f87bc14c373dfcbdfdc40d9d21c42562481ba30f61",
+   "speech_seconds": 10.58,
+   "chars_per_min": 210,
+   "start_s": 3081.82
+  },
+  {
+   "id": "149",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/149.wav",
+   "source_sha256": "1e86ee7b194fcbf7388f182df9ac29e7314dab3a4953d2f8d4e2025294e2172f",
+   "speech_seconds": 9.5,
+   "chars_per_min": 227,
+   "start_s": 3103.42
+  },
+  {
+   "id": "150",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/150.wav",
+   "source_sha256": "ea0e0c2a50537335026f6fdee1ba31f1d44d70eaa96edbfd060919dd4854fc20",
+   "speech_seconds": 10.02,
+   "chars_per_min": 222,
+   "start_s": 3123.94
+  },
+  {
+   "id": "151",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/151.wav",
+   "source_sha256": "cb0b4c7302a8ab6295dab29c470aaaac45c576e54ec114aee2b1041ad6ba2dfd",
+   "speech_seconds": 10.0,
+   "chars_per_min": 228,
+   "start_s": 3144.98
+  },
+  {
+   "id": "152",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/152.wav",
+   "source_sha256": "f550bb6b5a8343b4324e7cc0b12346881d7ab78fd06782c90cc8566ea14e0537",
+   "speech_seconds": 10.44,
+   "chars_per_min": 224,
+   "start_s": 3166.0
+  },
+  {
+   "id": "153",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/153.wav",
+   "source_sha256": "cf650845067422857d02998efd608db07c0fc6ba103177fd02172fe8eb76bcf7",
+   "speech_seconds": 9.96,
+   "chars_per_min": 217,
+   "start_s": 3187.46
+  },
+  {
+   "id": "154",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/154.wav",
+   "source_sha256": "60aee606967f0a0f5a49d39976e23f9cc72f75fe784f0897d4114aac0819452d",
+   "speech_seconds": 10.56,
+   "chars_per_min": 222,
+   "start_s": 3208.44
+  },
+  {
+   "id": "155",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/155.wav",
+   "source_sha256": "b8d546c0b318ac21b59685f5c20a71508c7b6a309769b2c30f91f8f35590928e",
+   "speech_seconds": 10.08,
+   "chars_per_min": 214,
+   "start_s": 3230.02
+  },
+  {
+   "id": "156",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/156.wav",
+   "source_sha256": "1eea74fc4c974d138df59219fcdbac794e9a84cf6373ebee27066ce32bf9e3a8",
+   "speech_seconds": 10.92,
+   "chars_per_min": 225,
+   "start_s": 3251.12
+  },
+  {
+   "id": "157",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/157.wav",
+   "source_sha256": "2eefb811c2159eb36acad0aa7ad3da01be9ed66779e511a0a4d8e4a2cec379c9",
+   "speech_seconds": 9.74,
+   "chars_per_min": 234,
+   "start_s": 3273.06
+  },
+  {
+   "id": "158",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/158.wav",
+   "source_sha256": "02a0c24d4fe418dfa4823f4d98b0291290581fb99dc45fd0586c33946cdde694",
+   "speech_seconds": 10.76,
+   "chars_per_min": 223,
+   "start_s": 3293.82
+  },
+  {
+   "id": "159",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/159.wav",
+   "source_sha256": "99bdfc81b865b8a22d552f4cb6637e4f5bf5a910ef5abc51f186a6275b12f4de",
+   "speech_seconds": 10.44,
+   "chars_per_min": 218,
+   "start_s": 3315.6
+  },
+  {
+   "id": "160",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/160.wav",
+   "source_sha256": "a4cc2170eee42a9c45803adcb54423082f233174a3abd1536c6cd2734277c2fb",
+   "speech_seconds": 10.36,
+   "chars_per_min": 226,
+   "start_s": 3337.06
+  },
+  {
+   "id": "161",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/161.wav",
+   "source_sha256": "c24703dd1b12069ef3819c8419aff5875ca24a6a39adc1597e5a40c1f88eaef9",
+   "speech_seconds": 9.88,
+   "chars_per_min": 237,
+   "start_s": 3358.44
+  },
+  {
+   "id": "162",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/162.wav",
+   "source_sha256": "544f08a0f04403cf8e3c478460285f076218a32ecee9ebea667be6401524ab06",
+   "speech_seconds": 10.08,
+   "chars_per_min": 220,
+   "start_s": 3379.34
+  },
+  {
+   "id": "163",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/163.wav",
+   "source_sha256": "a20ba3d596e39452399ca33b07cf5d86153b80ebcd087b527a0a27d475470f89",
+   "speech_seconds": 10.12,
+   "chars_per_min": 219,
+   "start_s": 3400.44
+  },
+  {
+   "id": "164",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/164.wav",
+   "source_sha256": "16dec93ed7e0d1921477937385cfa90963e07a3185a9de950414e51839a4a512",
+   "speech_seconds": 9.34,
+   "chars_per_min": 244,
+   "start_s": 3421.58
+  },
+  {
+   "id": "165",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/165.wav",
+   "source_sha256": "0d4752a756341b5591f75f11cede436dc827a2ec1204a693e029f4bd22b3770f",
+   "speech_seconds": 9.92,
+   "chars_per_min": 230,
+   "start_s": 3441.94
+  },
+  {
+   "id": "166",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/166.wav",
+   "source_sha256": "592e6b499203a8d95b68ea842cae583ea7f2bb60fba960b7d1c58abdb38e9d32",
+   "speech_seconds": 9.66,
+   "chars_per_min": 224,
+   "start_s": 3462.88
+  },
+  {
+   "id": "167",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/167.wav",
+   "source_sha256": "579fcd3de3d806b22f77da88d7141bc8b29dab4b845baa7f75986d1dce275443",
+   "speech_seconds": 10.44,
+   "chars_per_min": 224,
+   "start_s": 3483.56
+  },
+  {
+   "id": "168",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/168.wav",
+   "source_sha256": "38256d3ef8b92625be078c0079e5a3dc84b715d487359eb84890b860b19466d4",
+   "speech_seconds": 9.86,
+   "chars_per_min": 231,
+   "start_s": 3505.02
+  },
+  {
+   "id": "169",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/169.wav",
+   "source_sha256": "8e2ced6176914600c4f2e2afa61f81fef2576c2372350d24db15620abb086fc5",
+   "speech_seconds": 11.4,
+   "chars_per_min": 226,
+   "start_s": 3525.9
+  },
+  {
+   "id": "170",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/170.wav",
+   "source_sha256": "df9e4f8411058085d9b8622fa70fe0faee0d0b4a648f6fecc153d75e319252b8",
+   "speech_seconds": 8.94,
+   "chars_per_min": 262,
+   "start_s": 3548.32
+  },
+  {
+   "id": "171",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/171.wav",
+   "source_sha256": "ca1018598a8b23a4d5a5fcb7694495e88403deeab00ce82dc6ce373b2432add3",
+   "speech_seconds": 9.98,
+   "chars_per_min": 216,
+   "start_s": 3568.28
+  },
+  {
+   "id": "172",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/172.wav",
+   "source_sha256": "756e3c0eb2a0ffdaa2a003d8cf488fbac56a328a4c597af26dbc72d4fb7dd0e5",
+   "speech_seconds": 11.1,
+   "chars_per_min": 227,
+   "start_s": 3589.28
+  },
+  {
+   "id": "173",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/173.wav",
+   "source_sha256": "9bac06b39aab39d01268b643d73a0ddbe76f28d6aa17e6f6d44cf83f0a70c1a8",
+   "speech_seconds": 9.42,
+   "chars_per_min": 242,
+   "start_s": 3611.4
+  },
+  {
+   "id": "174",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/174.wav",
+   "source_sha256": "b1e27025d4e79c9c5412f20d0c15e9ca49c76282a5cc788bc020e57c92efd896",
+   "speech_seconds": 10.54,
+   "chars_per_min": 222,
+   "start_s": 3631.84
+  },
+  {
+   "id": "175",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/175.wav",
+   "source_sha256": "819176d7a13c516dd440baa09db7c352fcc1bbff640910a6847fde5c5b1de462",
+   "speech_seconds": 10.14,
+   "chars_per_min": 231,
+   "start_s": 3653.4
+  },
+  {
+   "id": "176",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/176.wav",
+   "source_sha256": "af5092dac987702c224490058ed6c8792cb384b4c5c39bde27f9b13c6787c0a5",
+   "speech_seconds": 1.8,
+   "chars_per_min": 300,
+   "start_s": 3674.56
+  },
+  {
+   "id": "177",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/177.wav",
+   "source_sha256": "86f31eaa333e58661d376e521a94da28c42b312e6b5d849e15670624973eecf0",
+   "speech_seconds": 4.0,
+   "chars_per_min": 240,
+   "start_s": 3680.11
+  },
+  {
+   "id": "178",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/178.wav",
+   "source_sha256": "c62f249193d4afb2c8c215f97725f5ed85525c7973b5a4d971073e4ca2b7b72e",
+   "speech_seconds": 3.14,
+   "chars_per_min": 229,
+   "start_s": 3687.86
+  },
+  {
+   "id": "179",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/179.wav",
+   "source_sha256": "622bef1d32d8d2b79b36d9bc1ffff11ce36b6d3a716d44bd6a4e1b5a4726e586",
+   "speech_seconds": 5.38,
+   "chars_per_min": 279,
+   "start_s": 3694.75
+  },
+  {
+   "id": "180",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/180.wav",
+   "source_sha256": "438b1589517884dc342ec4c4cd297bdbbc0be7494808982943f36c25fd410dc8",
+   "speech_seconds": 3.16,
+   "chars_per_min": 228,
+   "start_s": 3703.88
+  },
+  {
+   "id": "181",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/181.wav",
+   "source_sha256": "543a82aa4f90828a956a70a7e146dd2aee17e0bf0ba5448293b4415ffb0c1273",
+   "speech_seconds": 3.94,
+   "chars_per_min": 259,
+   "start_s": 3710.79
+  },
+  {
+   "id": "182",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/182.wav",
+   "source_sha256": "9a2f2794b3cafeddd7915559be18ae3283a5a5e42cb60ed57467e24a754b5e24",
+   "speech_seconds": 4.14,
+   "chars_per_min": 246,
+   "start_s": 3718.48
+  },
+  {
+   "id": "183",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/183.wav",
+   "source_sha256": "94830de1c7747174764368eca0446d3cca1ef65eb78a3be6277263cd5462014a",
+   "speech_seconds": 1.68,
+   "chars_per_min": 250,
+   "start_s": 3726.37
+  },
+  {
+   "id": "184",
+   "file": "lectures/audio/batch50-shuffle-60/甜妹音/segments/184.wav",
+   "source_sha256": "d5a5d555660435b023133c32c606335b9372179ccd696ae4db1cd4fc39471ef2",
+   "speech_seconds": 0.68,
+   "chars_per_min": 176,
+   "start_s": 3731.8
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

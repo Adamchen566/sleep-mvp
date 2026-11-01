@@ -1,0 +1,1083 @@
+{
+ "content_id": "batch50-biology-60",
+ "voice": "甜妹音",
+ "script_sha256": "3191b38aee264c98983a34c45d8391b1549e66eeff50c0aec82af9544bbdf58b",
+ "segments_total": 130,
+ "segments_missing": [],
+ "duration_seconds": 2823.1,
+ "duration_minutes": 47.05,
+ "speech_seconds": 2584.5,
+ "median_chars_per_min": 253,
+ "part_median_chars_per_min": {
+  "intro/plain": 273,
+  "intro/narrate": 244,
+  "intro/hook": 278,
+  "body/curious": 273,
+  "fade/tender": 245,
+  "body/reveal": 261,
+  "body/narrate": 253,
+  "body/tender": 255,
+  "fade/fade": 245
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -7.0,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 4.5,
+  "true_peak_dbtp": -10.1
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-biology-60/甜妹音/master/batch50-biology-60-甜妹音.wav",
+  "sha256": "62ef857c450a42d567bdff587e36541e26a2bef20d89a8f2ec612cf6625129d3"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-biology-60/甜妹音/master/batch50-biology-60-甜妹音.mp3",
+  "sha256": "cb45958bea98948d73cdd00adb56d7d52399f71987621274ed336ded201d8f10",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/001.wav",
+   "source_sha256": "538b10d897ef598c571327867347b4e1826ce3292fdb11a882450a2b128a5c89",
+   "speech_seconds": 5.62,
+   "chars_per_min": 278,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/002.wav",
+   "source_sha256": "f76e5631cfb2ec81c0773563212b232cf7a74a938d75f85af44bf194a84a6c72",
+   "speech_seconds": 20.68,
+   "chars_per_min": 273,
+   "start_s": 8.52
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/003.wav",
+   "source_sha256": "1bef59087fa2b83687d3e23a99fa280c389251c7d9396099c4d854961272cf44",
+   "speech_seconds": 22.12,
+   "chars_per_min": 244,
+   "start_s": 30.2
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/004.wav",
+   "source_sha256": "1dc00e2e437e038f139142507fdeab9cd81aa45a173434bb155fde285974947c",
+   "speech_seconds": 20.22,
+   "chars_per_min": 243,
+   "start_s": 54.12
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/005.wav",
+   "source_sha256": "5c1975ab6de3ba510eaff96a2f19e17f908227462b887cca0997396cec326cff",
+   "speech_seconds": 20.34,
+   "chars_per_min": 251,
+   "start_s": 75.34
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/006.wav",
+   "source_sha256": "e8258b6c6488b854646b9683a5ad5e62d7e981384939ce4d9a76ad74fbcd2fcd",
+   "speech_seconds": 20.18,
+   "chars_per_min": 256,
+   "start_s": 96.68
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/007.wav",
+   "source_sha256": "fdb441f6ed257aa48f5032fe93b4b936cc1145be9d890dd7558dbad09c4c9a0e",
+   "speech_seconds": 20.88,
+   "chars_per_min": 256,
+   "start_s": 117.86
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/008.wav",
+   "source_sha256": "bd158feb0077ca95cc5f273ebfbe74288e19523a26edbc51e98d0235e4fe7d14",
+   "speech_seconds": 19.62,
+   "chars_per_min": 266,
+   "start_s": 139.74
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/009.wav",
+   "source_sha256": "5f41072d6b450f160219863ca4025b5c9c01c72506eee95030bf12380cc7c67e",
+   "speech_seconds": 21.58,
+   "chars_per_min": 253,
+   "start_s": 160.46
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/010.wav",
+   "source_sha256": "4851db5c54319859e85fca2213e653bc4a0ab8b4cef4c0bc977680ab57d8eaa9",
+   "speech_seconds": 22.76,
+   "chars_per_min": 253,
+   "start_s": 183.04
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/011.wav",
+   "source_sha256": "d895e9bb2b72b9e0f4e55c79b4bbea895a3ad652a10d08030cf869b0dbbe76d3",
+   "speech_seconds": 20.78,
+   "chars_per_min": 228,
+   "start_s": 206.8
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/012.wav",
+   "source_sha256": "d2930cb8d9a3d8e3b85484244507055561d536d5eec88481283c984bf5589406",
+   "speech_seconds": 20.66,
+   "chars_per_min": 253,
+   "start_s": 228.58
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/013.wav",
+   "source_sha256": "a4dd564b1cd6f5e3fc58b97b1ce38533d79a560beb8cb79d42581802e15dbf66",
+   "speech_seconds": 20.58,
+   "chars_per_min": 257,
+   "start_s": 250.54
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/014.wav",
+   "source_sha256": "a69813e2a8d1951acd6f7e5fdd551e31532178db9a397dbb17176b37500c571c",
+   "speech_seconds": 22.02,
+   "chars_per_min": 243,
+   "start_s": 272.12
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/015.wav",
+   "source_sha256": "0285c3128b99d14f5e01cd60ae58404d30fdd8e82162e23ed744eee3c705272d",
+   "speech_seconds": 20.12,
+   "chars_per_min": 256,
+   "start_s": 295.14
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/016.wav",
+   "source_sha256": "2638fb0e2637052fbeac03059f0ec2ca3e7e8660dcffe4e38eb74cb10af60706",
+   "speech_seconds": 22.26,
+   "chars_per_min": 251,
+   "start_s": 316.56
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/017.wav",
+   "source_sha256": "07aed847a3d282e71628256a1d3800e92a318569590aa2f96a8c6c1855da4277",
+   "speech_seconds": 20.1,
+   "chars_per_min": 260,
+   "start_s": 339.82
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/018.wav",
+   "source_sha256": "22e1812904c7feff268bbe9abe2e3f1d6b534c6a296a3762b8bd04f719cf2319",
+   "speech_seconds": 20.02,
+   "chars_per_min": 255,
+   "start_s": 360.92
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/019.wav",
+   "source_sha256": "228318fb071da6b470c375054cdde98e4c97e6d63426973179a6e02f144dc5ce",
+   "speech_seconds": 18.42,
+   "chars_per_min": 261,
+   "start_s": 382.04
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/020.wav",
+   "source_sha256": "f871aadf5d7f6d31ae622a363aed87e6b034ae83f611466481d417609632ee3c",
+   "speech_seconds": 17.48,
+   "chars_per_min": 281,
+   "start_s": 401.46
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/021.wav",
+   "source_sha256": "ea41ebf5de02774012a51a97bf8354f652220a9a259065f9021abb1c1c6b27f7",
+   "speech_seconds": 19.52,
+   "chars_per_min": 255,
+   "start_s": 419.94
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/022.wav",
+   "source_sha256": "9b6257536bbcdfe0cf6ad072387c56c4305fbbe0ebb53832e9d273b89e53e5d6",
+   "speech_seconds": 24.7,
+   "chars_per_min": 223,
+   "start_s": 440.56
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/023.wav",
+   "source_sha256": "fce49783854438b1b59ce0a85e213d81ca19cabb9013937900664917ba348574",
+   "speech_seconds": 21.12,
+   "chars_per_min": 253,
+   "start_s": 466.26
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/024.wav",
+   "source_sha256": "74a74123b9cdcdc4e48707ce5b81add1cf57ed5d95598d7320b08ca6f65aa218",
+   "speech_seconds": 18.96,
+   "chars_per_min": 256,
+   "start_s": 488.38
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/025.wav",
+   "source_sha256": "47aa41aab3d74cd6352c95e09ef86ecbe9e0a451007b084c918b0535b00f2c01",
+   "speech_seconds": 21.16,
+   "chars_per_min": 261,
+   "start_s": 508.34
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/026.wav",
+   "source_sha256": "ac88602dc1795e549fc36a7136d93bd88c81e6b37a22029192d9cae0e309a26c",
+   "speech_seconds": 22.48,
+   "chars_per_min": 238,
+   "start_s": 530.5
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/027.wav",
+   "source_sha256": "d0d253f62663b5c563507e7596c1fcdadf372f265d16729b9cb0d2b9fda8029a",
+   "speech_seconds": 21.6,
+   "chars_per_min": 247,
+   "start_s": 553.98
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/028.wav",
+   "source_sha256": "02d87c50da0c0dcdc184d311f2f0aac6b6552fd49e9c19ff3ad33a5ac6199dab",
+   "speech_seconds": 20.06,
+   "chars_per_min": 266,
+   "start_s": 576.58
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/029.wav",
+   "source_sha256": "a267861acaa6fc7b57bae58408c08fa77c2a4112a380cda4656aa700aeadbd44",
+   "speech_seconds": 24.58,
+   "chars_per_min": 247,
+   "start_s": 597.64
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/030.wav",
+   "source_sha256": "afef51feeafcc45d20fa349ae65593a632f68d2bddc9e34d590511df5d90ab1b",
+   "speech_seconds": 20.68,
+   "chars_per_min": 255,
+   "start_s": 623.22
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/031.wav",
+   "source_sha256": "12e12ab48cb8785a9f74e568130708b4c7954d38a78872d532e9944873815d2e",
+   "speech_seconds": 20.2,
+   "chars_per_min": 232,
+   "start_s": 645.2
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/032.wav",
+   "source_sha256": "87fc96347b552fc29361399438585e510a2d3a5ed00d6330455d63465b3d86cd",
+   "speech_seconds": 19.16,
+   "chars_per_min": 263,
+   "start_s": 666.4
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/033.wav",
+   "source_sha256": "4a99e18a1eef6a0212f07dcb071828f37816a65f3556e43bdd22e6e5f98f7818",
+   "speech_seconds": 20.64,
+   "chars_per_min": 250,
+   "start_s": 686.56
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/034.wav",
+   "source_sha256": "b73c65457e4e5611dff29345287186633b7b04e7fc65590996c014387975e993",
+   "speech_seconds": 19.96,
+   "chars_per_min": 265,
+   "start_s": 708.2
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/035.wav",
+   "source_sha256": "1b44424723b112a11fe6ddf7b31e01f3f0860090933cbe623bb477b0d77eef7e",
+   "speech_seconds": 19.58,
+   "chars_per_min": 257,
+   "start_s": 729.26
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/036.wav",
+   "source_sha256": "a8fc96b0f2d360e1a5c09b35260425282d123b47dcc9629307b5656c793dc1e3",
+   "speech_seconds": 23.2,
+   "chars_per_min": 264,
+   "start_s": 749.84
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/037.wav",
+   "source_sha256": "8319abe1ea37a3b8c78598b776bb4ed03c75d36f5e6cba24e18c79411c68657e",
+   "speech_seconds": 22.14,
+   "chars_per_min": 257,
+   "start_s": 774.04
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/038.wav",
+   "source_sha256": "04774c348358d838bf4bcdb5f881d5338eb7c1b9acedf12cae12e4d4ad43058f",
+   "speech_seconds": 22.16,
+   "chars_per_min": 249,
+   "start_s": 797.18
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/039.wav",
+   "source_sha256": "06e4ab33db2aea7fd181aa43a036d7b905b1d1838a53950f7d75374db9caf1bb",
+   "speech_seconds": 18.48,
+   "chars_per_min": 273,
+   "start_s": 820.34
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/040.wav",
+   "source_sha256": "c11da713e456faa926f5b2114e7cc90af27108a9cf6420c8b8bf74204be0df83",
+   "speech_seconds": 17.78,
+   "chars_per_min": 280,
+   "start_s": 839.82
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/041.wav",
+   "source_sha256": "269875a35e756ba9f0364ece73c69be7d05947bed2d4a6e34e9a5fa5dbf63c96",
+   "speech_seconds": 19.8,
+   "chars_per_min": 273,
+   "start_s": 858.7
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/042.wav",
+   "source_sha256": "fc03e151599d2a77e13035558c54f227fd4f7b68f61c6176b817c87f3ba80819",
+   "speech_seconds": 17.02,
+   "chars_per_min": 286,
+   "start_s": 879.5
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/043.wav",
+   "source_sha256": "f915e3d3a47b78447b52a041524c72a8aac7357ed35087786101e58c03d022c8",
+   "speech_seconds": 22.78,
+   "chars_per_min": 245,
+   "start_s": 897.52
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/044.wav",
+   "source_sha256": "1322308f3ec1f8cf4b1d5e29a83472cb6d624d990ec200c41f691b3564ae9dd6",
+   "speech_seconds": 20.46,
+   "chars_per_min": 249,
+   "start_s": 921.3
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/045.wav",
+   "source_sha256": "e1353f0b13eb3b824bbccff22ad9f2a24ffcd8ea15d9fc6faea6f59c2174081f",
+   "speech_seconds": 20.96,
+   "chars_per_min": 240,
+   "start_s": 942.76
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/046.wav",
+   "source_sha256": "6a5e81424f489cf2807d4d00a65f93c50bf9a3453a22dc4ab72f347922f1cb7c",
+   "speech_seconds": 20.66,
+   "chars_per_min": 261,
+   "start_s": 965.02
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/047.wav",
+   "source_sha256": "36fd26dffd0135a3d6e0b36c17474f0657e732fc0e29cb6b56c8f129d9ce132d",
+   "speech_seconds": 19.36,
+   "chars_per_min": 270,
+   "start_s": 986.78
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/048.wav",
+   "source_sha256": "3345e9579f6de99a66c976b6e88823785879bb5369d4891b05d59125ee51e4c0",
+   "speech_seconds": 20.62,
+   "chars_per_min": 244,
+   "start_s": 1007.14
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/049.wav",
+   "source_sha256": "0ed36abb944c00acb31f7c96c57d14b479f112c5008959a20fb791d65efc4660",
+   "speech_seconds": 20.32,
+   "chars_per_min": 254,
+   "start_s": 1028.76
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/050.wav",
+   "source_sha256": "e5e4985f5192c7c124b81dd464ae2cd9dfba51829da1b94202757c94852d6b63",
+   "speech_seconds": 21.9,
+   "chars_per_min": 263,
+   "start_s": 1050.08
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/051.wav",
+   "source_sha256": "860d646bb9d550bfdd6bd2437707140fb3a7ccf944d78596b71b84296e1c1691",
+   "speech_seconds": 18.86,
+   "chars_per_min": 277,
+   "start_s": 1072.98
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/052.wav",
+   "source_sha256": "3d64791654e942fea4d47c195d67847e9ad640cfaad63a676cf98f95798fb8d1",
+   "speech_seconds": 20.9,
+   "chars_per_min": 256,
+   "start_s": 1092.84
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/053.wav",
+   "source_sha256": "2573f978a531d838c316ca330bf9c2d4f51701fd14cf01f7ab62c0ee46400420",
+   "speech_seconds": 22.3,
+   "chars_per_min": 248,
+   "start_s": 1114.74
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/054.wav",
+   "source_sha256": "ad3f79b2606c2cfc4d7cf0ee1223fc2fae1f96ae912babb4a3976cfb3677a295",
+   "speech_seconds": 21.38,
+   "chars_per_min": 269,
+   "start_s": 1138.04
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/055.wav",
+   "source_sha256": "d1baf5ef10f36cb6023f1af05102198e96d6e8247b9d408473efef5a92d8d52a",
+   "speech_seconds": 19.54,
+   "chars_per_min": 273,
+   "start_s": 1160.42
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/056.wav",
+   "source_sha256": "ff1c32355620870f9d8159d92e4b1a97aa10f99b6d5dd96a9722c9932b41e7d7",
+   "speech_seconds": 22.28,
+   "chars_per_min": 242,
+   "start_s": 1180.96
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/057.wav",
+   "source_sha256": "64d744cad9bf89bee571aefe929f07845e5496339be3f75443ed8ff66b2f9f27",
+   "speech_seconds": 18.56,
+   "chars_per_min": 278,
+   "start_s": 1204.24
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/058.wav",
+   "source_sha256": "aff240c7a0ec61644c3c422441e57ed89f59323cf8056443b5bc0b830e1aafbf",
+   "speech_seconds": 21.52,
+   "chars_per_min": 251,
+   "start_s": 1223.8
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/059.wav",
+   "source_sha256": "1ec59fe97e5a611071b1e430881b991737515e795883d92b04b502e1bde88778",
+   "speech_seconds": 22.06,
+   "chars_per_min": 248,
+   "start_s": 1246.32
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/060.wav",
+   "source_sha256": "43bcb54dd48fccd814037d6b1072944195b29e977d5117107039fbe79018ef51",
+   "speech_seconds": 20.26,
+   "chars_per_min": 261,
+   "start_s": 1269.38
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/061.wav",
+   "source_sha256": "19f5621eff87e50990db46ab67bb0a49bda50490105ba45910805d6f7abed6c7",
+   "speech_seconds": 22.1,
+   "chars_per_min": 285,
+   "start_s": 1290.74
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/062.wav",
+   "source_sha256": "4a6211f0fc8751da6cbf7b4dd1617fe41799e4870a3f6cc9120ca211fc1dbe1c",
+   "speech_seconds": 21.42,
+   "chars_per_min": 266,
+   "start_s": 1313.84
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/063.wav",
+   "source_sha256": "3f8c12db5139f3723227f7a15c658c53c082d96d60ea599d2162c7a74d98f40d",
+   "speech_seconds": 22.42,
+   "chars_per_min": 244,
+   "start_s": 1336.56
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/064.wav",
+   "source_sha256": "45324257ba8c13ecc08673883d7d6ee4191d1f6b1397c73f95efe81f69072b5c",
+   "speech_seconds": 19.4,
+   "chars_per_min": 285,
+   "start_s": 1359.98
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/065.wav",
+   "source_sha256": "678b3bc278ffe3c917e1c6b36aa87a7f2ea2e0b1b3360f3fc2e0730423edae08",
+   "speech_seconds": 17.9,
+   "chars_per_min": 272,
+   "start_s": 1380.38
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/066.wav",
+   "source_sha256": "1d4414db134fed3f42b5c974209779410c1d6a322606dca71f0f6e718d26dec8",
+   "speech_seconds": 21.9,
+   "chars_per_min": 244,
+   "start_s": 1399.28
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/067.wav",
+   "source_sha256": "a5f7768fe389393c185a62d5306a0bd7e868fe5669bcfffbbcf6a4f7dfcbad6c",
+   "speech_seconds": 21.7,
+   "chars_per_min": 249,
+   "start_s": 1422.18
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/068.wav",
+   "source_sha256": "f2611eb3ca10002d9d3044bd93c231e3d7cb667a1ca35a803c7ddf9d5fcb3e1c",
+   "speech_seconds": 20.66,
+   "chars_per_min": 256,
+   "start_s": 1444.88
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/069.wav",
+   "source_sha256": "c8f351af0a8023716a78fab6d3f29155b4e4a5a5bcce23729058d4031eadc438",
+   "speech_seconds": 19.68,
+   "chars_per_min": 265,
+   "start_s": 1466.54
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/070.wav",
+   "source_sha256": "f2275a46fc6e5ec50a2a4402419347fb265785da8b8f898de4dd8dedac58969e",
+   "speech_seconds": 20.92,
+   "chars_per_min": 241,
+   "start_s": 1487.22
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/071.wav",
+   "source_sha256": "30508cba2e8039aa545dc5166144d414307dc20e649dd7bb496dc5725e505086",
+   "speech_seconds": 21.96,
+   "chars_per_min": 232,
+   "start_s": 1509.14
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/072.wav",
+   "source_sha256": "2ef269e10db45c91eaa979936329cb76a4ed5453131c366ce5110a269ca81258",
+   "speech_seconds": 20.38,
+   "chars_per_min": 262,
+   "start_s": 1532.1
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/073.wav",
+   "source_sha256": "87065fd3ea83ccc02f6a3dab0496db5d0f522044cf6a3b1fbd322c3a805f217e",
+   "speech_seconds": 22.0,
+   "chars_per_min": 237,
+   "start_s": 1553.48
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/074.wav",
+   "source_sha256": "07d32f3cd1a63f992dfc0aa9d8ee8b843c62c1baad2e91156ce1fedc909d5b7c",
+   "speech_seconds": 21.28,
+   "chars_per_min": 254,
+   "start_s": 1576.58
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/075.wav",
+   "source_sha256": "4f4adc520ed123810b71131d473c0c9e49871519f693a2203b622085e6385af0",
+   "speech_seconds": 22.78,
+   "chars_per_min": 253,
+   "start_s": 1598.86
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/076.wav",
+   "source_sha256": "a06fdf008a05f29b45163c1e9334aac8106d68cabb24719b4d30940c933d15cb",
+   "speech_seconds": 18.18,
+   "chars_per_min": 264,
+   "start_s": 1622.64
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/077.wav",
+   "source_sha256": "f31b1d470371276403dcad30d98428e81b0cc385fe5b32cc99a2ea410bc90cec",
+   "speech_seconds": 21.26,
+   "chars_per_min": 262,
+   "start_s": 1641.82
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/078.wav",
+   "source_sha256": "4a6a6b0972d3feb208f0d4fb0e41262d66f9db47de3f222baf1e046aefecf1a4",
+   "speech_seconds": 22.86,
+   "chars_per_min": 249,
+   "start_s": 1664.18
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/079.wav",
+   "source_sha256": "92c90cd914832c49160489745a57442a69af72b207657eb59ea6473369a99ff6",
+   "speech_seconds": 22.0,
+   "chars_per_min": 256,
+   "start_s": 1688.04
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/080.wav",
+   "source_sha256": "29189e5ad14b2ee9aa614d2d91d8b0c91cade05075d4be8c2c1b11a9ccd48f59",
+   "speech_seconds": 19.92,
+   "chars_per_min": 256,
+   "start_s": 1711.04
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/081.wav",
+   "source_sha256": "98b2b92188c7667e04cc5ee9a13fcc9b526874a0f2d40007a327740c228bb892",
+   "speech_seconds": 20.78,
+   "chars_per_min": 260,
+   "start_s": 1731.96
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/082.wav",
+   "source_sha256": "13e71abe09c1fc2725c467f60a77bf6e1b9668e2a8e8dfa65fbb77362261f328",
+   "speech_seconds": 21.34,
+   "chars_per_min": 253,
+   "start_s": 1753.74
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/083.wav",
+   "source_sha256": "5abbd6f69ab49a7281ad9949098c8a07b77d59f4760f22179d57725591a604e3",
+   "speech_seconds": 20.58,
+   "chars_per_min": 280,
+   "start_s": 1776.08
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/084.wav",
+   "source_sha256": "bf66f5f0cd1e1e12a9f84269c76b5e7bccf4eb896abbbe431e9444b3339aae6b",
+   "speech_seconds": 21.86,
+   "chars_per_min": 261,
+   "start_s": 1797.66
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/085.wav",
+   "source_sha256": "fa0e6d66e4bbc4f3fea3cbd7bfeadc1279ccf0a6eab7b59f52787057d553e94d",
+   "speech_seconds": 22.28,
+   "chars_per_min": 240,
+   "start_s": 1820.52
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/086.wav",
+   "source_sha256": "f45aaab445582361bf2f0b9ee289c561aa311a598c386684ab0f1595852d8944",
+   "speech_seconds": 21.22,
+   "chars_per_min": 266,
+   "start_s": 1843.8
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/087.wav",
+   "source_sha256": "32cf7564f1c05707f4667a600d34fdb6c907738c3ab22d9aa21238a3eb9fda8a",
+   "speech_seconds": 21.76,
+   "chars_per_min": 265,
+   "start_s": 1866.02
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/088.wav",
+   "source_sha256": "4f3b8213061e21456fe4568bfa97321dd1190a770def965ad5a87407fd3dc8ce",
+   "speech_seconds": 23.36,
+   "chars_per_min": 239,
+   "start_s": 1888.78
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/089.wav",
+   "source_sha256": "284e105c6af54630e98e9fe83faf8eeeae9c09e3636aeb15813ec61232e7dcd3",
+   "speech_seconds": 21.68,
+   "chars_per_min": 257,
+   "start_s": 1913.14
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/090.wav",
+   "source_sha256": "1fa88b5aca68fa7749cba55e7ad984709340fc62e31eb1f236ff45b6c31cb216",
+   "speech_seconds": 19.28,
+   "chars_per_min": 286,
+   "start_s": 1935.82
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/091.wav",
+   "source_sha256": "d644473e9560e39ca43e72802319ef3264cfd131312080d707d2ca98d85297e0",
+   "speech_seconds": 23.3,
+   "chars_per_min": 255,
+   "start_s": 1956.1
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/092.wav",
+   "source_sha256": "865462e4e90ba54b94d79729f78c7cc86c04035c4c24e63b6712fe10dc95bb20",
+   "speech_seconds": 19.4,
+   "chars_per_min": 241,
+   "start_s": 1980.4
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/093.wav",
+   "source_sha256": "215423417d5793fceb53b8610e1bef0e2350a37cb0dff6221bb0acbc4708224d",
+   "speech_seconds": 18.02,
+   "chars_per_min": 253,
+   "start_s": 2002.6
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/094.wav",
+   "source_sha256": "c6612ac44e3731dc7333647f03984cd62339b53dc037502d358f9da2c6a8333c",
+   "speech_seconds": 18.2,
+   "chars_per_min": 237,
+   "start_s": 2022.82
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/095.wav",
+   "source_sha256": "5de0d9851fdb2fc6e78e5015f81d04ce5d14037dd35e42d7f10e225ff3b0431f",
+   "speech_seconds": 17.36,
+   "chars_per_min": 242,
+   "start_s": 2043.22
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/096.wav",
+   "source_sha256": "b7234c2f2402025bde1096220d915d0366c8440c740cf507ac977c8981b4ed59",
+   "speech_seconds": 19.1,
+   "chars_per_min": 245,
+   "start_s": 2064.33
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/097.wav",
+   "source_sha256": "b88c24dfa0f9980355bf923849e02ce9e9cf757b2308b5c99d0d151b93cc852e",
+   "speech_seconds": 18.02,
+   "chars_per_min": 246,
+   "start_s": 2087.18
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/098.wav",
+   "source_sha256": "bb28864f6750534a87d69290eb8916eb0fb1665107633db23cdade2baf618b63",
+   "speech_seconds": 20.06,
+   "chars_per_min": 245,
+   "start_s": 2108.95
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/099.wav",
+   "source_sha256": "f0fc34e6a0b92a6e4ee783f6887e9ebfb22f5fd2da58c2837523abe34d00ea41",
+   "speech_seconds": 20.04,
+   "chars_per_min": 240,
+   "start_s": 2132.76
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/100.wav",
+   "source_sha256": "a87226736bc8a431ba24a1d1070f79e64f9a2e3c9b7ebe81533d5c90d711f027",
+   "speech_seconds": 17.0,
+   "chars_per_min": 258,
+   "start_s": 2156.55
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/101.wav",
+   "source_sha256": "8b72afec99d192df233e2e1972029ecf25682894aca6c8ceffb3d060cc1ee733",
+   "speech_seconds": 19.6,
+   "chars_per_min": 245,
+   "start_s": 2177.3
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/102.wav",
+   "source_sha256": "3189b8d7856035ec8b9ab2e70e107fba34d6f44cd26318dd9bbdeb3649c98b00",
+   "speech_seconds": 17.6,
+   "chars_per_min": 266,
+   "start_s": 2200.65
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/103.wav",
+   "source_sha256": "a8d74e369eee609588fca7ee3e0488227b7c4ef1056a6b8ee17625ee55956708",
+   "speech_seconds": 19.62,
+   "chars_per_min": 239,
+   "start_s": 2222.0
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/104.wav",
+   "source_sha256": "39f2722c255911531aab48d2af61159b6824d95b705b11e3ae4b0192cb24053d",
+   "speech_seconds": 17.16,
+   "chars_per_min": 262,
+   "start_s": 2245.37
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/105.wav",
+   "source_sha256": "cff10e199290763fe754f12a473f543d103a6fa049b24b7ae85cd3a0832cf150",
+   "speech_seconds": 17.14,
+   "chars_per_min": 252,
+   "start_s": 2266.28
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/106.wav",
+   "source_sha256": "67702de63d70dcb67221a60e9531c248dfe436b3ea9f5f8e62545682d17b5aab",
+   "speech_seconds": 17.36,
+   "chars_per_min": 242,
+   "start_s": 2287.17
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/107.wav",
+   "source_sha256": "baf365a06d71e7724106c63cb769dd1fa761391bcf45ff198eb336eae3606a85",
+   "speech_seconds": 18.22,
+   "chars_per_min": 237,
+   "start_s": 2308.28
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/108.wav",
+   "source_sha256": "b83d40af1a5c7c8954667108e4c88b77427c9f62c0a5479782d2e1b6e8f20d15",
+   "speech_seconds": 16.78,
+   "chars_per_min": 250,
+   "start_s": 2330.25
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/109.wav",
+   "source_sha256": "fa9808f6c703e4f7c07d2c53bdb4d3fb367aeb540164dd2139d0eb831adb8a2f",
+   "speech_seconds": 17.34,
+   "chars_per_min": 242,
+   "start_s": 2350.78
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/110.wav",
+   "source_sha256": "f7c17de7ac2562908924ef1b88422bdc6ba1e027fbc897b7865f561b737a2a42",
+   "speech_seconds": 17.64,
+   "chars_per_min": 255,
+   "start_s": 2371.87
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/111.wav",
+   "source_sha256": "ac2f04bc6e4fa5b811e0405d7d7ae77ad0878b94fb83febea3a9a3663a790ccf",
+   "speech_seconds": 19.2,
+   "chars_per_min": 238,
+   "start_s": 2393.26
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/112.wav",
+   "source_sha256": "aced614771b0d1a05b0431edc5495afcdf83ab562242eca418ee7d05bdf96ed9",
+   "speech_seconds": 17.56,
+   "chars_per_min": 270,
+   "start_s": 2416.21
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/113.wav",
+   "source_sha256": "b82fa2d27d64fbeb37f9d64aeb6d33d6c0f21ea53d4600fa3c6ca80120419650",
+   "speech_seconds": 19.24,
+   "chars_per_min": 243,
+   "start_s": 2437.52
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/114.wav",
+   "source_sha256": "9d4672da100ed2cf3330be6be8aee50f2e3097ab817a29b8d693b1e25e49b4a1",
+   "speech_seconds": 19.48,
+   "chars_per_min": 234,
+   "start_s": 2460.51
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/115.wav",
+   "source_sha256": "a087ab637b9469701722d3b309c6b2754e862bc198ac06fbff2b0e2be08bf738",
+   "speech_seconds": 16.64,
+   "chars_per_min": 252,
+   "start_s": 2483.74
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/116.wav",
+   "source_sha256": "65522e88ef6a2f88b88312a51c8e438bb3fcc3d67bb28c7a48195bc5281b0bc9",
+   "speech_seconds": 18.28,
+   "chars_per_min": 256,
+   "start_s": 2504.13
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/117.wav",
+   "source_sha256": "419744960288a5f97a671c6f998d3384c1e51258619b14b2cf4f062d7d6acb99",
+   "speech_seconds": 17.06,
+   "chars_per_min": 250,
+   "start_s": 2526.16
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/118.wav",
+   "source_sha256": "40474425c18e85f7a9a2f8e6793f215730afd4603ed86e7b915d34c9251e95ff",
+   "speech_seconds": 19.54,
+   "chars_per_min": 236,
+   "start_s": 2546.97
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/119.wav",
+   "source_sha256": "676d0dedc64d679dba725bbd53317e28292e12cd37227c35f6fe9707ed647101",
+   "speech_seconds": 20.64,
+   "chars_per_min": 253,
+   "start_s": 2570.26
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/120.wav",
+   "source_sha256": "82d0bf18c9cd16fe1817af8bc62ed61cf74790f5e6ffa952975ce6abcc827962",
+   "speech_seconds": 18.72,
+   "chars_per_min": 237,
+   "start_s": 2594.65
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/121.wav",
+   "source_sha256": "e25777f8925b506f59ab3e28c731b58e54bf8b138ffa09bc4592d7512e3e8723",
+   "speech_seconds": 16.8,
+   "chars_per_min": 243,
+   "start_s": 2617.12
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/122.wav",
+   "source_sha256": "192bc02cfa20d22e1ec7474bc0e080ae2faf72d4c61b6de1373a020bf5fc69e5",
+   "speech_seconds": 19.92,
+   "chars_per_min": 238,
+   "start_s": 2637.67
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/123.wav",
+   "source_sha256": "81bd1177fbde1b8998a2dd869f0b48e8cc48187ae7ce767c822545781ea44991",
+   "speech_seconds": 18.3,
+   "chars_per_min": 249,
+   "start_s": 2661.34
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/124.wav",
+   "source_sha256": "f2cf793dd43dd35bd5f18c0d4e39a26211f7daff6ab93b13db972f03986effbf",
+   "speech_seconds": 18.26,
+   "chars_per_min": 250,
+   "start_s": 2683.39
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/125.wav",
+   "source_sha256": "71313680858c80ae3e27473eb4a1d1c418698382af7755eda996faa458f6f999",
+   "speech_seconds": 19.1,
+   "chars_per_min": 258,
+   "start_s": 2705.4
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/126.wav",
+   "source_sha256": "56dfd6de5b43f80ee82cf8e372891936159cc1697d12ba28a1b389d1faec72cc",
+   "speech_seconds": 19.86,
+   "chars_per_min": 266,
+   "start_s": 2728.25
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/127.wav",
+   "source_sha256": "6cf768c30db52500e1f625f4e37aae3f285630972b1b03a34d1e2efec1acec33",
+   "speech_seconds": 20.78,
+   "chars_per_min": 228,
+   "start_s": 2751.86
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/128.wav",
+   "source_sha256": "1aab13863a937bfd0bb7bd2a211a9c598d838a2cbc455f9fc90c2cbc0b4fe742",
+   "speech_seconds": 18.18,
+   "chars_per_min": 261,
+   "start_s": 2776.39
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/129.wav",
+   "source_sha256": "f5774d1a6d4c7c592dbcb83476c80519a052b8474a92076a1e5b28c60bdc0ded",
+   "speech_seconds": 16.46,
+   "chars_per_min": 244,
+   "start_s": 2798.32
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/batch50-biology-60/甜妹音/segments/130.wav",
+   "source_sha256": "825b7826f78304047f1463268d7a73ad0ccee06825c08aa8d89527ce8bafd7ae",
+   "speech_seconds": 0.56,
+   "chars_per_min": 214,
+   "start_s": 2818.53
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

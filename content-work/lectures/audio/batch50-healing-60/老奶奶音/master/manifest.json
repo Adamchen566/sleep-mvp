@@ -1,0 +1,1348 @@
+{
+ "content_id": "batch50-healing-60",
+ "voice": "老奶奶音",
+ "script_sha256": "49d402d93b4ae85b2f555dd77e0bd0d244b36d9bcbbf1cf823a415e3d14f8fe4",
+ "segments_total": 155,
+ "segments_missing": [],
+ "duration_seconds": 4555.6,
+ "duration_minutes": 75.93,
+ "speech_seconds": 4269.7,
+ "median_chars_per_min": 155,
+ "part_median_chars_per_min": {
+  "intro/plain": 170,
+  "intro/narrate": 142,
+  "intro/hook": 161,
+  "body/curious": 157,
+  "fade/tender": 146,
+  "body/reveal": 158,
+  "body/narrate": 160,
+  "body/tender": 154,
+  "fade/fade": 142
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -3.6,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 9.9,
+  "true_peak_dbtp": -6.0
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-healing-60/老奶奶音/master/batch50-healing-60-老奶奶音.wav",
+  "sha256": "39eaaf8aeca11308e9a3222da7fceff7b6c1a2ae5f0b3a56b50b40646f99de10"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-healing-60/老奶奶音/master/batch50-healing-60-老奶奶音.mp3",
+  "sha256": "29b4e5442a2fc6b28128eb7e485dc051768470f2af2124b6ffd3f2cd06886833",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/009.wav",
+   "source_sha256": "5f044d0efdc0be516ba607e08f64e2cff2e6ecd810d0253eeea3c00497db1170",
+   "speech_seconds": 40.9,
+   "chars_per_min": 117,
+   "start_s": 201.78,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 160
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/036.wav",
+   "source_sha256": "9475326e3d9b4113aee6efe61bb9178d03a3d5ec0c8c59bc9b92e202c8cd3f9e",
+   "speech_seconds": 22.52,
+   "chars_per_min": 208,
+   "start_s": 1043.68,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 160
+  },
+  {
+   "id": "136",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/136.wav",
+   "source_sha256": "70001ba317e0e1d3b1ac4a97eb72a95077cdc6a436efff493754a7ec1b5ff360",
+   "speech_seconds": 18.36,
+   "chars_per_min": 199,
+   "start_s": 3960.73,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 142
+  },
+  {
+   "id": "149",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/149.wav",
+   "source_sha256": "3805cacdb2e1c45b50c4667d236044f8347f585998b310a06884728483bb1213",
+   "speech_seconds": 25.06,
+   "chars_per_min": 180,
+   "start_s": 4341.06,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 142
+  }
+ ],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/001.wav",
+   "source_sha256": "52a5098e679b92cc3955a81da6606dd9709d7514a58f89e17c9205c03228f54d",
+   "speech_seconds": 12.64,
+   "chars_per_min": 161,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/002.wav",
+   "source_sha256": "ae75d22931d4314aadae8c653fb408ccaaec5a6c1fc0dd1eaaf8ffcc9a41cab3",
+   "speech_seconds": 29.02,
+   "chars_per_min": 170,
+   "start_s": 15.54
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/003.wav",
+   "source_sha256": "3de22f154a4784785e40ada6da77f47bc2aa33010836fdaa74015e59852b64c2",
+   "speech_seconds": 28.46,
+   "chars_per_min": 162,
+   "start_s": 45.56
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/004.wav",
+   "source_sha256": "166efbe3abe26072a54907163a121d8a0aa4ba92326a98b44eb3425519f1d3f2",
+   "speech_seconds": 22.36,
+   "chars_per_min": 123,
+   "start_s": 75.02
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/005.wav",
+   "source_sha256": "9829dc51203925a2cfd86d09be8e659da533ceeed761c9c88870ee0f011df2ba",
+   "speech_seconds": 9.28,
+   "chars_per_min": 149,
+   "start_s": 99.18
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/006.wav",
+   "source_sha256": "3984aded72808b82fbdc029632c1be49bbe70094706b3343b7d11ee30e5159a0",
+   "speech_seconds": 29.16,
+   "chars_per_min": 156,
+   "start_s": 109.46
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/007.wav",
+   "source_sha256": "12b17defc8a50d83148136a4054a344af2f4116af3aa535643196b7d424e64ca",
+   "speech_seconds": 28.62,
+   "chars_per_min": 157,
+   "start_s": 139.62
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/008.wav",
+   "source_sha256": "52767c4a5c253fc2595ba8d9fc6d4af7d55620ba117764f291712fbd18d19ab1",
+   "speech_seconds": 31.44,
+   "chars_per_min": 141,
+   "start_s": 169.34
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/009.wav",
+   "source_sha256": "5f044d0efdc0be516ba607e08f64e2cff2e6ecd810d0253eeea3c00497db1170",
+   "speech_seconds": 40.9,
+   "chars_per_min": 117,
+   "start_s": 201.78,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 160
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/010.wav",
+   "source_sha256": "d71b9c4a2945552f7a1759447fae1ff6b16b59a995e71290cd3d25c65f56bdad",
+   "speech_seconds": 32.64,
+   "chars_per_min": 134,
+   "start_s": 243.68
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/011.wav",
+   "source_sha256": "7e13ea3c58c6196f945811567f0054b97fd09c09b6781857a92fe8fb65f45e2b",
+   "speech_seconds": 27.88,
+   "chars_per_min": 136,
+   "start_s": 277.32
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/012.wav",
+   "source_sha256": "0e0cf1f2fd33dcf87c7665f2b2f9a65b5a9cad1235f4237f67d469e8d7047784",
+   "speech_seconds": 29.92,
+   "chars_per_min": 178,
+   "start_s": 306.2
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/013.wav",
+   "source_sha256": "9f31fea9c6563aba16594dbdda8e4b4725246eeb91dc65e1bab459f003e54be4",
+   "speech_seconds": 29.38,
+   "chars_per_min": 159,
+   "start_s": 337.12
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/014.wav",
+   "source_sha256": "aa4cddacd81a0c962d4f033908b12ab667e96e04f45bd50111983e5e6f1fcb25",
+   "speech_seconds": 35.3,
+   "chars_per_min": 133,
+   "start_s": 367.5
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/015.wav",
+   "source_sha256": "3b34565e3513a3823f9b6576becd9c9ff73112161680904c198307e76fa8ff81",
+   "speech_seconds": 33.18,
+   "chars_per_min": 136,
+   "start_s": 404.1
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/016.wav",
+   "source_sha256": "19ced444e2520459ffc26edecbd6bc16b27eeecb805058823f0193a509574895",
+   "speech_seconds": 30.56,
+   "chars_per_min": 155,
+   "start_s": 438.38
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/017.wav",
+   "source_sha256": "383179d83d44dc715fa81038c614239b5c3988c5ce96c3cfc9aad00c8675c2ee",
+   "speech_seconds": 26.78,
+   "chars_per_min": 164,
+   "start_s": 470.24
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/018.wav",
+   "source_sha256": "0decd888da049cee0e65238cfeadea1a56749aba2cbef4f79cb9df16f03af13a",
+   "speech_seconds": 30.36,
+   "chars_per_min": 148,
+   "start_s": 498.02
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/019.wav",
+   "source_sha256": "f2a2c81b671a5cf8f2246194409bea31c3a899be616290a77e4b81e44a7a227f",
+   "speech_seconds": 31.8,
+   "chars_per_min": 140,
+   "start_s": 529.38
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/020.wav",
+   "source_sha256": "14f89be6958cf98fd7950e05c57f3610243992431c5e1c017e2724673c9063c8",
+   "speech_seconds": 30.24,
+   "chars_per_min": 163,
+   "start_s": 562.28
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/021.wav",
+   "source_sha256": "a8bc1b16480cabb1bec56dd689ab028a5c7a11b7770133eb524e6113c48dc648",
+   "speech_seconds": 35.68,
+   "chars_per_min": 145,
+   "start_s": 593.52
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/022.wav",
+   "source_sha256": "c716b2db13705bed116cfbdd4a32067e332634da397a407ee52628353171f980",
+   "speech_seconds": 30.28,
+   "chars_per_min": 143,
+   "start_s": 630.3
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/023.wav",
+   "source_sha256": "44a93b704d1f6cdb87c677e6e68e70c5631340a9875bbeeb37e7824fa41ced22",
+   "speech_seconds": 29.76,
+   "chars_per_min": 143,
+   "start_s": 661.58
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/024.wav",
+   "source_sha256": "0de18218bd062976f46f9d34dc9c9faf65d359171dda0f2ffe2b1547a88fbaf7",
+   "speech_seconds": 29.1,
+   "chars_per_min": 163,
+   "start_s": 692.34
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/025.wav",
+   "source_sha256": "a01dde977b3d51631183a2a37bdfcf89842a1593015a52003c30c11c27043497",
+   "speech_seconds": 29.2,
+   "chars_per_min": 160,
+   "start_s": 722.44
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/026.wav",
+   "source_sha256": "f7bce9717a118326cd49e2ad62b4ad643b540e55ca7cdc25943f771355f036de",
+   "speech_seconds": 30.34,
+   "chars_per_min": 160,
+   "start_s": 752.64
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/027.wav",
+   "source_sha256": "8f7bbf5e3cab3d44c5de42fde4b5078747d7d21209b01b8994360e2ae29443c5",
+   "speech_seconds": 25.62,
+   "chars_per_min": 159,
+   "start_s": 784.08
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/028.wav",
+   "source_sha256": "6327fd4fd447a63f11a5822d5485090230a1b8734b3a19bef21d82b32aa24fa7",
+   "speech_seconds": 28.18,
+   "chars_per_min": 177,
+   "start_s": 810.7
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/029.wav",
+   "source_sha256": "53ae832b0d0d62f24a5dcd3fe72e8f143e24e0f2eca45725313d36b791dcfe5b",
+   "speech_seconds": 9.56,
+   "chars_per_min": 157,
+   "start_s": 840.18
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/030.wav",
+   "source_sha256": "cb6ec51dd8e0761b1aec7b1aa6503c9d407ca922820a61fc04fce36112844d5a",
+   "speech_seconds": 27.34,
+   "chars_per_min": 156,
+   "start_s": 850.74
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/031.wav",
+   "source_sha256": "7c6b7c9dece25cd8c4c34b981cfd690d02f4b52d9bed91ac330d48571740217e",
+   "speech_seconds": 36.8,
+   "chars_per_min": 124,
+   "start_s": 879.08
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/032.wav",
+   "source_sha256": "7b0958abc17e3b9e4f56ec131aba411e87d1a05e0d7f8f359e594f5e535c1645",
+   "speech_seconds": 29.92,
+   "chars_per_min": 154,
+   "start_s": 916.88
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/033.wav",
+   "source_sha256": "e015331f9d9ee4a7c7bdd109c646d568f3e67b9b29c2a8647c2a3969a60b0ee2",
+   "speech_seconds": 32.94,
+   "chars_per_min": 155,
+   "start_s": 947.9
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/034.wav",
+   "source_sha256": "d15fd43938c089d6976b14584161628bf2f7946a5951409d914450482c44718b",
+   "speech_seconds": 28.8,
+   "chars_per_min": 160,
+   "start_s": 981.84
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/035.wav",
+   "source_sha256": "d88e4b97e1afc24ae0edc59319ad6fff58572f8b48b5fe67e4f1077f0419f149",
+   "speech_seconds": 30.74,
+   "chars_per_min": 144,
+   "start_s": 1011.64
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/036.wav",
+   "source_sha256": "9475326e3d9b4113aee6efe61bb9178d03a3d5ec0c8c59bc9b92e202c8cd3f9e",
+   "speech_seconds": 22.52,
+   "chars_per_min": 208,
+   "start_s": 1043.68,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 160
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/037.wav",
+   "source_sha256": "85d33f9e349868a317cee1fa446a22c26b7065c16a0081b4aea3ab5141b970a7",
+   "speech_seconds": 34.9,
+   "chars_per_min": 139,
+   "start_s": 1067.2
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/038.wav",
+   "source_sha256": "d9ab279dfb7b2a21505d14ce2a00371c8acae06dc7c31359ab3610c9b673cc44",
+   "speech_seconds": 26.48,
+   "chars_per_min": 165,
+   "start_s": 1103.1
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/039.wav",
+   "source_sha256": "1be3fa2d90bf026d917fb01643b6251e90540b86f6136458d73a51bc33c69c8b",
+   "speech_seconds": 27.66,
+   "chars_per_min": 167,
+   "start_s": 1130.58
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/040.wav",
+   "source_sha256": "13678b34733858a88049eddf10b8b6caae761e6f8a78d64612f01bd02fd6a940",
+   "speech_seconds": 31.14,
+   "chars_per_min": 154,
+   "start_s": 1159.24
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/041.wav",
+   "source_sha256": "a95130a4d86891f6b689f1680049738789304d94d4e6fe5b275cf2ac76e3773d",
+   "speech_seconds": 24.44,
+   "chars_per_min": 191,
+   "start_s": 1191.38
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/042.wav",
+   "source_sha256": "fbab1faece2a0ae464430eb01c3aebef672514417f3fb28657ce77f8adb8323e",
+   "speech_seconds": 36.1,
+   "chars_per_min": 136,
+   "start_s": 1217.12
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/043.wav",
+   "source_sha256": "c70e40c2f07cabaead8890b0eda8494d32d983afb4be75c5abd113c6e1f32702",
+   "speech_seconds": 30.48,
+   "chars_per_min": 175,
+   "start_s": 1254.32
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/044.wav",
+   "source_sha256": "58279079bfbfc1eeda5172b454ee052163aa01824adb3f82293d45b2b5e95ecb",
+   "speech_seconds": 26.78,
+   "chars_per_min": 195,
+   "start_s": 1285.9
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/045.wav",
+   "source_sha256": "235a8903f832315fbb18d9ae7b90fb350e81679066004f649e49d8c382fad677",
+   "speech_seconds": 42.3,
+   "chars_per_min": 122,
+   "start_s": 1313.68
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/046.wav",
+   "source_sha256": "eacdcd721a80ac96add30ae7941413c4c2aeb4cb1afa16b3981275ea4e6fd2bb",
+   "speech_seconds": 28.7,
+   "chars_per_min": 155,
+   "start_s": 1356.98
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/047.wav",
+   "source_sha256": "90c94865e5a6e5ed9a651058b095fea6f622d1caf3717ec141e0b60cc586f664",
+   "speech_seconds": 27.9,
+   "chars_per_min": 159,
+   "start_s": 1386.68
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/048.wav",
+   "source_sha256": "f44bdb4810e24798f3b53796c0cdbf407c67b27fa87a472e572ec6a0c3f2e4fa",
+   "speech_seconds": 26.08,
+   "chars_per_min": 163,
+   "start_s": 1415.58
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/049.wav",
+   "source_sha256": "68fa6f0bac9f8c4056304b951a41e402bc654dab07b3b3ec407a129c9b7c1839",
+   "speech_seconds": 25.18,
+   "chars_per_min": 176,
+   "start_s": 1442.66
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/050.wav",
+   "source_sha256": "d8880515c499ec89b64aa2492dadbe1c65ded0617cffa94ccf32b0eb6477cd2a",
+   "speech_seconds": 23.66,
+   "chars_per_min": 170,
+   "start_s": 1468.94
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/051.wav",
+   "source_sha256": "949042b3aa032eaee2062b0e4962ef250ff4a322af01c2401c609ecb6e43bc5e",
+   "speech_seconds": 26.78,
+   "chars_per_min": 181,
+   "start_s": 1493.6
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/052.wav",
+   "source_sha256": "d9927bbdfaad7a5f7f1283a289af6491be8a7f46e7f898c2aee5e78ed9985b9d",
+   "speech_seconds": 29.62,
+   "chars_per_min": 146,
+   "start_s": 1521.38
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/053.wav",
+   "source_sha256": "44113dfd1dd32d6b42bee6de5fb43358d4b817b5a13e0539ed9ab33fb08522b8",
+   "speech_seconds": 34.06,
+   "chars_per_min": 144,
+   "start_s": 1552.0
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/054.wav",
+   "source_sha256": "67392fcc0f4cb5258900b82c74534210ac94036f6c646d628bbba0219931a397",
+   "speech_seconds": 8.22,
+   "chars_per_min": 182,
+   "start_s": 1587.06
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/055.wav",
+   "source_sha256": "1f5dd46d47bc7bc08e45833e1704573aa918d03f132f2d537444ff99f607b4d1",
+   "speech_seconds": 28.32,
+   "chars_per_min": 169,
+   "start_s": 1596.28
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/056.wav",
+   "source_sha256": "8f1c62fe113913fcd064d572abe4dee2cdf068793bbc40bf10d1ff1e621d9c01",
+   "speech_seconds": 30.7,
+   "chars_per_min": 162,
+   "start_s": 1625.6
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/057.wav",
+   "source_sha256": "012b55f40ed92ed86a1bda2c2fcbf78227555a3cbd9a69de2cf31cca7f1edd32",
+   "speech_seconds": 30.76,
+   "chars_per_min": 154,
+   "start_s": 1657.4
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/058.wav",
+   "source_sha256": "d3a66f4b3434a160a5f9492e7e0733855e875c61a0d02e959d2befc4fc7b6992",
+   "speech_seconds": 29.56,
+   "chars_per_min": 181,
+   "start_s": 1689.16
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/059.wav",
+   "source_sha256": "209da18c3ac6d7f81177ba0b2f330365e8203423460ca7d126c9dc58f940312c",
+   "speech_seconds": 36.42,
+   "chars_per_min": 135,
+   "start_s": 1719.72
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/060.wav",
+   "source_sha256": "898864d274103c284dc14e679f79ef1f7a83731c63258c3e74e3e91768ac91f9",
+   "speech_seconds": 26.0,
+   "chars_per_min": 180,
+   "start_s": 1757.14
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/061.wav",
+   "source_sha256": "fdaca3a1b8b22d4a77aeaf53bb8a48cd93501d9b49fa209560ff79af35202a73",
+   "speech_seconds": 26.02,
+   "chars_per_min": 178,
+   "start_s": 1784.24
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/062.wav",
+   "source_sha256": "c0b7466e7d480feb9891efcbdd3664eddfa0cd2840565fa7567225de105cd3f0",
+   "speech_seconds": 28.1,
+   "chars_per_min": 160,
+   "start_s": 1811.26
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/063.wav",
+   "source_sha256": "e89d9a5ddbc6c5448cabab63c614c8bfd26ad51f895368fb84807d29a067c0c5",
+   "speech_seconds": 31.68,
+   "chars_per_min": 146,
+   "start_s": 1840.36
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/064.wav",
+   "source_sha256": "b439156367260e408d03d5064421bd94706a9a82a34bd2a5391b04c61c3b169a",
+   "speech_seconds": 29.8,
+   "chars_per_min": 151,
+   "start_s": 1873.04
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/065.wav",
+   "source_sha256": "2905da9101e1985e7da181c92ecaa7dc12fd7ecfc5b6d651502501602c2fe2fd",
+   "speech_seconds": 26.62,
+   "chars_per_min": 160,
+   "start_s": 1904.14
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/066.wav",
+   "source_sha256": "6f5a8ecf0002cea0651b1f087b74d0c4fb23f51bde22ed290ab8ee5a7b791d71",
+   "speech_seconds": 30.4,
+   "chars_per_min": 150,
+   "start_s": 1931.76
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/067.wav",
+   "source_sha256": "b8594c1d07e38b0704d42120a6f5b0223d2c2911b70866385b53dfec911f1eff",
+   "speech_seconds": 29.52,
+   "chars_per_min": 159,
+   "start_s": 1963.26
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/068.wav",
+   "source_sha256": "955b9f177bb73266b34be7c97ce61702acd63b7dcc88364406e817a06f79a9d8",
+   "speech_seconds": 25.0,
+   "chars_per_min": 170,
+   "start_s": 1993.78
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/069.wav",
+   "source_sha256": "7a9eaf24ba67d44cb436c0dc2567e4b39eaaaaee0a10607c12d8d9e58d831405",
+   "speech_seconds": 30.02,
+   "chars_per_min": 174,
+   "start_s": 2019.88
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/070.wav",
+   "source_sha256": "bed3d66e3d55ba6974ffcb3ea434a33906718419778b84da23f795403e489486",
+   "speech_seconds": 33.96,
+   "chars_per_min": 138,
+   "start_s": 2050.9
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/071.wav",
+   "source_sha256": "59a32ab66b2c48218eb16948e2986302740c66fbd91bfd0ac133f6ab4a501a18",
+   "speech_seconds": 28.36,
+   "chars_per_min": 186,
+   "start_s": 2085.86
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/072.wav",
+   "source_sha256": "a2ef5f65c21c94c33535d7a1254ff69c0b0eec15a04054dfe084b41c94dc2616",
+   "speech_seconds": 33.1,
+   "chars_per_min": 160,
+   "start_s": 2115.22
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/073.wav",
+   "source_sha256": "47321844a7b66df8697e0d08f1bffb77fab2c085b4d6bb597296649c1156920a",
+   "speech_seconds": 26.56,
+   "chars_per_min": 172,
+   "start_s": 2149.32
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/074.wav",
+   "source_sha256": "e853acb64ada68cff6b2055d5ae7287ec87d278f7a9aa3d6332c80da4458c54e",
+   "speech_seconds": 25.48,
+   "chars_per_min": 179,
+   "start_s": 2176.88
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/075.wav",
+   "source_sha256": "41060da0448fac8a097857d3af547f645e8edd0fd44a0260a1065f646342faaa",
+   "speech_seconds": 25.96,
+   "chars_per_min": 171,
+   "start_s": 2203.46
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/076.wav",
+   "source_sha256": "cdc1922c096effdfaf11c8e512f8cf8a2fbfd0cc4015242f0efa68d232eaae72",
+   "speech_seconds": 30.04,
+   "chars_per_min": 160,
+   "start_s": 2230.42
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/077.wav",
+   "source_sha256": "7923f7d29bc6484a73f7c41c14d9f54b8a5c52132d313a3116964ad0cc5bdd87",
+   "speech_seconds": 30.86,
+   "chars_per_min": 144,
+   "start_s": 2261.46
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/078.wav",
+   "source_sha256": "9ac00d2d25db8ad50331a559a018e870ab9cb48c348d7b72a6210ca2ed913b64",
+   "speech_seconds": 10.58,
+   "chars_per_min": 147,
+   "start_s": 2293.62
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/079.wav",
+   "source_sha256": "3b535762e90899c07a8ffc50d4f2f36fe1adf69ae55ef44369f7a4a50c42c062",
+   "speech_seconds": 36.82,
+   "chars_per_min": 140,
+   "start_s": 2305.3
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/080.wav",
+   "source_sha256": "30f83134b5e98848ddfc80ef1e988fddfab6a5ad4b5bd5d6a527eae093dc1804",
+   "speech_seconds": 26.88,
+   "chars_per_min": 158,
+   "start_s": 2343.12
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/081.wav",
+   "source_sha256": "6e6258de7811ef26442a7906b09845b9ea371b918b7662c87c2795330aeae2be",
+   "speech_seconds": 26.26,
+   "chars_per_min": 194,
+   "start_s": 2371.0
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/082.wav",
+   "source_sha256": "83c3fd8dfdb8d666d1cbbef49fb09fac86ecc837fc4bcbdcf0fb6b48f165e722",
+   "speech_seconds": 31.3,
+   "chars_per_min": 165,
+   "start_s": 2398.36
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/083.wav",
+   "source_sha256": "8c2762b39d84c3fd63536a747c12a787e641dec2a1f3d0a9644f802742d72402",
+   "speech_seconds": 31.1,
+   "chars_per_min": 174,
+   "start_s": 2430.76
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/084.wav",
+   "source_sha256": "d9027fb645e35b41a0b98ddac099be21eb3ba5734e3476cd20699ac40b660437",
+   "speech_seconds": 33.56,
+   "chars_per_min": 152,
+   "start_s": 2462.86
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/085.wav",
+   "source_sha256": "4684a79c469db7852c9492fb0bf74b603852d209f8458126e8cf0fa7f4398ecd",
+   "speech_seconds": 27.44,
+   "chars_per_min": 181,
+   "start_s": 2497.52
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/086.wav",
+   "source_sha256": "dcae72d61cbe55181ae482be8740462294c2fb0d41366b2498858839f28c078f",
+   "speech_seconds": 34.78,
+   "chars_per_min": 162,
+   "start_s": 2525.96
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/087.wav",
+   "source_sha256": "0b3df46f1a9ea7f7d389a609661231abb15e01f07bd47f643ec27860f3b1412f",
+   "speech_seconds": 34.82,
+   "chars_per_min": 138,
+   "start_s": 2561.74
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/088.wav",
+   "source_sha256": "e3c821a350eee8d5ed7270ba64b76b99d7ce761fcd954d93c60b150ed7ec990c",
+   "speech_seconds": 27.5,
+   "chars_per_min": 175,
+   "start_s": 2597.56
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/089.wav",
+   "source_sha256": "7335791887f076fbb8e4fad015bd3ef2de0b46d9717a0bf2f88b8da581d172d6",
+   "speech_seconds": 24.06,
+   "chars_per_min": 195,
+   "start_s": 2626.16
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/090.wav",
+   "source_sha256": "e8701798492b97a61585fa42b75d22bfa952e8c346666c2ba8f47fa98b01b130",
+   "speech_seconds": 29.98,
+   "chars_per_min": 156,
+   "start_s": 2651.32
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/091.wav",
+   "source_sha256": "7d6ec47244912c25adc26a4fb4c79298b5006dfdf8cd5457c9987957ee7bb25a",
+   "speech_seconds": 26.56,
+   "chars_per_min": 169,
+   "start_s": 2682.3
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/092.wav",
+   "source_sha256": "bfceec7ca8c9ae16ee427b6963745e4c5ef8d4827f90a7fdc788bf6d279d73f5",
+   "speech_seconds": 30.26,
+   "chars_per_min": 145,
+   "start_s": 2710.16
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/093.wav",
+   "source_sha256": "1bf3f79b1bb136436f8710a334859f75bb56e34ef14949d51dfa84d8152113e8",
+   "speech_seconds": 29.0,
+   "chars_per_min": 155,
+   "start_s": 2741.42
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/094.wav",
+   "source_sha256": "207b0d0b173cf8e35e7fa7af3ce6acd00bdfce8df5dc772b334dd581688a9b6f",
+   "speech_seconds": 25.7,
+   "chars_per_min": 173,
+   "start_s": 2771.42
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/095.wav",
+   "source_sha256": "35e030a68abe9a493826e29f99ec29ddebd4e30a392f9e72e870dd71f3ef9af7",
+   "speech_seconds": 26.84,
+   "chars_per_min": 163,
+   "start_s": 2798.12
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/096.wav",
+   "source_sha256": "d24fc59cd895bd074606b24a11e034ba5d3335002d8dc5d24964fd628ad1a537",
+   "speech_seconds": 30.52,
+   "chars_per_min": 157,
+   "start_s": 2825.96
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/097.wav",
+   "source_sha256": "04c1165ea490bddf480acd949db98c42e0c68d6a9280a551c10ce5b632c8e55c",
+   "speech_seconds": 23.6,
+   "chars_per_min": 188,
+   "start_s": 2857.48
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/098.wav",
+   "source_sha256": "4f27dd1defbe3472ff8c46b5de5ca9f15e4e9fec9b3fde0190fa77976e5cd9b7",
+   "speech_seconds": 31.1,
+   "chars_per_min": 154,
+   "start_s": 2882.38
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/099.wav",
+   "source_sha256": "d527cbd4c1a034c45e5a536c6c2b6d9637bd998cbef8e76adaea8c9a76dc8011",
+   "speech_seconds": 26.4,
+   "chars_per_min": 159,
+   "start_s": 2914.48
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/100.wav",
+   "source_sha256": "f59215cf486f9028c1bb0ec1dd285c8feb6c8f5f74c407acb853d6e3e0d7fc54",
+   "speech_seconds": 30.28,
+   "chars_per_min": 151,
+   "start_s": 2942.18
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/101.wav",
+   "source_sha256": "fbd77b4b9cf7b6b5684a48757f9975b61ae6729a4dfe11e273b3361ce79b8e69",
+   "speech_seconds": 13.1,
+   "chars_per_min": 128,
+   "start_s": 2973.56
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/102.wav",
+   "source_sha256": "e95e4a1421cc5e662e232842b66107d3a1fd9353f294feb48c07ff0b823f14d3",
+   "speech_seconds": 28.1,
+   "chars_per_min": 162,
+   "start_s": 2987.66
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/103.wav",
+   "source_sha256": "c18f414036424ed7afb66e41684b8cae139c2859390facfe5200025000fcbb03",
+   "speech_seconds": 23.62,
+   "chars_per_min": 193,
+   "start_s": 3016.76
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/104.wav",
+   "source_sha256": "6568e55ce7f0f18fc86dd33d7e64b6508f2afd7e9ac89ec6036dcdda2f9d4f58",
+   "speech_seconds": 29.14,
+   "chars_per_min": 148,
+   "start_s": 3041.38
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/105.wav",
+   "source_sha256": "7c4ec335c91f70db631eab47c0e4058d058d1d785c4b26c739c8289f3ae5cd97",
+   "speech_seconds": 28.06,
+   "chars_per_min": 152,
+   "start_s": 3071.52
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/106.wav",
+   "source_sha256": "bc9ffd6bf129a6b5929bc49b156237956322b4e7acb4ad9f85100b24de706844",
+   "speech_seconds": 26.14,
+   "chars_per_min": 156,
+   "start_s": 3100.88
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/107.wav",
+   "source_sha256": "6c86d3d74aace7114f6ea2876e003d4a935d4963c99712fc786e3a34a435ce23",
+   "speech_seconds": 31.4,
+   "chars_per_min": 162,
+   "start_s": 3128.12
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/108.wav",
+   "source_sha256": "e5b08d5783af2d4c5b160fd93db1d04a644d7702f9adc724e28a86c15bb82af4",
+   "speech_seconds": 30.62,
+   "chars_per_min": 161,
+   "start_s": 3160.52
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/109.wav",
+   "source_sha256": "d0afb6c18d67cf7f3c05cfc060914c22338793b4ae18e845adcd23966b6a625f",
+   "speech_seconds": 28.82,
+   "chars_per_min": 171,
+   "start_s": 3192.14
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/110.wav",
+   "source_sha256": "1b5a75d26ccdea8d8b49edead54dc724974dba2d29b5b7d9b3b6f47100c38ce9",
+   "speech_seconds": 27.94,
+   "chars_per_min": 152,
+   "start_s": 3221.96
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/111.wav",
+   "source_sha256": "751740ed385591f0bcecb0286349dbbbeb305e971e706d72264db9963e7450e8",
+   "speech_seconds": 24.96,
+   "chars_per_min": 139,
+   "start_s": 3252.7
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/112.wav",
+   "source_sha256": "ad77af588e16f3c9d9bd5a0da188e3e5bdcdb35aa0fb2194f28815dfd7ada9d7",
+   "speech_seconds": 22.36,
+   "chars_per_min": 153,
+   "start_s": 3279.86
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/113.wav",
+   "source_sha256": "e2757c689ea79553b671f47c71f3597dd4e934fd1b530e5dbd9c702188322cbb",
+   "speech_seconds": 29.88,
+   "chars_per_min": 116,
+   "start_s": 3304.42
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/114.wav",
+   "source_sha256": "9ac92650fd4be08c8c2ac70221be92a99dc867582d6129fbbf0898bc03898d26",
+   "speech_seconds": 24.24,
+   "chars_per_min": 151,
+   "start_s": 3338.05
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/115.wav",
+   "source_sha256": "06dcad8dd8be18e95ba4eb246228b92d806166f2188fb32577274e532b4cf2ad",
+   "speech_seconds": 26.12,
+   "chars_per_min": 129,
+   "start_s": 3366.04
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/116.wav",
+   "source_sha256": "6d83301ebf9ab0db4ff31e69c3631bc207cc63326d63104b2c69da5d282ecbf1",
+   "speech_seconds": 20.96,
+   "chars_per_min": 157,
+   "start_s": 3395.91
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/117.wav",
+   "source_sha256": "2cd4c217df1f880d5869b9f56a43dc17116ad82a1ef9dcd26970f13a4501d033",
+   "speech_seconds": 28.32,
+   "chars_per_min": 133,
+   "start_s": 3420.62
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/118.wav",
+   "source_sha256": "c901f1d301a451fcb7d8faea25e8f859f3d6699428a16f6241ab497dfe0d0908",
+   "speech_seconds": 25.2,
+   "chars_per_min": 140,
+   "start_s": 3452.69
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/119.wav",
+   "source_sha256": "c568a505209b89250052b9df26c87c155f963f5a4b47b2a0ec86a8394172a749",
+   "speech_seconds": 24.36,
+   "chars_per_min": 143,
+   "start_s": 3481.64
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/120.wav",
+   "source_sha256": "852c2efbb6d73eefbc4b2fafd791387a65ad6d2ce926329651a07231a739c954",
+   "speech_seconds": 22.96,
+   "chars_per_min": 136,
+   "start_s": 3509.75
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/121.wav",
+   "source_sha256": "94981873a9a9291fc43ff54cc1a2d85ee7c507ce60708b77262cda7a2151db9a",
+   "speech_seconds": 21.4,
+   "chars_per_min": 154,
+   "start_s": 3536.46
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/122.wav",
+   "source_sha256": "1c1cbb19107d35db7174515de3b0682ecb7fcd3c28d03f18e5a37e6d20801f35",
+   "speech_seconds": 25.08,
+   "chars_per_min": 148,
+   "start_s": 3561.61
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/123.wav",
+   "source_sha256": "d17abbd2465291845da474f2703a07207985a67cc235eecb8aaadba7d9060712",
+   "speech_seconds": 27.86,
+   "chars_per_min": 134,
+   "start_s": 3590.44
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/124.wav",
+   "source_sha256": "40203b10bdf9e8f785952d036d1b07c1cba287691aa2ba263e5b756c671f600e",
+   "speech_seconds": 25.42,
+   "chars_per_min": 149,
+   "start_s": 3622.05
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/125.wav",
+   "source_sha256": "e52548a0577402daa55ed251e960093495f80dcccd1491b92e063722d7eef7c3",
+   "speech_seconds": 21.74,
+   "chars_per_min": 157,
+   "start_s": 3651.22
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/126.wav",
+   "source_sha256": "a0b714b8861cd291da0cb66010cf5898ca077878ce920993accbd34bea7a89df",
+   "speech_seconds": 26.14,
+   "chars_per_min": 133,
+   "start_s": 3676.71
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/127.wav",
+   "source_sha256": "42e702e3301babaf3d8ac022967eaa1ff566ceddf87fa997fecd890234009657",
+   "speech_seconds": 23.32,
+   "chars_per_min": 149,
+   "start_s": 3706.6
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/128.wav",
+   "source_sha256": "cf314b9ec5474345ac9d04b757fc6e8fa681567e5ecd219b2c7dc4aa7d070ec1",
+   "speech_seconds": 25.34,
+   "chars_per_min": 135,
+   "start_s": 3733.67
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/129.wav",
+   "source_sha256": "91938811cb461fdbe8f5c323dc27c99c453f8b9fbda547560b9582bc5b48e132",
+   "speech_seconds": 24.88,
+   "chars_per_min": 133,
+   "start_s": 3762.76
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/130.wav",
+   "source_sha256": "46206f06e02371eb89bad98d5cd72db965a339c81a8bbf6ac63bddf2b26686f8",
+   "speech_seconds": 23.36,
+   "chars_per_min": 149,
+   "start_s": 3791.39
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/131.wav",
+   "source_sha256": "a89fa79156c8237c9ea90c0192fd75bdaa7d654dbdac7436bad50ae19235b147",
+   "speech_seconds": 26.48,
+   "chars_per_min": 134,
+   "start_s": 3818.5
+  },
+  {
+   "id": "132",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/132.wav",
+   "source_sha256": "fe5bf10c8cdd1528cf60d577692aaf0e45bc13720ac3177354123db4f10a1cc6",
+   "speech_seconds": 23.06,
+   "chars_per_min": 154,
+   "start_s": 3848.73
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/133.wav",
+   "source_sha256": "3c3daacf35631058876512d346b4233ed16430f8a4c0dfcf3beed03c6129b8fd",
+   "speech_seconds": 24.92,
+   "chars_per_min": 140,
+   "start_s": 3875.54
+  },
+  {
+   "id": "134",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/134.wav",
+   "source_sha256": "07c1b6774ce710104ddbd54d17c1091ced730968cffa75c6f9271eb5371f5aca",
+   "speech_seconds": 23.14,
+   "chars_per_min": 156,
+   "start_s": 3904.21
+  },
+  {
+   "id": "135",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/135.wav",
+   "source_sha256": "98b7647515d857935c9ac9f2c934c2d2acafa74f3e97387dc16e57df1cba6c31",
+   "speech_seconds": 25.88,
+   "chars_per_min": 125,
+   "start_s": 3931.1
+  },
+  {
+   "id": "136",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/136.wav",
+   "source_sha256": "70001ba317e0e1d3b1ac4a97eb72a95077cdc6a436efff493754a7ec1b5ff360",
+   "speech_seconds": 18.36,
+   "chars_per_min": 199,
+   "start_s": 3960.73,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 142
+  },
+  {
+   "id": "137",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/137.wav",
+   "source_sha256": "ee67accc2be69011dcfdbdba55fbc671a3f6af2842010243ce1e97c858405552",
+   "speech_seconds": 28.94,
+   "chars_per_min": 126,
+   "start_s": 3982.84
+  },
+  {
+   "id": "138",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/138.wav",
+   "source_sha256": "afc2df78ecb3ce022cf1d15e6486ca811b1ed3e294abb918be7776426915bf40",
+   "speech_seconds": 22.46,
+   "chars_per_min": 155,
+   "start_s": 4015.53
+  },
+  {
+   "id": "139",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/139.wav",
+   "source_sha256": "33864b616aaf343a7a2782e0e9774f829fb64bedc9ef6d65e157c9ba5c1bb86c",
+   "speech_seconds": 23.46,
+   "chars_per_min": 156,
+   "start_s": 4041.74
+  },
+  {
+   "id": "140",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/140.wav",
+   "source_sha256": "90dd894df7f4b3b3f9fd9762e7adb8fc2947cc6c269479588d602df3d50060fa",
+   "speech_seconds": 26.02,
+   "chars_per_min": 138,
+   "start_s": 4068.95
+  },
+  {
+   "id": "141",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/141.wav",
+   "source_sha256": "0be00daf9db0ad91e718326c1c8d053c1047ce84fee424a1e83f7aa3ad1c0d4a",
+   "speech_seconds": 22.8,
+   "chars_per_min": 171,
+   "start_s": 4098.72
+  },
+  {
+   "id": "142",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/142.wav",
+   "source_sha256": "19e6e9c9d009da4006c888ce11b2cfdc8400c2deef848c6c4d150de43b7962e4",
+   "speech_seconds": 26.92,
+   "chars_per_min": 120,
+   "start_s": 4125.27
+  },
+  {
+   "id": "143",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/143.wav",
+   "source_sha256": "75dda405c3600efefe6eaeb378456d6898f71d677c9270863da6e2df7de8f608",
+   "speech_seconds": 20.8,
+   "chars_per_min": 138,
+   "start_s": 4155.94
+  },
+  {
+   "id": "144",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/144.wav",
+   "source_sha256": "9c2a6e6424d08716f4df0fe069b21c72237b5c1469649422bf9e7544c1478c5a",
+   "speech_seconds": 29.8,
+   "chars_per_min": 143,
+   "start_s": 4180.49
+  },
+  {
+   "id": "145",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/145.wav",
+   "source_sha256": "abf4b81e540b3b60b1c430b66991a6a0beb6795fbc954a1cc430be9599b0f504",
+   "speech_seconds": 26.94,
+   "chars_per_min": 151,
+   "start_s": 4214.04
+  },
+  {
+   "id": "146",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/146.wav",
+   "source_sha256": "a32b4e3efd36b5373286684ada15eb46c92caaa9b436fe633a7d28d894a17033",
+   "speech_seconds": 27.7,
+   "chars_per_min": 143,
+   "start_s": 4244.73
+  },
+  {
+   "id": "147",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/147.wav",
+   "source_sha256": "c2176dfa8113223ccc5a9c6db90ba12aa26867217c1db97ff9d9012956956679",
+   "speech_seconds": 25.48,
+   "chars_per_min": 158,
+   "start_s": 4276.18
+  },
+  {
+   "id": "148",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/148.wav",
+   "source_sha256": "1919ff32aeb109705b22cde7955e93e9f63deed1c22ed4215fe187127e252472",
+   "speech_seconds": 31.9,
+   "chars_per_min": 135,
+   "start_s": 4305.41
+  },
+  {
+   "id": "149",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/149.wav",
+   "source_sha256": "3805cacdb2e1c45b50c4667d236044f8347f585998b310a06884728483bb1213",
+   "speech_seconds": 25.06,
+   "chars_per_min": 180,
+   "start_s": 4341.06,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 142
+  },
+  {
+   "id": "150",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/150.wav",
+   "source_sha256": "cf7c6c49134585020456c4328262764b1cc1b21353b46a6713983b0922a0e5bf",
+   "speech_seconds": 31.64,
+   "chars_per_min": 133,
+   "start_s": 4369.87
+  },
+  {
+   "id": "151",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/151.wav",
+   "source_sha256": "5102567a9ee8a432a9a5f37fb968ea9fac3d22ddf51ab20801c6240f1a6b23fa",
+   "speech_seconds": 42.0,
+   "chars_per_min": 107,
+   "start_s": 4405.26
+  },
+  {
+   "id": "152",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/152.wav",
+   "source_sha256": "959cf4b967e2f5554833b3ad58c2b61c0c608d6bd64d13804b1492f598b511ec",
+   "speech_seconds": 33.02,
+   "chars_per_min": 129,
+   "start_s": 4451.01
+  },
+  {
+   "id": "153",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/153.wav",
+   "source_sha256": "0dd6ff4c7da6ef7eed0de6a99aa01b7112eb7502f6ea5f2c1325bcc29e47b2c9",
+   "speech_seconds": 24.32,
+   "chars_per_min": 146,
+   "start_s": 4487.78
+  },
+  {
+   "id": "154",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/154.wav",
+   "source_sha256": "b5f1d68dba06833e9134d05f2f0b90b3b7db19050a67bf3ed1f0b1a9a15cdb69",
+   "speech_seconds": 28.5,
+   "chars_per_min": 133,
+   "start_s": 4515.85
+  },
+  {
+   "id": "155",
+   "file": "lectures/audio/batch50-healing-60/老奶奶音/segments/155.wav",
+   "source_sha256": "f5dfd54060ceb06452b66c15e9da538020e207b6b747fa27da4e8b90864abbdc",
+   "speech_seconds": 3.54,
+   "chars_per_min": 34,
+   "start_s": 4548.1
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

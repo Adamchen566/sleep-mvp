@@ -1,0 +1,1352 @@
+{
+ "content_id": "batch50-mystery-60",
+ "voice": "御姐音",
+ "script_sha256": "a6af619ed82354d000acf8be960fe4a936f2c30160f6b14314744296cb9c31bc",
+ "segments_total": 163,
+ "segments_missing": [],
+ "duration_seconds": 2958.1,
+ "duration_minutes": 49.3,
+ "speech_seconds": 2640.0,
+ "median_chars_per_min": 248,
+ "part_median_chars_per_min": {
+  "intro/plain": 285,
+  "intro/narrate": 242,
+  "body/chat": 263,
+  "body/elder": 248,
+  "intro/hook": 242,
+  "body/tense": 278,
+  "body/curious": 281,
+  "fade/fade": 233,
+  "fade/tender": 235,
+  "body/reveal": 259,
+  "body/narrate": 251,
+  "body/tender": 261,
+  "body/letter": 229,
+  "intro/curious": 274
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -8.3,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 4.5,
+  "true_peak_dbtp": -10.8
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-mystery-60/御姐音/master/batch50-mystery-60-御姐音.wav",
+  "sha256": "06cc37c38c8c8bbacadd3bf23265b91f51e1c9349e0e9ae0cfd3ca2ae28c2b35"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-mystery-60/御姐音/master/batch50-mystery-60-御姐音.mp3",
+  "sha256": "5cd7d95020d51e1a28c1d03e66782549acb155865460522db29e92f65952500a",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/001.wav",
+   "source_sha256": "ca733c0b4c4cad83464a65afc77638a517866678663174b2c36982d248d98914",
+   "speech_seconds": 8.18,
+   "chars_per_min": 242,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/002.wav",
+   "source_sha256": "6134acea170fd20dacd30b73b52ae53c03a87461f7787f7d84838144ac176d5a",
+   "speech_seconds": 19.4,
+   "chars_per_min": 285,
+   "start_s": 11.08
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/003.wav",
+   "source_sha256": "7b30ee118608c4911af900455f7755e60ee89e12d4345624838be0e2d349b494",
+   "speech_seconds": 16.96,
+   "chars_per_min": 283,
+   "start_s": 31.48
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/004.wav",
+   "source_sha256": "9a2d667b74a1e966d4ed2b86541fb5dc56a919e717d71d8fe7f9339a27d685ad",
+   "speech_seconds": 13.12,
+   "chars_per_min": 247,
+   "start_s": 49.44
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/005.wav",
+   "source_sha256": "152ed114db4baf35b9c71eabb95c651d04d20e4d61a164f2e298d66e16a97594",
+   "speech_seconds": 14.22,
+   "chars_per_min": 266,
+   "start_s": 63.56
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/006.wav",
+   "source_sha256": "2f1f7e508ffcad732bc3f1a994bc6831e43e9f058800ef974966ec4f6a982d65",
+   "speech_seconds": 17.44,
+   "chars_per_min": 237,
+   "start_s": 78.78
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/007.wav",
+   "source_sha256": "f476d90250e5a8822e4a34a1b9793805e6468f9464b814afe0081f8066272d66",
+   "speech_seconds": 3.88,
+   "chars_per_min": 247,
+   "start_s": 98.02
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/008.wav",
+   "source_sha256": "e466bf7c4712628c2282b39e0dcfbe2936e5520fd35ebc297f4e6fe2afc8d7fd",
+   "speech_seconds": 11.86,
+   "chars_per_min": 293,
+   "start_s": 102.9
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/009.wav",
+   "source_sha256": "ad15788899f9688295bbd0c403e0c3f527e357f2c7cb3e73d99d1103faabb938",
+   "speech_seconds": 11.46,
+   "chars_per_min": 277,
+   "start_s": 115.76
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/010.wav",
+   "source_sha256": "67ae340849db01110e52e2ca2d49e0fb7f95af4a4987bfd099be62934c46c1a1",
+   "speech_seconds": 16.32,
+   "chars_per_min": 246,
+   "start_s": 128.22
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/011.wav",
+   "source_sha256": "a99986e230374a2820e65f759bf42e02b9495284978bb25bc59a65544790afb7",
+   "speech_seconds": 17.22,
+   "chars_per_min": 261,
+   "start_s": 145.84
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/012.wav",
+   "source_sha256": "7ab23af7da5ab48204fdcb90abe2b8c09a5bdf5a69368b3059b593ec39f14c1d",
+   "speech_seconds": 18.92,
+   "chars_per_min": 292,
+   "start_s": 164.36
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/013.wav",
+   "source_sha256": "470baa38d9db7540089799b48d1ce21583b4b4c0b590d4a9e775ded9edef1d42",
+   "speech_seconds": 20.02,
+   "chars_per_min": 258,
+   "start_s": 184.28
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/014.wav",
+   "source_sha256": "8b0337e307e3acb4cc83b1300f0e76fd5b1bb16ea5dba884461b1d5822f36d9d",
+   "speech_seconds": 17.06,
+   "chars_per_min": 281,
+   "start_s": 205.3
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/015.wav",
+   "source_sha256": "ca8470f6bc2bf30e6f996a51cdae52707b47e3c17f33981529af02d6a31fab13",
+   "speech_seconds": 17.72,
+   "chars_per_min": 244,
+   "start_s": 223.36
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/016.wav",
+   "source_sha256": "6c5fe2fa7d02476627399a7eb3f391addd4000de8c0a4d8bc803c0e6f84249bf",
+   "speech_seconds": 17.24,
+   "chars_per_min": 261,
+   "start_s": 242.08
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/017.wav",
+   "source_sha256": "f794b6120f43a2ba7db09df64e8e7835bcd49f3e273b7978640cded9f18d22aa",
+   "speech_seconds": 4.72,
+   "chars_per_min": 229,
+   "start_s": 260.62
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/018.wav",
+   "source_sha256": "13a24c37f27f4c40bfcb594a47fedb3aa1129a6e7c0ecb285f10a0476d60a160",
+   "speech_seconds": 11.62,
+   "chars_per_min": 248,
+   "start_s": 267.24
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/019.wav",
+   "source_sha256": "7450b5b37e6c381ec9e3926c497fa616f220c18d19ba0a1c29fb08c85763fa87",
+   "speech_seconds": 18.62,
+   "chars_per_min": 251,
+   "start_s": 279.86
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/020.wav",
+   "source_sha256": "97da831c811fb6a28fdbd53dc2838bc1aaa66686954b092e0c22bee5487ecef3",
+   "speech_seconds": 16.46,
+   "chars_per_min": 266,
+   "start_s": 299.48
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/021.wav",
+   "source_sha256": "c39427d77a979a2ad91693641ea4fca2510cd48fc434e843a73ae0e0d4a1dac1",
+   "speech_seconds": 1.92,
+   "chars_per_min": 250,
+   "start_s": 316.94
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/022.wav",
+   "source_sha256": "2718fcb0c2eba55b6960878f191191e87274d94424da64603d084b36eccb970c",
+   "speech_seconds": 19.48,
+   "chars_per_min": 262,
+   "start_s": 319.66
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/023.wav",
+   "source_sha256": "669ad579991d6a6cb638c5ed1d7bd05aa6592eecb8477751bae0b2083fc80d49",
+   "speech_seconds": 21.06,
+   "chars_per_min": 262,
+   "start_s": 340.24
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/024.wav",
+   "source_sha256": "1b2e332b6463207659e9f3ca7cf705828e09325609fe92e8d505822ccfaa7aaf",
+   "speech_seconds": 16.28,
+   "chars_per_min": 254,
+   "start_s": 362.3
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/025.wav",
+   "source_sha256": "c0f5784d34ade8cafc9fa502a8ba9db88dd9bb78accacb3a975833df46403a40",
+   "speech_seconds": 15.54,
+   "chars_per_min": 255,
+   "start_s": 379.58
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/026.wav",
+   "source_sha256": "a278aff597e44b5b1b9a0e2adc68a5230bf59ecf1446d2d8584b723060232337",
+   "speech_seconds": 17.9,
+   "chars_per_min": 261,
+   "start_s": 396.22
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/027.wav",
+   "source_sha256": "5b43917a8c66d41b5a2e8caeac9d433f5ff3a81b165f0b48234163fdb7cd47ba",
+   "speech_seconds": 22.64,
+   "chars_per_min": 254,
+   "start_s": 415.22
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/028.wav",
+   "source_sha256": "81880ecc4c0a6f49ea5dfd5488791ca2520343c8834d9df1a3905a38b0b67ce6",
+   "speech_seconds": 16.2,
+   "chars_per_min": 241,
+   "start_s": 438.86
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/029.wav",
+   "source_sha256": "a3a191ea9de23176d34115fa1bfd40f31da2257129b14cd01d97ce11961e7cd6",
+   "speech_seconds": 15.14,
+   "chars_per_min": 234,
+   "start_s": 456.36
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/030.wav",
+   "source_sha256": "f01f382959bec641255d280f71dfffb138aae27080e0c3bfb4d6fad07d06f3eb",
+   "speech_seconds": 19.48,
+   "chars_per_min": 237,
+   "start_s": 472.6
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/031.wav",
+   "source_sha256": "b3b20bd5588c005aed3abf9c518fdcdae3985817cd2f3aa8aa330830a03b1873",
+   "speech_seconds": 3.88,
+   "chars_per_min": 263,
+   "start_s": 493.08
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/032.wav",
+   "source_sha256": "de94edddb30982414b4a0052def57cd7a155eb9c878d1e1c0b618f1aca70dd9c",
+   "speech_seconds": 19.76,
+   "chars_per_min": 249,
+   "start_s": 497.96
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/033.wav",
+   "source_sha256": "615891db7967f8976666301e8a438eb7a5eef653eaf31124d678fa0bff871919",
+   "speech_seconds": 18.02,
+   "chars_per_min": 253,
+   "start_s": 518.72
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/034.wav",
+   "source_sha256": "d2d80e26ade7f52ad01a9357a8acb7a277a5d1e9643b37bf97909904803fda1d",
+   "speech_seconds": 17.2,
+   "chars_per_min": 262,
+   "start_s": 537.74
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/035.wav",
+   "source_sha256": "7bf969b0987c8167f38fe290cb3c1ea367f390dac5530471a006915c72b2af95",
+   "speech_seconds": 17.46,
+   "chars_per_min": 265,
+   "start_s": 555.94
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/036.wav",
+   "source_sha256": "fb11767770db39ec6626ea601ecc4c25dfe7b42cae2c86e3f4ad0f01159b456a",
+   "speech_seconds": 16.18,
+   "chars_per_min": 263,
+   "start_s": 574.7
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/037.wav",
+   "source_sha256": "dd5ef690166d342514b4891bdf53aba658a8de924111b48b4c56b69de0eac706",
+   "speech_seconds": 21.8,
+   "chars_per_min": 259,
+   "start_s": 591.88
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/038.wav",
+   "source_sha256": "b1c99b0015d0b713e2307b8874e6df3138bd34a768c70bd4c7d043b5a9faba19",
+   "speech_seconds": 21.28,
+   "chars_per_min": 254,
+   "start_s": 614.68
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/039.wav",
+   "source_sha256": "b20a3ace300b64043cf0a15b7fa04a8178934c4e406e45ed1bb3b5c5808dae76",
+   "speech_seconds": 20.44,
+   "chars_per_min": 252,
+   "start_s": 636.96
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/040.wav",
+   "source_sha256": "778c7e39343b5af508bfe44f6be3747a8960cedf224ec61ecb5f035bd86fb933",
+   "speech_seconds": 20.0,
+   "chars_per_min": 258,
+   "start_s": 658.4
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/041.wav",
+   "source_sha256": "3c6a06f2f30fe9d366724c35019c3ba753e7046b636bcd86e4f0185fb0f447ba",
+   "speech_seconds": 18.86,
+   "chars_per_min": 261,
+   "start_s": 679.4
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/042.wav",
+   "source_sha256": "02a4348e46dda4b288ab1ab040e822a5c3d45be0798326dca22a37d2401fa810",
+   "speech_seconds": 16.98,
+   "chars_per_min": 293,
+   "start_s": 699.26
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/043.wav",
+   "source_sha256": "d283758592ef517cac5feb4a93ad4d233424391ff75a38733331c2ff59f59fb8",
+   "speech_seconds": 20.26,
+   "chars_per_min": 261,
+   "start_s": 717.24
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/044.wav",
+   "source_sha256": "285f26d1f1c821e2113fff017583e5076bccb2df94879ced0a81d905aab0b3a0",
+   "speech_seconds": 10.7,
+   "chars_per_min": 258,
+   "start_s": 738.6
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/045.wav",
+   "source_sha256": "3ca6e6d9bd6c29306c1a4bc902fdc87ffd6f390d8b7651c291378891a643146b",
+   "speech_seconds": 19.36,
+   "chars_per_min": 251,
+   "start_s": 750.3
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/046.wav",
+   "source_sha256": "0fa7f9df25b3e5076508068a8da8830064a5a45c4ad7630daff422e521e38bac",
+   "speech_seconds": 20.9,
+   "chars_per_min": 253,
+   "start_s": 770.66
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/047.wav",
+   "source_sha256": "ba4f7ae2212ea4030616892c3ae4e22f3897b921501316137e95966484341b17",
+   "speech_seconds": 19.84,
+   "chars_per_min": 254,
+   "start_s": 792.56
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/048.wav",
+   "source_sha256": "133252ec37557d73a39e91b8c69c0bccb690561b17f6116f18ee25cb86645602",
+   "speech_seconds": 19.94,
+   "chars_per_min": 241,
+   "start_s": 813.4
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/049.wav",
+   "source_sha256": "fecae29def553d5e4a4d256354eea93f2e57d89ec7460354966ad5d5e6871938",
+   "speech_seconds": 21.96,
+   "chars_per_min": 254,
+   "start_s": 834.34
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/050.wav",
+   "source_sha256": "2808de9411511e2dc6f1a70900e195aa27d21091096d538517c4163e30df97b1",
+   "speech_seconds": 17.8,
+   "chars_per_min": 253,
+   "start_s": 857.3
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/051.wav",
+   "source_sha256": "8006478d90b47d410c834c0cee4a4abca9599c207e896effece78d06ed667406",
+   "speech_seconds": 22.94,
+   "chars_per_min": 256,
+   "start_s": 876.1
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/052.wav",
+   "source_sha256": "76f181b1cff4c9133fe9fcf190553dc5b67bf42763ef600c741b1914c1ca7a9d",
+   "speech_seconds": 20.58,
+   "chars_per_min": 271,
+   "start_s": 900.04
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/053.wav",
+   "source_sha256": "a353917de8d511f987a361a1b7f758c7918b225d94c95f19c097fc1141aba009",
+   "speech_seconds": 4.34,
+   "chars_per_min": 235,
+   "start_s": 921.62
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/054.wav",
+   "source_sha256": "901e74d440d6e5f7ec7255f35d87a1535000f3a0c0cb0400aadb89486eff1d48",
+   "speech_seconds": 23.02,
+   "chars_per_min": 237,
+   "start_s": 926.96
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/055.wav",
+   "source_sha256": "80da536fa41fda29a1a6f7ae8e1c441f7f9ded41de7f55ee939cbb09abf9c96a",
+   "speech_seconds": 19.7,
+   "chars_per_min": 235,
+   "start_s": 950.98
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/056.wav",
+   "source_sha256": "717c1e3c97fb631866ca4a8cb90781f25ae8cf500a300ac9fdae70f9ab91606b",
+   "speech_seconds": 17.3,
+   "chars_per_min": 257,
+   "start_s": 971.68
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/057.wav",
+   "source_sha256": "d6e30bfd2896cad6b12f9bafb89a225ca708df7ac3891943a00c23f3a01c3dec",
+   "speech_seconds": 12.76,
+   "chars_per_min": 263,
+   "start_s": 989.98
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/058.wav",
+   "source_sha256": "65b9ee6ce22741daf02ca70481351d8bed791a0cc6c441cced11a2b3d642e17b",
+   "speech_seconds": 18.14,
+   "chars_per_min": 271,
+   "start_s": 1003.74
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/059.wav",
+   "source_sha256": "e5a493beab19494e8b08b769673d90967125f5eb767cc18fb69cf87cf60d1a95",
+   "speech_seconds": 15.0,
+   "chars_per_min": 272,
+   "start_s": 1022.98
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/060.wav",
+   "source_sha256": "cdf506af9631ee6f279404e1781e03b70a7d9fdc4b597c960327f3a52064cfe7",
+   "speech_seconds": 22.88,
+   "chars_per_min": 247,
+   "start_s": 1038.98
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/061.wav",
+   "source_sha256": "a08b71d3c7ec9569031e9a64e7fe244a79901bd11a93f56d20df15ba9f7a735e",
+   "speech_seconds": 19.88,
+   "chars_per_min": 254,
+   "start_s": 1062.86
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/062.wav",
+   "source_sha256": "6df084aed6ca5c8eded16bb3a2c5ef575aab0e16edd0b9fea68f370a4f3b6316",
+   "speech_seconds": 18.98,
+   "chars_per_min": 288,
+   "start_s": 1083.84
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/063.wav",
+   "source_sha256": "704df905a3158fde68dabf71e6d801dfd2dbf89485912eb30d83a79c36511466",
+   "speech_seconds": 22.32,
+   "chars_per_min": 253,
+   "start_s": 1104.12
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/064.wav",
+   "source_sha256": "2f4f5453e46740b784134824da9c38d570ae305e079091ef31873144c00b4183",
+   "speech_seconds": 20.06,
+   "chars_per_min": 278,
+   "start_s": 1127.44
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/065.wav",
+   "source_sha256": "56fcb74bff12eb4223c3f3290e8e8628756f3127607772ea1203a7d02fd4a790",
+   "speech_seconds": 2.52,
+   "chars_per_min": 214,
+   "start_s": 1148.8
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/066.wav",
+   "source_sha256": "1d040ce0b3b01a783f0d35816dd83c183c7008b486806910719a9b29c56a1f84",
+   "speech_seconds": 15.62,
+   "chars_per_min": 238,
+   "start_s": 1152.12
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/067.wav",
+   "source_sha256": "f6d7358b139bd6c9102246263e62fd2578fe28210fd6987bfd5cf866b47af4a6",
+   "speech_seconds": 19.48,
+   "chars_per_min": 268,
+   "start_s": 1168.74
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/068.wav",
+   "source_sha256": "d13ddaa861474698f43a1353b6def1c4c6fd93e3d938a2c1b8145bb0ed153a90",
+   "speech_seconds": 20.1,
+   "chars_per_min": 251,
+   "start_s": 1189.32
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/069.wav",
+   "source_sha256": "e825a4a0bcdc712accc5b690f305d8268ec55e59e46fb2ef9f4a604daa744288",
+   "speech_seconds": 20.14,
+   "chars_per_min": 247,
+   "start_s": 1210.42
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/070.wav",
+   "source_sha256": "c957779f4601fb17e1ffdb7c3f45136c20376594f8facc2286350ce85514a53b",
+   "speech_seconds": 20.56,
+   "chars_per_min": 248,
+   "start_s": 1231.56
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/071.wav",
+   "source_sha256": "9a049d2bb848c19ea7232bc70ef9e36f60eda15eaa04f0862282ad771cc9e1d0",
+   "speech_seconds": 21.06,
+   "chars_per_min": 265,
+   "start_s": 1253.12
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/072.wav",
+   "source_sha256": "3ce17d86fa8cf8202abb9c144691d7cf0057edb04b3c12c5c87c0928e3b07992",
+   "speech_seconds": 19.58,
+   "chars_per_min": 254,
+   "start_s": 1275.48
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/073.wav",
+   "source_sha256": "df7cc494dcf51a52447f5a496e209ff7538a641ee4f774ffbd95e535d98f3e02",
+   "speech_seconds": 18.32,
+   "chars_per_min": 265,
+   "start_s": 1296.06
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/074.wav",
+   "source_sha256": "4d0dae4c0934d36a8248cdff9219b5a3d7d7745f781a44929df5768ee791afa1",
+   "speech_seconds": 23.42,
+   "chars_per_min": 231,
+   "start_s": 1315.48
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/075.wav",
+   "source_sha256": "6befc1f938c4282acbb513a3b4b928b227609698d940579eef80f5615da422ef",
+   "speech_seconds": 18.46,
+   "chars_per_min": 254,
+   "start_s": 1339.9
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/076.wav",
+   "source_sha256": "a42a6501be5b90b13473454411d7e35012d14d12aa41f360a074212bd4d54f00",
+   "speech_seconds": 18.08,
+   "chars_per_min": 249,
+   "start_s": 1359.46
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/077.wav",
+   "source_sha256": "606e4aeecaef17b9dcbecf758f42699aeda81db176681aa003375425a36c990d",
+   "speech_seconds": 20.78,
+   "chars_per_min": 234,
+   "start_s": 1378.54
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/078.wav",
+   "source_sha256": "18234722358ed0d7adba026051983867a1a511beca3bd016d873f1d12bf506e7",
+   "speech_seconds": 4.44,
+   "chars_per_min": 257,
+   "start_s": 1400.32
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/079.wav",
+   "source_sha256": "6cc70e73a11af90466aff69b07ebc7bf2eb8fa043fb65c43b7dafc4ce117175b",
+   "speech_seconds": 20.22,
+   "chars_per_min": 243,
+   "start_s": 1405.76
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/080.wav",
+   "source_sha256": "bcb071eeef01f0f4a3888dd36803c64e5603f1b89260677366ab6382ad96bd72",
+   "speech_seconds": 16.7,
+   "chars_per_min": 280,
+   "start_s": 1427.08
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/081.wav",
+   "source_sha256": "5457fa868487a597a3ea160e6af689497d578cb7accb412050cded9aca5e28b3",
+   "speech_seconds": 21.7,
+   "chars_per_min": 260,
+   "start_s": 1445.08
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/082.wav",
+   "source_sha256": "14c654e2ff7e2e2819eb32a10393538f0d95ccfeb52572fe6915367a1f07b3cd",
+   "speech_seconds": 17.88,
+   "chars_per_min": 255,
+   "start_s": 1467.78
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/083.wav",
+   "source_sha256": "6d1dbf40dc3d5f1c03757ba49628a6c819018f66d15f5c5dce790777c4b95d8d",
+   "speech_seconds": 18.32,
+   "chars_per_min": 259,
+   "start_s": 1486.66
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/084.wav",
+   "source_sha256": "de7b32315a7494aacba61f79c539cd6a39fdec609bbc4a119add321ebb850780",
+   "speech_seconds": 21.08,
+   "chars_per_min": 250,
+   "start_s": 1505.98
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/085.wav",
+   "source_sha256": "d6d6ca046145f776c97714f99b0b43b15f7bcbaac3cbb52633bfb860e54bdbb2",
+   "speech_seconds": 19.64,
+   "chars_per_min": 244,
+   "start_s": 1528.06
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/086.wav",
+   "source_sha256": "28f597b8915246fdb327368480e712818f7581a5dc6fc4aec66845fb2fd961d5",
+   "speech_seconds": 19.94,
+   "chars_per_min": 259,
+   "start_s": 1548.7
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/087.wav",
+   "source_sha256": "0ad0943e429f1c76afd05d0457150f56d01f04dbcb62c9db2c3ebf57773ed4be",
+   "speech_seconds": 18.9,
+   "chars_per_min": 257,
+   "start_s": 1569.74
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/088.wav",
+   "source_sha256": "7bd5fe3289df86c9dd57c99e0e7ba41afb85016d701277104d2a32c295da805a",
+   "speech_seconds": 21.5,
+   "chars_per_min": 240,
+   "start_s": 1589.64
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/089.wav",
+   "source_sha256": "a2579770c5e4605b569190844b876a69e1dc3ec1c8f7b2bb0182a12657718f59",
+   "speech_seconds": 18.68,
+   "chars_per_min": 251,
+   "start_s": 1612.14
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/090.wav",
+   "source_sha256": "4aab5207b7147e0addefc1e293df9c3a6e402cbe78c2ced36db4ad8f503239bc",
+   "speech_seconds": 19.42,
+   "chars_per_min": 260,
+   "start_s": 1631.82
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/091.wav",
+   "source_sha256": "5f4b8393a20f826a47c02c117e4b89736fc9cd55f54e21e3c4afc9ffd88b95d1",
+   "speech_seconds": 19.22,
+   "chars_per_min": 250,
+   "start_s": 1652.24
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/092.wav",
+   "source_sha256": "ba4b2ce08ca62b413fa5cafc0ad85296906e0a6045b507ad7166001048ee9932",
+   "speech_seconds": 19.46,
+   "chars_per_min": 262,
+   "start_s": 1672.56
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/093.wav",
+   "source_sha256": "73e3e8ff97389031051e503328cfb33713e49c5327cb2effdf1a50d11b3a8a04",
+   "speech_seconds": 21.04,
+   "chars_per_min": 240,
+   "start_s": 1693.02
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/094.wav",
+   "source_sha256": "44817270b4b8009f008129e207a0d4c7582cc3d27978adcb76c523d2d2b85f42",
+   "speech_seconds": 19.12,
+   "chars_per_min": 242,
+   "start_s": 1715.06
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/095.wav",
+   "source_sha256": "bdea4723ef6ae8855e06c9c96fa7eb5d85b3d4b2e353fd0144126e771225cb09",
+   "speech_seconds": 19.24,
+   "chars_per_min": 246,
+   "start_s": 1735.18
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/096.wav",
+   "source_sha256": "64eaa6084ab405cbc94d7f0c628b568b49f164689645cc11f8cee614f06839ac",
+   "speech_seconds": 18.22,
+   "chars_per_min": 254,
+   "start_s": 1755.42
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/097.wav",
+   "source_sha256": "53c135ceea13e23e7bc4846fb00644a46f043778ff2ecc89fa061cc265420436",
+   "speech_seconds": 19.04,
+   "chars_per_min": 249,
+   "start_s": 1774.64
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/098.wav",
+   "source_sha256": "d1eed6b5311548012a7433dd56d15397f333eda29b5ca02853ad32296510f37f",
+   "speech_seconds": 20.56,
+   "chars_per_min": 239,
+   "start_s": 1794.78
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/099.wav",
+   "source_sha256": "4a3fe84fd4f17eeaa0144603503bf9906ce7de0ed1eb732afd5fa0d7592ff2e3",
+   "speech_seconds": 20.32,
+   "chars_per_min": 272,
+   "start_s": 1816.34
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/100.wav",
+   "source_sha256": "1af2c5ecb6a3509c98a615d35b184bc9932f0d3289b004d81270798f5aa5d083",
+   "speech_seconds": 3.44,
+   "chars_per_min": 262,
+   "start_s": 1837.76
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/101.wav",
+   "source_sha256": "e368be0d85550d1ef28d55da3919a752d9ac5db1f2afa11aa14251d51947028e",
+   "speech_seconds": 18.18,
+   "chars_per_min": 251,
+   "start_s": 1842.2
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/102.wav",
+   "source_sha256": "a82b1914ed0d1e672484602d3a4553d9a3967bf062f43b21694ca2bc5306d496",
+   "speech_seconds": 17.7,
+   "chars_per_min": 254,
+   "start_s": 1861.38
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/103.wav",
+   "source_sha256": "4b3eb9139f955de30313d821c150a3f9f5bbc2dcc6f8f7759b5806b90650f593",
+   "speech_seconds": 17.28,
+   "chars_per_min": 250,
+   "start_s": 1880.08
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/104.wav",
+   "source_sha256": "dd00c583e18ad782e79eea08cd2e15fa42b391f5907e9e08c60b8520229a7738",
+   "speech_seconds": 20.46,
+   "chars_per_min": 226,
+   "start_s": 1898.36
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/105.wav",
+   "source_sha256": "4e31350c37fc8898843b5f07d3cf24aed83168889c3b2eac6acbaa1286103781",
+   "speech_seconds": 18.76,
+   "chars_per_min": 240,
+   "start_s": 1919.82
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/106.wav",
+   "source_sha256": "83ac45ed6fb65982fe66b0b9cc83b5ad0b857b47baad55e517b8c8c2588e1aa5",
+   "speech_seconds": 21.36,
+   "chars_per_min": 261,
+   "start_s": 1939.58
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/107.wav",
+   "source_sha256": "8501fb17da981d0a476a6fc3ddeb823f6c149e11be109dc9105b5d434de4b511",
+   "speech_seconds": 19.78,
+   "chars_per_min": 255,
+   "start_s": 1961.94
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/108.wav",
+   "source_sha256": "025727539a5b4bbd7feed05b1c7c165d79b305940524e84b1354b61dd5be8450",
+   "speech_seconds": 21.26,
+   "chars_per_min": 243,
+   "start_s": 1983.02
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/109.wav",
+   "source_sha256": "176835d4760aa84fe49fb721085afe552355417f1923f820bd9d513d79a9a411",
+   "speech_seconds": 18.74,
+   "chars_per_min": 221,
+   "start_s": 2005.28
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/110.wav",
+   "source_sha256": "970c5fb5c5fcd447f108f13103e4bfc90844a6b73fcbeb5e37bcaf289f53642f",
+   "speech_seconds": 12.68,
+   "chars_per_min": 232,
+   "start_s": 2026.82
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/111.wav",
+   "source_sha256": "bd6ccf0ea6d49f665a3f86eb769bfd7997ce0e1e865653b759394fd8c40b21f1",
+   "speech_seconds": 13.38,
+   "chars_per_min": 238,
+   "start_s": 2041.7
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/112.wav",
+   "source_sha256": "177b261f7a72eb2fd41d8be276158750ee28d79c1eded25beeb3df07d6ddb8cf",
+   "speech_seconds": 13.1,
+   "chars_per_min": 224,
+   "start_s": 2057.28
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/113.wav",
+   "source_sha256": "0052242f6f45f53eaec34269f8c9a00973f553b737c1a43a78d934564faa382d",
+   "speech_seconds": 14.88,
+   "chars_per_min": 234,
+   "start_s": 2074.13
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/114.wav",
+   "source_sha256": "e9711f34380a29fd9a468f94f08243ec1f753a587f0824188ad601f2914624be",
+   "speech_seconds": 14.22,
+   "chars_per_min": 224,
+   "start_s": 2092.76
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/115.wav",
+   "source_sha256": "bcb51037a84cb7014a829ac33ce2282016b168f2298f93149d8289eb53d7a38f",
+   "speech_seconds": 13.12,
+   "chars_per_min": 220,
+   "start_s": 2110.73
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/116.wav",
+   "source_sha256": "c2c76072be0162725efd3f882393fec29837f2e63cf0ec50fb3c2eeb4ef120fb",
+   "speech_seconds": 13.68,
+   "chars_per_min": 241,
+   "start_s": 2127.6
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/117.wav",
+   "source_sha256": "f0004e5123047e11c04c420fd6061e95d428b6bd28622b118c58105e37090d88",
+   "speech_seconds": 15.38,
+   "chars_per_min": 242,
+   "start_s": 2145.03
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/118.wav",
+   "source_sha256": "cb76f1e8a4af009e1cd12ed40e105262001c4107a34ab8bedaae69c945144cae",
+   "speech_seconds": 14.48,
+   "chars_per_min": 203,
+   "start_s": 2164.16
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/119.wav",
+   "source_sha256": "290f9a0719894148d4484aa90f7d92e5850fdf9029e688a27be6ec9a4f5d094f",
+   "speech_seconds": 13.4,
+   "chars_per_min": 233,
+   "start_s": 2182.39
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/120.wav",
+   "source_sha256": "693fb09018bcfb684034f4a3c8d2249870f560d2fe076df88aba0d322d48c930",
+   "speech_seconds": 14.8,
+   "chars_per_min": 247,
+   "start_s": 2199.54
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/121.wav",
+   "source_sha256": "e3b606f70eadb481ae1ed7d5381ab6c7b2a119726e2a2639cc66f2c4f4c23a02",
+   "speech_seconds": 12.62,
+   "chars_per_min": 233,
+   "start_s": 2218.09
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/122.wav",
+   "source_sha256": "58a4cd52fdbd7c880ab758d3940b8b6a816ac8b43e5b5b8a58f77f61bc324d47",
+   "speech_seconds": 13.0,
+   "chars_per_min": 240,
+   "start_s": 2234.46
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/123.wav",
+   "source_sha256": "7167fe9bf1a735dc4c7e4e71724767b4c05e25681e9d32d32ec6d1c1cc541e36",
+   "speech_seconds": 13.58,
+   "chars_per_min": 230,
+   "start_s": 2251.21
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/124.wav",
+   "source_sha256": "d2e059c3ff7ef963054aef15d84e87d66eaecd1c37e093aaf0a820d071abc79b",
+   "speech_seconds": 12.34,
+   "chars_per_min": 229,
+   "start_s": 2268.54
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/125.wav",
+   "source_sha256": "2f159e90d102541e15448c16764b1fc94a4a156bdf34ad03f0bb936589c17d92",
+   "speech_seconds": 13.52,
+   "chars_per_min": 235,
+   "start_s": 2284.63
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/126.wav",
+   "source_sha256": "f232511b3ebfd8630390a249a81af8c8681bc557c89e723355a8a32e661774ed",
+   "speech_seconds": 13.22,
+   "chars_per_min": 241,
+   "start_s": 2301.9
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/127.wav",
+   "source_sha256": "1c9ab18f62c7bd231089a05c1db1b15546048be221f9243145caee268eb84316",
+   "speech_seconds": 15.34,
+   "chars_per_min": 246,
+   "start_s": 2318.87
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/128.wav",
+   "source_sha256": "15a5b8fae9076cfa2392a8e8e02f6a801065bb67575c81b7d3b13467c66100b9",
+   "speech_seconds": 14.36,
+   "chars_per_min": 205,
+   "start_s": 2337.96
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/129.wav",
+   "source_sha256": "24c913265e0eeb6a53780db3dd7af785765e5379af164e4b5de0c8c588094a81",
+   "speech_seconds": 14.42,
+   "chars_per_min": 237,
+   "start_s": 2356.07
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/130.wav",
+   "source_sha256": "ca253ef9ac5cb89359c922463349636ef7bdb1abbdab9311d76c42763eed6f7a",
+   "speech_seconds": 13.24,
+   "chars_per_min": 222,
+   "start_s": 2374.24
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/131.wav",
+   "source_sha256": "85ad09dbbeb202983e0fbbddaf78d30a429c60f2a4366e54259a51e046238b43",
+   "speech_seconds": 13.26,
+   "chars_per_min": 231,
+   "start_s": 2391.23
+  },
+  {
+   "id": "132",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/132.wav",
+   "source_sha256": "4a92b2e2dc1abb6d8061f6ba96032cd641f51c6165b0db754f3019465a6eca21",
+   "speech_seconds": 14.48,
+   "chars_per_min": 244,
+   "start_s": 2408.24
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/133.wav",
+   "source_sha256": "7b42a353ac6d9bb6051cbef7888096679619de0dc8779731fa9c21457ab7fa98",
+   "speech_seconds": 12.94,
+   "chars_per_min": 236,
+   "start_s": 2426.47
+  },
+  {
+   "id": "134",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/134.wav",
+   "source_sha256": "422e032fc53d08eef935676c9ce98f0f0c20712f993f8f8ada17305b9f434de6",
+   "speech_seconds": 13.42,
+   "chars_per_min": 241,
+   "start_s": 2443.16
+  },
+  {
+   "id": "135",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/135.wav",
+   "source_sha256": "b491e493fc270695c1ba9db02bf971639fc859e157888db548b26abbc8f358c2",
+   "speech_seconds": 13.5,
+   "chars_per_min": 222,
+   "start_s": 2460.33
+  },
+  {
+   "id": "136",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/136.wav",
+   "source_sha256": "94f0dd424ce5c3bd0b604e06a91c4c348a5ec13eea95bc0bfcd199bedcc206f3",
+   "speech_seconds": 14.52,
+   "chars_per_min": 244,
+   "start_s": 2477.58
+  },
+  {
+   "id": "137",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/137.wav",
+   "source_sha256": "5f72c6f56f0b4fe9233bf8cddaa73caa117b36281311d92a0eb5942148d98f2c",
+   "speech_seconds": 13.74,
+   "chars_per_min": 223,
+   "start_s": 2495.85
+  },
+  {
+   "id": "138",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/138.wav",
+   "source_sha256": "d8bae651add55724b3079d9ef4ad110a81ca15e4a6cc3885398ca83a1a0bfe98",
+   "speech_seconds": 13.96,
+   "chars_per_min": 219,
+   "start_s": 2513.34
+  },
+  {
+   "id": "139",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/139.wav",
+   "source_sha256": "bd3cf12bcfe46b70b826d7f1391f0986f380f968ccc5c06a5f7eff9370f90c57",
+   "speech_seconds": 12.14,
+   "chars_per_min": 252,
+   "start_s": 2531.05
+  },
+  {
+   "id": "140",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/140.wav",
+   "source_sha256": "bb75863b6e4f5c37b28437bfc06c761131dd8cfcb06bb2f0ffde739b210ef350",
+   "speech_seconds": 13.92,
+   "chars_per_min": 228,
+   "start_s": 2546.94
+  },
+  {
+   "id": "141",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/141.wav",
+   "source_sha256": "383b1c57420c9e200d61ca0bfc175aa49132a100f9ef42bea530891982f15153",
+   "speech_seconds": 14.8,
+   "chars_per_min": 243,
+   "start_s": 2564.61
+  },
+  {
+   "id": "142",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/142.wav",
+   "source_sha256": "89261fd657bd8f4c655efc4ba3d2a8d242147af955878eb852e1243dfae642ef",
+   "speech_seconds": 13.82,
+   "chars_per_min": 226,
+   "start_s": 2583.16
+  },
+  {
+   "id": "143",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/143.wav",
+   "source_sha256": "32bc429bbf32e7299483577cb3972757c49a9923ea266cb09e73be0d500b7e7d",
+   "speech_seconds": 13.04,
+   "chars_per_min": 230,
+   "start_s": 2600.73
+  },
+  {
+   "id": "144",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/144.wav",
+   "source_sha256": "b08a48087840ac44be230c9017654d4cf81e3e7bb3b8d59aa18d596543a516f2",
+   "speech_seconds": 13.96,
+   "chars_per_min": 232,
+   "start_s": 2617.52
+  },
+  {
+   "id": "145",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/145.wav",
+   "source_sha256": "ad430466b56d16c04dded8db91f382b840ebee2c41fe0e8de866a0b9443161f0",
+   "speech_seconds": 15.82,
+   "chars_per_min": 254,
+   "start_s": 2635.23
+  },
+  {
+   "id": "146",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/146.wav",
+   "source_sha256": "8fb08d39ca4962c7d1d4a4ff9acb6551d1febd97ccefcd6472381a9e683adab4",
+   "speech_seconds": 12.84,
+   "chars_per_min": 229,
+   "start_s": 2654.8
+  },
+  {
+   "id": "147",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/147.wav",
+   "source_sha256": "d305ff160f954603c948dcb4bf0ee347fe85d710b56a8c91d892cf6815698c5d",
+   "speech_seconds": 13.28,
+   "chars_per_min": 221,
+   "start_s": 2671.39
+  },
+  {
+   "id": "148",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/148.wav",
+   "source_sha256": "78b0a41d07686f434adce54ac3b32d89f9ab8034061ba34aa90643c67535b71f",
+   "speech_seconds": 14.5,
+   "chars_per_min": 228,
+   "start_s": 2688.42
+  },
+  {
+   "id": "149",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/149.wav",
+   "source_sha256": "996908341a921110cd215510c68955dd47190d8cdb2eced71012c440202ab3a3",
+   "speech_seconds": 13.72,
+   "chars_per_min": 219,
+   "start_s": 2706.67
+  },
+  {
+   "id": "150",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/150.wav",
+   "source_sha256": "575626b24e5cb70b576ddb749ac39dd425c2e30b1d58706759f4512aef981316",
+   "speech_seconds": 12.22,
+   "chars_per_min": 250,
+   "start_s": 2724.14
+  },
+  {
+   "id": "151",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/151.wav",
+   "source_sha256": "f392b0da5852ef101ea589ac3265e7acc57c83be126ee2cac98bb7a5e3b55c65",
+   "speech_seconds": 14.0,
+   "chars_per_min": 249,
+   "start_s": 2740.11
+  },
+  {
+   "id": "152",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/152.wav",
+   "source_sha256": "0bb04bb73b03e4f5092c14a2801738dcbdf3c8934b8ca26b7e9bcf588efe584f",
+   "speech_seconds": 12.62,
+   "chars_per_min": 228,
+   "start_s": 2757.86
+  },
+  {
+   "id": "153",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/153.wav",
+   "source_sha256": "852ab20aea25c03898c45e5773f3077881e9d836d35a94c21f9f57e34734ba85",
+   "speech_seconds": 13.28,
+   "chars_per_min": 212,
+   "start_s": 2774.23
+  },
+  {
+   "id": "154",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/154.wav",
+   "source_sha256": "85f913b65a14f56845eeac34271cc868e4f7f31e53b24023673187d319f38c31",
+   "speech_seconds": 14.16,
+   "chars_per_min": 233,
+   "start_s": 2791.26
+  },
+  {
+   "id": "155",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/155.wav",
+   "source_sha256": "39a014d161a1a333dc673d7fde6b95736b3fae5dcb42e266bcc122d35da04f20",
+   "speech_seconds": 15.26,
+   "chars_per_min": 224,
+   "start_s": 2809.17
+  },
+  {
+   "id": "156",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/156.wav",
+   "source_sha256": "558a86c842ba2a5140a1b513550f9d8b2767aa2fc14a31203fe6317978b23346",
+   "speech_seconds": 13.78,
+   "chars_per_min": 244,
+   "start_s": 2828.18
+  },
+  {
+   "id": "157",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/157.wav",
+   "source_sha256": "06c5ac9e9a29826bd5b2a38ed2dfd9f534c879a579abfa50f83ce2e9e450c3bf",
+   "speech_seconds": 14.4,
+   "chars_per_min": 221,
+   "start_s": 2845.71
+  },
+  {
+   "id": "158",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/158.wav",
+   "source_sha256": "c1f315bf6577922901fd0ff525e032771333d9f845201f3d0eea48a7ad26804c",
+   "speech_seconds": 14.14,
+   "chars_per_min": 233,
+   "start_s": 2863.86
+  },
+  {
+   "id": "159",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/159.wav",
+   "source_sha256": "4cd2f5dc5fb8f3bbd130d4790a4bc1bcc0451fb107eff74e7fda6931e254a6ed",
+   "speech_seconds": 14.76,
+   "chars_per_min": 248,
+   "start_s": 2881.75
+  },
+  {
+   "id": "160",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/160.wav",
+   "source_sha256": "4f7883b786477278d0fe6f5015e025164e14f6eff2cfc098b43613a7ac97d16f",
+   "speech_seconds": 13.92,
+   "chars_per_min": 241,
+   "start_s": 2900.26
+  },
+  {
+   "id": "161",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/161.wav",
+   "source_sha256": "3af2afa8d5a3e46f26d7cf8f9eae57ea63c86a43ebf6e4fc8f44128caee7b517",
+   "speech_seconds": 13.64,
+   "chars_per_min": 220,
+   "start_s": 2917.93
+  },
+  {
+   "id": "162",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/162.wav",
+   "source_sha256": "52a3234f9d44401d80d63f24a2f11d4183d6632876e057aa38350dba0a1c8c49",
+   "speech_seconds": 14.48,
+   "chars_per_min": 236,
+   "start_s": 2935.32
+  },
+  {
+   "id": "163",
+   "file": "lectures/audio/batch50-mystery-60/御姐音/segments/163.wav",
+   "source_sha256": "8050f8fb8a0628cdc091b1f3ced4e5a0b28fb434821fb50652da8f1341a81024",
+   "speech_seconds": 0.58,
+   "chars_per_min": 207,
+   "start_s": 2953.55
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

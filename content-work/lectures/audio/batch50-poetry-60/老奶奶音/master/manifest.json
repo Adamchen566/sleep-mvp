@@ -1,0 +1,1397 @@
+{
+ "content_id": "batch50-poetry-60",
+ "voice": "老奶奶音",
+ "script_sha256": "d9116b5fbadf3f178c4a0557ae19a0d7a59856fe397a1d8f6a1d9556e599ef7e",
+ "segments_total": 145,
+ "segments_missing": [],
+ "duration_seconds": 4568.0,
+ "duration_minutes": 76.13,
+ "speech_seconds": 4315.0,
+ "median_chars_per_min": 151,
+ "part_median_chars_per_min": {
+  "intro/plain": 157,
+  "intro/narrate": 135,
+  "intro/hook": 147,
+  "body/curious": 176,
+  "fade/tender": 136,
+  "body/reveal": 158,
+  "body/narrate": 152,
+  "body/tender": 153,
+  "fade/fade": 142,
+  "intro/curious": 164
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -4.0,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 11.9,
+  "true_peak_dbtp": -6.1
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-poetry-60/老奶奶音/master/batch50-poetry-60-老奶奶音.wav",
+  "sha256": "cd8959f95591c8e2564ee420831d719b9d2742f1c2247115f7a545fe22d0a9e1"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-poetry-60/老奶奶音/master/batch50-poetry-60-老奶奶音.mp3",
+  "sha256": "f6af479a573a6abf4ebc0e9e567856ac2279148bc33737241335f2a63962c05a",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/006.wav",
+   "source_sha256": "9d093704c6d54621555972b7f6cb1279edbda351e65a93f668368ffc3ec30df0",
+   "speech_seconds": 16.56,
+   "chars_per_min": 120,
+   "start_s": 129.0,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 176
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/017.wav",
+   "source_sha256": "52fafef3711fd9ba03aaede7e9b00d699926c4a09a30eb7ee75ddcde92cedaef",
+   "speech_seconds": 19.6,
+   "chars_per_min": 107,
+   "start_s": 471.0,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 152
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/018.wav",
+   "source_sha256": "dc822937903d25168f35ea8067181c7a665773a69a4089044717e19a19a2ae93",
+   "speech_seconds": 26.96,
+   "chars_per_min": 93,
+   "start_s": 491.6,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 152
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/027.wav",
+   "source_sha256": "81293f4425d82b5474ac684805197cdcc08693ab7d93b6901dd6744f3e2c07c9",
+   "speech_seconds": 25.92,
+   "chars_per_min": 97,
+   "start_s": 764.02,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 152
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/038.wav",
+   "source_sha256": "cf1593922b6e0e6a26813ca0aa3d85ab019b9eda7eb57d380d21d250b215670e",
+   "speech_seconds": 22.62,
+   "chars_per_min": 111,
+   "start_s": 1094.12,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 176
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/044.wav",
+   "source_sha256": "69a592c035ee959c012b1e10ba51c72c4a836586afa796b587f0a865bfd360ee",
+   "speech_seconds": 25.6,
+   "chars_per_min": 202,
+   "start_s": 1267.2,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 152
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/060.wav",
+   "source_sha256": "210ca94918fb10ba4e01637cf1bef7df2104a4f070a351a95cc57a46a5375f7c",
+   "speech_seconds": 24.52,
+   "chars_per_min": 103,
+   "start_s": 1755.68,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 152
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/071.wav",
+   "source_sha256": "78c381241a38a1e4919998bf099870c1b002bf5d4e514e78c5acd066bc64b6a7",
+   "speech_seconds": 26.0,
+   "chars_per_min": 102,
+   "start_s": 2118.44,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 176
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/079.wav",
+   "source_sha256": "cac0b00324c9175c0f0d584e8b568b46adb21cc273db009b81e704c79f2e99ce",
+   "speech_seconds": 23.72,
+   "chars_per_min": 192,
+   "start_s": 2368.28,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 152
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/081.wav",
+   "source_sha256": "89e34f31a1eef60d5811c1013d09d8c8e4db2f9a046b7306b4865945845369ac",
+   "speech_seconds": 19.16,
+   "chars_per_min": 103,
+   "start_s": 2413.16,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 152
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/117.wav",
+   "source_sha256": "90f35051b7ea02b7988090c7c4145b23f62d2d6f65a2cd344705c126b56d1cd8",
+   "speech_seconds": 25.64,
+   "chars_per_min": 190,
+   "start_s": 3583.7,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 142
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/129.wav",
+   "source_sha256": "49f262f424086b5c5184a1806b47a913f860474fe85ea74103cb6f69c015a028",
+   "speech_seconds": 22.92,
+   "chars_per_min": 188,
+   "start_s": 3986.02,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 142
+  }
+ ],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/001.wav",
+   "source_sha256": "f8f52e4d451c6fc5bc22d05d3c4b4b9fa7669ead59350cf50c1a78bcef5462f1",
+   "speech_seconds": 11.8,
+   "chars_per_min": 147,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/002.wav",
+   "source_sha256": "e6e350c92cb5f29becd61b7303731d58b8e3cab68fa706db454e7649bb08b223",
+   "speech_seconds": 32.94,
+   "chars_per_min": 157,
+   "start_s": 14.7
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/003.wav",
+   "source_sha256": "f001ddf6f7ef688519a903beb677802416d1b6be74d64e3db4c63ca9989ff3c2",
+   "speech_seconds": 23.74,
+   "chars_per_min": 164,
+   "start_s": 48.64
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/004.wav",
+   "source_sha256": "eda168cab3d4700547b96252bf8b1d2c6dba8cfc8c5ec2ff7b508de48159b5d6",
+   "speech_seconds": 39.52,
+   "chars_per_min": 135,
+   "start_s": 73.38
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/005.wav",
+   "source_sha256": "afc21c26dfc202d99faf48e7450b7964ff45603246564d74ad82dc8174ce70df",
+   "speech_seconds": 13.3,
+   "chars_per_min": 140,
+   "start_s": 114.7
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/006.wav",
+   "source_sha256": "9d093704c6d54621555972b7f6cb1279edbda351e65a93f668368ffc3ec30df0",
+   "speech_seconds": 16.56,
+   "chars_per_min": 120,
+   "start_s": 129.0,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 176
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/007.wav",
+   "source_sha256": "41ddc859b251002515dc041999358823dc95d32be8ff9e7f7587fe77c280d3d1",
+   "speech_seconds": 26.3,
+   "chars_per_min": 192,
+   "start_s": 146.56
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/008.wav",
+   "source_sha256": "316614eee16b606c972c9440ef606e69340e11138c8d2d17159101161160de5f",
+   "speech_seconds": 31.8,
+   "chars_per_min": 170,
+   "start_s": 173.86
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/009.wav",
+   "source_sha256": "545a31ff0ddaab2e091b54d32987408f8cfbacd23b39b284ee6011628dd09fde",
+   "speech_seconds": 34.2,
+   "chars_per_min": 147,
+   "start_s": 206.66
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/010.wav",
+   "source_sha256": "7dd52cf8d739a83cf1366bf54d6d8bfbbd17415a11cf2294f9c36cf9e4c8c6b9",
+   "speech_seconds": 33.74,
+   "chars_per_min": 151,
+   "start_s": 241.86
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/011.wav",
+   "source_sha256": "4d96b320bbad9d4fba50c501824aeefb47d4dde323a89bff380f144d6e84c071",
+   "speech_seconds": 31.44,
+   "chars_per_min": 166,
+   "start_s": 276.9
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/012.wav",
+   "source_sha256": "8bbeb52c44c8768a90fe72841c35f14ab6bc89e02e548de44d99077b33a83b34",
+   "speech_seconds": 27.96,
+   "chars_per_min": 182,
+   "start_s": 309.34
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/013.wav",
+   "source_sha256": "0ae7ab9d400e4deabf5107730d05f06216e43c807ccf5b4cdd8592cdfa795dd1",
+   "speech_seconds": 31.5,
+   "chars_per_min": 158,
+   "start_s": 338.3
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/014.wav",
+   "source_sha256": "293dfb3655bf93049a3e8afa0bba33d12fbb6b2e750f6e265438aa37151e1de3",
+   "speech_seconds": 27.9,
+   "chars_per_min": 176,
+   "start_s": 370.8
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/015.wav",
+   "source_sha256": "0184be67a44d1586e246ffd3d61a7b1c4b9682c9f1f90b9081d504cdef0e77bf",
+   "speech_seconds": 39.56,
+   "chars_per_min": 158,
+   "start_s": 399.7
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/016.wav",
+   "source_sha256": "60e8e06daebb0c0addbed1f7fda522c04eb765353745059863dfc3d597dce3db",
+   "speech_seconds": 29.64,
+   "chars_per_min": 178,
+   "start_s": 440.36
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/017.wav",
+   "source_sha256": "52fafef3711fd9ba03aaede7e9b00d699926c4a09a30eb7ee75ddcde92cedaef",
+   "speech_seconds": 19.6,
+   "chars_per_min": 107,
+   "start_s": 471.0,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 152
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/018.wav",
+   "source_sha256": "dc822937903d25168f35ea8067181c7a665773a69a4089044717e19a19a2ae93",
+   "speech_seconds": 26.96,
+   "chars_per_min": 93,
+   "start_s": 491.6,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 152
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/019.wav",
+   "source_sha256": "c76541c3d9159405d95dc8d60e5aa62920362b58a715891cb0f75c7149929085",
+   "speech_seconds": 32.86,
+   "chars_per_min": 157,
+   "start_s": 519.56
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/020.wav",
+   "source_sha256": "4f710f06387f726518a692d6f81a4c77a8b6a5abb52863f5840bf1cae4d84a7c",
+   "speech_seconds": 35.76,
+   "chars_per_min": 149,
+   "start_s": 553.72
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/021.wav",
+   "source_sha256": "9b4e75610ce8f2ebdae0d3b20c60de722e7cb801c13d3afb6793dcdc64d9782a",
+   "speech_seconds": 33.76,
+   "chars_per_min": 142,
+   "start_s": 590.48
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/022.wav",
+   "source_sha256": "b3fa79e5766dc3d943743d12f6538a851863d55c21f0205a0d08a5ef5668d852",
+   "speech_seconds": 26.1,
+   "chars_per_min": 182,
+   "start_s": 625.24
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/023.wav",
+   "source_sha256": "e81ff07d7b93aece69f5a5da0b996675f25e7781baca095cc418ebb9e2b49b15",
+   "speech_seconds": 26.78,
+   "chars_per_min": 179,
+   "start_s": 652.34
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/024.wav",
+   "source_sha256": "640cbfb9ffb0272a502e617b2973a2b3a4d06c2c5e20b40921edd53adcd9fbf4",
+   "speech_seconds": 28.8,
+   "chars_per_min": 148,
+   "start_s": 680.12
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/025.wav",
+   "source_sha256": "4130f2da3ce1676a22e171bedc2c627f5a0debb27674346768a7708489186f0a",
+   "speech_seconds": 29.52,
+   "chars_per_min": 152,
+   "start_s": 709.92
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/026.wav",
+   "source_sha256": "46300df0f89c0ae591f96ae1a364c46a8d736123c7b88af6faddefe3ec544f71",
+   "speech_seconds": 22.58,
+   "chars_per_min": 117,
+   "start_s": 740.44
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/027.wav",
+   "source_sha256": "81293f4425d82b5474ac684805197cdcc08693ab7d93b6901dd6744f3e2c07c9",
+   "speech_seconds": 25.92,
+   "chars_per_min": 97,
+   "start_s": 764.02,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 152
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/028.wav",
+   "source_sha256": "9cec4ef20375870d326f7db9a68b659c69484d1d17d85208a2249beeb2b840e1",
+   "speech_seconds": 30.34,
+   "chars_per_min": 154,
+   "start_s": 790.94
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/029.wav",
+   "source_sha256": "d7f8fa2a5dd6bc352465903ed7a2e3c0a3594f4bff837c0079523bef62cdacb9",
+   "speech_seconds": 29.54,
+   "chars_per_min": 175,
+   "start_s": 822.28
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/030.wav",
+   "source_sha256": "9d15d0ec4d9f22bd8e5855e3746f69119fe823aedc655021399b05778b42079b",
+   "speech_seconds": 31.46,
+   "chars_per_min": 147,
+   "start_s": 852.82
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/031.wav",
+   "source_sha256": "c4eea24032bb846ea825b8068dab8edbfa29a10425de5166b3055dab79932197",
+   "speech_seconds": 27.26,
+   "chars_per_min": 172,
+   "start_s": 885.28
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/032.wav",
+   "source_sha256": "96391d91b574c3c04817c843188e36df7b472c01db69819fcd53842fc46ee242",
+   "speech_seconds": 32.92,
+   "chars_per_min": 182,
+   "start_s": 913.54
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/033.wav",
+   "source_sha256": "f1a0c7b61f3c7e951d6b78aa400058b3109134194210f8b39f56b7e3e914729e",
+   "speech_seconds": 36.8,
+   "chars_per_min": 166,
+   "start_s": 947.46
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/034.wav",
+   "source_sha256": "7dbfa2815dde6219b541c83e2eba9894b00d008a7e1dc565dc68d4758a26c759",
+   "speech_seconds": 29.5,
+   "chars_per_min": 153,
+   "start_s": 985.56
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/035.wav",
+   "source_sha256": "8f248d8335d991d06cd47794c4b7f697b43679b6670e5c1216a3cf550802d839",
+   "speech_seconds": 34.74,
+   "chars_per_min": 136,
+   "start_s": 1016.36
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/036.wav",
+   "source_sha256": "d002bf683d9121a16deee9a2b5168909ebdc89513eb9c010f847d076a7b6b239",
+   "speech_seconds": 27.5,
+   "chars_per_min": 175,
+   "start_s": 1052.1
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/037.wav",
+   "source_sha256": "28df56fa481892e7b8461983c0bac81987978eb3e6a93264d961b583782275b1",
+   "speech_seconds": 12.52,
+   "chars_per_min": 187,
+   "start_s": 1080.6
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/038.wav",
+   "source_sha256": "cf1593922b6e0e6a26813ca0aa3d85ab019b9eda7eb57d380d21d250b215670e",
+   "speech_seconds": 22.62,
+   "chars_per_min": 111,
+   "start_s": 1094.12,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 176
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/039.wav",
+   "source_sha256": "e9d4df92db228acb6d2c03fab69b710ef37a2cd8cf9fd406dd49a6a0967b76b7",
+   "speech_seconds": 29.3,
+   "chars_per_min": 162,
+   "start_s": 1117.74
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/040.wav",
+   "source_sha256": "6b3c15eb861431f1d813ecaafdcba769ebfa195899a2a9e5d0b7ed4ce4445b14",
+   "speech_seconds": 28.34,
+   "chars_per_min": 182,
+   "start_s": 1148.34
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/041.wav",
+   "source_sha256": "07512410453718f9255415f5ca20e44033416677b8b11974f59fc827405386f6",
+   "speech_seconds": 30.12,
+   "chars_per_min": 147,
+   "start_s": 1177.68
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/042.wav",
+   "source_sha256": "6ed1709a3079972d2a8667064e2cfd11ef9f8739b59ae0b1d26e967be51747ff",
+   "speech_seconds": 26.64,
+   "chars_per_min": 180,
+   "start_s": 1208.8
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/043.wav",
+   "source_sha256": "48c5b72c61cae9f5be463a19dc54c840e2ffbc5be7b7759a190f02892a8be0be",
+   "speech_seconds": 29.46,
+   "chars_per_min": 161,
+   "start_s": 1236.74
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/044.wav",
+   "source_sha256": "69a592c035ee959c012b1e10ba51c72c4a836586afa796b587f0a865bfd360ee",
+   "speech_seconds": 25.6,
+   "chars_per_min": 202,
+   "start_s": 1267.2,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 152
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/045.wav",
+   "source_sha256": "4c2fb696f1c4a92f2fcf11251798d72077a761d03e7326f46e7378c3bd1332a1",
+   "speech_seconds": 40.32,
+   "chars_per_min": 146,
+   "start_s": 1293.8
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/046.wav",
+   "source_sha256": "5586e9de4b397d9afabc7b4b659a1b31b32fbdd80c247e4b63e97aee784c884f",
+   "speech_seconds": 29.64,
+   "chars_per_min": 168,
+   "start_s": 1335.12
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/047.wav",
+   "source_sha256": "88b63f5050d81a86526a61fbd77b8bd73ac4405174185f010fcd45025297ceca",
+   "speech_seconds": 23.84,
+   "chars_per_min": 201,
+   "start_s": 1365.86
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/048.wav",
+   "source_sha256": "f3d5fd3c8787fd1686be8b57451ce2e9e52481a713b3361836b35d07d5528923",
+   "speech_seconds": 30.88,
+   "chars_per_min": 175,
+   "start_s": 1390.7
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/049.wav",
+   "source_sha256": "f113fe4ccbda45c450ffdc105fa869b30415f9553693b8c8603f82be51e9b17a",
+   "speech_seconds": 16.78,
+   "chars_per_min": 161,
+   "start_s": 1422.88
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/050.wav",
+   "source_sha256": "94c48ecff9ec27e592bfd517de41ea98bcd0b7f78ea9e8f29a48bec5127ea8a8",
+   "speech_seconds": 29.9,
+   "chars_per_min": 124,
+   "start_s": 1440.66
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/051.wav",
+   "source_sha256": "e90823b3ba5448dea0c3362b5715fec41aa49e2e82d0a04c86a054e2f4e9e18f",
+   "speech_seconds": 33.56,
+   "chars_per_min": 147,
+   "start_s": 1471.56
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/052.wav",
+   "source_sha256": "ed5be584eefea22d1b7d84c22a4ff5e063786c81279ac05f73f2264de31310af",
+   "speech_seconds": 29.24,
+   "chars_per_min": 170,
+   "start_s": 1506.42
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/053.wav",
+   "source_sha256": "edd0b1ec3d76c592ebb318df8f708d18612bdc01b160d000f4b2ddfda80b2566",
+   "speech_seconds": 33.46,
+   "chars_per_min": 142,
+   "start_s": 1536.66
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/054.wav",
+   "source_sha256": "728aa14d614d4632403dd5c0a56cc1be37fdbb13992cc982c0f215ebeff68f73",
+   "speech_seconds": 42.06,
+   "chars_per_min": 147,
+   "start_s": 1571.12
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/055.wav",
+   "source_sha256": "568348d0e4f1641081a585229dcd5a8b13a55817396b0cb6d4111a4dc59b1cf5",
+   "speech_seconds": 32.9,
+   "chars_per_min": 148,
+   "start_s": 1614.18
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/056.wav",
+   "source_sha256": "f4d001d5f51b449a98dc786dd28f622aa7a521be4a2552b1e16adb233b66d937",
+   "speech_seconds": 26.48,
+   "chars_per_min": 186,
+   "start_s": 1648.08
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/057.wav",
+   "source_sha256": "13bff1f4343f691888fd6e7156618ec1958c2ca02a492a15463c4ff58a1c5747",
+   "speech_seconds": 29.94,
+   "chars_per_min": 164,
+   "start_s": 1675.56
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/058.wav",
+   "source_sha256": "137ff60af45877b81722b338b87233eb6626f8964c0e8a129bcf17a601efe33f",
+   "speech_seconds": 27.18,
+   "chars_per_min": 194,
+   "start_s": 1706.5
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/059.wav",
+   "source_sha256": "93436dac87eb21171b46cb7618ce39c4b58ac93aebc528d11f734abf704ee3ac",
+   "speech_seconds": 20.0,
+   "chars_per_min": 141,
+   "start_s": 1734.68
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/060.wav",
+   "source_sha256": "210ca94918fb10ba4e01637cf1bef7df2104a4f070a351a95cc57a46a5375f7c",
+   "speech_seconds": 24.52,
+   "chars_per_min": 103,
+   "start_s": 1755.68,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 152
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/061.wav",
+   "source_sha256": "c35285976a13066bf6b866a65281cf0b0ae37105e433a4dcbb474f7d4b1410f6",
+   "speech_seconds": 35.3,
+   "chars_per_min": 141,
+   "start_s": 1781.2
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/062.wav",
+   "source_sha256": "89a25c583b56d7e0e92bc30e67108862d0ba4e763a71f079a337a2063b6969b4",
+   "speech_seconds": 30.5,
+   "chars_per_min": 157,
+   "start_s": 1817.8
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/063.wav",
+   "source_sha256": "d3443430426955a417d189d28c2f5616f6700cd81ed07cbc7d8f7dae96b86d99",
+   "speech_seconds": 30.12,
+   "chars_per_min": 173,
+   "start_s": 1849.3
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/064.wav",
+   "source_sha256": "f98688d5e098d1e25a53e55dff4f26a38a2658f7b87480e9e998c66cad961026",
+   "speech_seconds": 33.64,
+   "chars_per_min": 153,
+   "start_s": 1880.42
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/065.wav",
+   "source_sha256": "58a239edf8b49a77a504d8106bbcca73ad6073727634c39ac494417c8e03290f",
+   "speech_seconds": 35.52,
+   "chars_per_min": 159,
+   "start_s": 1915.36
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/066.wav",
+   "source_sha256": "0f80d52635e5e2305f1294b31a9b2fa64271c44fccdfd60d99842eed42708819",
+   "speech_seconds": 32.52,
+   "chars_per_min": 177,
+   "start_s": 1951.88
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/067.wav",
+   "source_sha256": "87d5cb3ea1a49860522294f5af689fe842b05038e7effbfbaeceb4fcd0ace7c8",
+   "speech_seconds": 34.54,
+   "chars_per_min": 148,
+   "start_s": 1985.4
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/068.wav",
+   "source_sha256": "423a0a9e8f32b8e4124b7d50b1d657824f614428acc91e7ba26e5661a418d0bf",
+   "speech_seconds": 34.52,
+   "chars_per_min": 139,
+   "start_s": 2020.94
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/069.wav",
+   "source_sha256": "2ed43f2faa32f976cca2888e7e6da0db77baa98bcfc407a66d8c59a69b385258",
+   "speech_seconds": 34.34,
+   "chars_per_min": 140,
+   "start_s": 2056.46
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/070.wav",
+   "source_sha256": "42324b53066e36b0a4d87b207318254583063801a239d4118888148413c2f776",
+   "speech_seconds": 25.64,
+   "chars_per_min": 136,
+   "start_s": 2091.8
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/071.wav",
+   "source_sha256": "78c381241a38a1e4919998bf099870c1b002bf5d4e514e78c5acd066bc64b6a7",
+   "speech_seconds": 26.0,
+   "chars_per_min": 102,
+   "start_s": 2118.44,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 176
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/072.wav",
+   "source_sha256": "9ca439202389d4f39cc7ba084ec1ec7622bbd6ed9b0ccae1f5c7835e91e60c86",
+   "speech_seconds": 36.7,
+   "chars_per_min": 118,
+   "start_s": 2145.44
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/073.wav",
+   "source_sha256": "8181a72bd9eb3f6fd1284723bdb227d7d3568fccc223e7d6cd7d49a0c8327d5f",
+   "speech_seconds": 28.5,
+   "chars_per_min": 160,
+   "start_s": 2183.14
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/074.wav",
+   "source_sha256": "11c09b25c5bbb4710f144e27b3eb7b67cdf55e2bc0489a03beccb500ea6d7b5f",
+   "speech_seconds": 29.76,
+   "chars_per_min": 179,
+   "start_s": 2212.64
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/075.wav",
+   "source_sha256": "a63ee2bc98a635d28fa85722d295a6def3055c72edef6b49d7670b06c2b37abc",
+   "speech_seconds": 30.44,
+   "chars_per_min": 168,
+   "start_s": 2243.4
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/076.wav",
+   "source_sha256": "23b8bbd1388a548841932d673c33d0bf1e4e151f09b0bfd0019c10b38c9cf40e",
+   "speech_seconds": 36.58,
+   "chars_per_min": 139,
+   "start_s": 2274.94
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/077.wav",
+   "source_sha256": "f524aa4726171f879fad5fa1eac694408bce6becebef59f53a86d04671b95138",
+   "speech_seconds": 26.98,
+   "chars_per_min": 167,
+   "start_s": 2312.52
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/078.wav",
+   "source_sha256": "71049b74bcb7e893549a7e472e265458beef2cad832d3c1798425324fd2b3021",
+   "speech_seconds": 26.68,
+   "chars_per_min": 184,
+   "start_s": 2340.5
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/079.wav",
+   "source_sha256": "cac0b00324c9175c0f0d584e8b568b46adb21cc273db009b81e704c79f2e99ce",
+   "speech_seconds": 23.72,
+   "chars_per_min": 192,
+   "start_s": 2368.28,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 152
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/080.wav",
+   "source_sha256": "87a848b205cb42c9b111ad5a96db1b7ff0802d0ee1218e792cacbab5f00f49ea",
+   "speech_seconds": 19.16,
+   "chars_per_min": 163,
+   "start_s": 2393.0
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/081.wav",
+   "source_sha256": "89e34f31a1eef60d5811c1013d09d8c8e4db2f9a046b7306b4865945845369ac",
+   "speech_seconds": 19.16,
+   "chars_per_min": 103,
+   "start_s": 2413.16,
+   "flags": [
+    "语速明显偏慢：可能重复、拖音或杂音"
+   ],
+   "part_median_chars_per_min": 152
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/082.wav",
+   "source_sha256": "4a095ee370c19a24685e20937e653b5277cd637cb092f557750cfa93c538a948",
+   "speech_seconds": 30.52,
+   "chars_per_min": 167,
+   "start_s": 2433.32
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/083.wav",
+   "source_sha256": "dad00e50ad9bc90862f104577b0bc94ffcbd162203134928ede3c192c8c4efed",
+   "speech_seconds": 28.66,
+   "chars_per_min": 180,
+   "start_s": 2464.84
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/084.wav",
+   "source_sha256": "f30bb86003941d28e96b76d4c03a433d7eb7cd059500bc0abcab888b869ef289",
+   "speech_seconds": 32.84,
+   "chars_per_min": 148,
+   "start_s": 2494.5
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/085.wav",
+   "source_sha256": "8169206151608b62abaa822d3b8b4985172568938abc3152bc9429bc40bf45ab",
+   "speech_seconds": 35.26,
+   "chars_per_min": 145,
+   "start_s": 2528.34
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/086.wav",
+   "source_sha256": "41b070f67c085335aea616b35457d3f477be896124fe5c6f71eb5b267d5868ec",
+   "speech_seconds": 30.0,
+   "chars_per_min": 170,
+   "start_s": 2564.7
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/087.wav",
+   "source_sha256": "28d26a897c5a63eaa890e1072fd0d77892f6555103a4e6af96b4c0de138d6cf6",
+   "speech_seconds": 33.52,
+   "chars_per_min": 143,
+   "start_s": 2595.7
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/088.wav",
+   "source_sha256": "3cd7bfdf5b1650c47ea03e1eae977c8d2f5b14ec6c4b7c1cb8454d29670e9bb3",
+   "speech_seconds": 28.0,
+   "chars_per_min": 189,
+   "start_s": 2630.22
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/089.wav",
+   "source_sha256": "4003fcec5629030962a2ae0b83a6e9ebf82c75d742dde5e4fc0e9f91b5bb99fa",
+   "speech_seconds": 16.52,
+   "chars_per_min": 134,
+   "start_s": 2659.22
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/090.wav",
+   "source_sha256": "77e3595488773f92fbb1f9cf67312af1ccc1322f2e71900d6781f8f67096a35b",
+   "speech_seconds": 22.16,
+   "chars_per_min": 114,
+   "start_s": 2676.74
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/091.wav",
+   "source_sha256": "d7b4d2b47283af38adb37af0591304c2648e3136a44d6c88ee451b7f508177f5",
+   "speech_seconds": 33.5,
+   "chars_per_min": 150,
+   "start_s": 2699.9
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/092.wav",
+   "source_sha256": "e7d9a3fab749ff52bd9f6784e2b85084ea76fde3c4af089c4632fddb1c1425fe",
+   "speech_seconds": 35.9,
+   "chars_per_min": 132,
+   "start_s": 2734.5
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/093.wav",
+   "source_sha256": "5222bcaaaea751746ca497fa9613809138f3b6d59dd3321c72d2cd517f99b03c",
+   "speech_seconds": 34.22,
+   "chars_per_min": 137,
+   "start_s": 2771.4
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/094.wav",
+   "source_sha256": "1e027ee560e54f3d78bf9e0097ae164efaee1ee3c9d75cc2c674631dea5bebd8",
+   "speech_seconds": 34.9,
+   "chars_per_min": 146,
+   "start_s": 2806.92
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/095.wav",
+   "source_sha256": "b72fe956c6469fbb037307a23233ec46ac3fb6ce1422710e215075a1a49d62b8",
+   "speech_seconds": 31.7,
+   "chars_per_min": 153,
+   "start_s": 2842.82
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/096.wav",
+   "source_sha256": "b05e2a7ecd7b6ad9317616b1c37a4d22a85fc3ed2793719f602a0ed6281f498f",
+   "speech_seconds": 28.22,
+   "chars_per_min": 170,
+   "start_s": 2875.52
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/097.wav",
+   "source_sha256": "c8843bbd8c3caf15279eaceb40f3508bf8436c5b07daf4613df34fd10dd13948",
+   "speech_seconds": 37.74,
+   "chars_per_min": 122,
+   "start_s": 2904.74
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/098.wav",
+   "source_sha256": "aceed72063452ff95cbddabd445d3129eb461ec69430aaecabf04599a7e0a8e0",
+   "speech_seconds": 30.12,
+   "chars_per_min": 153,
+   "start_s": 2943.48
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/099.wav",
+   "source_sha256": "e9910cc42dabb94d7015a6de7847eba123876d5d83713e299857c7a4d497c6eb",
+   "speech_seconds": 24.36,
+   "chars_per_min": 207,
+   "start_s": 2974.9
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/100.wav",
+   "source_sha256": "355ef1d7174831349fea783cc28161f7edbce8aecc06bfadccd16d705b1ddbb0",
+   "speech_seconds": 31.54,
+   "chars_per_min": 160,
+   "start_s": 3000.26
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/101.wav",
+   "source_sha256": "e93e737fe80360f4432d2b3c82dfe4c0d1fdbb91167068603d365abd36792274",
+   "speech_seconds": 29.22,
+   "chars_per_min": 156,
+   "start_s": 3032.8
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/102.wav",
+   "source_sha256": "aeb88d6db02db20e0e7b27d4e41bffb50a4d1a18cbe26c3e9e8a5772c2a2ad5b",
+   "speech_seconds": 31.04,
+   "chars_per_min": 157,
+   "start_s": 3063.02
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/103.wav",
+   "source_sha256": "9f865061607a3d0708330e05b280178a95e9d7ece442d507dbe7345b52a45f12",
+   "speech_seconds": 30.42,
+   "chars_per_min": 166,
+   "start_s": 3095.06
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/104.wav",
+   "source_sha256": "1d8ab9a1b6d8b2369c9965324e7266267aa986ef40a2398d2da153f2c02ec3c6",
+   "speech_seconds": 36.5,
+   "chars_per_min": 133,
+   "start_s": 3126.78
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/105.wav",
+   "source_sha256": "400fdb76729e3495781f52979bbcd148dcfe98a70e993336ea2005fbc902c443",
+   "speech_seconds": 36.1,
+   "chars_per_min": 158,
+   "start_s": 3164.28
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/106.wav",
+   "source_sha256": "70e6b86cc6de6cac014652f90b12e9ca932611746ac729fd26721b7f2b903f24",
+   "speech_seconds": 26.54,
+   "chars_per_min": 176,
+   "start_s": 3201.48
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/107.wav",
+   "source_sha256": "fe771308a5e1fbe992c3895b85f9ff841e0888e42545eb88bca11e5f20bd6ae9",
+   "speech_seconds": 36.08,
+   "chars_per_min": 158,
+   "start_s": 3229.02
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/108.wav",
+   "source_sha256": "62981e0eebf49c4ba4a9d8992354af84fae161776a9993ab543d0ad02fed4ccd",
+   "speech_seconds": 28.12,
+   "chars_per_min": 194,
+   "start_s": 3266.1
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/109.wav",
+   "source_sha256": "8c2ef29065cae3b3493a098c005ea5bd32e1059f9240d7211269aac7f4741b19",
+   "speech_seconds": 36.22,
+   "chars_per_min": 123,
+   "start_s": 3297.02
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/110.wav",
+   "source_sha256": "6ae3a28a7d9225f4a54b7ec8f66119c21b62f73cdde51afc72982ada5fd7e58d",
+   "speech_seconds": 28.92,
+   "chars_per_min": 149,
+   "start_s": 3335.44
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/111.wav",
+   "source_sha256": "7031bc89ce63cfe65afda872a99271f9eedd91587927ceabd673ed744bd0b560",
+   "speech_seconds": 31.4,
+   "chars_per_min": 151,
+   "start_s": 3366.56
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/112.wav",
+   "source_sha256": "f118497b9c12a1de84f8b88cccdca9f4b17e2f79fcde66821228d2432b19e018",
+   "speech_seconds": 37.06,
+   "chars_per_min": 126,
+   "start_s": 3401.71
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/113.wav",
+   "source_sha256": "f0882183c5ab70115e1fa060cc70671f35820f0e06c2914cd52fe1f55885318b",
+   "speech_seconds": 34.68,
+   "chars_per_min": 142,
+   "start_s": 3442.52
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/114.wav",
+   "source_sha256": "d0527c423eef432f8d6f07dd0f4d01bc13ba09acdaae335e46b141b8c4e14c22",
+   "speech_seconds": 32.84,
+   "chars_per_min": 137,
+   "start_s": 3480.95
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/115.wav",
+   "source_sha256": "ed5776dd68c419c2bd797622e53a7602103b3c5f055ca3e1cc4ceef21150c267",
+   "speech_seconds": 28.44,
+   "chars_per_min": 146,
+   "start_s": 3517.54
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/116.wav",
+   "source_sha256": "59d32bd8f58691d308c10e54db6a630707dd16eba3a988d759ae268f35458bdc",
+   "speech_seconds": 30.22,
+   "chars_per_min": 151,
+   "start_s": 3549.73
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/117.wav",
+   "source_sha256": "90f35051b7ea02b7988090c7c4145b23f62d2d6f65a2cd344705c126b56d1cd8",
+   "speech_seconds": 25.64,
+   "chars_per_min": 190,
+   "start_s": 3583.7,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 142
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/118.wav",
+   "source_sha256": "0c8d950b7c7169011073d8edac120069197ff0cb47c780582697f8a5963e3ac3",
+   "speech_seconds": 33.62,
+   "chars_per_min": 136,
+   "start_s": 3613.09
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/119.wav",
+   "source_sha256": "ebd03422fbcfe6e81317ea72dfb732d3f48b520b36b7d6fefbc41faca444d45c",
+   "speech_seconds": 28.08,
+   "chars_per_min": 167,
+   "start_s": 3650.46
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/120.wav",
+   "source_sha256": "bb8d87ad3274418eafc5496bbcafe72a0f984c989d508e82ca95c7558d6a2221",
+   "speech_seconds": 28.44,
+   "chars_per_min": 169,
+   "start_s": 3682.29
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/121.wav",
+   "source_sha256": "a9d74dccc0cde5476febfd617b1675e1c7f501c646974dfcfacb6a33c1c7ba27",
+   "speech_seconds": 29.14,
+   "chars_per_min": 136,
+   "start_s": 3714.48
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/122.wav",
+   "source_sha256": "9b7b1a55194b6c7f2ee4a6e2a82cead1d7a7af5368cbea11a6d6c17951175c4c",
+   "speech_seconds": 30.52,
+   "chars_per_min": 151,
+   "start_s": 3747.37
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/123.wav",
+   "source_sha256": "96df2d3b7323a27ce3b051e1eb769357933da899440b8d61bc04424adf5455f7",
+   "speech_seconds": 35.68,
+   "chars_per_min": 128,
+   "start_s": 3781.64
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/124.wav",
+   "source_sha256": "819cf48597b0d5848bc8a43d60bfbe001f50163ee3c9f1f8ec6aeb28e1c2658b",
+   "speech_seconds": 25.2,
+   "chars_per_min": 171,
+   "start_s": 3821.07
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/125.wav",
+   "source_sha256": "f9a461024b035c3ce47ade01c00b14c8928f27131898f5f4cde8224621457c98",
+   "speech_seconds": 30.62,
+   "chars_per_min": 155,
+   "start_s": 3850.02
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/126.wav",
+   "source_sha256": "fb01f80b98ba7409db326be972f74e3d0fe2e4889d5e3033090abdf5609e4e9f",
+   "speech_seconds": 34.84,
+   "chars_per_min": 133,
+   "start_s": 3884.39
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/127.wav",
+   "source_sha256": "475236af584f2f92108f29bf3db68cb3544669a878149a431abd920bc4cd708c",
+   "speech_seconds": 29.68,
+   "chars_per_min": 146,
+   "start_s": 3922.98
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/128.wav",
+   "source_sha256": "504eb3939eecc59280934e885f52dac09ddd707427c7f578ce2e18b4c87ae3b5",
+   "speech_seconds": 25.86,
+   "chars_per_min": 172,
+   "start_s": 3956.41
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/129.wav",
+   "source_sha256": "49f262f424086b5c5184a1806b47a913f860474fe85ea74103cb6f69c015a028",
+   "speech_seconds": 22.92,
+   "chars_per_min": 188,
+   "start_s": 3986.02,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 142
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/130.wav",
+   "source_sha256": "f3b0a1611b3fc17afeebf88292453ca4909c9eebc36bc46bc85e0ad4f7e0bd4c",
+   "speech_seconds": 32.46,
+   "chars_per_min": 142,
+   "start_s": 4012.69
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/131.wav",
+   "source_sha256": "755f65a1ea268617abe92c501ec090d32193a36882279f7446352f5a82cc0c39",
+   "speech_seconds": 33.1,
+   "chars_per_min": 131,
+   "start_s": 4048.9
+  },
+  {
+   "id": "132",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/132.wav",
+   "source_sha256": "845fcde66c9c65afc3b55b7930dea4f6e98aaf653571e6f37d713a5f3b0ec060",
+   "speech_seconds": 41.86,
+   "chars_per_min": 113,
+   "start_s": 4085.75
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/133.wav",
+   "source_sha256": "af6e969b4e8dbf7207d3a38bf09f6d92615572617d82f5bb2f7faf6e2363eb30",
+   "speech_seconds": 29.34,
+   "chars_per_min": 143,
+   "start_s": 4131.36
+  },
+  {
+   "id": "134",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/134.wav",
+   "source_sha256": "e707dd04dde0e8d80e6020ed35d1e144a4b7a1ef77c70e613efd99d0adefde36",
+   "speech_seconds": 34.5,
+   "chars_per_min": 125,
+   "start_s": 4164.45
+  },
+  {
+   "id": "135",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/135.wav",
+   "source_sha256": "70c5bd8eb10307a463d04c13db9b93abf2329f241d3554a817255cf7b36e6e45",
+   "speech_seconds": 29.36,
+   "chars_per_min": 161,
+   "start_s": 4202.7
+  },
+  {
+   "id": "136",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/136.wav",
+   "source_sha256": "5e07d5f09e2807b0fedc57d9bac4e45a03f05eb081e7ca3a5fbc4f700efc2355",
+   "speech_seconds": 30.08,
+   "chars_per_min": 156,
+   "start_s": 4235.81
+  },
+  {
+   "id": "137",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/137.wav",
+   "source_sha256": "5678907f9eefc54e3f99254bf279f46869009d5e192c01b2b5b62c8efaa36a5d",
+   "speech_seconds": 32.0,
+   "chars_per_min": 118,
+   "start_s": 4269.64
+  },
+  {
+   "id": "138",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/138.wav",
+   "source_sha256": "fa489c7593985c7bc4532825c93f05faba82fcc4d99d6c7ef0a4dfc49a0df0cb",
+   "speech_seconds": 38.1,
+   "chars_per_min": 131,
+   "start_s": 4305.39
+  },
+  {
+   "id": "139",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/139.wav",
+   "source_sha256": "93ee8bd55305a8888b32dadb6ae8b42d52f7ee371ef5f100d96025645858a1c8",
+   "speech_seconds": 40.0,
+   "chars_per_min": 125,
+   "start_s": 4347.24
+  },
+  {
+   "id": "140",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/140.wav",
+   "source_sha256": "3084971fe4649b660ca0e3ffa11e0ec6ff82dbfa44346bfccf9562ea9427b20e",
+   "speech_seconds": 37.4,
+   "chars_per_min": 132,
+   "start_s": 4390.99
+  },
+  {
+   "id": "141",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/141.wav",
+   "source_sha256": "228e14be57bd0eb17fea67e7acb65facc27562c32b363b13bdde830f0ee02be8",
+   "speech_seconds": 35.98,
+   "chars_per_min": 137,
+   "start_s": 4432.14
+  },
+  {
+   "id": "142",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/142.wav",
+   "source_sha256": "e6f6ce3c714a84b68ae091f1160ef9f190c0c419ac3134be0e824235ba4ce77d",
+   "speech_seconds": 40.82,
+   "chars_per_min": 123,
+   "start_s": 4471.87
+  },
+  {
+   "id": "143",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/143.wav",
+   "source_sha256": "d65866841d35007534b2bcd3143d3210db3c5853425fe6d26e2efa3b4b9bb23b",
+   "speech_seconds": 27.28,
+   "chars_per_min": 150,
+   "start_s": 4516.44
+  },
+  {
+   "id": "144",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/144.wav",
+   "source_sha256": "22c3ef674db9c39ba63b240e0e565d7525219cc26124480c2474f9a67eaee33e",
+   "speech_seconds": 9.2,
+   "chars_per_min": 111,
+   "start_s": 4547.47
+  },
+  {
+   "id": "145",
+   "file": "lectures/audio/batch50-poetry-60/老奶奶音/segments/145.wav",
+   "source_sha256": "f5dfd54060ceb06452b66c15e9da538020e207b6b747fa27da4e8b90864abbdc",
+   "speech_seconds": 3.54,
+   "chars_per_min": 34,
+   "start_s": 4560.42
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}
