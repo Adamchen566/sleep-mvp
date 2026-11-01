@@ -43,5 +43,53 @@
     "fade_han_share": 0.2525,
     "human_reviewer": null,
     "human_review_date": null
+  },
+  {
+    "content_id": "batch50-history-60",
+    "title": "宋代市井的一天：桥、茶与夜灯",
+    "kind": "lecture",
+    "field": "history",
+    "field_label": "K 历史",
+    "clc": "K",
+    "clc_name": "历史",
+    "target_minutes": 60,
+    "script_path": "scripts/K-历史/batch50-history-60.txt",
+    "facts_path": "scripts/K-历史/batch50-history-60.facts.md",
+    "han_chars": 10964,
+    "estimated_minutes": 58.95,
+    "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱有较多停顿，实际时长以未来TTS实测为准。",
+    "hook_first_sentence": "天还没有亮透，桥边的画摊已经摆开，画里的那座桥，却比眼前安静得多。",
+    "tags": [
+      "宋代市井",
+      "桥与水路",
+      "纸画",
+      "茶坊",
+      "虚构导览"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www.dpm.org.cn/vr/stone-moat/wyd_17.html",
+      "https://zh.wikisource.org/wiki/東京夢華錄/卷二",
+      "https://zh.wikisource.org/wiki/東京夢華錄/卷三",
+      "https://www.chnmuseum.cn/zp/zpml/csp/202008/t20200825_247299.shtml"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创宋代市井知识与虚构一日导览，2026-10-31；两份博物馆资料及两卷公版古籍已实际打开核对，按humanizer-zh通读；人工历史事实复核与试听待进行。",
+    "sha256": "ac63e153963b7f1d38b7f2f9961bf84df17d23fdb21e8c963d3d0c6c83bb1f7d",
+    "phase_han_chars": {
+      "入场": 356,
+      "主体": 7870,
+      "渐弱": 2738
+    },
+    "fade_han_share": 0.2497,
+    "human_reviewer": null,
+    "human_review_date": null,
+    "language": "zh-CN",
+    "series": "睡前讲堂",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "batch": "batch-20261030-50"
   }
 ]

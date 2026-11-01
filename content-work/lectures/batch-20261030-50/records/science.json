@@ -32,5 +32,55 @@
     "ai_disclosure_in_text": true,
     "generation": "Codex AI 原创撰写，2026-10-31；已实际检索打开来源，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
     "sha256": "c9622e5985346f2d46ced4279daf01f88241a80da4458093cae591f1591c260c"
+  },
+  {
+    "content_id": "batch50-science-60",
+    "title": "光、影与水的安静实验室",
+    "kind": "lecture",
+    "field": "science",
+    "field_label": "N/O 自然科学与数理",
+    "clc": "N/O",
+    "clc_name": "自然科学与数理",
+    "target_minutes": 60,
+    "script_path": "scripts/N-数理/batch50-science-60.txt",
+    "facts_path": "scripts/N-数理/batch50-science-60.facts.md",
+    "han_chars": 10942,
+    "estimated_minutes": 58.83,
+    "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱增加自然停顿，待TTS实测。",
+    "hook_first_sentence": "那根完好的铅笔，明明没有折断，浸在水里的部分却像在水面附近错开了一小截。",
+    "tags": [
+      "基础物理",
+      "折射与反射",
+      "影子",
+      "水的性质",
+      "虚构实验室"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://openstax.org/books/college-physics-2e/pages/25-1-the-ray-aspect-of-light",
+      "https://openstax.org/books/college-physics-2e/pages/25-2-the-law-of-reflection",
+      "https://openstax.org/books/college-physics-2e/pages/25-3-the-law-of-refraction",
+      "https://www.usgs.gov/special-topics/water-science-school/science/surface-tension-and-water",
+      "https://www.usgs.gov/special-topics/water-science-school/science/adhesion-and-cohesion-water",
+      "https://www.usgs.gov/special-topics/water-science-school/science/capillary-action-and-water"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创基础物理讲述与虚构实验室导览，2026-10-31；六份作者/机构原始教学资料已实际打开核对，按humanizer-zh通读；人工物理事实复核与试听待进行。",
+    "sha256": "3d8cbcf8cefdd8f150fc59420b4c6c1b01b80b14b4bd78ba26206ce4bf863291",
+    "phase_han_chars": {
+      "入场": 336,
+      "主体": 7940,
+      "渐弱": 2666
+    },
+    "fade_han_share": 0.2436,
+    "human_reviewer": null,
+    "human_review_date": null,
+    "language": "zh-CN",
+    "series": "睡前讲堂",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "batch": "batch-20261030-50"
   }
 ]

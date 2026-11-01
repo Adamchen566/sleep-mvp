@@ -1,0 +1,774 @@
+{
+ "content_id": "batch50-aerospace-60",
+ "script_sha256": "b5799306a00f4373e0ad339eff884e406ad25e7693cc70f4a7f66e894f12dffe",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "还没有离开地面，模型飞机的机翼，已经",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这段内容由人工智能撰写，并将使用合成",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "展室的窗很宽，远处能望见停好的客机。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "你在桌边的椅子上坐下来。旁边有一本摊",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "先在展室停一会儿，认认一架飞机的轮廓",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "curious",
+   "text": "从侧面望过去，最先看见的常是长长的机",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "reveal",
+   "text": "机翼从机身两旁伸出。在这架代表性的客",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "工作人员把模型转了一个角度，没有让它",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "有的机翼更接近身体上方，有的在较低的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "tender",
+   "text": "尾部也有伸出的表面。从这架模型上看，",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "011",
+   "mood": "reveal",
+   "text": "展室的图册留出空白，让我们放下关于控",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "你把目光移到发动机的位置。模型的机翼",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "curious",
+   "text": "灯光没有照进那只小小的模型开口。我们",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "从窗外看停着的真飞机，轮子支在地面上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "桌边的椅子离支架很近，你坐着就能把整",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "reveal",
+   "text": "图册的一页，是把几个部件分开画的示意",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "图册另外留着从前方和上方观看的画面。",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "你把页角轻轻压住，先看机头的位置，再",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "curious",
+   "text": "工作人员将模型放在图册旁，让它与纸上",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "无需把画面转得很快，只要顺着机头、翼",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "curious",
+   "text": "比如机翼产生的作用，会影响机身怎样运",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "curious",
+   "text": "你再看一次窗外。客机的机尾立在远处，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "这段停留到这里就有了一个完整的轮廓。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "现在把飞机旁边的空气，也慢慢放进画面",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "展室里有一张没有写公式的图，画着飞机",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "重力指向地球的方向。飞机本身、携带的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "把图册暂时合上一半，看看模型的支架。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "飞机穿过空气，翼面与空气相互作用，便",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "在最简单的平直、匀速、保持高度的示意",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "curious",
+   "text": "工作人员把一张透明片压在图上，用浅色",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "想象你坐在展室里，看见外面的飞机从玻",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "机翼能产生升力，需要与空气有相对运动",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "也不用把空气想成一对必须同时走到终点",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "narrate",
+   "text": "把透明片拿开，模型依然稳稳地停着。它",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "阻力同样来自飞机与空气的相互作用，方",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "curious",
+   "text": "桌上的侧影图把飞机画得细而长，前端与",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "tender",
+   "text": "为了克服阻力，带动力的飞机由推进装置",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "038",
+   "mood": "narrate",
+   "text": "在刚才那种保持平直与匀速的简单状态里",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "039",
+   "mood": "reveal",
+   "text": "图册并排放着两幅很像的画，飞机都朝着",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "040",
+   "mood": "narrate",
+   "text": "我们把这两类信息分开读，纸上的图便不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "041",
+   "mood": "narrate",
+   "text": "还有一种容易混在一起的观看，是把机头",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "042",
+   "mood": "curious",
+   "text": "真实飞行将这些关系联系起来，读图时却",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "043",
+   "mood": "narrate",
+   "text": "图上几个箭头都画出来以后，飞机没有被",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "044",
+   "mood": "tender",
+   "text": "这一小段读图到这里便收住了。透明片平",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "045",
+   "mood": "narrate",
+   "text": "接下来，回到开头那片会变形的翼面。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "046",
+   "mood": "narrate",
+   "text": "工作人员没有先把整架模型举起来，只让",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "047",
+   "mood": "narrate",
+   "text": "在许多客机上，靠机翼后缘的襟翼，可以",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "048",
+   "mood": "narrate",
+   "text": "这些部分改变位置，会影响翼面的形状，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "049",
+   "mood": "curious",
+   "text": "我们不需要在这里排出襟翼怎样依次放到",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "050",
+   "mood": "narrate",
+   "text": "模型的后缘向下展开时，灯下的小影子加",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "051",
+   "mood": "narrate",
+   "text": "桌边还有一张描着后缘的纸。工作人员没",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "052",
+   "mood": "narrate",
+   "text": "它帮助比较形状，不能凭那道线直接算出",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "053",
+   "mood": "tender",
+   "text": "你把描线纸与剖面示意放在一起，先前不",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "054",
+   "mood": "narrate",
+   "text": "慢慢把它们放回对应的地方，机翼上那道",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "055",
+   "mood": "narrate",
+   "text": "图册还画着机翼上方能够竖起的小板，称",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "056",
+   "mood": "curious",
+   "text": "你在模型旁边看过这些小片以后，窗外的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "057",
+   "mood": "narrate",
+   "text": "机翼的固定部分与活动部分，要作为整体",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "058",
+   "mood": "reveal",
+   "text": "工作人员把那片襟翼缓缓收回，后缘重新",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "059",
+   "mood": "narrate",
+   "text": "图册里的机翼剖面图，也回到书页上。剖",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "060",
+   "mood": "curious",
+   "text": "有时读图会觉得，设计像把许多部件逐个",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "061",
+   "mood": "narrate",
+   "text": "我们把书页翻回整架飞机的那张图。机翼",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "062",
+   "mood": "curious",
+   "text": "桌灯的光在翼面上挪过一小段，固定的部",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "063",
+   "mood": "narrate",
+   "text": "机翼的工作说清以后，再看看它下方那个",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "064",
+   "mood": "narrate",
+   "text": "在许多现代客机上，涡扇发动机承担推进",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "065",
+   "mood": "narrate",
+   "text": "进入涡扇的空气，并不是全部走同一条路",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "066",
+   "mood": "narrate",
+   "text": "核心机内有压气、燃烧、涡轮等相互连接",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "067",
+   "mood": "narrate",
+   "text": "空气在发动机中被加速，相应的反作用使",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "068",
+   "mood": "curious",
+   "text": "图上的路径绕过核心机，又和向后的方向",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "069",
+   "mood": "narrate",
+   "text": "透视图旁边放着没有剖开的外形图，轮廓",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "070",
+   "mood": "narrate",
+   "text": "图册让我们在两幅图之间往返，像先把盒",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "071",
+   "mood": "narrate",
+   "text": "我们从进气口的方向读过去，并不等于亲",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "072",
+   "mood": "narrate",
+   "text": "只要保留这种连贯，便能理解为何一只圆",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "073",
+   "mood": "narrate",
+   "text": "这幅图只代表涡扇的基本关系。推进装置",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "074",
+   "mood": "curious",
+   "text": "工作人员将透明的外壳图叠回去，内部路",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "075",
+   "mood": "narrate",
+   "text": "我们再把目光放远，回到展室的整扇窗。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "076",
+   "mood": "narrate",
+   "text": "这一段可以在合上的图册边结束。书签露",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "077",
+   "mood": "narrate",
+   "text": "最后把展室里的认识，带到一段完整的舷",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "078",
+   "mood": "narrate",
+   "text": "想象从这里接起另一幅画面。你已经坐在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "079",
+   "mood": "narrate",
+   "text": "这段旅程没有真实目的地，也不对应某个",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "080",
+   "mood": "curious",
+   "text": "飞机在地面缓缓移动时，窗框近旁的东西",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "081",
+   "mood": "tender",
+   "text": "机翼向远处伸出去，接缝并没有消失。若",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "082",
+   "mood": "narrate",
+   "text": "地面的画面渐渐改变，想象中的飞机离开",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "083",
+   "mood": "curious",
+   "text": "从舷窗回看，地面像被展开的图册，较细",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "084",
+   "mood": "curious",
+   "text": "你靠回座椅，机翼的一部分从窗边退出，",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "085",
+   "mood": "narrate",
+   "text": "这一点与展室旁绕着模型走的观察相接，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "086",
+   "mood": "narrate",
+   "text": "大气本身也不是从地面到高处都一样。随",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "087",
+   "mood": "narrate",
+   "text": "所以，飞机在不同高度面对的空气条件，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "088",
+   "mood": "narrate",
+   "text": "想象中的飞机逐渐进入较平稳的巡航画面",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "089",
+   "mood": "narrate",
+   "text": "身体附近的东西，倒显得与刚才一样具体",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "090",
+   "mood": "narrate",
+   "text": "机翼外面的天空没有画出升力箭头，发动",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "091",
+   "mood": "narrate",
+   "text": "你把说明卡轻轻扶正，让它平稳地留在口",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "092",
+   "mood": "tender",
+   "text": "过了一段不必计数的时间，想象中的旅程",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "093",
+   "mood": "curious",
+   "text": "这一次回看机翼，开头那处形状变化，已",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "094",
+   "mood": "narrate",
+   "text": "轮子重新接近并回到地面，窗外的画面又",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "095",
+   "mood": "narrate",
+   "text": "飞机最后停好，旅程里的移动便有了明确",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "096",
+   "mood": "narrate",
+   "text": "休息处的窗下有素净的窗台，窄窄的一段",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "097",
+   "mood": "narrate",
+   "text": "到达以后，观看的方向也宽松下来。先前",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "098",
+   "mood": "narrate",
+   "text": "从地面到舷窗，再回到地面，我们看过形",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "099",
+   "mood": "narrate",
+   "text": "休息处的窗外，有停好的飞机，有平整的",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "100",
+   "mood": "tender",
+   "text": "窗边的座位很宽松，靠背从肩后平平地承",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "101",
+   "mood": "tender",
+   "text": "小包贴着座位的边，包带弯出柔和的形状",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "102",
+   "mood": "fade",
+   "text": "折好的织物搭在膝旁，边缘有一小段松开"
+  },
+  {
+   "id": "103",
+   "mood": "fade",
+   "text": "你可以从近处的褶皱，望到稍远的窗框。"
+  },
+  {
+   "id": "104",
+   "mood": "fade",
+   "text": "玻璃外的飞机停在原处。机身显得很淡，"
+  },
+  {
+   "id": "105",
+   "mood": "fade",
+   "text": "窗框把远处的天空收在里面，边角留着平"
+  },
+  {
+   "id": "106",
+   "mood": "fade",
+   "text": "扶手就在手边，表面平整，边缘顺着手臂"
+  },
+  {
+   "id": "107",
+   "mood": "fade",
+   "text": "手臂安稳地搭着，手腕不再抬起。衣袖在"
+  },
+  {
+   "id": "108",
+   "mood": "fade",
+   "text": "座位前的地面显得宽，远些的地方只留下"
+  },
+  {
+   "id": "109",
+   "mood": "fade",
+   "text": "包带垂下的一小段，停在座位边缘。布料"
+  },
+  {
+   "id": "110",
+   "mood": "fade",
+   "text": "窗外的翼面渐渐失去细小的深浅，先前清"
+  },
+  {
+   "id": "111",
+   "mood": "fade",
+   "text": "玻璃近旁露着一小段窗台，颜色素净，光"
+  },
+  {
+   "id": "112",
+   "mood": "fade",
+   "text": "坐处的织物接着身体的温度，浅浅的褶留"
+  },
+  {
+   "id": "113",
+   "mood": "fade",
+   "text": "休息处的灯光落得均匀，近处的颜色没有"
+  },
+  {
+   "id": "114",
+   "mood": "fade",
+   "text": "如果还记着桌上的白色模型，就让它停在"
+  },
+  {
+   "id": "115",
+   "mood": "fade",
+   "text": "近处仍是包、织物与扶手。它们没有要求"
+  },
+  {
+   "id": "116",
+   "mood": "fade",
+   "text": "刚才从包带上移开的指尖，此刻停在膝旁"
+  },
+  {
+   "id": "117",
+   "mood": "fade",
+   "text": "衣袖沿着手腕轻轻落下，手背接着柔和的"
+  },
+  {
+   "id": "118",
+   "mood": "fade",
+   "text": "远处的飞机只留下一道浅色轮廓。机身与"
+  },
+  {
+   "id": "119",
+   "mood": "fade",
+   "text": "地面的影子与窗框的影子，在不同地方停"
+  },
+  {
+   "id": "120",
+   "mood": "fade",
+   "text": "折好的织物仍保留着柔软的厚度。较厚的"
+  },
+  {
+   "id": "121",
+   "mood": "fade",
+   "text": "你坐在这里，可以只望着窗下一小段空白"
+  },
+  {
+   "id": "122",
+   "mood": "fade",
+   "text": "膝旁那片织物带着细细的纹，靠近折边的"
+  },
+  {
+   "id": "123",
+   "mood": "fade",
+   "text": "那些关于飞行的话，已经有了收住的地方"
+  },
+  {
+   "id": "124",
+   "mood": "fade",
+   "text": "肩后的靠背没有变化，包旁的空处也没有"
+  },
+  {
+   "id": "125",
+   "mood": "fade",
+   "text": "灯下的颜色慢慢融在一起。扶手的边，织"
+  },
+  {
+   "id": "126",
+   "mood": "fade",
+   "text": "你可以把手放在舒服的位置，让掌心不再"
+  },
+  {
+   "id": "127",
+   "mood": "fade",
+   "text": "玻璃上的映像淡些了，窗框也淡些了。外"
+  },
+  {
+   "id": "128",
+   "mood": "fade",
+   "text": "刚才经过的地方可以不再按次序想起。展"
+  },
+  {
+   "id": "129",
+   "mood": "fade",
+   "text": "休息处的远端已经显得模糊，近处的椅边"
+  },
+  {
+   "id": "130",
+   "mood": "fade",
+   "text": "让视线再放宽一些。窗外的白色慢慢融进"
+  },
+  {
+   "id": "131",
+   "mood": "fade",
+   "text": "休息处安静地留着。包在近处，窗在前面"
+  },
+  {
+   "id": "132",
+   "mood": "fade",
+   "text": "我们就停在这里，不再向前走了。"
+  },
+  {
+   "id": "133",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

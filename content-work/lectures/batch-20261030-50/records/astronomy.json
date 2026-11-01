@@ -34,5 +34,55 @@
     "ai_disclosure_in_text": true,
     "generation": "Codex AI 原创撰写，2026-10-31；已实际检索打开来源，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
     "sha256": "95180a47278fba94a519ea7c4eb49bba8c9b3fbaea0cc2f45e669690224f138d"
+  },
+  {
+    "content_id": "batch50-astronomy-60",
+    "title": "太阳系外窗的一次慢旅行",
+    "kind": "lecture",
+    "field": "astronomy",
+    "field_label": "P 天文与地球科学",
+    "clc": "P",
+    "clc_name": "天文与地球科学",
+    "target_minutes": 60,
+    "script_path": "scripts/P-天文地球/batch50-astronomy-60.txt",
+    "facts_path": "scripts/P-天文地球/batch50-astronomy-60.facts.md",
+    "han_chars": 10993,
+    "estimated_minutes": 59.1,
+    "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱增加自然停顿，待TTS实测。",
+    "hook_first_sentence": "窗里的行星看着紧挨，导览图一展开，空白却比星球占的地方宽得多。",
+    "tags": [
+      "太阳系",
+      "图像比例",
+      "行星",
+      "虚构观测廊",
+      "平静"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "https://science.nasa.gov/sun/facts/",
+      "https://science.nasa.gov/jupiter/jupiter-facts/",
+      "https://science.nasa.gov/saturn/facts/",
+      "https://science.nasa.gov/uranus/facts/",
+      "https://science.nasa.gov/solar-system/kuiper-belt/facts/"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创知识讲述与虚构观测廊导览，2026-10-31；六份NASA原始机构资料已实际打开核对，按humanizer-zh通读；人工天文事实复核与试听待进行。",
+    "sha256": "a0d7e9ac1de820c3641db3c23eda8e1d336e205ad40fe346668b647f0bbfe522",
+    "phase_han_chars": {
+      "入场": 307,
+      "主体": 7983,
+      "渐弱": 2703
+    },
+    "fade_han_share": 0.2459,
+    "human_reviewer": null,
+    "human_review_date": null,
+    "language": "zh-CN",
+    "series": "睡前讲堂",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "batch": "batch-20261030-50"
   }
 ]

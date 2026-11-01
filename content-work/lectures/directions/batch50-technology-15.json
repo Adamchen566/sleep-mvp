@@ -1,0 +1,236 @@
+{
+ "content_id": "batch50-technology-15",
+ "script_sha256": "321d54535f88c97c8b32b3d4dc8645bfb5cc1a30947e3ce3bb49c237e68806ac",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "帘面刚刚离开水槽，上面明明没有放过纸",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这段内容由人工智能撰写，并将使用合成",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "工作间的窗开得很高，光斜斜地落在槽边",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "槽里的水并不清澈，里面分散着细小的植",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "造纸原料并不只有木头。不同地方的工匠",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "想象展台上放着两只浅盘，分别留着处理",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "原料怎样变成纸浆，会随材料和工艺变化",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "reveal",
+   "text": "回到槽边，水与纤维仍混在一起。它们需",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "009",
+   "mood": "reveal",
+   "text": "这里可以把目光放近一点。乳白的水面并",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "010",
+   "mood": "curious",
+   "text": "手工造纸用来成形的工具，有不同结构。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "reveal",
+   "text": "帘面也可能给纸留下细微的痕迹。柏林技",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "图案在成形时已经开始，并非都要等纸干",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "先看博物馆介绍的欧洲抄纸动作。纸模进",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "tender",
+   "text": "想象中的纸模暂时停在槽上方，边缘还挂",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "纸层形成以后，需要离开纸模，腾出工具",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "reveal",
+   "text": "可以想象毡面落在桌上，边角平平展开。",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "展台另一端，换成日本流抄法的说明。相",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "tender",
+   "text": "这里的往复，不必想成一次随意的晃动。",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "湿纸形成后，柔性竹帘可以从框上取下，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "这些步骤说明，相似的纸张背后，可以有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "现在把目光移到压榨处。刚抄出的湿纸含",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "curious",
+   "text": "想象上方的木板稳稳压着，纸堆的边缘保",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "经过压榨，也不意味着纸已经干了。博物",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "把这些做法各自留在说明里，我们回到工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "纸干燥以后，还可能裁切、检查和分类。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "开头那层白已经有了来处。纤维先分散在",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "027",
+   "mood": "tender",
+   "text": "窗边的纸页平平放着，颜色比桌面浅。光",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "028",
+   "mood": "tender",
+   "text": "木桌的纹理从纸旁经过，延伸到较暗的地",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "029",
+   "mood": "fade",
+   "text": "纸叠的边缘贴着桌面，最下面的浅影很窄"
+  },
+  {
+   "id": "030",
+   "mood": "fade",
+   "text": "帘与框已经放回原处，不再从水里抬起。"
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "水槽在稍远的地方，水面慢慢平下来。刚"
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "窗框的影子停在工作间里，没有碰到纸页"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "纸没有写上字。空白从这一边，平缓地铺"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "可以让纸的边线也松开一些。近处不必那"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "旁边整理好的纸叠着，侧面露出平静的细"
+  },
+  {
+   "id": "036",
+   "mood": "fade",
+   "text": "窗前那片亮仍然柔和，落在纸上，也落在"
+  },
+  {
+   "id": "037",
+   "mood": "fade",
+   "text": "水槽、木框和纸页，慢慢退回工作间的底"
+  },
+  {
+   "id": "038",
+   "mood": "fade",
+   "text": "没有新的纸页被抬起，没有新的动作开始"
+  },
+  {
+   "id": "039",
+   "mood": "fade",
+   "text": "让那张素净的纸，静静留在这里。"
+  },
+  {
+   "id": "040",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

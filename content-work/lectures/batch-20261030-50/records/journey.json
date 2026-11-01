@@ -40,5 +40,48 @@
     "fade_han_share": 0.2416,
     "human_reviewer": null,
     "human_review_date": null
+  },
+  {
+    "content_id": "batch50-journey-60",
+    "title": "江南古镇从傍晚到入夜",
+    "kind": "journey",
+    "field": "journey",
+    "field_label": "Z 慢旅行",
+    "clc": "Z",
+    "clc_name": "慢旅行",
+    "target_minutes": 60,
+    "script_path": "scripts/Z-特色/慢旅行/batch50-journey-60.txt",
+    "review_path": "scripts/Z-特色/慢旅行/batch50-journey-60.review.md",
+    "han_chars": 10927,
+    "estimated_minutes": 58.75,
+    "estimate_note": "按净汉字数除以约186汉字/分粗估，不含三段标记；渐弱增加自然停顿，真实时长待配音实测。",
+    "hook_first_sentence": "桥栏上的灯还没有亮，河边那扇半开的窗，已经在水上放好了一小片暖色。",
+    "tags": [
+      "江南风格",
+      "虚构水乡",
+      "傍晚散步",
+      "取布看画",
+      "第二人称慢旅行"
+    ],
+    "stimulation": 1,
+    "source_urls": [],
+    "status": "draft_awaiting_editorial_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创虚构长篇，2026-10-31；已按humanizer-zh通读，人工编辑审阅及试听待进行。",
+    "sha256": "3d989385233bd922c583d8c902eb625b4cbbba9d320a72d45a1d3a44e9445ed2",
+    "phase_han_chars": {
+      "入场": 254,
+      "主体": 7897,
+      "渐弱": 2776
+    },
+    "fade_han_share": 0.254,
+    "human_reviewer": null,
+    "human_review_date": null,
+    "language": "zh-CN",
+    "series": "慢旅行",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "batch": "batch-20261030-50"
   }
 ]

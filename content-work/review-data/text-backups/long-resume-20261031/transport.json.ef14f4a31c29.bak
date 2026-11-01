@@ -1,0 +1,46 @@
+[
+  {
+    "content_id": "batch50-transport-15",
+    "title": "帆船怎样借风转个弯",
+    "kind": "lecture",
+    "field": "transport",
+    "field_label": "U 交通运输",
+    "clc": "U",
+    "clc_name": "交通运输",
+    "target_minutes": 15,
+    "script_path": "scripts/U-交通/batch50-transport-15.txt",
+    "facts_path": "scripts/U-交通/batch50-transport-15.facts.md",
+    "han_chars": 2790,
+    "estimated_minutes": 15.0,
+    "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱增加自然停顿，待TTS实测。",
+    "hook_first_sentence": "岸上的小旗一直朝同一边飘，湾里的白帆小船，却转向了另一侧。",
+    "tags": [
+      "帆船",
+      "风与水",
+      "船模",
+      "虚构港湾",
+      "平静"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www.vikingeskibsmuseet.dk/en/professions/education/knowledge-of-sailing/sail-and-trim",
+      "https://newt.phys.unsw.edu.au/~jw/sailing.html",
+      "https://web.mit.edu/blossoms/sites/default/files/video/guide/SailingTeacherGuide_0.pdf",
+      "https://www.discoverboating.com/resources/how-does-the-rudder-work"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创科普与虚构港湾导览，2026-10-31；四份大学、博物馆与行业协会原始教育资料已实际打开核对，按humanizer-zh通读；人工事实复核与试听待进行。",
+    "sha256": "af41fe0318ef11c9b7e7520267d7a13ed788e88bc327df46c88ed6ef174bbb0f",
+    "phase_han_chars": {
+      "入场": 192,
+      "主体": 1888,
+      "渐弱": 710
+    },
+    "fade_han_share": 0.2545,
+    "human_reviewer": null,
+    "human_review_date": null
+  }
+]

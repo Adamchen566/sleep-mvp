@@ -1,0 +1,871 @@
+{
+ "content_id": "batch50-technology-60",
+ "script_sha256": "378be98578fff260f4df604136cfd0743d0f62e0af1a418ee01fbc807e2cfd46",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "白瓷碗的内外都亮着柔和的釉光，翻过来",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这段内容由人工智能撰写，并将使用合成",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "窗边有一张长桌。桌子靠墙的地方，放着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "导览从这只普通的碗开始。我们会在桌边",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "这里不用实际点火，不用亲手配料。木门",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "先看材料，让这一段旅程从还没有碗口的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "浅盘里的泥料已经为展示准备好，表面有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "reveal",
+   "text": "可塑性这个词，说的是材料在手和工具作",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "碗后来能有向上伸展的壁，就从这类可以",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "不过，能够捏成一只碗，还不足以把所有",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "我们在桌上留出几只不同的样品盘，不用",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "白瓷的原料中，常会提到高岭土。美国国",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "可以把目光从小牌移到浅盘。原料在成为",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "为了看清这种区别，桌面另一边放着一张",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "那位工匠主要做炻器，也曾尝试瓷器，不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "我们只借这个例子，把视线稍稍往前推。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "长桌上有一块干净的木板，泥料在板中央",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "curious",
+   "text": "若把成品白碗移到近处比较，就会发现它",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "curious",
+   "text": "样品盘旁边还放着较干的坯样。它的样子",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "想象有人在桌面上摆了几张简洁的轮廓图",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "021",
+   "mood": "tender",
+   "text": "听到哪一段，便在心里把物件放到相应的",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "我们可以从盘子的上方再看一会儿。边缘",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "长桌的里侧到这里便看清了。小牌靠回盘",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "现在停在成形的工作台旁。窗光照到转盘",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "谈到做陶瓷，常见的画面是轮盘转动，手",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "工匠会根据泥料和想要的形状作选择，而",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "我们先只看轮制。放在轮上的泥随盘旋转",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "curious",
+   "text": "想象碗坯的中央已经空出来，边缘仍厚一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "curious",
+   "text": "一只碗的空处很容易被忽略。我们看见碗",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "030",
+   "mood": "narrate",
+   "text": "我们不往里面放东西，便能让轮廓保持得",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "reveal",
+   "text": "台边的轮廓图还画着另一种敞口：口沿稍",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "成形这一段所照看的，正包括这些相邻部",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "同样敞口的器物，可以做得浅，也可以做",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "narrate",
+   "text": "工作台旁边摆着另一个例子，是泥条盘筑",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "轮制时连续旋转的画面，在这里换成相邻",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "narrate",
+   "text": "我们不需要让想象中的白碗同时用遍这些",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "narrate",
+   "text": "再向桌边看，有一只简单的模具。模制可",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "038",
+   "mood": "narrate",
+   "text": "陶瓷教育资料所说的泥浆，是加水较多、",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "039",
+   "mood": "curious",
+   "text": "这时可以先不记泥浆的用途，只把两只示",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "040",
+   "mood": "reveal",
+   "text": "成形以后，器物还可能经过修整。美术馆",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "041",
+   "mood": "narrate",
+   "text": "碗口向上时，它大半藏在下面；碗翻过来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "042",
+   "mood": "narrate",
+   "text": "想象这只坯停在木板上，口沿已经顺了，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "043",
+   "mood": "narrate",
+   "text": "长桌上有一张纸，画着同一只碗的侧面和",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "044",
+   "mood": "narrate",
+   "text": "成形的这一段，在器物能安稳留住轮廓的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "045",
+   "mood": "narrate",
+   "text": "从轮盘旁离开，便来到表面样品所在的架",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "046",
+   "mood": "narrate",
+   "text": "这里没有一整排复杂花纹，只有几块便于",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "047",
+   "mood": "reveal",
+   "text": "表面可以在坯体还未烧好时，就先做出一",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "048",
+   "mood": "narrate",
+   "text": "这是特定工匠的做法，不能据此断言，所",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "049",
+   "mood": "curious",
+   "text": "想象小样上的凹线从左边开始，绕着一个",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "050",
+   "mood": "narrate",
+   "text": "旁边的示意图给这块小样留了侧面轮廓。",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "051",
+   "mood": "narrate",
+   "text": "这是对眼前例子的观看，不需要由此给所",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "052",
+   "mood": "narrate",
+   "text": "接着看釉。釉是陶瓷表面可以形成的一层",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "053",
+   "mood": "narrate",
+   "text": "没有烧过的釉料，与成品上的玻璃质表面",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "054",
+   "mood": "narrate",
+   "text": "它仍处在工序中间，不应拿那时的外观，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "055",
+   "mood": "curious",
+   "text": "有一块已经烧过的小样，边上留着没有釉",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "056",
+   "mood": "narrate",
+   "text": "这种比较能让坯体与釉获得各自的位置。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "057",
+   "mood": "curious",
+   "text": "我们在架前换个站位，侧过来再看那条边",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "058",
+   "mood": "narrate",
+   "text": "这样来回比过以后，便可以把手放下，让",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "059",
+   "mood": "curious",
+   "text": "我们先前说到的泥浆，此时也可以放回自",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "060",
+   "mood": "narrate",
+   "text": "把它们分开理解，眼前的工作台也就清楚",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "061",
+   "mood": "narrate",
+   "text": "颜色的来处同样要连着材料与烧成条件。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "062",
+   "mood": "tender",
+   "text": "今晚不用沿着所有颜色往下讲。我们面前",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "063",
+   "mood": "narrate",
+   "text": "博物馆保存的工艺记录，还让人看见反复",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "064",
+   "mood": "narrate",
+   "text": "想象这间工作间也有自己的示意样架。为",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "065",
+   "mood": "reveal",
+   "text": "原来较难用话说清的光泽，在相邻比较里",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "066",
+   "mood": "narrate",
+   "text": "桌上的白碗也可以与小样并排放一会儿。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "067",
+   "mood": "narrate",
+   "text": "看完以后，小样顺着架子的边缘归回去。",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "068",
+   "mood": "narrate",
+   "text": "架子前这小段观看，先在样品都放稳的地",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "069",
+   "mood": "narrate",
+   "text": "接下来，往工艺示意里的窑边走一段。我",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "070",
+   "mood": "narrate",
+   "text": "窑是烧制陶瓷的设备。前面在木板上出现",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "071",
+   "mood": "reveal",
+   "text": "把泥晾干，与把泥烧成陶瓷，并非同一个",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "072",
+   "mood": "narrate",
+   "text": "看起来相近的颜色，并不意味着材料仍处",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "073",
+   "mood": "tender",
+   "text": "瓷器的烧成通常需要很高的温度，不过，",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "074",
+   "mood": "narrate",
+   "text": "想象导览图把窑画成能看见里面的剖面。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "075",
+   "mood": "narrate",
+   "text": "这时，把开头的白碗翻过来，那个没有釉",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "076",
+   "mood": "reveal",
+   "text": "原来那圈素净的胎，承担着具体的工艺用",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "077",
+   "mood": "narrate",
+   "text": "所以，这只碗底下露出的地方，不需要被",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "078",
+   "mood": "narrate",
+   "text": "真实陶瓷还存在其他支烧办法，不能由一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "079",
+   "mood": "narrate",
+   "text": "把碗平稳地放回去，再从侧面看，就能知",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "080",
+   "mood": "narrate",
+   "text": "大阪的美术馆还介绍一种耐火的容器，用",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "081",
+   "mood": "narrate",
+   "text": "旁边的示意样还有支烧留下的痕迹。支撑",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "082",
+   "mood": "narrate",
+   "text": "看见线索，不等于已经单凭它认出了全部",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "083",
+   "mood": "narrate",
+   "text": "我们把注意力收回白碗。底足那圈没有釉",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "084",
+   "mood": "narrate",
+   "text": "烧成的结果，也与窑中具体条件有关。前",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "085",
+   "mood": "narrate",
+   "text": "再看一次工艺图，器物摆放的顺序便不只",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "086",
+   "mood": "narrate",
+   "text": "我们留在温和的导览里，不追着窑火的声",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "087",
+   "mood": "curious",
+   "text": "讲述走过烧制时，也跨过了现实中的等待",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "088",
+   "mood": "narrate",
+   "text": "到这里，窑的这一段也收好了。图中的坯",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "089",
+   "mood": "narrate",
+   "text": "最后，我们来到桌子靠窗的一端。这里放",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "090",
+   "mood": "narrate",
+   "text": "白碗从软垫上轻轻拿起，在手里转过一个",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "091",
+   "mood": "tender",
+   "text": "窗在碗里映成一块淡亮的形状。手稍稍移",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "092",
+   "mood": "narrate",
+   "text": "软垫旁边放着底面图。白碗倒过来时，圆",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "093",
+   "mood": "curious",
+   "text": "我们沿着碗的侧面慢慢看。圆足并不把整",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "094",
+   "mood": "narrate",
+   "text": "它和周围的釉面不同，正好说明了支撑与",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "095",
+   "mood": "narrate",
+   "text": "长桌靠里的那些样品，现在都能与成品保",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "096",
+   "mood": "narrate",
+   "text": "想象导览桌还要为下一次使用收整。我们",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "097",
+   "mood": "narrate",
+   "text": "成形台的轮廓图放在一起。侧面在上，底",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "098",
+   "mood": "tender",
+   "text": "表面小样也归回浅架。带凹线的那块放在",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "099",
+   "mood": "narrate",
+   "text": "工艺图合拢以后，露出的背面没有复杂内",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "100",
+   "mood": "tender",
+   "text": "如果再看碗内，那里仍然空着。没有为了",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "101",
+   "mood": "curious",
+   "text": "我们还可以退到离桌子稍远的地方，看整",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "102",
+   "mood": "narrate",
+   "text": "想起哪件物品，就在相应的位置停一下；",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "103",
+   "mood": "narrate",
+   "text": "工作间没有真实工厂的生产节拍。它是为",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "104",
+   "mood": "curious",
+   "text": "窗边的软垫可以再摊平一点。边角往外放",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "105",
+   "mood": "reveal",
+   "text": "原来倒放的白碗，现在正放着。刚才留在",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "106",
+   "mood": "narrate",
+   "text": "导览到这里结束。所有样品各有位置，工",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "107",
+   "mood": "tender",
+   "text": "白碗在软垫中央，碗口朝着上方。釉面上",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "108",
+   "mood": "tender",
+   "text": "从坐着的地方看，口沿像一条平缓的弧。",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "109",
+   "mood": "fade",
+   "text": "软垫的边角已经摊平，折过的地方留着浅"
+  },
+  {
+   "id": "110",
+   "mood": "fade",
+   "text": "布边在近处，露出纤细而朴素的纹理。目"
+  },
+  {
+   "id": "111",
+   "mood": "fade",
+   "text": "手可以放在桌边，离开器物。掌心不用托"
+  },
+  {
+   "id": "112",
+   "mood": "fade",
+   "text": "窗的亮在碗里停着，形状不必看得分明。"
+  },
+  {
+   "id": "113",
+   "mood": "fade",
+   "text": "木桌从近处向里面延伸，纹理一段清楚，"
+  },
+  {
+   "id": "114",
+   "mood": "fade",
+   "text": "泥料盘在较远处，边缘被收进柔和的暗里"
+  },
+  {
+   "id": "115",
+   "mood": "fade",
+   "text": "近处的白色不刺眼，远处的暗也不深。它"
+  },
+  {
+   "id": "116",
+   "mood": "fade",
+   "text": "轮盘已经停了。我们没有再绕到它旁边，"
+  },
+  {
+   "id": "117",
+   "mood": "fade",
+   "text": "碗壁把内侧的暗围得很轻。暗色没有铺满"
+  },
+  {
+   "id": "118",
+   "mood": "fade",
+   "text": "衣袖垂在桌边，布面随着身体很轻地移动"
+  },
+  {
+   "id": "119",
+   "mood": "fade",
+   "text": "手指从微微弯着的样子放开，停在掌心旁"
+  },
+  {
+   "id": "120",
+   "mood": "fade",
+   "text": "小样架留在墙边。那些平面、凹线和素净"
+  },
+  {
+   "id": "121",
+   "mood": "fade",
+   "text": "桌上合拢的工艺图，封面平平压着里面的"
+  },
+  {
+   "id": "122",
+   "mood": "fade",
+   "text": "白碗仍在近处。口沿的亮慢慢薄了，向下"
+  },
+  {
+   "id": "123",
+   "mood": "fade",
+   "text": "目光可以从它旁边移开，落到桌面空着的"
+  },
+  {
+   "id": "124",
+   "mood": "fade",
+   "text": "空处贴着碗影的外缘，颜色由深慢慢变浅"
+  },
+  {
+   "id": "125",
+   "mood": "fade",
+   "text": "也可以让视线停在布面上。纤细的纹理近"
+  },
+  {
+   "id": "126",
+   "mood": "fade",
+   "text": "木门外的声音仍然很远。它们不用被分辨"
+  },
+  {
+   "id": "127",
+   "mood": "fade",
+   "text": "窗前的亮处缓缓淡下去，桌子里面的颜色"
+  },
+  {
+   "id": "128",
+   "mood": "fade",
+   "text": "靠近身体的桌沿平缓而干净。手在旁边，"
+  },
+  {
+   "id": "129",
+   "mood": "fade",
+   "text": "碗心的浅光渐渐接近外壁的颜色。里与外"
+  },
+  {
+   "id": "130",
+   "mood": "fade",
+   "text": "桌面远端的暗，慢慢连到墙边。架子在其"
+  },
+  {
+   "id": "131",
+   "mood": "fade",
+   "text": "我们坐着的地方没有改变，观看的距离却"
+  },
+  {
+   "id": "132",
+   "mood": "fade",
+   "text": "软垫边角的阴影很淡，几乎与布面相连。"
+  },
+  {
+   "id": "133",
+   "mood": "fade",
+   "text": "声音也渐渐离开工序。那些关于泥料、坯"
+  },
+  {
+   "id": "134",
+   "mood": "fade",
+   "text": "如果还想起刚才翻过碗底的动作，就让那"
+  },
+  {
+   "id": "135",
+   "mood": "fade",
+   "text": "窗框的影子落在长桌里面，没有挪到近处"
+  },
+  {
+   "id": "136",
+   "mood": "fade",
+   "text": "若把视线放得更远，碗与软垫便逐渐接近"
+  },
+  {
+   "id": "137",
+   "mood": "fade",
+   "text": "眼前的白碗不必一直保持鲜明。口沿可以"
+  },
+  {
+   "id": "138",
+   "mood": "fade",
+   "text": "坐处承着身体，手边空着。桌面不用被继"
+  },
+  {
+   "id": "139",
+   "mood": "fade",
+   "text": "布面、木面与釉面的不同，可以一起退到"
+  },
+  {
+   "id": "140",
+   "mood": "fade",
+   "text": "让目光停在最容易停留的地方。也许是碗"
+  },
+  {
+   "id": "141",
+   "mood": "fade",
+   "text": "先前沿着桌边走过的路，此刻不需要再走"
+  },
+  {
+   "id": "142",
+   "mood": "fade",
+   "text": "靠近身体的衣料温和地贴着，坐处稳稳地"
+  },
+  {
+   "id": "143",
+   "mood": "fade",
+   "text": "窗光很轻地落着，碗影很轻地留着。亮与"
+  },
+  {
+   "id": "144",
+   "mood": "fade",
+   "text": "不必再记它经过了哪些地方。那些过程已"
+  },
+  {
+   "id": "145",
+   "mood": "fade",
+   "text": "碗腹下方原来很窄的阴影，现在与桌面的"
+  },
+  {
+   "id": "146",
+   "mood": "fade",
+   "text": "木面从手边一直延展到白碗旁。两处相隔"
+  },
+  {
+   "id": "147",
+   "mood": "fade",
+   "text": "也许还留下口沿那一点浅亮。让它只是一"
+  },
+  {
+   "id": "148",
+   "mood": "fade",
+   "text": "声音慢慢淡了。桌沿往暗处退去，窗边的"
+  },
+  {
+   "id": "149",
+   "mood": "fade",
+   "text": "白碗仍在原处。软垫仍在原处。收好的工"
+  },
+  {
+   "id": "150",
+   "mood": "fade",
+   "text": "让那片素净的光，慢慢淡下去。"
+  },
+  {
+   "id": "151",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

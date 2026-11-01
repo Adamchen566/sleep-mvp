@@ -1,0 +1,752 @@
+{
+ "content_id": "batch50-biology-60",
+ "script_sha256": "3191b38aee264c98983a34c45d8391b1549e66eeff50c0aec82af9544bbdf58b",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "那片旋转着落下的小翅膀，其实是一枚把",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇内容由人工智能撰写，并将使用合成",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "想象庭院边有一张小桌，桌上放着浅盘，",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "先从枝上还没有绿叶的时候看起。庭院的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "沿着较低的一段枝往前，能看见表面有细",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "有些叶的开头，就已经留在这样的芽里。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "枝条上一整季出现的叶，也不一定全在冬",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "reveal",
+   "text": "想象小桌上有一张放大的芽图。图将外面",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "图里有几片尚未铺开的叶缘，彼此挨得很",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "观察者把放大图向旁边挪一些，让纸边不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "芽的外观同样有差别。有的细长发亮，有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "tender",
+   "text": "我们把放大图放回桌面，沿原路看向另一",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "观察者在册页上画下一段分叉，先画枝，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "当我们把图拿近，能看见铅笔经过纸面时",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "tender",
+   "text": "路旁另有一张没有画完的纸，留着较宽的",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "再望向树干，颜色较深，纹理也比枝端粗",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "今晚暂不向地下追去，知识先停在这枚芽",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "reveal",
+   "text": "冬枝这一段看过以后，小册轻轻合上。放",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "春天的画面来到这里时，我们让枝上的芽",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "curious",
+   "text": "有些幼叶已经能看出后来叶形的线索，展",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "reveal",
+   "text": "桌边的图册也换了一页。观察者保留原先",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "树上还可能出现花。花不总是我们在花瓶",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "想象靠近枝端的位置有一小簇花，细细的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "授粉这个词，与花里的生殖过程有关。简",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "这个过程不等于看见一只昆虫停下，就可",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "有些花以颜色、气味或其他特点与来访动",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "想象一只小虫在枝旁短暂停住，随后转到",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "桌上的花图比枝上的实物大，能够看见几",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "从花簇侧面看，一些细节被前面的花挡着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "tender",
+   "text": "花与叶也不必总在同一时刻一起出现。有",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "观察者将冬枝页留在册子的前面，春花页",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "看完花，目光可以回到低墙前的空隙。叶",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "这一段春日的观看，到图册收妥就可以停",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "reveal",
+   "text": "夏日的院子显得比冬天满一些。原先能够",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "叶片的绿色，与叶绿素有关。这类色素参",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "curious",
+   "text": "名字听过以后，可以先不记住每个字。最",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "narrate",
+   "text": "想象观察者在册页上画出一片叶，旁边只",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "038",
+   "mood": "narrate",
+   "text": "我们把这张示意放在树影旁，纸的一边亮",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "039",
+   "mood": "curious",
+   "text": "再看枝上，叶片并不是整齐平铺成一个没",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "040",
+   "mood": "reveal",
+   "text": "观察者没有把手伸进枝里拨开叶子，只沿",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "041",
+   "mood": "curious",
+   "text": "同样叫槭树，叶形也不全是熟悉的掌状。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "042",
+   "mood": "narrate",
+   "text": "这里不需要逐个读出那些名称。可以先看",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "043",
+   "mood": "narrate",
+   "text": "从叶缘往里，能看到细细的脉。脉在较厚",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "044",
+   "mood": "narrate",
+   "text": "小路另一侧有一张长凳，凳面的一半在树",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "045",
+   "mood": "tender",
+   "text": "从这里往上看，树冠的外缘比中间清楚。",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "046",
+   "mood": "reveal",
+   "text": "观察者将春页与夏页放在凳旁。春天留着",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "047",
+   "mood": "curious",
+   "text": "放大镜可以帮助看叶面的细节，却不能只",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "048",
+   "mood": "narrate",
+   "text": "所以，我们的夏日停留仍是一段基础认识",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "049",
+   "mood": "narrate",
+   "text": "等册页看过，观察者将放大镜收回小盒，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "050",
+   "mood": "narrate",
+   "text": "关于果的部分，不需要等到所有叶子变色",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "051",
+   "mood": "curious",
+   "text": "对于我们谈到的这些开花树木，花的生殖",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "052",
+   "mood": "narrate",
+   "text": "果实与种子需要分清。眼前浅盘里托着的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "053",
+   "mood": "narrate",
+   "text": "观察者用指尖托起事先准备好的标本，厚",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "054",
+   "mood": "curious",
+   "text": "把标本翻过来，较厚处的弧便从另一面显",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "055",
+   "mood": "curious",
+   "text": "盘边还放着画过的翅果轮廓。纸上只能留",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "056",
+   "mood": "narrate",
+   "text": "许多槭树的翅果成对着生，成熟散落时能",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "057",
+   "mood": "narrate",
+   "text": "桌上的浅盘分出几个位置，放着不同的示",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "058",
+   "mood": "narrate",
+   "text": "开头那枚旋转着落下的翅果，便属于这样",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "059",
+   "mood": "narrate",
+   "text": "想象那枚果从较低的枝边落下，转过一小",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "060",
+   "mood": "reveal",
+   "text": "传播种子也并非只有风这一种途径。水、",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "061",
+   "mood": "curious",
+   "text": "这时可以看图册里的另一张简图。图上画",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "062",
+   "mood": "tender",
+   "text": "落下以后，后续能否萌发生长，还需要相",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "063",
+   "mood": "narrate",
+   "text": "观察者将标本放回浅盘，先让较厚的部分",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "064",
+   "mood": "curious",
+   "text": "册子里另夹着一个纸制的简化轮廓，用来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "065",
+   "mood": "narrate",
+   "text": "两样东西收妥以后，桌面空出了一块位置",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "066",
+   "mood": "narrate",
+   "text": "取放的先后也结束了。纸制轮廓回到纸袋",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "067",
+   "mood": "narrate",
+   "text": "从树冠往下看，院子的小路仍在原处。枝",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "068",
+   "mood": "narrate",
+   "text": "来到这一段，先看叶的颜色。夏天明显的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "069",
+   "mood": "curious",
+   "text": "黄色与橙色背后，可以涉及类胡萝卜素；",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "070",
+   "mood": "narrate",
+   "text": "名字放在这里说过，便可以先留在册页上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "071",
+   "mood": "narrate",
+   "text": "也并非所有秋叶都会变成鲜红。不同树种",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "072",
+   "mood": "narrate",
+   "text": "观察者从事先准备的样品里取出几片落叶",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "073",
+   "mood": "reveal",
+   "text": "用手边柔和的光看，叶面有些地方已经不",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "074",
+   "mood": "narrate",
+   "text": "桌上另留着夏日画过的叶图。纸上是那时",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "075",
+   "mood": "narrate",
+   "text": "叶色变化之外，叶与枝连接的地方，也在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "076",
+   "mood": "narrate",
+   "text": "这个过程不用在想象里演成很响的一次断",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "077",
+   "mood": "reveal",
+   "text": "叶落以后，枝上留下的叶痕，是它原来连",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "078",
+   "mood": "narrate",
+   "text": "观察者将冬枝页再次翻开。开头画过的分",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "079",
+   "mood": "narrate",
+   "text": "院子里的变化，并不要求每株树都在同一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "080",
+   "mood": "narrate",
+   "text": "小路旁落下的叶，彼此也不都是同一个方",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "081",
+   "mood": "curious",
+   "text": "树冠的空处因此慢慢变多。夏天看不见的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "082",
+   "mood": "narrate",
+   "text": "从凳上坐着看，枝端与天色之间的线最清",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "083",
+   "mood": "curious",
+   "text": "接近冬天时，某些越冬芽已经留在枝上。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "084",
+   "mood": "narrate",
+   "text": "观察者把几张册页摊在桌边，从最早看见",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "085",
+   "mood": "narrate",
+   "text": "这次对照不需要从头再讲一遍知识。目光",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "086",
+   "mood": "narrate",
+   "text": "最初那枚翅果，仍放在浅盘的软布上。我",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "087",
+   "mood": "narrate",
+   "text": "果实来自花之后的发育，叶在这一年参与",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "088",
+   "mood": "narrate",
+   "text": "观察者将翅果的纸签放在盘边，没有压到",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "089",
+   "mood": "narrate",
+   "text": "浅盘先放稳，软布的边再轻轻收好。放大",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "090",
+   "mood": "curious",
+   "text": "这段一年没有替每棵树规定开花和落叶的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "091",
+   "mood": "narrate",
+   "text": "现在从桌边退开一点，坐回院廊下带靠背",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "092",
+   "mood": "narrate",
+   "text": "这段观看到这里结束，不再翻开新的树种",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "093",
+   "mood": "tender",
+   "text": "长凳的木面平稳，靠近手边的地方留着淡",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "094",
+   "mood": "tender",
+   "text": "浅盘在桌上，离坐处有一点距离。盘里的",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "095",
+   "mood": "fade",
+   "text": "低墙前的枝条露着轮廓，到了远处，细的"
+  },
+  {
+   "id": "096",
+   "mood": "fade",
+   "text": "图册已经合好，纸签从侧边露出一点。冬"
+  },
+  {
+   "id": "097",
+   "mood": "fade",
+   "text": "院廊的地面干爽，木凳下面留着浅浅的影"
+  },
+  {
+   "id": "098",
+   "mood": "fade",
+   "text": "光经过桌沿，到了浅盘旁便柔和了。软布"
+  },
+  {
+   "id": "099",
+   "mood": "fade",
+   "text": "枝条后面是浅色院墙，墙面没有复杂的图"
+  },
+  {
+   "id": "100",
+   "mood": "fade",
+   "text": "放大镜的小盒已经合拢，盒盖平平放着。"
+  },
+  {
+   "id": "101",
+   "mood": "fade",
+   "text": "长凳的另一端空着，木纹从坐处向那里延"
+  },
+  {
+   "id": "102",
+   "mood": "fade",
+   "text": "如果还记得那枚落下的果，就让它已经落"
+  },
+  {
+   "id": "103",
+   "mood": "fade",
+   "text": "桌旁的纸袋露出很浅的一角，边上放着收"
+  },
+  {
+   "id": "104",
+   "mood": "fade",
+   "text": "衣袖在扶着的地方自然弯着，手指没有向"
+  },
+  {
+   "id": "105",
+   "mood": "fade",
+   "text": "院子里没有接着发生的动作。图册不会再"
+  },
+  {
+   "id": "106",
+   "mood": "fade",
+   "text": "枝间的空白很宽，较细的轮廓融在里面。"
+  },
+  {
+   "id": "107",
+   "mood": "fade",
+   "text": "软布托着翅果，浅盘托着软布，木桌托着"
+  },
+  {
+   "id": "108",
+   "mood": "fade",
+   "text": "近处的坐垫柔软，后背有平稳的依靠。衣"
+  },
+  {
+   "id": "109",
+   "mood": "fade",
+   "text": "纸上的颜色可以不用再分开。绿色留在页"
+  },
+  {
+   "id": "110",
+   "mood": "fade",
+   "text": "地面的影子靠近凳脚，到了廊边便看不清"
+  },
+  {
+   "id": "111",
+   "mood": "fade",
+   "text": "长桌的远端收在较淡的颜色里，图册平放"
+  },
+  {
+   "id": "112",
+   "mood": "fade",
+   "text": "如果还记着春日的小花，就让它留在已经"
+  },
+  {
+   "id": "113",
+   "mood": "fade",
+   "text": "低墙仍在院边，树仍在墙前。枝的细线比"
+  },
+  {
+   "id": "114",
+   "mood": "fade",
+   "text": "软布的边角在盘沿里面，平整而安静。纸"
+  },
+  {
+   "id": "115",
+   "mood": "fade",
+   "text": "院廊里留着木头干爽的气息，远处的颜色"
+  },
+  {
+   "id": "116",
+   "mood": "fade",
+   "text": "夏天的叶影已经留在较早的话里，秋天的"
+  },
+  {
+   "id": "117",
+   "mood": "fade",
+   "text": "树枝的形状可以再淡一点，天色也可以再"
+  },
+  {
+   "id": "118",
+   "mood": "fade",
+   "text": "长凳平稳地承着身体，木纹安静地向旁边"
+  },
+  {
+   "id": "119",
+   "mood": "fade",
+   "text": "桌上的纸夹没有翻起，小盒的盖没有打开"
+  },
+  {
+   "id": "120",
+   "mood": "fade",
+   "text": "让低墙的浅色与枝影的深色，慢慢接在一"
+  },
+  {
+   "id": "121",
+   "mood": "fade",
+   "text": "不再翻页，不再起身。那枚小翅果已经落"
+  },
+  {
+   "id": "122",
+   "mood": "fade",
+   "text": "册页的厚度留在书脊旁，不需要再用手试"
+  },
+  {
+   "id": "123",
+   "mood": "fade",
+   "text": "浅盘与纸夹之间有一段空处，光到那里便"
+  },
+  {
+   "id": "124",
+   "mood": "fade",
+   "text": "长凳的靠背贴着衣料，肩后有柔软而平稳"
+  },
+  {
+   "id": "125",
+   "mood": "fade",
+   "text": "远处的枝条没有新的变化，近处的纸袋也"
+  },
+  {
+   "id": "126",
+   "mood": "fade",
+   "text": "如果还想起那次轻轻的旋转，就让它停在"
+  },
+  {
+   "id": "127",
+   "mood": "fade",
+   "text": "桌边的木纹到了远处，慢慢与阴影相接。"
+  },
+  {
+   "id": "128",
+   "mood": "fade",
+   "text": "让那一点浅褐色留在稍远处，让低墙前的"
+  },
+  {
+   "id": "129",
+   "mood": "fade",
+   "text": "院廊仍在原处，长凳仍在原处，合好的图"
+  },
+  {
+   "id": "130",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

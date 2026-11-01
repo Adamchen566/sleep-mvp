@@ -42,5 +42,55 @@
     "fade_han_share": 0.2545,
     "human_reviewer": null,
     "human_review_date": null
+  },
+  {
+    "content_id": "batch50-transport-60",
+    "title": "沿着铁路走进一座老车站",
+    "kind": "lecture",
+    "field": "transport",
+    "field_label": "U 交通运输",
+    "clc": "U",
+    "clc_name": "交通运输",
+    "target_minutes": 60,
+    "script_path": "scripts/U-交通/batch50-transport-60.txt",
+    "facts_path": "scripts/U-交通/batch50-transport-60.facts.md",
+    "han_chars": 11081,
+    "estimated_minutes": 59.58,
+    "estimate_note": "按净汉字数除以约186汉字/分粗估，不含三段标记；渐弱增加自然停顿，真实时长待配音实测。",
+    "hook_first_sentence": "小硬纸车票还没有交到旅客手里，它的号码就已经在这一叠票里，排好了队。",
+    "tags": [
+      "旧车站",
+      "铁路器物",
+      "硬纸车票",
+      "车站建筑",
+      "想象展馆"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www.nymr.co.uk/museum-collection/tracks-tales/edmondson-tickets/",
+      "https://blog.railwaymuseum.org.uk/time-detectives-discovering-the-history-of-railway-clocks/",
+      "https://www.rmg.co.uk/stories/space-astronomy/history-royal-observatory",
+      "https://www.networkrail.co.uk/who-we-are/our-history/iconic-infrastructure/the-history-of-london-st-pancras-international-station",
+      "https://historicengland.org.uk/images-books/publications/iha-signal-boxes/heag137-signal-boxes-iha/",
+      "https://www.scienceandindustrymuseum.org.uk/objects-and-stories/introducing-liverpool-road-station"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创知识讲述与想象旧站展馆，2026-10-31；六份博物馆、遗产与基础设施机构资料已实际打开核对，已按humanizer-zh通读；人工历史事实复核与试听待进行。",
+    "sha256": "8c1346e7400ffc46c9ec7bbfcffd7dff3082b136112d081b6c29da083b0bd8ac",
+    "phase_han_chars": {
+      "入场": 271,
+      "主体": 7912,
+      "渐弱": 2898
+    },
+    "fade_han_share": 0.2615,
+    "human_reviewer": null,
+    "human_review_date": null,
+    "language": "zh-CN",
+    "series": "睡前讲堂",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "batch": "batch-20261030-50"
   }
 ]

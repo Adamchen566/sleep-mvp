@@ -1,0 +1,826 @@
+{
+ "content_id": "batch50-agriculture-60",
+ "script_sha256": "bfc1cbb8774dea1cd3e3277d998d8f2dc15429490bd81fe61b5da47792c8849e",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "田里还没有一棵秧苗，田埂上的小水口，",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这段内容由人工智能撰写，并将使用合成",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "田地、院落与往返的脚步都是原创虚构；",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "curious",
+   "text": "田旁有一条不宽的路，转过低低的墙角，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "眼前还在春天。田面已经准备过，细碎的",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "春天的这一段，从田埂上开始。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "田埂既围出田块的边界，也与水的管理有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "所以，开头那个小水口并不在等秧苗来替",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "reveal",
+   "text": "此刻水不急，沿着渠道转过一个缓弯，声",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "低地稻田的准备，常包括翻耕、把较大的",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "我们不在这里记工具和尺寸，只看看平整",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "想象田面某处原先稍高，水先绕着它，露",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "田埂也需要查看。相关科研资料提到，田",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "curious",
+   "text": "我们只在路上看，不跟着脚步走进田里。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "从转角望过去，田块并非没有方向。浅渠",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "路经过田块的窄端，向外转了一点。站在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "屋前的示意板画得很简洁。田面是一片空",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "curious",
+   "text": "把目光从板上的线放回水口，便更容易明",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "不同土壤和生产方式，对水的安排会有差",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "reveal",
+   "text": "田埂上还没有高叶遮挡，视线能够从近处",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "回到檐廊，示意板靠回墙边。木凳前留出",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "下一次沿路走来，田旁已经多了一片育秧",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "在移栽的种植方式里，稻先从育秧处开始",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "育秧处的绿色显得密，近看能分出细小的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "可以想象一块不大的育秧地，边缘留着便",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "种植时间没有一张适用所有地方的统一表",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "到了想象中的移栽时，田面已经准备好，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "我们选用的示意田，秧苗沿着便于观察的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "先在近处停一会儿。细细的叶向上伸，叶",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "curious",
+   "text": "再把目光放远，行列便成为一种缓缓重复",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "如果在画板上只描近处的苗，再慢慢添上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "秧苗进入田里以后，水的照看还会继续。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "reveal",
+   "text": "廊下的示意板也添了绿色的轮廓。原来只",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "034",
+   "mood": "curious",
+   "text": "沿着路往回走时，育秧处与本田同时留在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "035",
+   "mood": "curious",
+   "text": "到路的转弯处，再回头看一次。嫩叶比刚",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "narrate",
+   "text": "移栽这一段就在此停住。田面有了苗，育",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "reveal",
+   "text": "夏天的田埂，还是原来的田埂，望进田里",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "038",
+   "mood": "narrate",
+   "text": "先前的苗继续生长，叶与茎都显得繁密。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "039",
+   "mood": "curious",
+   "text": "把这个词放回田边，便容易理解一些。我",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "040",
+   "mood": "curious",
+   "text": "看见的是一丛，里面却有不同的茎，不能",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "041",
+   "mood": "tender",
+   "text": "廊下的画板上，种田的人画了一个简单变",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "042",
+   "mood": "reveal",
+   "text": "有些叶从近处伸向外侧，有些叶藏在后面",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "043",
+   "mood": "narrate",
+   "text": "图示里的简单笔画，到了田边，便接上更",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "044",
+   "mood": "narrate",
+   "text": "田里的空隙也因此改变。春天从秧苗之间",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "045",
+   "mood": "narrate",
+   "text": "风来的时候，近处先有了细细的声音，随",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "046",
+   "mood": "curious",
+   "text": "画能留住位置，田里的声音却一阵一阵经",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "047",
+   "mood": "tender",
+   "text": "作物的生长，不能只用叶多叶少来概括。",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "048",
+   "mood": "narrate",
+   "text": "讲述把几个重要片段排在一起，是为了慢",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "049",
+   "mood": "curious",
+   "text": "在后面的一个片段里，稻穗逐渐从叶间显",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "050",
+   "mood": "reveal",
+   "text": "我们不把穗子从植株上折下来，就在画板",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "051",
+   "mood": "curious",
+   "text": "走近看田的人把板子转向廊外。光落在纸",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "052",
+   "mood": "reveal",
+   "text": "如果回到春天的小水口，此刻还能看见它",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "053",
+   "mood": "narrate",
+   "text": "这个小口把我们的观察重新接回田埂，提",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "054",
+   "mood": "narrate",
+   "text": "田埂外的路仍有自己的宽度。种田的人沿",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "055",
+   "mood": "reveal",
+   "text": "再听一会儿叶片相互经过的声音，便能发",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "056",
+   "mood": "curious",
+   "text": "廊下已经给画板留好了地方。春水的那一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "057",
+   "mood": "narrate",
+   "text": "我们在木凳上坐一会儿，脚下还是熟悉的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "058",
+   "mood": "narrate",
+   "text": "再沿田埂走来的时候，画面已经接近收获",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "059",
+   "mood": "narrate",
+   "text": "稻穗从较早的样子，继续走向成熟。叶与",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "060",
+   "mood": "narrate",
+   "text": "此刻的这块田，选择的是已经接近收获的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "061",
+   "mood": "narrate",
+   "text": "穗比前面显得更充实，稻丛上方的轮廓也",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "062",
+   "mood": "narrate",
+   "text": "到了适合所用收割方式的时候，田里的水",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "063",
+   "mood": "narrate",
+   "text": "开头那个小水口，于是也走到了它在一年",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "064",
+   "mood": "reveal",
+   "text": "我们不规定排水要提前多少天，也不把某",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "065",
+   "mood": "reveal",
+   "text": "想象收割开始以后，稻株上方的穗与茎秆",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "066",
+   "mood": "narrate",
+   "text": "收获不仅是把穗子从田里带走。菲律宾的",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "067",
+   "mood": "narrate",
+   "text": "认识这些不同动作，便不会把“收到了稻",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "068",
+   "mood": "reveal",
+   "text": "先说脱粒。它把谷粒从收割下来的稻株上",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "069",
+   "mood": "curious",
+   "text": "清理则让稻谷与不需要混在其中的杂物分",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "070",
+   "mood": "reveal",
+   "text": "田中的穗原来随植株站着，盘中的谷却已",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "071",
+   "mood": "curious",
+   "text": "谷粒表面有细细的线，靠近盘边的几粒方",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "072",
+   "mood": "narrate",
+   "text": "收下来的稻谷还含着水分，后续干燥是收",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "073",
+   "mood": "narrate",
+   "text": "这里先保留“收下以后仍有后续”这一点",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "074",
+   "mood": "tender",
+   "text": "在想象的院边，有一处已经准备好的干燥",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "075",
+   "mood": "reveal",
+   "text": "田里的收割也渐渐结束。我们从路上望过",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "076",
+   "mood": "curious",
+   "text": "春天先看水，后来再看苗与稻丛，到了收",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "077",
+   "mood": "narrate",
+   "text": "回廊的路仍从低墙边转过来。看田的人把",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "078",
+   "mood": "narrate",
+   "text": "等讲述接到冬日，我们便在这里看看稻谷",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "079",
+   "mood": "narrate",
+   "text": "到了这段想象中的冬日，屋前的风轻了，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "080",
+   "mood": "narrate",
+   "text": "我们先在廊下停住。桌上有少量供讲述用",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "081",
+   "mood": "narrate",
+   "text": "一份仍带着外壳，是稻谷；另一份已经脱",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "082",
+   "mood": "narrate",
+   "text": "先看带壳的样品。外形与刚才浅盘里相似",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "083",
+   "mood": "narrate",
+   "text": "这里不动手研磨，只看已经准备好的工艺",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "084",
+   "mood": "narrate",
+   "text": "再看去壳后的米粒。它比带壳时显得素净",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "085",
+   "mood": "narrate",
+   "text": "我们不把颜色写成唯一的品质分数，也不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "086",
+   "mood": "narrate",
+   "text": "有的加工过程把几项工作接连完成，也有",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "087",
+   "mood": "narrate",
+   "text": "把样品与工艺分开看，便既能认识变化，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "088",
+   "mood": "curious",
+   "text": "看田的人把干穗放在最里面，让带壳稻谷",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "089",
+   "mood": "tender",
+   "text": "我们在旁边留一张简单的示意纸，只画外",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "090",
+   "mood": "narrate",
+   "text": "我们只取少量样品，不把一整年的收获堆",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "091",
+   "mood": "narrate",
+   "text": "随后，把屋旁的示意板移近一点。春天的",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "092",
+   "mood": "narrate",
+   "text": "它们不是现场照片，也不靠精确日期证明",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "093",
+   "mood": "curious",
+   "text": "田块在不同图里有不同颜色，田埂却能相",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "094",
+   "mood": "narrate",
+   "text": "开头那个小水口，到此已经不用再问它为",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "095",
+   "mood": "narrate",
+   "text": "我们不再替下一季排新的日程。现实中的",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "096",
+   "mood": "narrate",
+   "text": "收获已经有了后续去处，示意样品已经准",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "097",
+   "mood": "reveal",
+   "text": "从廊下望出去，田面低低地铺在远处。近",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "098",
+   "mood": "narrate",
+   "text": "看田的人开始把桌面收整。几份样品各自",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "099",
+   "mood": "narrate",
+   "text": "衣袖从桌边收回，手掌落到身旁。我们已",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "100",
+   "mood": "narrate",
+   "text": "把视线放到更远的田界，便能让这一年的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "101",
+   "mood": "narrate",
+   "text": "长桌收好了，画板合好了，样品也都安放",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "102",
+   "mood": "tender",
+   "text": "木凳平稳地承着身体，廊下的地面干净。",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "103",
+   "mood": "tender",
+   "text": "长桌在前面，边缘清楚一些，往里便慢慢",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "104",
+   "mood": "fade",
+   "text": "收好的样品放在原处。干穗的影子很细，"
+  },
+  {
+   "id": "105",
+   "mood": "fade",
+   "text": "目光可以从盘边移开，落到桌面空着的地"
+  },
+  {
+   "id": "106",
+   "mood": "fade",
+   "text": "廊外的路从低墙边转出去，近处能看见弯"
+  },
+  {
+   "id": "107",
+   "mood": "fade",
+   "text": "墙边的示意板合着，背面朝向这里。画里"
+  },
+  {
+   "id": "108",
+   "mood": "fade",
+   "text": "风从较远的田边经过，到了廊下已经很轻"
+  },
+  {
+   "id": "109",
+   "mood": "fade",
+   "text": "远处的田面很低，田埂围着它，留下舒展"
+  },
+  {
+   "id": "110",
+   "mood": "fade",
+   "text": "墙边的暗处与远田之间，隔着低墙和路。"
+  },
+  {
+   "id": "111",
+   "mood": "fade",
+   "text": "曾经留在水上的亮，已经不需要在眼前重"
+  },
+  {
+   "id": "112",
+   "mood": "fade",
+   "text": "如果目光还停在田埂的弯上，就让那个弯"
+  },
+  {
+   "id": "113",
+   "mood": "fade",
+   "text": "软布的一角落在桌边，颜色比里面浅。那"
+  },
+  {
+   "id": "114",
+   "mood": "fade",
+   "text": "布边在桌面上转出一个很缓的角，角旁有"
+  },
+  {
+   "id": "115",
+   "mood": "fade",
+   "text": "手指停在掌心旁边，衣袖停在手腕旁边。"
+  },
+  {
+   "id": "116",
+   "mood": "fade",
+   "text": "田与院落之间留着宽松的路。路没有被新"
+  },
+  {
+   "id": "117",
+   "mood": "fade",
+   "text": "桌上的浅盘露着平净的边，边缘接住一点"
+  },
+  {
+   "id": "118",
+   "mood": "fade",
+   "text": "低墙在廊外留下一片平静的颜色。上方稍"
+  },
+  {
+   "id": "119",
+   "mood": "fade",
+   "text": "木凳的坐处承着身体，边缘就在熟悉的位"
+  },
+  {
+   "id": "120",
+   "mood": "fade",
+   "text": "屋前没有新的样品要拿出来。桌旁的软布"
+  },
+  {
+   "id": "121",
+   "mood": "fade",
+   "text": "远望时，田埂与田面的颜色慢慢相近。近"
+  },
+  {
+   "id": "122",
+   "mood": "fade",
+   "text": "声音经过檐廊，也变得轻些。此前那些用"
+  },
+  {
+   "id": "123",
+   "mood": "fade",
+   "text": "手边的木色温和，桌面的浅色温和。两种"
+  },
+  {
+   "id": "124",
+   "mood": "fade",
+   "text": "田间的小水口也留在原处。它不用再带出"
+  },
+  {
+   "id": "125",
+   "mood": "fade",
+   "text": "把那条远路轻轻放到背景里，便只剩廊下"
+  },
+  {
+   "id": "126",
+   "mood": "fade",
+   "text": "画板边角的影子贴着墙，没有晃动。桌腿"
+  },
+  {
+   "id": "127",
+   "mood": "fade",
+   "text": "浅盘里面的细小形状渐渐退远，盘的边缘"
+  },
+  {
+   "id": "128",
+   "mood": "fade",
+   "text": "那些谷粒原来有清楚的朝向，现在只留下"
+  },
+  {
+   "id": "129",
+   "mood": "fade",
+   "text": "如果还想起夏天的叶声，可以让声音停在"
+  },
+  {
+   "id": "130",
+   "mood": "fade",
+   "text": "廊外那片平缓的田色，慢慢接近更远的背"
+  },
+  {
+   "id": "131",
+   "mood": "fade",
+   "text": "身旁的衣料贴得柔软，袖口落得宽松。手"
+  },
+  {
+   "id": "132",
+   "mood": "fade",
+   "text": "手掌贴近身旁，温和的感觉停在近处。肩"
+  },
+  {
+   "id": "133",
+   "mood": "fade",
+   "text": "让田景先远一些，让院落也远一些。眼前"
+  },
+  {
+   "id": "134",
+   "mood": "fade",
+   "text": "轻轻的风从屋前经过，声音很淡。它没有"
+  },
+  {
+   "id": "135",
+   "mood": "fade",
+   "text": "风声淡下去以后，檐廊并不需要另外添一"
+  },
+  {
+   "id": "136",
+   "mood": "fade",
+   "text": "我们坐着的地方有熟悉的支撑，手旁有熟"
+  },
+  {
+   "id": "137",
+   "mood": "fade",
+   "text": "桌边的影柔和下来，廊外的颜色柔和下来"
+  },
+  {
+   "id": "138",
+   "mood": "fade",
+   "text": "田的边线留在更远处，路的转角留在更远"
+  },
+  {
+   "id": "139",
+   "mood": "fade",
+   "text": "田埂在远处。收好的画板在墙边。木凳在"
+  },
+  {
+   "id": "140",
+   "mood": "fade",
+   "text": "近处衣料的感觉，比远处田景更清楚。让"
+  },
+  {
+   "id": "141",
+   "mood": "fade",
+   "text": "廊下的地面平缓地伸向路边，路边再慢慢"
+  },
+  {
+   "id": "142",
+   "mood": "fade",
+   "text": "让那些走过的季节，慢慢留在远处。"
+  },
+  {
+   "id": "143",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

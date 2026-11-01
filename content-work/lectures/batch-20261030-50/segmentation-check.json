@@ -173,5 +173,80 @@
     "id": "batch50-bulletin-60",
     "segments": 174,
     "additional_timing_required": false
+  },
+  {
+    "id": "batch50-language-60",
+    "segments": 145,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-poetry-60",
+    "segments": 145,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-scifi-60",
+    "segments": 160,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-healing-60",
+    "segments": 155,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-history-60",
+    "segments": 150,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-geography-60",
+    "segments": 131,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-science-60",
+    "segments": 133,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-astronomy-60",
+    "segments": 133,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-biology-60",
+    "segments": 130,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-health-60",
+    "segments": 130,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-agriculture-60",
+    "segments": 143,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-technology-60",
+    "segments": 151,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-transport-60",
+    "segments": 152,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-aerospace-60",
+    "segments": 133,
+    "additional_timing_required": false
+  },
+  {
+    "id": "batch50-journey-60",
+    "segments": 156,
+    "additional_timing_required": false
   }
 ]

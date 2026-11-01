@@ -1,0 +1,773 @@
+{
+ "content_id": "batch50-science-60",
+ "script_sha256": "3d8cbcf8cefdd8f150fc59420b4c6c1b01b80b14b4bd78ba26206ce4bf863291",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "那根完好的铅笔，明明没有折断，浸在水",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这段内容由人工智能撰写，并将使用合成",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "房间里有一张宽松的木桌，桌边放着椅子",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "这里的物件都很普通，可以看清，也可以",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "先在透明方盒前停一会儿，看看光怎样来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "铅笔的一部分在空气里，另一部分浸在水",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "光在从一种材料进入另一种材料时，传播",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "reveal",
+   "text": "从水中那一部分铅笔来的光，经过不同材",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "工作人员把笔杆轮廓描在图册里，只在水",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "随后将图合回完整笔杆，物体与外观的区",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "你从盒旁稍远的位置望过去，水里的笔看",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "工作人员把另一根完整铅笔放在盒外，供",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "curious",
+   "text": "你可以把注意力放到水面附近。透明的边",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "光在不同材料中的传播速度不同，与折射",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "并非所有进入另一种材料的光，都必然在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "tender",
+   "text": "图册用一条短线，表示光到达界面处的垂",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "017",
+   "mood": "tender",
+   "text": "纸上的水面被画成平直的一条线，让两侧",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "另有一页，只把折射后的路径向后作了解",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "透明方盒本身也有盒壁，实际从盒内看向",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "在这间想象实验室里，观看位置也留着变",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "工作人员将一张简单示意放在盒旁。图上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "桌灯在盒边留下柔和的亮，水里的笔杆也",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "方盒前的观看到这里结束。完整的铅笔仍",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "离开透明方盒，再在小镜子旁坐近一点。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "镜面让我们看见来自另一个方向的光。光",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "图册里画着一条到达平镜面的线，和一条",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "curious",
+   "text": "若把角度直接从镜面量起，也可以得到另",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "镜面在与光波长相比很平滑的尺度上，能",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "tender",
+   "text": "所以，同一盏灯照着纸与镜子，看到的样",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "030",
+   "mood": "narrate",
+   "text": "把白纸看近些，表面仍然显得平整，手指",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "我们只需把尺度带回句子里，就不用在两",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "图册把纸面的细小起伏画得很大，在每一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "curious",
+   "text": "你先望向桌边那张白纸，再望向支架上的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "curious",
+   "text": "镜中物像常像在镜面后方，那里却并没有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "工作人员把一张空白小卡放在镜前，镜里",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "narrate",
+   "text": "对于平面镜形成的像，图上可以将物与像",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "reveal",
+   "text": "你稍稍收回目光，镜面边框便比镜中物像",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "038",
+   "mood": "narrate",
+   "text": "当观看方向换一点，镜里出现的房间部分",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "039",
+   "mood": "narrate",
+   "text": "图册将路径向镜后延长，帮助说明像看起",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "040",
+   "mood": "narrate",
+   "text": "桌上的镜子有支架，角度在这段画面里已",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "041",
+   "mood": "tender",
+   "text": "白纸留在旁边，接住比较均匀的亮。刚才",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "042",
+   "mood": "narrate",
+   "text": "这段关于反射的停留，在小卡收起以后便",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "043",
+   "mood": "narrate",
+   "text": "第三处观察，只留一盏灯、一块木头和一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "044",
+   "mood": "narrate",
+   "text": "在很多日常场景里，可以把光近似画成沿",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "045",
+   "mood": "narrate",
+   "text": "我们所说的直线，是在几何光学的适用条",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "046",
+   "mood": "narrate",
+   "text": "工作人员把木块留在灯与屏面之间。白屏",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "047",
+   "mood": "narrate",
+   "text": "从屏上看，影子的边缘不一定逐点复制我",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "048",
+   "mood": "tender",
+   "text": "图中有来自光源不同位置的线，绕到木块",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "049",
+   "mood": "curious",
+   "text": "如果光源有一定大小，来自它不同部分的",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "050",
+   "mood": "narrate",
+   "text": "先看条件，明暗才不只是一个深浅形容词",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "051",
+   "mood": "curious",
+   "text": "工作人员把光源在图上画得稍宽，分别连",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "052",
+   "mood": "narrate",
+   "text": "同一块木头，若换一个朝向，投在屏上的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "053",
+   "mood": "curious",
+   "text": "图册还保留着从侧面画出的桌面关系。光",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "054",
+   "mood": "narrate",
+   "text": "我们没有将图当作测量尺，只借它读清楚",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "055",
+   "mood": "tender",
+   "text": "看过屏面的影，再看木块放回托盘的样子",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "056",
+   "mood": "narrate",
+   "text": "屏上的影不是一个能拿起来另放的纸片。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "057",
+   "mood": "narrate",
+   "text": "影子的暗，也不一定意味着那里没有任何",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "058",
+   "mood": "tender",
+   "text": "你可以从屏面退回一点，灯与木块便同时",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "059",
+   "mood": "curious",
+   "text": "白屏旁的空处仍很宽，灯架也安稳地放着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "060",
+   "mood": "curious",
+   "text": "这一处演示到木块收回托盘时便结束。屏",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "061",
+   "mood": "narrate",
+   "text": "现在回到水边，不再看水中物体的位置，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "062",
+   "mood": "narrate",
+   "text": "浅碟里留着一滴水，边缘向内收，表面有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "063",
+   "mood": "narrate",
+   "text": "水与别的材料之间也会相互吸引，这称为",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "064",
+   "mood": "tender",
+   "text": "重力同样参与水滴在地面的形状。相互吸",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "065",
+   "mood": "narrate",
+   "text": "如果只想突出聚在一起这个特点，可以在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "066",
+   "mood": "narrate",
+   "text": "与水接触的表面，对形状的影响也不能只",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "067",
+   "mood": "narrate",
+   "text": "表面张力，是理解液体表面的一种物理性",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "068",
+   "mood": "narrate",
+   "text": "工作人员在纸上画着液体内部与表面附近",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "069",
+   "mood": "curious",
+   "text": "桌上还有一张水滴的示意图，轮廓画得很",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "070",
+   "mood": "narrate",
+   "text": "你从稍高处看，水滴像一小块圆润的亮；",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "071",
+   "mood": "tender",
+   "text": "一幅从上方画出的图，比较容易留下水滴",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "072",
+   "mood": "narrate",
+   "text": "图像的数量与被观察物体的数量，并不总",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "073",
+   "mood": "curious",
+   "text": "水滴没有坚硬的外壳，轮廓却能在当前条",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "074",
+   "mood": "curious",
+   "text": "碟子的表面接着灯光，水滴上也留着一点",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "075",
+   "mood": "tender",
+   "text": "当水在某些表面较易铺展时，它看起来也",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "076",
+   "mood": "narrate",
+   "text": "这滴水的形状在当前画面中保持着，没有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "077",
+   "mood": "narrate",
+   "text": "内聚、附着与表面张力，名称虽不同，已",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "078",
+   "mood": "narrate",
+   "text": "这一段在浅碟放回托盘时收住。水滴不再",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "079",
+   "mood": "narrate",
+   "text": "最后一处，留给一条正在慢慢吸水的纸。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "080",
+   "mood": "narrate",
+   "text": "纸里有纤维，也有细小空隙。水与纤维等",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "081",
+   "mood": "narrate",
+   "text": "在合适条件下，纸的一端接触水，湿润的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "082",
+   "mood": "narrate",
+   "text": "毛细作用并不表示水可以不受限制地越升",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "083",
+   "mood": "narrate",
+   "text": "图册里另画了粗细不同的细管，在其他相",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "084",
+   "mood": "narrate",
+   "text": "我们只读图上的基本联系，不让它变成一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "085",
+   "mood": "curious",
+   "text": "这些细管在图上画成整齐的圆，纸里的纤",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "086",
+   "mood": "narrate",
+   "text": "工作人员旁边的示意图，将纤维画成相邻",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "087",
+   "mood": "narrate",
+   "text": "纸条较湿的部分与较干的部分，留着渐渐",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "088",
+   "mood": "curious",
+   "text": "如果只在纸的表面画一道湿润线，它可以",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "089",
+   "mood": "narrate",
+   "text": "今晚的观察没有装成精确仪器，只在能够",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "090",
+   "mood": "curious",
+   "text": "从透明方盒到这条纸，我们已经看过不同",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "091",
+   "mood": "narrate",
+   "text": "物件留在托盘旁边，图纸留在桌上，我们",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "092",
+   "mood": "narrate",
+   "text": "灯下能看见纸面略微起伏的纹理，较近处",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "093",
+   "mood": "narrate",
+   "text": "回想刚才那滴聚在浅碟上的水，再看此处",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "094",
+   "mood": "narrate",
+   "text": "不过，认识毛细现象不等于能用它独自解",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "095",
+   "mood": "curious",
+   "text": "湿润的区域留在纸上，托盘接着旁边的浅",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "096",
+   "mood": "narrate",
+   "text": "桌上的用具随后逐一安放好。小镜子留在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "097",
+   "mood": "narrate",
+   "text": "开头的铅笔为何像错开，已经在第一处观",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "098",
+   "mood": "narrate",
+   "text": "你坐回椅背，肩后有一小片柔软的坐垫。",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "099",
+   "mood": "tender",
+   "text": "桌面空出来的地方，比刚才宽松了。灯光",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "100",
+   "mood": "tender",
+   "text": "椅背承着肩，坐垫在后面柔软地贴着。你",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "101",
+   "mood": "fade",
+   "text": "透明方盒在桌子的另一侧，水面已经平静"
+  },
+  {
+   "id": "102",
+   "mood": "fade",
+   "text": "盒里的水留着淡淡的颜色，边缘接着桌上"
+  },
+  {
+   "id": "103",
+   "mood": "fade",
+   "text": "托盘的边缘圆润，离桌沿有一点距离。木"
+  },
+  {
+   "id": "104",
+   "mood": "fade",
+   "text": "白纸叠在一旁，最上面的纸角平着，下面"
+  },
+  {
+   "id": "105",
+   "mood": "fade",
+   "text": "最靠近桌面的纸边，藏着一点柔和的暗。"
+  },
+  {
+   "id": "106",
+   "mood": "fade",
+   "text": "镜面仍在小支架上，边框接着一片柔和的"
+  },
+  {
+   "id": "107",
+   "mood": "fade",
+   "text": "柜门在较远的地方合着，颜色比桌面深些"
+  },
+  {
+   "id": "108",
+   "mood": "fade",
+   "text": "柜门的边与墙面的边，在稍远处轻轻相接"
+  },
+  {
+   "id": "109",
+   "mood": "fade",
+   "text": "手掌轻轻挨着膝旁的衣料，指尖自然弯着"
+  },
+  {
+   "id": "110",
+   "mood": "fade",
+   "text": "浅碟留在托盘中，边沿有很淡的亮。较深"
+  },
+  {
+   "id": "111",
+   "mood": "fade",
+   "text": "桌沿向一旁延伸，到了阴影里就不很清楚"
+  },
+  {
+   "id": "112",
+   "mood": "fade",
+   "text": "衣料从膝旁落下，边缘留着自然的弯。掌"
+  },
+  {
+   "id": "113",
+   "mood": "fade",
+   "text": "用过的纸收在浅盘里，边缘没有散开。较"
+  },
+  {
+   "id": "114",
+   "mood": "fade",
+   "text": "椅背后的坐垫很柔软，随坐姿留下一点浅"
+  },
+  {
+   "id": "115",
+   "mood": "fade",
+   "text": "图册的封面合着，书页藏在里面。最初画"
+  },
+  {
+   "id": "116",
+   "mood": "fade",
+   "text": "托盘旁的一点浅影，安静地落在木面上。"
+  },
+  {
+   "id": "117",
+   "mood": "fade",
+   "text": "铅笔横放的位置，离托盘边缘还有一点距"
+  },
+  {
+   "id": "118",
+   "mood": "fade",
+   "text": "你坐在这里，脚下的地面平稳，桌边的距"
+  },
+  {
+   "id": "119",
+   "mood": "fade",
+   "text": "透明方盒的轮廓也可以淡一些。水面不再"
+  },
+  {
+   "id": "120",
+   "mood": "fade",
+   "text": "白纸的颜色在灯下很温和，边缘与桌面之"
+  },
+  {
+   "id": "121",
+   "mood": "fade",
+   "text": "衣摆沿着膝边落下，较厚的褶停在手边，"
+  },
+  {
+   "id": "122",
+   "mood": "fade",
+   "text": "双脚平稳地停着，鞋旁的地面有浅浅的颜"
+  },
+  {
+   "id": "123",
+   "mood": "fade",
+   "text": "灯架稳稳地立着，亮处没有追着我们移动"
+  },
+  {
+   "id": "124",
+   "mood": "fade",
+   "text": "若还浮起镜中的一小片映像，就让它留在"
+  },
+  {
+   "id": "125",
+   "mood": "fade",
+   "text": "木块留在托盘一侧，颜色比铅笔深些。较"
+  },
+  {
+   "id": "126",
+   "mood": "fade",
+   "text": "镜框里的映像也更淡了。边缘与房间的颜"
+  },
+  {
+   "id": "127",
+   "mood": "fade",
+   "text": "手腕在膝旁歇着，袖口没有牵住指尖。你"
+  },
+  {
+   "id": "128",
+   "mood": "fade",
+   "text": "柜门与墙面，慢慢退成较远的底色。桌子"
+  },
+  {
+   "id": "129",
+   "mood": "fade",
+   "text": "图册旁边有一小片没有物件的木面，浅色"
+  },
+  {
+   "id": "130",
+   "mood": "fade",
+   "text": "手指自然地弯着，手背接住柔和的一点光"
+  },
+  {
+   "id": "131",
+   "mood": "fade",
+   "text": "让光从眼前慢慢退远，让物件的边缘也慢"
+  },
+  {
+   "id": "132",
+   "mood": "fade",
+   "text": "最后那一小片亮，也可以淡些。铅笔安放"
+  },
+  {
+   "id": "133",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

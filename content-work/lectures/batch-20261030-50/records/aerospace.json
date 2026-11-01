@@ -43,5 +43,53 @@
     "fade_han_share": 0.2545,
     "human_reviewer": null,
     "human_review_date": null
+  },
+  {
+    "kind": "lecture",
+    "field": "aerospace",
+    "field_label": "V 航空航天",
+    "clc": "V",
+    "clc_name": "航空航天",
+    "stimulation": 1,
+    "content_id": "batch50-aerospace-60",
+    "title": "从地面到舷窗：飞行过程慢讲",
+    "target_minutes": 60,
+    "script_path": "scripts/V-航空航天/batch50-aerospace-60.txt",
+    "facts_path": "scripts/V-航空航天/batch50-aerospace-60.facts.md",
+    "han_chars": 11026,
+    "estimated_minutes": 59.28,
+    "estimate_note": "净汉字排除结构标记，按整体186汉字/分钟粗估；渐弱增加自然停顿，实际总时长待配音验证。",
+    "hook_first_sentence": "还没有离开地面，模型飞机的机翼，已经在桌灯下悄悄换了一种形状。",
+    "tags": [
+      "V 航空航天",
+      "60分钟",
+      "长篇"
+    ],
+    "source_urls": [
+      "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/airplane-parts-function/",
+      "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/",
+      "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/flaps-and-slats/",
+      "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "https://www.grc.nasa.gov/WWW/K-12/airplane/atmosphere"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创或续写，2026-10-31；按Humanizer-zh完成作者自检；主代理核对结构、净汉字、旁稿与哈希，人工事实或编辑审阅及试听待进行。",
+    "sha256": "b5799306a00f4373e0ad339eff884e406ad25e7693cc70f4a7f66e894f12dffe",
+    "phase_han_chars": {
+      "入场": 302,
+      "主体": 8029,
+      "渐弱": 2695
+    },
+    "fade_han_share": 0.2444,
+    "human_reviewer": null,
+    "human_review_date": null,
+    "language": "zh-CN",
+    "series": "睡前讲堂",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "batch": "batch-20261030-50"
   }
 ]

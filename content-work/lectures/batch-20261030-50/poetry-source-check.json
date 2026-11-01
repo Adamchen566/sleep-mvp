@@ -1,0 +1,64 @@
+{
+  "script_id": "batch50-poetry-60",
+  "script_sha256": "d9116b5fbadf3f178c4a0557ae19a0d7a59856fe397a1d8f6a1d9556e599ef7e",
+  "poems": [
+    {
+      "author": "李清照",
+      "title": "如梦令·昨夜雨疏风骤",
+      "han_chars": 33,
+      "full_readings": 1
+    },
+    {
+      "author": "李清照",
+      "title": "浣溪沙·淡荡春光寒食天",
+      "han_chars": 42,
+      "full_readings": 1
+    },
+    {
+      "author": "秦观",
+      "title": "浣溪沙·漠漠轻寒上小楼",
+      "han_chars": 42,
+      "full_readings": 1
+    },
+    {
+      "author": "晏殊",
+      "title": "浣溪沙·一曲新词酒一杯",
+      "han_chars": 42,
+      "full_readings": 1
+    },
+    {
+      "author": "晏殊",
+      "title": "破阵子·燕子来时新社",
+      "han_chars": 62,
+      "full_readings": 1
+    },
+    {
+      "author": "苏轼",
+      "title": "浣溪沙·细雨斜风作晓寒",
+      "han_chars": 42,
+      "full_readings": 1
+    },
+    {
+      "author": "王观",
+      "title": "卜算子·送鲍浩然之浙东",
+      "han_chars": 44,
+      "full_readings": 1
+    },
+    {
+      "author": "李清照",
+      "title": "如梦令·常记溪亭日暮",
+      "han_chars": 33,
+      "full_readings": 1
+    },
+    {
+      "author": "晏殊",
+      "title": "浣溪沙·小阁重帘有燕过",
+      "han_chars": 42,
+      "full_readings": 1
+    }
+  ],
+  "poem_han_total": 382,
+  "newly_written_linking_han": 10526,
+  "script_han_total": 10908,
+  "source_review": "原文页面已打开，繁简和通行字处理见facts；人工影印校勘待进行"
+}

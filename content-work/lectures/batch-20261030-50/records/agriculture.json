@@ -35,5 +35,55 @@
     "ai_disclosure_in_text": true,
     "generation": "Codex（AI）撰写，2026-10-31；五项机构一手来源已实际打开，按 Humanizer-zh 自检，待人工事实核查",
     "sha256": "44936f2778d3149dd786ee2d3c3a24fa012c1c27be805459eeb716dddfdd75ae"
+  },
+  {
+    "content_id": "batch50-agriculture-60",
+    "title": "田埂上的四季农事",
+    "kind": "lecture",
+    "field": "agriculture",
+    "field_label": "S 农业",
+    "clc": "S",
+    "clc_name": "农业",
+    "target_minutes": 60,
+    "script_path": "scripts/S-农业/batch50-agriculture-60.txt",
+    "facts_path": "scripts/S-农业/batch50-agriculture-60.facts.md",
+    "han_chars": 10992,
+    "estimated_minutes": 59.1,
+    "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱需较多停顿，以未来TTS实测为准。",
+    "hook_first_sentence": "田里还没有一棵秧苗，田埂上的小水口，已经先有了自己的位置。",
+    "tags": [
+      "单季稻",
+      "田埂",
+      "农事过程",
+      "虚构田园",
+      "平静"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www.fao.org/4/t7202e/t7202e07.htm",
+      "https://rkb-odisha.in/rice-in-odisha/step-by-step-production/growth/water-management/",
+      "https://rkb-odisha.in/rice-in-odisha/step-by-step-production/growth/planting/",
+      "https://rcef.philmech.gov.ph/?action=harvesting_threshing&page=knowledgeBank",
+      "https://rkb-odisha.in/rice-in-odisha/step-by-step-production/post-production/drying/",
+      "https://rkb-odisha.in/rice-in-odisha/step-by-step-production/post-production/milling-and-processing/"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创跨季农事知识与虚构田园导览，2026-10-31；六份机构一手资料已实际打开核对，按humanizer-zh通读；人工农业事实复核与试听待进行。",
+    "sha256": "bfc1cbb8774dea1cd3e3277d998d8f2dc15429490bd81fe61b5da47792c8849e",
+    "phase_han_chars": {
+      "入场": 332,
+      "主体": 7893,
+      "渐弱": 2767
+    },
+    "fade_han_share": 0.2517,
+    "human_reviewer": null,
+    "human_review_date": null,
+    "language": "zh-CN",
+    "series": "睡前讲堂",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "batch": "batch-20261030-50"
   }
 ]

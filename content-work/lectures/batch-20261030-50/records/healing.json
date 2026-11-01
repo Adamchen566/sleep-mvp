@@ -31,5 +31,49 @@
     "ai_disclosure_in_text": true,
     "generation": "Codex（AI）撰写，2026-10-31；原创虚构；按 Humanizer-zh 自检，待人工编辑审阅",
     "sha256": "68e3ecad861781bd047ee10a36ea24dc74fed31c994df036d70f8204722d2b2d"
+  },
+  {
+    "content_id": "batch50-healing-60",
+    "title": "海边小镇修钟人的四季",
+    "kind": "story",
+    "field": "healing",
+    "field_label": "I 奇幻与治愈",
+    "clc": "I",
+    "clc_name": "奇幻与治愈",
+    "target_minutes": 60,
+    "script_path": "scripts/I-文学/治愈/batch50-healing-60.txt",
+    "review_path": "scripts/I-文学/治愈/batch50-healing-60.review.md",
+    "han_chars": 10914,
+    "estimated_minutes": 58.68,
+    "estimate_note": "按净汉字数除以约186汉字/分粗估，不含三段标记；渐弱增加自然停顿，真实时长待配音实测。",
+    "hook_first_sentence": "送来修理的小木钟重新走动以后，主人却请陆宁把报时的声音，留在桌上的盒子里。",
+    "tags": [
+      "海边小镇",
+      "修钟人",
+      "四季",
+      "旧物修补",
+      "原创治愈"
+    ],
+    "stimulation": 1,
+    "source_urls": [],
+    "status": "draft_awaiting_editorial_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创虚构长篇，2026-10-31；已按humanizer-zh通读，人工编辑审阅及试听待进行。",
+    "sha256": "49d402d93b4ae85b2f555dd77e0bd0d244b36d9bcbbf1cf823a415e3d14f8fe4",
+    "phase_han_chars": {
+      "入场": 239,
+      "主体": 7996,
+      "渐弱": 2679
+    },
+    "fade_han_share": 0.2455,
+    "human_reviewer": null,
+    "human_review_date": null,
+    "genre": "奇幻与治愈",
+    "language": "zh-CN",
+    "series": "慢故事",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "batch": "batch-20261030-50"
   }
 ]

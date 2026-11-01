@@ -1,0 +1,48 @@
+[
+  {
+    "content_id": "batch50-poetry-15",
+    "title": "唐诗里的一轮月亮",
+    "kind": "poetry",
+    "field": "poetry",
+    "field_label": "I 诗文慢读",
+    "clc": "I",
+    "clc_name": "文学",
+    "genre": "唐诗",
+    "target_minutes": 15,
+    "script_path": "scripts/I-文学/诗文/batch50-poetry-15.txt",
+    "facts_path": "scripts/I-文学/诗文/batch50-poetry-15.facts.md",
+    "han_chars": 2799,
+    "estimated_minutes": 15.05,
+    "estimate_note": "按净汉字数除以约186汉字/分粗估，含402汉字公版诗句及原创串联，不含结构标记；各诗仅读一次，待TTS实测。",
+    "hook_first_sentence": "书页上的月光，先照着江面，后来又安静地落到松枝之间。",
+    "tags": [
+      "唐诗",
+      "月亮",
+      "公版诗文",
+      "原创串联",
+      "平静"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://zh.wikisource.org/wiki/春江花月夜_(張若虛)",
+      "https://zh.wikisource.org/wiki/月下獨酌四首",
+      "https://zh.wikisource.org/wiki/望月懷遠",
+      "https://zh.wikisource.org/wiki/山居秋暝"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创编排与串联，2026-10-31；所读唐诗为公版古代原文，已检索打开核对，按humanizer-zh通读；人工底本复核与试听待进行。",
+    "sha256": "2a157bb4b91e280e6a803a23bbd25fc82594c7f573afaf536ba89bb870ce4cbf",
+    "phase_han_chars": {
+      "入场": 229,
+      "主体": 1853,
+      "渐弱": 717
+    },
+    "fade_han_share": 0.2562,
+    "public_domain_poem_han_chars": 402,
+    "human_reviewer": null,
+    "human_review_date": null
+  }
+]

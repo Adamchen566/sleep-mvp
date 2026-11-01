@@ -44,5 +44,56 @@
     "public_domain_poem_han_chars": 402,
     "human_reviewer": null,
     "human_review_date": null
+  },
+  {
+    "kind": "poetry",
+    "field": "poetry",
+    "field_label": "I 诗文慢读",
+    "clc": "I",
+    "clc_name": "文学",
+    "stimulation": 1,
+    "genre": "宋词",
+    "content_id": "batch50-poetry-60",
+    "title": "宋词里的江南雨与旧庭院",
+    "target_minutes": 60,
+    "script_path": "scripts/I-文学/诗文/batch50-poetry-60.txt",
+    "facts_path": "scripts/I-文学/诗文/batch50-poetry-60.facts.md",
+    "han_chars": 10908,
+    "estimated_minutes": 58.65,
+    "estimate_note": "净汉字排除结构标记，按整体186汉字/分钟粗估；渐弱增加自然停顿，实际总时长待配音验证。",
+    "hook_first_sentence": "卷帘的人说海棠依旧，帘子里面却有人觉得，花和叶已经悄悄换了轻重。",
+    "tags": [
+      "I 诗文慢读",
+      "60分钟",
+      "慢读"
+    ],
+    "source_urls": [
+      "https://zh.wikisource.org/zh-hans/如夢令_(李清照)/如夢令_(昨夜雨疏風驟)",
+      "https://zh.wikisource.org/zh-hans/浣溪沙_(李清照)",
+      "https://zh.wikisource.org/zh-hans/浣溪沙_(秦觀)",
+      "https://zh.wikisource.org/wiki/浣溪沙_(晏殊)",
+      "https://zh.wikisource.org/zh-hans/浣溪沙（元豐七年十月二十四日，從泗州劉倩叔遊南山）",
+      "https://zh.wikisource.org/zh-hans/卜算子_(王觀)",
+      "https://zh.wikisource.org/zh-hans/唐宋諸賢絶妙詞選_(四部叢刊本)/卷三",
+      "https://zh.wikisource.org/zh-hans/如夢令_(李清照)/如夢令_(常記溪亭日暮)"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创或续写，2026-10-31；按Humanizer-zh完成作者自检；主代理核对结构、净汉字、旁稿与哈希，人工事实或编辑审阅及试听待进行。",
+    "sha256": "d9116b5fbadf3f178c4a0557ae19a0d7a59856fe397a1d8f6a1d9556e599ef7e",
+    "phase_han_chars": {
+      "入场": 269,
+      "主体": 7963,
+      "渐弱": 2676
+    },
+    "fade_han_share": 0.2453,
+    "human_reviewer": null,
+    "human_review_date": null,
+    "language": "zh-CN",
+    "series": "诗文慢读",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "batch": "batch-20261030-50"
   }
 ]

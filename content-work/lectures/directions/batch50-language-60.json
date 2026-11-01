@@ -1,0 +1,837 @@
+{
+ "content_id": "batch50-language-60",
+ "script_sha256": "62cf0d8531ba411d7f23f9a8acb87d7ca5bfc477072ae0cd238294ac880f3ca9",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "一片牛骨上的字，既刻进了骨面，也被填",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，声音由人工智",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "我们要从一件甲骨材料出发，经过石上文",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "书体的变化有先后，也有并行。新的写法",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "先走近骨面上的线条，看一个字怎样留下",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "中国国家博物馆保存并介绍过一件大型牛",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "甲骨文是保存在龟甲、兽骨等材料上的早",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "想象一张用于观察的图片平放在桌上。骨",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "一条线可以斜着进入另一条线，也可以在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "刻写的线条落到硬的表面，要经过手与工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "骨面有自己的弧度。若借一幅侧光的想象",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "颜色又让观察多了一个层次。国博这件牛",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "看字时，周围的字也会帮忙。单独剪出一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "有些字的早期形状保留着容易联想到事物",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "叙文在讲形声时，举到江与河。今天看这",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "涉及古代声音怎样配合，还需要专门的语",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "curious",
+   "text": "我们把这种区别放到桌面上。左边是一幅",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "假如同一个字在不同材料上写得略有变化",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "骨片边缘若有残缺，空掉的地方也不能随",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "想象有人把同一处材料的图像与摹写并排",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "文字在这里留住了一次表达，骨又留住了",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "这片牛骨也提醒我们，今天能见到的早期",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "可以让目光退远一点，再看整片材料的轮",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "reveal",
+   "text": "桌边的练习纸也放好了。我们只画过线段",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "开头那点朱色，到这里已经有了清楚的归",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "这一段观察已经完成。图像留在桌上，摹",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "桌面安静下来，纸张的边缘不再移动。刻",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "接着停在石上文字旁，让一个拓本把字形",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "故宫博物院介绍的石鼓文，刻在鼓形的石",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "curious",
+   "text": "石头能够长久留在一个地方，阅读的人却",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "想象一张拓片平铺在桌上，黑与白把字的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "reveal",
+   "text": "我们可以先在想象中看石面，再看拓片。",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "大篆这个名称，为我们辨认一类古代书体",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "curious",
+   "text": "在这册拓本旁，可以想象另放一张摹写。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "馆方介绍里，石鼓文拓本有不同的传本，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "narrate",
+   "text": "想象我们把观察的范围缩到一处转折。线",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "narrate",
+   "text": "把目光放大到一行，字之间又显出新的关",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "038",
+   "mood": "narrate",
+   "text": "在今天的练习纸上，可以暂时只画几个等",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "039",
+   "mood": "narrate",
+   "text": "石鼓文后来能被装成拓本，也让书页成为",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "040",
+   "mood": "narrate",
+   "text": "有时，一张纸上较深的墨色让人先注意整",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "041",
+   "mood": "curious",
+   "text": "这种慢慢比较，与字典中查找字头有相近",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "042",
+   "mood": "reveal",
+   "text": "想象读者把纸上的注记写在旁边，留在自",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "043",
+   "mood": "narrate",
+   "text": "石与纸的相遇，还把书写方式同书体分开",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "044",
+   "mood": "narrate",
+   "text": "因此，这趟字形旅行不会在每一处材料前",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "045",
+   "mood": "narrate",
+   "text": "把那张辅助练习纸拿近一点，刚才画过的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "046",
+   "mood": "reveal",
+   "text": "拓本可以合拢了。先让展开的纸页落平，",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "047",
+   "mood": "narrate",
+   "text": "桌面上剩下合好的册子，旁边是收妥的笔",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "048",
+   "mood": "narrate",
+   "text": "这一次，先停在简牍的图像旁，看墨色怎",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "049",
+   "mood": "narrate",
+   "text": "谈古代书写，不只有刻在骨与石上的线。",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "050",
+   "mood": "narrate",
+   "text": "它们让我们知道，文字不只留下庄重的铭",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "051",
+   "mood": "narrate",
+   "text": "我们不把每一项政务都念出来，只取文书",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "052",
+   "mood": "narrate",
+   "text": "狭长的木面因此不只是承着几个孤立字形",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "053",
+   "mood": "narrate",
+   "text": "想象一枚木简的图像平放在桌上。边缘沿",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "054",
+   "mood": "narrate",
+   "text": "与刚才的刻石相比，墨迹让我们留意另一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "055",
+   "mood": "narrate",
+   "text": "研究里耶秦简文书的学者，会比较格式，",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "056",
+   "mood": "narrate",
+   "text": "它提醒我们，看一枚简时，不只问这个字",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "057",
+   "mood": "narrate",
+   "text": "这样的观察需要很多实例，不能看到墨色",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "058",
+   "mood": "curious",
+   "text": "眼前的一张图像，不能独自替全部问题作",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "059",
+   "mood": "narrate",
+   "text": "那篇研究还提醒，文书中的署名与实际笔",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "060",
+   "mood": "narrate",
+   "text": "我们不把复杂的处理过程全部展开，只保",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "061",
+   "mood": "narrate",
+   "text": "桌上另外放着一张空白纸，我们用它画出",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "062",
+   "mood": "reveal",
+   "text": "把图像与辅助纸分开摆好，木面的复杂便",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "063",
+   "mood": "narrate",
+   "text": "再从字迹近处看，线条有时显得较粗，有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "064",
+   "mood": "narrate",
+   "text": "辅助纸上的长框已经画好，我们把其中较",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "065",
+   "mood": "narrate",
+   "text": "文字的这种日常用途，也使字形旅行不再",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "066",
+   "mood": "narrate",
+   "text": "我们不替无名书写者编出一晚的心情，只",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "067",
+   "mood": "narrate",
+   "text": "图像旁的说明可以暂时合起。刚才关于格",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "068",
+   "mood": "curious",
+   "text": "如果把骨片图、拓本册与木简图放在同一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "069",
+   "mood": "narrate",
+   "text": "所以，今晚不宣布木简出现以后，刻石就",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "070",
+   "mood": "narrate",
+   "text": "这一段停在图像收妥的地方。木简资料归",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "071",
+   "mood": "narrate",
+   "text": "然后，停在纸页旁，让一件较早的墨迹把",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "072",
+   "mood": "narrate",
+   "text": "故宫博物院保存并介绍的《平复帖》，是",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "073",
+   "mood": "narrate",
+   "text": "纸页能够把线条展开在一个较宽的平面上",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "074",
+   "mood": "narrate",
+   "text": "材料提供空间，具体形体仍来自相应的书",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "075",
+   "mood": "narrate",
+   "text": "馆方介绍这件书迹时，也讲到笔画和字形",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "076",
+   "mood": "narrate",
+   "text": "我们不把圆转与连属简单理解成所有笔画",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "077",
+   "mood": "narrate",
+   "text": "今晚的目光只在清楚的部分停留，未读通",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "078",
+   "mood": "reveal",
+   "text": "想象这件书迹的图像平放在桌面，旁边另",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "079",
+   "mood": "curious",
+   "text": "这样的并看，正好把字形与字义分开一点",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "080",
+   "mood": "narrate",
+   "text": "我们把它们分别放稳，便不会因为看到清",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "081",
+   "mood": "narrate",
+   "text": "桌边的练习纸仍可用来帮助听感。我们不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "082",
+   "mood": "curious",
+   "text": "一条弧在纸上走完，末端便停住。另一条",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "083",
+   "mood": "narrate",
+   "text": "把范围放到行与行，纸面的整体也能安稳",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "084",
+   "mood": "curious",
+   "text": "纸本墨迹还让人看见，书写能够同时承载",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "085",
+   "mood": "reveal",
+   "text": "同一段内容用熟悉的字排出来，阅读会容",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "086",
+   "mood": "tender",
+   "text": "观看不必每次都从全部读通开始，停在已",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "087",
+   "mood": "letter",
+   "text": "从骨面上的凹线到纸上的墨色，手与材料",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "088",
+   "mood": "narrate",
+   "text": "今晚只沿着少量实物与记录慢慢走，没有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "089",
+   "mood": "narrate",
+   "text": "这一件纸本资料看过以后，我们把旁边的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "090",
+   "mood": "narrate",
+   "text": "最后，再停在所有资料都能安放的桌边，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "091",
+   "mood": "narrate",
+   "text": "骨片图像放在较里面，拓本册已经合拢，",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "092",
+   "mood": "narrate",
+   "text": "这个排列属于今晚的导览，不是宣告全部",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "093",
+   "mood": "narrate",
+   "text": "我们已经知道，文字不只是图像，也接着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "094",
+   "mood": "reveal",
+   "text": "可以把桌上的说明卡各自靠回相应图像旁",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "095",
+   "mood": "tender",
+   "text": "整理没有改变任何古代材料，只替今天的",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "096",
+   "mood": "narrate",
+   "text": "我们再看一下最初的骨片图，便能知道这",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "097",
+   "mood": "narrate",
+   "text": "每份资料都有归处，导览的先后也已经结",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "098",
+   "mood": "narrate",
+   "text": "桌边还留着那张只画线段的练习纸。我们",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "099",
+   "mood": "narrate",
+   "text": "把练习与原材料分开，观看也得到一个干",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "100",
+   "mood": "narrate",
+   "text": "开头那片牛骨上的朱色，已经在最初的资",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "101",
+   "mood": "tender",
+   "text": "桌边的窗照进柔和的光，墙旁有安稳的坐",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "102",
+   "mood": "narrate",
+   "text": "所有需要核对的内容，都可以留在前面的",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "103",
+   "mood": "tender",
+   "text": "桌面空出来以后，窗光便显得宽了。它从",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "104",
+   "mood": "tender",
+   "text": "手放在身旁，掌心没有托着纸。指尖轻轻",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "105",
+   "mood": "fade",
+   "text": "合好的册子放在桌里，封面平平盖着。边"
+  },
+  {
+   "id": "106",
+   "mood": "fade",
+   "text": "笔停在原来的位置，细长的影贴着桌面。"
+  },
+  {
+   "id": "107",
+   "mood": "fade",
+   "text": "练习纸在近处，线段已经画完。弧线停在"
+  },
+  {
+   "id": "108",
+   "mood": "fade",
+   "text": "窗前的光柔和，离窗远些的地方暗一点。"
+  },
+  {
+   "id": "109",
+   "mood": "fade",
+   "text": "图像叠在稍远处，边角互相照应。那些材"
+  },
+  {
+   "id": "110",
+   "mood": "fade",
+   "text": "从坐着的地方看，纸叠与册子之间有一段"
+  },
+  {
+   "id": "111",
+   "mood": "fade",
+   "text": "衣料从肩头慢慢垂下，身旁留着宽松的空"
+  },
+  {
+   "id": "112",
+   "mood": "fade",
+   "text": "空白纸没有添新的笔画。原先留着线的地"
+  },
+  {
+   "id": "113",
+   "mood": "fade",
+   "text": "纸与木面相接的地方，留着细细一条暗。"
+  },
+  {
+   "id": "114",
+   "mood": "fade",
+   "text": "远处的册页显得更完整，近处的字迹反而"
+  },
+  {
+   "id": "115",
+   "mood": "fade",
+   "text": "坐处承着身体，脚下也平稳。刚才沿着材"
+  },
+  {
+   "id": "116",
+   "mood": "fade",
+   "text": "如果眼前还浮着某一条转折的线，就让它"
+  },
+  {
+   "id": "117",
+   "mood": "fade",
+   "text": "窗光慢慢把纸面照成很浅的一片。纸角清"
+  },
+  {
+   "id": "118",
+   "mood": "fade",
+   "text": "墙旁的暗色很安静，与桌子里面的暗之间"
+  },
+  {
+   "id": "119",
+   "mood": "fade",
+   "text": "手指在掌心旁边停着，指尖离开了刚才比"
+  },
+  {
+   "id": "120",
+   "mood": "fade",
+   "text": "纸边的浅影像是木面颜色的一点延续。再"
+  },
+  {
+   "id": "121",
+   "mood": "fade",
+   "text": "窗外较远的颜色已经模糊，窗内的桌面仍"
+  },
+  {
+   "id": "122",
+   "mood": "fade",
+   "text": "光经过桌面时，没有把每一处都照得一样"
+  },
+  {
+   "id": "123",
+   "mood": "fade",
+   "text": "收好的笔记没有再被翻开。今天写在旁边"
+  },
+  {
+   "id": "124",
+   "mood": "fade",
+   "text": "手边一小段木纹，向着桌里缓缓伸过去。"
+  },
+  {
+   "id": "125",
+   "mood": "fade",
+   "text": "衣料随着身体有很轻的起伏，随后又自然"
+  },
+  {
+   "id": "126",
+   "mood": "fade",
+   "text": "册子的轮廓在远处收成较深的一片，旁边"
+  },
+  {
+   "id": "127",
+   "mood": "fade",
+   "text": "原来醒目的墨色，此刻已经藏到纸页里面"
+  },
+  {
+   "id": "128",
+   "mood": "fade",
+   "text": "窗的边线可以淡些，桌的远端也可以淡些"
+  },
+  {
+   "id": "129",
+   "mood": "fade",
+   "text": "练习纸上剩下的空白很宽。即使不再看见"
+  },
+  {
+   "id": "130",
+   "mood": "fade",
+   "text": "手掌可以往身旁停得更自然一点。衣袖随"
+  },
+  {
+   "id": "131",
+   "mood": "fade",
+   "text": "纸角的浅亮慢慢与中央的颜色接近，木面"
+  },
+  {
+   "id": "132",
+   "mood": "fade",
+   "text": "远处的图像仍然叠好。原物留在原来的收"
+  },
+  {
+   "id": "133",
+   "mood": "fade",
+   "text": "可以让那些清楚的名称先远一点。桌上各"
+  },
+  {
+   "id": "134",
+   "mood": "fade",
+   "text": "近处的空白接着较远的浅色，较远的浅色"
+  },
+  {
+   "id": "135",
+   "mood": "fade",
+   "text": "手腕旁的衣料很柔软，手指停得宽松。我"
+  },
+  {
+   "id": "136",
+   "mood": "fade",
+   "text": "脚下平稳，手边空着，靠近肩头的衣料也"
+  },
+  {
+   "id": "137",
+   "mood": "fade",
+   "text": "如果还记得骨面上一点颜色，就把颜色留"
+  },
+  {
+   "id": "138",
+   "mood": "fade",
+   "text": "纸页没有翻动的声音。笔也没有经过纸面"
+  },
+  {
+   "id": "139",
+   "mood": "fade",
+   "text": "那片空白没有必须抵达的尽头。看着它，"
+  },
+  {
+   "id": "140",
+   "mood": "fade",
+   "text": "肩头松着，衣袖垂着，手指自然弯着。近"
+  },
+  {
+   "id": "141",
+   "mood": "fade",
+   "text": "窗边的光渐渐淡了，桌面的暗也柔和下来"
+  },
+  {
+   "id": "142",
+   "mood": "fade",
+   "text": "最后，那张空白纸还在桌上。线段已经停"
+  },
+  {
+   "id": "143",
+   "mood": "fade",
+   "text": "纸旁的小片浅光，与桌里稍深的颜色轻轻"
+  },
+  {
+   "id": "144",
+   "mood": "fade",
+   "text": "让所有细小的线条，慢慢留到更远处。"
+  },
+  {
+   "id": "145",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

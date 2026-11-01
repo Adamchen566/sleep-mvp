@@ -1,0 +1,45 @@
+[
+  {
+    "content_id": "batch50-language-15",
+    "title": "字典里一个字的位置",
+    "kind": "lecture",
+    "field": "language",
+    "field_label": "H 语言文字",
+    "clc": "H",
+    "clc_name": "语言文字",
+    "target_minutes": 15,
+    "script_path": "scripts/H-语言文字/batch50-language-15.txt",
+    "facts_path": "scripts/H-语言文字/batch50-language-15.facts.md",
+    "han_chars": 2772,
+    "estimated_minutes": 14.9,
+    "estimate_note": "按净汉字数除以整体约186汉字/分粗估，不含结构标记；渐弱按制作规范增加停顿，以未来TTS实测为准。",
+    "hook_first_sentence": "纸上那个不会读的林字，先凭左边的木，找到了字典里的一小段路。",
+    "tags": [
+      "字典",
+      "部首检字",
+      "汉字",
+      "字书",
+      "平静"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://zh.wikisource.org/wiki/說文解字/15",
+      "https://www.dpm.org.cn/ancient/mingqing/148562.html",
+      "https://stroke-order.learningweb.moe.edu.tw/searchR.jsp"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创撰写，2026-10-31；检索并实际打开所列来源，依humanizer-zh规范通读；按更新范围仅交付15分钟稿，人工事实核查与试听待进行。",
+    "sha256": "ee68dcaa8b0283a78893dd9d6e40263ebb94c9f37aff8d1836982ece2d74e211",
+    "phase_han_chars": {
+      "入场": 265,
+      "主体": 1819,
+      "渐弱": 688
+    },
+    "fade_han_share": 0.2482,
+    "human_reviewer": null,
+    "human_review_date": null
+  }
+]

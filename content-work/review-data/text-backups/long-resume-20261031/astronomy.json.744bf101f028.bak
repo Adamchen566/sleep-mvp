@@ -1,0 +1,38 @@
+[
+  {
+    "content_id": "batch50-astronomy-15",
+    "title": "月亮换了一半的光",
+    "kind": "lecture",
+    "field": "astronomy",
+    "field_label": "P 天文与地球科学",
+    "clc": "P",
+    "clc_name": "天文与地球科学",
+    "target_minutes": 15,
+    "script_path": "scripts/P-天文地球/batch50-astronomy-15.txt",
+    "facts_path": "scripts/P-天文地球/batch50-astronomy-15.facts.md",
+    "han_chars": 2763,
+    "estimated_minutes": 14.9,
+    "estimate_note": "按正文净汉字数（不含三段结构标记）除以整体186汉字/分粗估；渐弱需较多停顿，最终以TTS生成后的实测和试听为准。",
+    "hook_first_sentence": "窗外的月亮像被轻轻分成两半，一边明亮，另一边融进了夜色。",
+    "tags": [
+      "天文",
+      "月相",
+      "日照",
+      "月亮"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://science.nasa.gov/moon/moon-phases/",
+      "https://aa.usno.navy.mil/faq/moon_phases",
+      "https://science.nasa.gov/moon/eclipses/",
+      "https://www.jpl.nasa.gov/edu/resources/lesson-plan/moon-phases/",
+      "https://science.nasa.gov/moon/moonlight/"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex AI 原创撰写，2026-10-31；已实际检索打开来源，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
+    "sha256": "95180a47278fba94a519ea7c4eb49bba8c9b3fbaea0cc2f45e669690224f138d"
+  }
+]

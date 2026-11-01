@@ -1,0 +1,225 @@
+{
+ "content_id": "batch50-transport-15",
+ "script_sha256": "af41fe0318ef11c9b7e7520267d7a13ed788e88bc327df46c88ed6ef174bbb0f",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "岸上的小旗一直朝同一边飘，湾里的白帆",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，并将使用人工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "我们坐在岸边，面前有一张画着港湾的纸",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "004",
+   "mood": "curious",
+   "text": "顺着风走，比较容易想象。空气遇到帆，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "关键先在帆的形状。张起的帆通常带有弯",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "curious",
+   "text": "这时说帆像机翼，是在比较它与流动空气",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "我们从上方看船模，帆像一片轻轻弯起的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "curious",
+   "text": "如果只看水面上方，到这里便像少了一半",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "对许多有龙骨的帆船来说，水流经过水下",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "这里的龙骨，指我们讨论的船型上伸入水",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "于是，空气对帆的作用与水对船的作用，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "curious",
+   "text": "再从船模侧面看，帆高高张着，龙骨却伸",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "curious",
+   "text": "船模不需要晃得很厉害，我们只看高低的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "想象湾里的小船从眼前经过。帆上有光，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "船向前走，也会遇到阻力。水与空气都参",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "再回到纸上的港湾。假如想去的地方恰好",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "纸上的路径因此有了折线。每一段都与来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "在不同方向之间转换，也就到了转弯。舵",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "所以，借风前进与改变船头朝向，可以分",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "若船头在转换方向时经过迎风的一侧，航",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "curious",
+   "text": "这也回应了开头那面一直朝同一边飘的小",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "curious",
+   "text": "另外，岸边感受到的风，与移动船上感受",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "tender",
+   "text": "这个名字听过便好。它提醒我们，岸上的",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "024",
+   "mood": "letter",
+   "text": "桌上的船模已经把看不见的部分补齐，纸",
+   "pause_after_s": 1.9
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "想象中的白帆小船后来回到停泊处，帆收",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "026",
+   "mood": "tender",
+   "text": "岸边的小旗还在原处，布面轻轻伸开，又",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "027",
+   "mood": "tender",
+   "text": "小船安稳地停着，白色的帆已经收好。船",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "028",
+   "mood": "fade",
+   "text": "我们坐着的位置很平稳。纸放在手边，船"
+  },
+  {
+   "id": "029",
+   "mood": "fade",
+   "text": "船模上那片小帆，安静地留着弯曲的轮廓"
+  },
+  {
+   "id": "030",
+   "mood": "fade",
+   "text": "水面偶尔有很浅的亮纹，靠近船边，又慢"
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "岸边的光渐渐柔和，纸的颜色也柔和。画"
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "从坐处看过去，船头与船尾都静着。水在"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "把目光放宽一些，船身便不必那么清晰。"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "刚才说过的方向，可以不再分辨。前面、"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "手边的纸没有翻动。船模的影子靠在纸旁"
+  },
+  {
+   "id": "036",
+   "mood": "fade",
+   "text": "岸面向远处延伸，到了光较暗的地方，便"
+  },
+  {
+   "id": "037",
+   "mood": "fade",
+   "text": "让这片安稳的水面，慢慢退远。"
+  },
+  {
+   "id": "038",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

@@ -1,9 +1,9 @@
 {
   "finished_fields": 25,
   "short_scripts": 25,
-  "completed_long_scripts": 10,
-  "scripts": 35,
-  "han_chars_total": 174832,
+  "completed_long_scripts": 25,
+  "scripts": 50,
+  "han_chars_total": 339569,
   "missing_fields": [],
   "failed": [],
   "rows": [
@@ -85,10 +85,24 @@
       "issues": []
     },
     {
+      "id": "batch50-language-60",
+      "field": "language",
+      "target_minutes": 60,
+      "han_chars": 10972,
+      "issues": []
+    },
+    {
       "id": "batch50-poetry-15",
       "field": "poetry",
       "target_minutes": 15,
       "han_chars": 2799,
+      "issues": []
+    },
+    {
+      "id": "batch50-poetry-60",
+      "field": "poetry",
+      "target_minutes": 60,
+      "han_chars": 10908,
       "issues": []
     },
     {
@@ -127,10 +141,24 @@
       "issues": []
     },
     {
+      "id": "batch50-scifi-60",
+      "field": "scifi",
+      "target_minutes": 60,
+      "han_chars": 11066,
+      "issues": []
+    },
+    {
       "id": "batch50-healing-15",
       "field": "healing",
       "target_minutes": 15,
       "han_chars": 2807,
+      "issues": []
+    },
+    {
+      "id": "batch50-healing-60",
+      "field": "healing",
+      "target_minutes": 60,
+      "han_chars": 10914,
       "issues": []
     },
     {
@@ -155,10 +183,24 @@
       "issues": []
     },
     {
+      "id": "batch50-history-60",
+      "field": "history",
+      "target_minutes": 60,
+      "han_chars": 10964,
+      "issues": []
+    },
+    {
       "id": "batch50-geography-15",
       "field": "geography",
       "target_minutes": 15,
       "han_chars": 2802,
+      "issues": []
+    },
+    {
+      "id": "batch50-geography-60",
+      "field": "geography",
+      "target_minutes": 60,
+      "han_chars": 11060,
       "issues": []
     },
     {
@@ -169,10 +211,24 @@
       "issues": []
     },
     {
+      "id": "batch50-science-60",
+      "field": "science",
+      "target_minutes": 60,
+      "han_chars": 10942,
+      "issues": []
+    },
+    {
       "id": "batch50-astronomy-15",
       "field": "astronomy",
       "target_minutes": 15,
       "han_chars": 2763,
+      "issues": []
+    },
+    {
+      "id": "batch50-astronomy-60",
+      "field": "astronomy",
+      "target_minutes": 60,
+      "han_chars": 10993,
       "issues": []
     },
     {
@@ -183,10 +239,24 @@
       "issues": []
     },
     {
+      "id": "batch50-biology-60",
+      "field": "biology",
+      "target_minutes": 60,
+      "han_chars": 10933,
+      "issues": []
+    },
+    {
       "id": "batch50-health-15",
       "field": "health",
       "target_minutes": 15,
       "han_chars": 2815,
+      "issues": []
+    },
+    {
+      "id": "batch50-health-60",
+      "field": "health",
+      "target_minutes": 60,
+      "han_chars": 10938,
       "issues": []
     },
     {
@@ -197,10 +267,24 @@
       "issues": []
     },
     {
+      "id": "batch50-agriculture-60",
+      "field": "agriculture",
+      "target_minutes": 60,
+      "han_chars": 10992,
+      "issues": []
+    },
+    {
       "id": "batch50-technology-15",
       "field": "technology",
       "target_minutes": 15,
       "han_chars": 2804,
+      "issues": []
+    },
+    {
+      "id": "batch50-technology-60",
+      "field": "technology",
+      "target_minutes": 60,
+      "han_chars": 11021,
       "issues": []
     },
     {
@@ -211,6 +295,13 @@
       "issues": []
     },
     {
+      "id": "batch50-transport-60",
+      "field": "transport",
+      "target_minutes": 60,
+      "han_chars": 11081,
+      "issues": []
+    },
+    {
       "id": "batch50-aerospace-15-v2",
       "field": "aerospace",
       "target_minutes": 15,
@@ -218,10 +309,24 @@
       "issues": []
     },
     {
+      "id": "batch50-aerospace-60",
+      "field": "aerospace",
+      "target_minutes": 60,
+      "han_chars": 11026,
+      "issues": []
+    },
+    {
       "id": "batch50-journey-15",
       "field": "journey",
       "target_minutes": 15,
       "han_chars": 2765,
+      "issues": []
+    },
+    {
+      "id": "batch50-journey-60",
+      "field": "journey",
+      "target_minutes": 60,
+      "han_chars": 10927,
       "issues": []
     },
     {

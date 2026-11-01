@@ -1,0 +1,761 @@
+{
+ "content_id": "batch50-geography-60",
+ "script_sha256": "63b61735d427032507704081010928b05e95e0669ef027811db64d31a917d607",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "山谷里的细流仍在向前走，眼前却没有刚",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇讲稿由人工智能撰写，并将使用人工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "我们先把目光放在山谷里的小溪。水从石",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "tender",
+   "text": "今晚不必想象自己踏进水中。我们从一幅",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "先留在山谷，看看河水从哪里来。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "河流的来水不只是刚刚落下、立刻从坡上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "想象谷旁的坡面铺着土，下面有颗粒之间",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "curious",
+   "text": "这种形态不容易直接看见，却能慢慢想清",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "地质调查局介绍，重力与压力可以使地下",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "于是开头的细流就有了一种合理的解释。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "地下的路径也并非都一样长。有的水较快",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "curious",
+   "text": "你可以把谷底的细流，与周围坡面一起想",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "若从侧面看坡与谷，地下的示意便更容易",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "图能说明联系，现实调查仍要面对材料本",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "美国国家公园管理局的河流地貌资料，把",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "在两侧流向不同的较高地带，可以有分水",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "curious",
+   "text": "从近处听小溪，注意力容易只留在水声上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "curious",
+   "text": "想象细流向前，遇到另一条较浅的支沟。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "来水多一些，并不意味着我们就能只凭河",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "curious",
+   "text": "河源在地图上常被画成一个起点，理解来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "tender",
+   "text": "谷底的河槽在这段画面中很窄，石边稍低",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "有些来水是持续的，有些与时节和天气关",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "再把地下的画面放回去，细小孔隙中的水",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "这也让开头的疑问到此闭合。没有眼前的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "这一章先停在支沟汇合后的浅水边。土石",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "离开来水的观察，再看看谷中的流水怎样",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "河流不仅有水，也与周围土石相接。国家",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "我们把这段想象山谷的河床看得具体些。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "美国地质调查局的泥沙说明提醒我们，沉",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "narrate",
+   "text": "有些细粒随水悬浮，使水显出柔和的色。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "地质调查局用一个很直观的例子说明沉降",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "curious",
+   "text": "因此，河床不是从上游出发的物质最终唯",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "curious",
+   "text": "这和让一粒沙从河源不停漂到海边的想象",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "narrate",
+   "text": "在石块旁，水面分出细细的纹，绕过以后",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "我们不用为这块石头安排一个立刻被移动",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "narrate",
+   "text": "山谷会影响河道能在多宽的地方展开。两",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "narrate",
+   "text": "河流也参与谷地的塑造。侵蚀把一些物质",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "038",
+   "mood": "curious",
+   "text": "想象岸边露着土石相间的断面。上面的细",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "039",
+   "mood": "narrate",
+   "text": "同样，水的颜色也不直接等于颗粒总量。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "040",
+   "mood": "curious",
+   "text": "资料将水流量与悬浮物浓度分开记录，是",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "041",
+   "mood": "tender",
+   "text": "有时河床露出一小片较平的细粒，有时较",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "042",
+   "mood": "narrate",
+   "text": "河岸与河床之间，也不是没有交换。岸边",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "043",
+   "mood": "tender",
+   "text": "这种调整不必在每一刻都明显。水纹来去",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "044",
+   "mood": "narrate",
+   "text": "这段山谷中的知识已经可以收妥。水有来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "045",
+   "mood": "tender",
+   "text": "让目光留在石边那片浅水上。较大的石停",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "046",
+   "mood": "narrate",
+   "text": "接下来，把画面移到较开阔的谷地，让河",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "047",
+   "mood": "narrate",
+   "text": "这里的河不再被近旁的高坡紧紧夹住。水",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "048",
+   "mood": "narrate",
+   "text": "从上方看，河弯像平面上展开的一段弧。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "049",
+   "mood": "narrate",
+   "text": "水进入弯道以后，与河床和河岸之间的关",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "050",
+   "mood": "curious",
+   "text": "你可以先认出弯的里面与外面，再看眼前",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "051",
+   "mood": "curious",
+   "text": "想象弯内有一片浅滩，沙面向水边平缓地",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "052",
+   "mood": "narrate",
+   "text": "弯外的岸显得较陡，水在岸脚经过。岸上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "053",
+   "mood": "narrate",
+   "text": "这样的配合长期发生，部分曲流便可能向",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "054",
+   "mood": "narrate",
+   "text": "图上画着两条位置稍有区别的弧，表示不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "055",
+   "mood": "narrate",
+   "text": "图旁还可以放上一幅同一范围的地表示意",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "056",
+   "mood": "narrate",
+   "text": "看完曲线，再看两侧较平的地表。河流在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "057",
+   "mood": "curious",
+   "text": "我们在这幅想象里只保留水面平缓的时刻",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "058",
+   "mood": "narrate",
+   "text": "河槽、河漫滩与更宽的谷地，可以在同一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "059",
+   "mood": "narrate",
+   "text": "把图转向侧面，高低关系便比平面上的宽",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "060",
+   "mood": "narrate",
+   "text": "平面图让眼睛跟着河弯走，侧面图则让眼",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "061",
+   "mood": "narrate",
+   "text": "图上还可能留着与现河道不完全相连的弧",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "062",
+   "mood": "tender",
+   "text": "今夜经过的弯道，仍然与上下游连接，河",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "063",
+   "mood": "narrate",
+   "text": "工作人员在想象中的观察桌上，把平面图",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "064",
+   "mood": "narrate",
+   "text": "这一段平原观察，到图纸收好就可以结束",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "065",
+   "mood": "narrate",
+   "text": "再把目光向下游送去，来到河水与海水相",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "066",
+   "mood": "narrate",
+   "text": "河口不一定只是地图上一个细小的终点。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "067",
+   "mood": "curious",
+   "text": "海洋资料常用河口湾来描述一类海陆过渡",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "068",
+   "mood": "narrate",
+   "text": "想象眼前的水面比谷中开阔，岸边的线向",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "069",
+   "mood": "narrate",
+   "text": "河水带着上游与沿途的来水进入这里，海",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "070",
+   "mood": "narrate",
+   "text": "潮汐说的是海水面规律性的升降，真实地",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "071",
+   "mood": "tender",
+   "text": "河口里的盐度也会变化。盐度是用来描述",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "072",
+   "mood": "narrate",
+   "text": "因此，水面的一种颜色，不能直接当成盐",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "073",
+   "mood": "narrate",
+   "text": "海水通常比淡水密度大。在一些条件下，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "074",
+   "mood": "curious",
+   "text": "可以想象观察桌上有一张剖面示意。纸上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "075",
+   "mood": "narrate",
+   "text": "水流的交换，也会影响泥沙的搬运与停留",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "076",
+   "mood": "curious",
+   "text": "这让前面山谷与平原里的知识，重新接到",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "077",
+   "mood": "narrate",
+   "text": "河口的形状与它怎样形成、怎样交换水，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "078",
+   "mood": "narrate",
+   "text": "从较高的示意视角望过去，河道接着开阔",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "079",
+   "mood": "narrate",
+   "text": "我们走过的这条想象河流，已经有明确的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "080",
+   "mood": "narrate",
+   "text": "河口的调查图，有时会用线连接盐度相同",
+   "pause_after_s": 0.7
+  },
+  {
+   "id": "081",
+   "mood": "narrate",
+   "text": "我们知道图线的来处，就能在看到一张简",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "082",
+   "mood": "narrate",
+   "text": "同样一处河口，若来水与风等条件变化，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "083",
+   "mood": "narrate",
+   "text": "地下水也可能在合适地方向海边出流，并",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "084",
+   "mood": "narrate",
+   "text": "在最后这处画面里，岸上有一小段木栈道",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "085",
+   "mood": "narrate",
+   "text": "河口这一章先在栏边收住。盐度与混合的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "086",
+   "mood": "narrate",
+   "text": "最后坐到木凳上，把沿途几幅图轻轻收起",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "087",
+   "mood": "narrate",
+   "text": "观察桌就在坐处旁边，桌面放着山谷、平",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "088",
+   "mood": "tender",
+   "text": "第一幅保留石边的细流与两侧山坡。没有",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "089",
+   "mood": "narrate",
+   "text": "另一幅是河床与颗粒。水在继续经过，一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "090",
+   "mood": "narrate",
+   "text": "平原的图放在旁边，曲线向两侧展开。侵",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "091",
+   "mood": "narrate",
+   "text": "河口图留在最外侧，颜色较淡，边缘接着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "092",
+   "mood": "narrate",
+   "text": "工作人员把纸页收进夹板，较大的图在下",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "093",
+   "mood": "tender",
+   "text": "你坐在木凳上，手掌安放在膝边，衣袖自",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "094",
+   "mood": "curious",
+   "text": "水声比山谷里显得开阔一些，远处的线却",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "095",
+   "mood": "narrate",
+   "text": "桌角的小石仍带着浅浅的纹，夹板里最上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "096",
+   "mood": "curious",
+   "text": "长凳承着身体，夹板安稳地放在桌边，纸",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "097",
+   "mood": "tender",
+   "text": "木凳的表面温和，靠近手边的纹理细一些",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "098",
+   "mood": "tender",
+   "text": "栏杆在前方，木色比水面深些。上沿接住",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "099",
+   "mood": "fade",
+   "text": "夹板合着，放在观察桌的一侧。纸页收在"
+  },
+  {
+   "id": "100",
+   "mood": "fade",
+   "text": "那块小石在桌角，颜色浅淡，圆润的边缘"
+  },
+  {
+   "id": "101",
+   "mood": "fade",
+   "text": "水面上的亮缓缓伸开，靠近岸边时浅一些"
+  },
+  {
+   "id": "102",
+   "mood": "fade",
+   "text": "栈道上的木纹从坐处向外延伸。近处看得"
+  },
+  {
+   "id": "103",
+   "mood": "fade",
+   "text": "坐在这里，身体与桌边留着从容的距离，"
+  },
+  {
+   "id": "104",
+   "mood": "fade",
+   "text": "膝旁的衣料略有厚薄，折起的地方颜色稍"
+  },
+  {
+   "id": "105",
+   "mood": "fade",
+   "text": "近岸的芦苇停在稍远的地方，细长的影子"
+  },
+  {
+   "id": "106",
+   "mood": "fade",
+   "text": "风从空着的桌面经过，没有翻开新的纸。"
+  },
+  {
+   "id": "107",
+   "mood": "fade",
+   "text": "小石旁有一片浅色木面，恰好让光平平地"
+  },
+  {
+   "id": "108",
+   "mood": "fade",
+   "text": "可以把目光放到栏杆与水面之间。那里没"
+  },
+  {
+   "id": "109",
+   "mood": "fade",
+   "text": "凳面平平地承着身体，手臂自然地挨着衣"
+  },
+  {
+   "id": "110",
+   "mood": "fade",
+   "text": "膝旁的衣摆轻轻垂着，一点厚些的褶藏在"
+  },
+  {
+   "id": "111",
+   "mood": "fade",
+   "text": "桌角那点浅色，可以只成为一小片颜色。"
+  },
+  {
+   "id": "112",
+   "mood": "fade",
+   "text": "手腕靠近膝旁，掌心与衣料轻轻相接，指"
+  },
+  {
+   "id": "113",
+   "mood": "fade",
+   "text": "水声在栏杆外面铺着，近处有一点，远处"
+  },
+  {
+   "id": "114",
+   "mood": "fade",
+   "text": "你可以低些目光，看看脚下平整的木面。"
+  },
+  {
+   "id": "115",
+   "mood": "fade",
+   "text": "衣袖在肘边留下一点松松的褶，手掌平放"
+  },
+  {
+   "id": "116",
+   "mood": "fade",
+   "text": "岸边的影渐渐与浅色地面连起来，疏密不"
+  },
+  {
+   "id": "117",
+   "mood": "fade",
+   "text": "远一些的水色，已经和岸边的暗轻轻接在"
+  },
+  {
+   "id": "118",
+   "mood": "fade",
+   "text": "夹板下方有浅浅的暗，桌面在它旁边露出"
+  },
+  {
+   "id": "119",
+   "mood": "fade",
+   "text": "栏杆的上沿平缓地伸向一旁，光留在其中"
+  },
+  {
+   "id": "120",
+   "mood": "fade",
+   "text": "若还能想起开始时石边的一点水声，就让"
+  },
+  {
+   "id": "121",
+   "mood": "fade",
+   "text": "木凳旁的空处没有添东西，脚下的木面也"
+  },
+  {
+   "id": "122",
+   "mood": "fade",
+   "text": "凳边留着一点浅影，随着木面延伸到身体"
+  },
+  {
+   "id": "123",
+   "mood": "fade",
+   "text": "那块小石与收好的夹板，留在浅浅的光中"
+  },
+  {
+   "id": "124",
+   "mood": "fade",
+   "text": "风经过衣袖，轻轻地，不带起新的动作。"
+  },
+  {
+   "id": "125",
+   "mood": "fade",
+   "text": "远岸的线渐渐退成一段深浅，和上方的颜"
+  },
+  {
+   "id": "126",
+   "mood": "fade",
+   "text": "夹板里的纸边也可以不再看见。它已经安"
+  },
+  {
+   "id": "127",
+   "mood": "fade",
+   "text": "目光可以收回到衣袖，也可以只停在桌旁"
+  },
+  {
+   "id": "128",
+   "mood": "fade",
+   "text": "让木纹渐渐变淡，让栏边的影也渐渐变淡"
+  },
+  {
+   "id": "129",
+   "mood": "fade",
+   "text": "坐景的远处已经只剩柔和的颜色，近处的"
+  },
+  {
+   "id": "130",
+   "mood": "fade",
+   "text": "最后只留下水边温和的亮，合着的夹板，"
+  },
+  {
+   "id": "131",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

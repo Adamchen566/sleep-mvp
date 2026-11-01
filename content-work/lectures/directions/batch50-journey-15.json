@@ -1,0 +1,233 @@
+{
+ "content_id": "batch50-journey-15",
+ "script_sha256": "d06f89eec9f455325290679360c5cd4295219db330b2571acb9f55bcd205fd2e",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "闭馆后的博物馆里，展柜中的小船都停好",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这篇内容由人工智能撰写，并将使用合成",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "你是今晚预约慢游的最后一位客人。接待",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "门厅的石地面有些浅浅的纹路，光从顶上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "接待员递来一张折好的导览纸。上面没有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "长廊比门厅窄一些。靠墙放着长凳，凳脚",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "最先遇见的是一只木头小船。它停在浅色",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "curious",
+   "text": "小船旁边放着一把木桨。桨叶很宽，柄却",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "庭院的门还开着一道宽缝。门外的光比较",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "途中还有一个低低的展台，摆着几只素色",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "你在展台前停了停，手中的导览纸垂在身",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "reveal",
+   "text": "再往前，墙边挂着一块织物。没有展开得",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "013",
+   "mood": "tender",
+   "text": "墙角的长凳刚好空着，你坐下来，将略微",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "展柜、长凳和挂着织物的墙，都在你身后",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "跨过平缓的门槛，院子就在眼前。中间有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "narrate",
+   "text": "你沿着小路走到长凳旁，水里的窗影也换",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "curious",
+   "text": "开头还在移动的，就是它。展柜里的木船",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "庭院的工作人员正在收一把软刷。他把刷",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "这段话说完，他便把布袋合上，留在不远",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "tender",
+   "text": "池旁有一张带靠背的长凳。你坐在一端，",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "021",
+   "mood": "curious",
+   "text": "从坐着的地方望过去，长廊的门框正好圈",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "reveal",
+   "text": "纸船靠近了池沿，速度越来越轻。它没有",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "023",
+   "mood": "tender",
+   "text": "干布的边角向外折着，没有压到船沿。工",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "今晚那段很短的航行，就这样结束了。工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "reveal",
+   "text": "起身时，你把导览纸沿着原来的折痕合好",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "026",
+   "mood": "tender",
+   "text": "从这个方向看，织物的折角先出现，素色",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "027",
+   "mood": "reveal",
+   "text": "接待员还在柜台后面。他取出空白封套，",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "窗边的等候椅宽而柔软，接待员已经确认",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "029",
+   "mood": "tender",
+   "text": "窗外的灯隔着玻璃，变成柔和的光。它落",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "030",
+   "mood": "tender",
+   "text": "门厅的远处安静着。柜台边有轻轻合拢的",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "如果还记得长廊里的小船，可以让它停在"
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "椅背托着后背，软垫托着身体。肩头可以"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "玻璃上的倒影变得很淡。近些的轮廓还有"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "长廊的方向还留着浅光，地面的纹路向远"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "你坐得安稳，衣袖垂得安稳。椅子旁边有"
+  },
+  {
+   "id": "036",
+   "mood": "fade",
+   "text": "先前的水纹也可以淡下去。只留一片平缓"
+  },
+  {
+   "id": "037",
+   "mood": "fade",
+   "text": "身旁的包轻轻靠着软垫，封套在里面，纸"
+  },
+  {
+   "id": "038",
+   "mood": "fade",
+   "text": "让窗边的颜色模糊些，让长廊退远些。所"
+  },
+  {
+   "id": "039",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

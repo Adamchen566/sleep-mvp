@@ -33,5 +33,53 @@
     "ai_disclosure_in_text": true,
     "generation": "Codex AI 原创撰写，2026-10-31；已检索并实际打开来源，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
     "sha256": "df18025a5b85fcc5fb31632a89cb2570f75314a734c0e81f0e84d710d94bf3b8"
+  },
+  {
+    "kind": "lecture",
+    "field": "biology",
+    "field_label": "Q 生物科学",
+    "clc": "Q",
+    "clc_name": "生物科学",
+    "stimulation": 1,
+    "content_id": "batch50-biology-60",
+    "title": "树下的一年：叶、花与种子",
+    "target_minutes": 60,
+    "script_path": "scripts/Q-生物/batch50-biology-60.txt",
+    "facts_path": "scripts/Q-生物/batch50-biology-60.facts.md",
+    "han_chars": 10933,
+    "estimated_minutes": 58.78,
+    "estimate_note": "净汉字排除结构标记，按整体186汉字/分钟粗估；渐弱增加自然停顿，实际总时长待配音验证。",
+    "hook_first_sentence": "那片旋转着落下的小翅膀，其实是一枚把种子包在里面的果实。",
+    "tags": [
+      "Q 生物科学",
+      "60分钟",
+      "长篇"
+    ],
+    "source_urls": [
+      "https://arboretum.harvard.edu/arnoldia-stories/bud-morphology/",
+      "https://arboretum.harvard.edu/arnoldia-stories/model-maples/",
+      "https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprd3817419.pdf",
+      "https://www.kew.org/read-and-watch/plant-seed-dispersal-animal-poo",
+      "https://arboretum.harvard.edu/stories/samaras-in-the-sun/",
+      "https://www.fs.usda.gov/wildflowers/pollinators/documents/simpletruthbrochure.pdf"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创或续写，2026-10-31；按Humanizer-zh完成作者自检；主代理核对结构、净汉字、旁稿与哈希，人工事实或编辑审阅及试听待进行。",
+    "sha256": "3191b38aee264c98983a34c45d8391b1549e66eeff50c0aec82af9544bbdf58b",
+    "phase_han_chars": {
+      "入场": 210,
+      "主体": 7916,
+      "渐弱": 2807
+    },
+    "fade_han_share": 0.2567,
+    "human_reviewer": null,
+    "human_review_date": null,
+    "language": "zh-CN",
+    "series": "睡前讲堂",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "batch": "batch-20261030-50"
   }
 ]

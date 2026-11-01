@@ -209,6 +209,12 @@
    "why": "丝路历史，长者讲述"
   },
   {
+   "script": "lectures/scripts/Z-特色/慢旅行/batch50-journey-15.txt",
+   "han": 2771,
+   "voices": "甜妹音",
+   "why": "闭馆后的博物馆慢旅行，亲切"
+  },
+  {
    "script": "lectures/scripts/J-艺术/batch50-art-15.txt",
    "han": 2775,
    "voices": "甜妹音",
@@ -227,6 +233,12 @@
    "why": "夜间值守播报，像电台男主播"
   },
   {
+   "script": "lectures/scripts/U-交通/batch50-transport-15.txt",
+   "han": 2796,
+   "voices": "青年音",
+   "why": "帆船原理，清爽的讲述"
+  },
+  {
    "script": "lectures/scripts/K-历史/batch50-history-15.txt",
    "han": 2802,
    "voices": "老教授音",
@@ -243,6 +255,12 @@
    "han": 2803,
    "voices": "甜妹音",
    "why": "树和春天，轻柔"
+  },
+  {
+   "script": "lectures/scripts/V-航空航天/batch50-aerospace-15-v2.txt",
+   "han": 2804,
+   "voices": "青年音",
+   "why": "滑翔机和风，清爽的讲述"
   },
   {
    "script": "lectures/scripts/F-经济/batch50-economy-15.txt",
@@ -267,6 +285,12 @@
    "han": 2808,
    "voices": "青年音",
    "why": "河流地理，清爽的讲述"
+  },
+  {
+   "script": "lectures/scripts/T-工业技术/batch50-technology-15.txt",
+   "han": 2810,
+   "voices": "青年音",
+   "why": "造纸工艺，清爽的讲述"
   },
   {
    "script": "lectures/scripts/G-文化教育/batch50-culture-15.txt",
@@ -342,11 +366,47 @@
    "style": "calm"
   },
   {
+   "script": "lectures/scripts/I-文学/诗文/batch50-poetry-60.txt",
+   "han": 10914,
+   "voices": "老奶奶音",
+   "why": "宋词慢读，老人家念词有味道"
+  },
+  {
+   "script": "lectures/scripts/I-文学/治愈/batch50-healing-60.txt",
+   "han": 10920,
+   "voices": "老奶奶音",
+   "why": "修钟人的四季，奶奶讲最暖"
+  },
+  {
+   "script": "lectures/scripts/Z-特色/慢旅行/batch50-journey-60.txt",
+   "han": 10933,
+   "voices": "甜妹音",
+   "why": "江南古镇慢旅行，亲切"
+  },
+  {
+   "script": "lectures/scripts/Q-生物/batch50-biology-60.txt",
+   "han": 10939,
+   "voices": "甜妹音",
+   "why": "树下的一年，轻柔"
+  },
+  {
    "script": "lectures/scripts/I-文学/悬疑/batch50-mystery-60.txt",
    "han": 10943,
    "voices": "御姐音",
    "why": "悬疑",
    "tense": true
+  },
+  {
+   "script": "lectures/scripts/R-医药卫生/batch50-health-60.txt",
+   "han": 10944,
+   "voices": "御姐音",
+   "why": "睡眠实验室，成熟可靠"
+  },
+  {
+   "script": "lectures/scripts/N-数理/batch50-science-60.txt",
+   "han": 10948,
+   "voices": "青年音",
+   "why": "光影与水的实验，清爽的讲述"
   },
   {
    "script": "lectures/scripts/Z-特色/夜间播报/batch50-bulletin-60.txt",
@@ -355,16 +415,40 @@
    "why": "夜间值守播报，像电台男主播"
   },
   {
+   "script": "lectures/scripts/K-历史/batch50-history-60.txt",
+   "han": 10970,
+   "voices": "老教授音",
+   "why": "宋代市井，长者讲述"
+  },
+  {
    "script": "lectures/scripts/B-哲学宗教/batch50-philosophy-60.txt",
    "han": 10977,
    "voices": "老教授音",
    "why": "哲学，长者闲谈"
   },
   {
+   "script": "lectures/scripts/H-语言文字/batch50-language-60.txt",
+   "han": 10978,
+   "voices": "老教授音",
+   "why": "字形演变，老学者讲最贴"
+  },
+  {
    "script": "lectures/scripts/J-艺术/batch50-art-60.txt",
    "han": 10989,
    "voices": "甜妹音",
    "why": "山水长卷，柔和"
+  },
+  {
+   "script": "lectures/scripts/S-农业/batch50-agriculture-60.txt",
+   "han": 10998,
+   "voices": "老教授音",
+   "why": "四季农事，长者讲述"
+  },
+  {
+   "script": "lectures/scripts/P-天文地球/batch50-astronomy-60.txt",
+   "han": 10999,
+   "voices": "甜妹音",
+   "why": "太阳系慢旅行，轻柔"
   },
   {
    "script": "lectures/scripts/G-文化教育/batch50-culture-60.txt",
@@ -392,10 +476,40 @@
    "tense": true
   },
   {
+   "script": "lectures/scripts/T-工业技术/batch50-technology-60.txt",
+   "han": 11027,
+   "voices": "青年音",
+   "why": "瓷器工艺，清爽的讲述"
+  },
+  {
    "script": "lectures/scripts/F-经济/batch50-economy-60.txt",
    "han": 11029,
    "voices": "御姐音",
    "why": "经济史"
+  },
+  {
+   "script": "lectures/scripts/V-航空航天/batch50-aerospace-60.txt",
+   "han": 11032,
+   "voices": "青年音",
+   "why": "飞行过程慢讲，清爽的讲述"
+  },
+  {
+   "script": "lectures/scripts/K9-地理/batch50-geography-60.txt",
+   "han": 11066,
+   "voices": "青年音",
+   "why": "山谷到河口，清爽的讲述"
+  },
+  {
+   "script": "lectures/scripts/I-文学/科幻/batch50-scifi-60.txt",
+   "han": 11072,
+   "voices": "甜妹音",
+   "why": "森林机器人，轻盈的科幻想象"
+  },
+  {
+   "script": "lectures/scripts/U-交通/batch50-transport-60.txt",
+   "han": 11087,
+   "voices": "青年音",
+   "why": "铁路和老车站，清爽的讲述"
   }
  ]
 }

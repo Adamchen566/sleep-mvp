@@ -43,5 +43,53 @@
     "fade_han_share": 0.2529,
     "human_reviewer": null,
     "human_review_date": null
+  },
+  {
+    "kind": "lecture",
+    "field": "technology",
+    "field_label": "T 工业技术",
+    "clc": "T",
+    "clc_name": "工业技术",
+    "stimulation": 1,
+    "content_id": "batch50-technology-60",
+    "title": "泥土、火与釉：瓷器的一段旅程",
+    "target_minutes": 60,
+    "script_path": "scripts/T-工业技术/batch50-technology-60.txt",
+    "facts_path": "scripts/T-工业技术/batch50-technology-60.facts.md",
+    "han_chars": 11021,
+    "estimated_minutes": 59.25,
+    "estimate_note": "净汉字排除结构标记，按整体186汉字/分钟粗估；渐弱增加自然停顿，实际总时长待配音验证。",
+    "hook_first_sentence": "白瓷碗的内外都亮着柔和的釉光，翻过来，碗底却留了一圈没有釉的地方。",
+    "tags": [
+      "T 工业技术",
+      "60分钟",
+      "长篇"
+    ],
+    "source_urls": [
+      "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/videos/porcelain/",
+      "https://www.moco.or.jp/en/intro/guidance/",
+      "https://www.vam.ac.uk/articles/richard-batterham-methods-of-making",
+      "https://holst-porcelain.com/porcelain-guide/characteristics/foot-rings/",
+      "https://www.vam.ac.uk/articles/ceramics-a-risky-business",
+      "https://vanda-production-assets.s3.amazonaws.com/2024/10/31/11/58/25/fb19e2f2-d253-41da-bf11-6d051089ff7d/V%26A-ExploringCeramics_A4.pdf"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创或续写，2026-10-31；按Humanizer-zh完成作者自检；主代理核对结构、净汉字、旁稿与哈希，人工事实或编辑审阅及试听待进行。",
+    "sha256": "378be98578fff260f4df604136cfd0743d0f62e0af1a418ee01fbc807e2cfd46",
+    "phase_han_chars": {
+      "入场": 401,
+      "主体": 7785,
+      "渐弱": 2835
+    },
+    "fade_han_share": 0.2572,
+    "human_reviewer": null,
+    "human_review_date": null,
+    "language": "zh-CN",
+    "series": "睡前讲堂",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "batch": "batch-20261030-50"
   }
 ]

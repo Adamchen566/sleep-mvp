@@ -1,0 +1,903 @@
+{
+ "content_id": "batch50-journey-60",
+ "script_sha256": "3d989385233bd922c583d8c902eb625b4cbbba9d320a72d45a1d3a44e9445ed2",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "桥栏上的灯还没有亮，河边那扇半开的窗",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本篇由人工智能撰写，并将使用人工智能",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "curious",
+   "text": "现在，你住在临河小院的一间客房。窗外",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "白天，你在巷里的布铺挑过一小块素布，",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "出门以前，你在小院的回廊里，先坐了一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "院中的树不高，枝叶从回廊外侧伸过来，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "桌上只有那只空布袋。你将袋底抚平，看",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "tender",
+   "text": "客房里靠窗有张木椅，椅面平缓，脚边铺",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "院主人阿棠正在回廊另一端收杯子。她看",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "开头水面上的那片光，于是很快有了来处",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "你回头再看，那点暖色并不需要完整地照",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "tender",
+   "text": "阿棠将擦净的杯收进盘，顺手挪开门内的",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "回廊通向院门，中间经过一小片铺石的空",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "reveal",
+   "text": "走到门边，你才发现木门下方有段被手摸",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "015",
+   "mood": "narrate",
+   "text": "门外不是立刻靠着水，先有一小段石巷。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "curious",
+   "text": "转到临河的路上，风便比院内稍明显。外",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "curious",
+   "text": "你认得对岸那扇半开的窗。窗内的光落在",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "桥在前面，石路从一旁接上去。你并没有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "curious",
+   "text": "从这里望小院，门框已经只剩较小的一片",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "有位提空篮的人沿路经过，步子很慢，篮",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "坐了一会儿，你把手掌放到椅面，借着熟",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "接下来，你沿着临河的铺面，走向那扇先",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "curious",
+   "text": "布铺的门朝着石巷，窗却开在河边。你从",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "店主沈姨抬头认出你，将手中的线放回浅",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "reveal",
+   "text": "你原本想做成很方正的一块，白天比过以",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "026",
+   "mood": "narrate",
+   "text": "你伸出手，从已经收好的边轻轻摸过。折",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "027",
+   "mood": "narrate",
+   "text": "桌面上还留着同一块布裁下的窄条。她原",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "你没有请她现在重新做一件复杂的东西，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "narrate",
+   "text": "铺里靠墙有张坐得稳的木凳。沈姨请你坐",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "030",
+   "mood": "reveal",
+   "text": "原来在客房里见到的那一小片暖色，现在",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "沈姨取来素净的薄纸，先在桌面上铺开，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "narrate",
+   "text": "你把空布袋放到腿上，将袋口撑开，让她",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "033",
+   "mood": "curious",
+   "text": "沈姨把那截尾端朝里收一些，免得提袋时",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "narrate",
+   "text": "她另外递给你一片试过折角的余纸，让你",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "你们说起白天选布时，曾将深色与浅色并",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "narrate",
+   "text": "靠墙的布卷也在光下分出深浅。有一卷露",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "narrate",
+   "text": "她将用完的纸样叠好，再把长桌靠窗的一",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "038",
+   "mood": "narrate",
+   "text": "你在凳上又坐了片刻，布袋放在膝旁。窗",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "039",
+   "mood": "reveal",
+   "text": "沈姨把线盘收进抽屉，合上盖着余布的小",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "040",
+   "mood": "narrate",
+   "text": "走出铺门以前，你又朝窗边看了一眼。灯",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "041",
+   "mood": "narrate",
+   "text": "石巷里的天色比刚进门时柔和。你让布袋",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "042",
+   "mood": "narrate",
+   "text": "走到石桥之前，你先在桥旁的树下，停留",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "043",
+   "mood": "reveal",
+   "text": "树根旁留着一片铺得平缓的石地，边上有",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "044",
+   "mood": "narrate",
+   "text": "从这个位置望过去，桥只露出一侧的弧。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "045",
+   "mood": "narrate",
+   "text": "你不用跟着他们的步子选择方向。桥在那",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "046",
+   "mood": "narrate",
+   "text": "水从桥影下面经过，颜色比敞开处深一些",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "047",
+   "mood": "narrate",
+   "text": "有人从对岸将竹帘卷起，店内的亮便多露",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "048",
+   "mood": "tender",
+   "text": "你身旁的树叶轻轻擦过，声音在高处。椅",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "049",
+   "mood": "narrate",
+   "text": "等你愿意起身时，桥栏上的灯已经亮了。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "050",
+   "mood": "tender",
+   "text": "你把布袋提回手里，沿着桥上的平缓通道",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "051",
+   "mood": "narrate",
+   "text": "走到能望见两边河面的地方，视线便开了",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "052",
+   "mood": "tender",
+   "text": "布铺的窗从桥上望去，已经缩成小小的一",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "053",
+   "mood": "narrate",
+   "text": "有位提着折叠凳的人从另一端走来，步子",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "054",
+   "mood": "narrate",
+   "text": "桥的另一端有家正收门帘的小店，门内放",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "055",
+   "mood": "narrate",
+   "text": "过桥以后，你沿岸边走回能够看见桥弧的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "056",
+   "mood": "narrate",
+   "text": "你把手从提带上稍稍放松，换成较省力的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "057",
+   "mood": "narrate",
+   "text": "桥旁有一小段向内收的屋檐，下面的长凳",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "058",
+   "mood": "narrate",
+   "text": "石桥与小巷之间的来往渐渐少了。远处有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "059",
+   "mood": "narrate",
+   "text": "布袋里的纸很轻，随着坐下时的动作，曾",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "060",
+   "mood": "narrate",
+   "text": "桥边这段停留到这里已经完整。你从一侧",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "061",
+   "mood": "narrate",
+   "text": "你到书铺门边时，先把脚步留在檐下，低",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "062",
+   "mood": "narrate",
+   "text": "书架不高，最上层朝外放着几幅封面，中",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "063",
+   "mood": "tender",
+   "text": "铺主人小乔从里面抬头，见你手里拿着画",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "064",
+   "mood": "narrate",
+   "text": "画册很薄，打开时，纸页自然停在中间。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "065",
+   "mood": "narrate",
+   "text": "你没有急着翻到后面，先看那扇窗朝哪里",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "066",
+   "mood": "tender",
+   "text": "小乔把手里的纸盒盖好，没有凑过来逐幅",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "067",
+   "mood": "curious",
+   "text": "下一幅画的颜色稍暖，画的是桥边的石路",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "068",
+   "mood": "narrate",
+   "text": "你把手指移到页边，托住纸角再翻。后面",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "069",
+   "mood": "narrate",
+   "text": "有一页稍稍卷起，你用掌面很轻地扶住外",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "070",
+   "mood": "narrate",
+   "text": "画册看过一小半，你合上封面，将它放回",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "071",
+   "mood": "tender",
+   "text": "小乔问你喜欢哪一幅。你想了想，说喜欢",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "072",
+   "mood": "narrate",
+   "text": "折页的一面留着石路与空椅，另一面是半",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "073",
+   "mood": "narrate",
+   "text": "你没有在桌上将它来回折很多次，只顺着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "074",
+   "mood": "curious",
+   "text": "样纸背面留着很浅的灰纹，你原以为也是",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "075",
+   "mood": "tender",
+   "text": "你把样纸还给她，让完整的那张留在桌前",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "076",
+   "mood": "narrate",
+   "text": "桌边另有淡米色的纸套，可以护住折页。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "077",
+   "mood": "narrate",
+   "text": "小乔将纸套上方收平，用一片窄纸轻轻压",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "078",
+   "mood": "tender",
+   "text": "拿起布袋试过，纸套的角没有向外顶。你",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "079",
+   "mood": "narrate",
+   "text": "你起身将刚才的画册送回木架。小乔伸手",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "080",
+   "mood": "narrate",
+   "text": "门边有片朝外的布帘，白天用来挡较亮的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "081",
+   "mood": "tender",
+   "text": "小乔说自己准备把门外的空木箱收进来。",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "082",
+   "mood": "narrate",
+   "text": "你本想再替她拿起另一个小盒，她说已经",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "083",
+   "mood": "narrate",
+   "text": "临走时，你向小乔道谢，又看了一眼淡青",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "084",
+   "mood": "narrate",
+   "text": "走出门檐，鞋底的声音先落在巷里，再沿",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "085",
+   "mood": "narrate",
+   "text": "经过巷口时，河边的风轻轻碰到外套。你",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "086",
+   "mood": "reveal",
+   "text": "书铺这一段到这里结束。小乔留在她收好",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "087",
+   "mood": "tender",
+   "text": "回程不必另找一条新路，你只是让熟悉的",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "088",
+   "mood": "narrate",
+   "text": "桥头的灯比天色明亮些，桥下的影也比来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "089",
+   "mood": "curious",
+   "text": "过桥时，你先看着眼前石面的宽处，走到",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "090",
+   "mood": "narrate",
+   "text": "她没有把整片光一下遮住，屋内的亮仍留",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "091",
+   "mood": "tender",
+   "text": "沈姨看见你，隔着窗轻轻点头。你抬起手",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "092",
+   "mood": "reveal",
+   "text": "你继续沿岸往小院走。树下那条长椅有人",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "093",
+   "mood": "narrate",
+   "text": "院门已经近了，门内透着比石巷更暖的颜",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "094",
+   "mood": "narrate",
+   "text": "阿棠正在廊下叠干净的桌布。她见你回来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "095",
+   "mood": "narrate",
+   "text": "你把布袋放到回廊的木椅上，没有立刻往",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "096",
+   "mood": "narrate",
+   "text": "院里没有刚才店铺临街的声响。偶尔听见",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "097",
+   "mood": "narrate",
+   "text": "你将布袋打开，取出包好的素布。窄系带",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "098",
+   "mood": "narrate",
+   "text": "阿棠擦净手，坐到木椅另一端看。她喜欢",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "099",
+   "mood": "narrate",
+   "text": "你告诉她，系带是裁下的窄条做的，原先",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "100",
+   "mood": "reveal",
+   "text": "折页仍在纸套里，你接着把它取出来。开",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "101",
+   "mood": "tender",
+   "text": "纸张自己站得稳，不需要用杯子压住。窗",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "102",
+   "mood": "narrate",
+   "text": "这张折页没有要求你把刚才的路重新画出",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "103",
+   "mood": "reveal",
+   "text": "阿棠把杯子移回原来的垫布上，桌面便显",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "104",
+   "mood": "reveal",
+   "text": "你将那片垫在袋底的余纸取出来，先顺着",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "105",
+   "mood": "narrate",
+   "text": "阿棠替你扶过桌边的布袋，让你能用双手",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "106",
+   "mood": "tender",
+   "text": "温水喝过，你将素布重新折好，系带松松",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "107",
+   "mood": "narrate",
+   "text": "你把杯子放回廊下的盘，向阿棠道了晚安",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "108",
+   "mood": "reveal",
+   "text": "薄外套从肩上取下，你先抚平袖口，再搭",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "109",
+   "mood": "curious",
+   "text": "你将折页从回廊带到房间，照着刚才试过",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "110",
+   "mood": "narrate",
+   "text": "坐下以前，你还在椅边试着看过纸面的位",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "111",
+   "mood": "narrate",
+   "text": "薄纸没有因此被压住，折痕也仍旧松软。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "112",
+   "mood": "tender",
+   "text": "真正的窗外，石桥已经安静下来。桥栏上",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "113",
+   "mood": "narrate",
+   "text": "最后，你在窗旁木椅上坐下，将原先铺好",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "114",
+   "mood": "tender",
+   "text": "木椅的靠背就在肩后，软垫平平地托着身",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "115",
+   "mood": "tender",
+   "text": "窗边的小画立着，纸面在中间留出柔软的",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "116",
+   "mood": "fade",
+   "text": "薄外套搭在椅背另一侧，袖口向下垂着。"
+  },
+  {
+   "id": "117",
+   "mood": "fade",
+   "text": "空布袋已经收好，提带不再挂在手腕。手"
+  },
+  {
+   "id": "118",
+   "mood": "fade",
+   "text": "柜里的素布折得平整，窄系带留在外侧，"
+  },
+  {
+   "id": "119",
+   "mood": "fade",
+   "text": "纸套平平留在收好的袋旁，余纸也在里面"
+  },
+  {
+   "id": "120",
+   "mood": "fade",
+   "text": "窗外的桥灯还亮着，隔着这段距离，只剩"
+  },
+  {
+   "id": "121",
+   "mood": "fade",
+   "text": "布铺收窄的窗，留着比桥灯更低的一点暖"
+  },
+  {
+   "id": "122",
+   "mood": "fade",
+   "text": "靠背承着肩头，手掌承着自己很轻的重量"
+  },
+  {
+   "id": "123",
+   "mood": "fade",
+   "text": "小画的纸边在灯下显得浅，向后转去的地"
+  },
+  {
+   "id": "124",
+   "mood": "fade",
+   "text": "真正的窗框比画里的窗深，木面上留着平"
+  },
+  {
+   "id": "125",
+   "mood": "fade",
+   "text": "外套袖口离地面还有宽松的距离，没有谁"
+  },
+  {
+   "id": "126",
+   "mood": "fade",
+   "text": "桌面近处留着光，小画后面留着影。明暗"
+  },
+  {
+   "id": "127",
+   "mood": "fade",
+   "text": "脚掌落在干净的地面，鞋边没有散开的纸"
+  },
+  {
+   "id": "128",
+   "mood": "fade",
+   "text": "河面离窗很远，声音到了屋内便很淡。有"
+  },
+  {
+   "id": "129",
+   "mood": "fade",
+   "text": "纸上的空椅没有人坐，房间里的木椅却稳"
+  },
+  {
+   "id": "130",
+   "mood": "fade",
+   "text": "柜门的边朝着屋内，里面的布不再需要取"
+  },
+  {
+   "id": "131",
+   "mood": "fade",
+   "text": "灯下的木纹从近处缓缓伸远，经过小画底"
+  },
+  {
+   "id": "132",
+   "mood": "fade",
+   "text": "回廊里的声音轻了，门也已经安稳合好。"
+  },
+  {
+   "id": "133",
+   "mood": "fade",
+   "text": "手腕不再承着提带，指腹不再托着纸边。"
+  },
+  {
+   "id": "134",
+   "mood": "fade",
+   "text": "窗外那段石桥，轮廓已经融进夜色。栏上"
+  },
+  {
+   "id": "135",
+   "mood": "fade",
+   "text": "布铺的窗影也更柔和了。水纹经过时，亮"
+  },
+  {
+   "id": "136",
+   "mood": "fade",
+   "text": "椅边软垫的折痕，到了身体落稳以后，已"
+  },
+  {
+   "id": "137",
+   "mood": "fade",
+   "text": "小画在窗旁，灯在较近的桌角，两者之间"
+  },
+  {
+   "id": "138",
+   "mood": "fade",
+   "text": "白天挑过的颜色、傍晚看过的布边，都可"
+  },
+  {
+   "id": "139",
+   "mood": "fade",
+   "text": "衣袖轻轻贴住手臂，到了手腕便松开一些"
+  },
+  {
+   "id": "140",
+   "mood": "fade",
+   "text": "画中窗台的浅色，与纸面未画的地方几乎"
+  },
+  {
+   "id": "141",
+   "mood": "fade",
+   "text": "真正窗外的水，也不必看清每一道纹。亮"
+  },
+  {
+   "id": "142",
+   "mood": "fade",
+   "text": "房间里的桌椅各有原来的位置。门边的小"
+  },
+  {
+   "id": "143",
+   "mood": "fade",
+   "text": "掌面不再向前，脚步不再抬起，肩头贴着"
+  },
+  {
+   "id": "144",
+   "mood": "fade",
+   "text": "桌边的光轻轻落下来，照着手背的一小片"
+  },
+  {
+   "id": "145",
+   "mood": "fade",
+   "text": "纸套的边没有卷，素布的边也已经收好。"
+  },
+  {
+   "id": "146",
+   "mood": "fade",
+   "text": "高些的地方是窗框，近些的地方是桌沿，"
+  },
+  {
+   "id": "147",
+   "mood": "fade",
+   "text": "河边的灯没有带来新的方向。你已经从那"
+  },
+  {
+   "id": "148",
+   "mood": "fade",
+   "text": "空椅的小画仍在，半开的窗也仍在纸上。"
+  },
+  {
+   "id": "149",
+   "mood": "fade",
+   "text": "夜色在真正的窗外，灯光在屋内，近远之"
+  },
+  {
+   "id": "150",
+   "mood": "fade",
+   "text": "窗框较深的那一侧慢慢淡了，桌面较亮的"
+  },
+  {
+   "id": "151",
+   "mood": "fade",
+   "text": "手掌旁边的衣料轻轻落着，肩后的软垫也"
+  },
+  {
+   "id": "152",
+   "mood": "fade",
+   "text": "布袋的提带叠在旁边，曾经挨着手腕的那"
+  },
+  {
+   "id": "153",
+   "mood": "fade",
+   "text": "光从小画背面落到桌面，影子便很淡地伸"
+  },
+  {
+   "id": "154",
+   "mood": "fade",
+   "text": "门内没有新的声音，回廊也已经收静。那"
+  },
+  {
+   "id": "155",
+   "mood": "fade",
+   "text": "最后，让窗外那片暖色留在远处。近处的"
+  },
+  {
+   "id": "156",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "content_id": "batch50-aerospace-15-v2",
+ "script_sha256": "76387e2af8ab370383d0f5b74fd671e0d78e46666feaec0017574ff379b925ef",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "地面的风向袋已经动了，那架白色滑翔机",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "这段内容由人工智能撰写，并将使用合成",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "机库外有一条平整的小路，路旁放着长凳",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "提到滑翔机，人们容易先想到没有发动机",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "今晚只讨论其中一个状态：飞机在空中，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "narrate",
+   "text": "无动力滑翔时，主要可以看升力、阻力和",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "机翼并非只要摆在空气里，就会得到足以",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "翼面会改变周围空气的流动，空气也对机",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "把这些词暂时放轻些，眼前仍是停在草边",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "narrate",
+   "text": "没有发动机不断补充推力，滑翔也并不等",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "narrate",
+   "text": "因此，有些滑翔机需要先由别的飞机牵引",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "curious",
+   "text": "想象机库墙边放着一张简图。纸上的线从",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "细长的机翼也与这样的飞行有关。许多滑",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "我们坐回机库旁的长凳。远处看过去，机",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "curious",
+   "text": "在持续稳定的滑翔中，如果周围的空气不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "016",
+   "mood": "curious",
+   "text": "可以把机翼周围的空气想成画在透明纸上",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "narrate",
+   "text": "热气流是上升空气的一种常见来源。太阳",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "晴天和温暖，并不保证处处都有适合滑翔",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "气象资料有时把热气流画成一团气泡，有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "narrate",
+   "text": "另一类上升运动与地形有关。风遇到迎风",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "narrate",
+   "text": "热气流和沿坡抬升的气流，来处各不相同",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "至此，开头那一小段等待便有了回答。地",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "narrate",
+   "text": "机库旁的简图已经看过，可以把它收进封",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "narrate",
+   "text": "长凳仍在小路边，草地仍在机翼下面。我",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "025",
+   "mood": "tender",
+   "text": "机翼安稳地向两边伸开，浅色的光停在前",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "026",
+   "mood": "tender",
+   "text": "机库门旁有一小片阴影，刚好落在路边。",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "027",
+   "mood": "fade",
+   "text": "透明座舱映着天空，浅色的映像没有很清"
+  },
+  {
+   "id": "028",
+   "mood": "fade",
+   "text": "风向袋的布面轻轻动过，又松松地垂下来"
+  },
+  {
+   "id": "029",
+   "mood": "fade",
+   "text": "小路沿着草地经过，平整的路面收着浅浅"
+  },
+  {
+   "id": "030",
+   "mood": "fade",
+   "text": "白色机翼仍在原处。它的影子贴着草地，"
+  },
+  {
+   "id": "031",
+   "mood": "fade",
+   "text": "长凳平平地承着身体，手边没有需要拿起"
+  },
+  {
+   "id": "032",
+   "mood": "fade",
+   "text": "脚下的路面平整，双脚停在熟悉的地方。"
+  },
+  {
+   "id": "033",
+   "mood": "fade",
+   "text": "机库安静，草地也安静。机身与机翼连在"
+  },
+  {
+   "id": "034",
+   "mood": "fade",
+   "text": "天光一点点淡下去。白色的轮廓不必继续"
+  },
+  {
+   "id": "035",
+   "mood": "fade",
+   "text": "我们就在长凳旁停下。"
+  },
+  {
+   "id": "036",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

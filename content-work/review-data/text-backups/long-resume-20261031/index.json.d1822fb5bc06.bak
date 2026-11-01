@@ -1,0 +1,4156 @@
+[
+ {
+  "content_id": "lecture-history-silkroad-01",
+  "title": "丝路上的驿站与商队",
+  "kind": "lecture",
+  "series": "睡前讲堂",
+  "category": "history",
+  "tags": [
+   "丝绸之路",
+   "汉代",
+   "商队"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 15,
+  "han_chars": 2764,
+  "paragraphs": 53,
+  "estimated_minutes": 14.9,
+  "estimate_note": "按整体每分钟约186字估算（甜妹音实测，2026-10-30用户试听认可）；以TTS实测为准",
+  "script_path": "scripts/K-历史/lecture-history-silkroad-01.txt",
+  "facts_path": "scripts/K-历史/lecture-history-silkroad-01.facts.md",
+  "sha256": "acabe49998b5dbe57652659abacd36a6c44d4f1a095871256cb86080ec9346e8",
+  "generation": "Claude Opus 5.5（Claude Code 会话）撰写，2026-10-29；未检索原始文献，事实见核查清单",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "phase_time_share": {
+   "入场": 0.07,
+   "主体": 0.63,
+   "渐弱": 0.3
+  },
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS 前去掉",
+  "revised": "2026-10-29 三段式改写；2026-10-30 按实测语速扩写到约15分钟",
+  "clc": "K",
+  "clc_name": "历史",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/lecture-history-silkroad-01/甜妹音",
+    "master": {
+     "path": "lectures/audio/lecture-history-silkroad-01/甜妹音/master/lecture-history-silkroad-01-甜妹音.wav",
+     "sha256": "bb53f8e205b514028e51161d094172e2fd003ca31589dc6a3f1ae41109b17dd4"
+    },
+    "distribution": {
+     "path": "lectures/audio/lecture-history-silkroad-01/甜妹音/master/lecture-history-silkroad-01-甜妹音.mp3",
+     "sha256": "dbfa04afc561c71e27a187b1ef6a350c153c1238939bd1e2d8f55f22d081e422",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/lecture-history-silkroad-01/甜妹音/master/manifest.json",
+    "duration_minutes": 14.49,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-30T13:51:50+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   },
+   "老教授音": {
+    "workdir": "lectures/audio/lecture-history-silkroad-01/老教授音",
+    "master": {
+     "path": "lectures/audio/lecture-history-silkroad-01/老教授音/master/lecture-history-silkroad-01-老教授音.wav",
+     "sha256": "83ba04c712d5054d0424fab43cceeaaceab96ef211b18e41478c69945f9fc360"
+    },
+    "distribution": {
+     "path": "lectures/audio/lecture-history-silkroad-01/老教授音/master/lecture-history-silkroad-01-老教授音.mp3",
+     "sha256": "1083b818a2b096bd64f0a064812fa69a05c1beaa891945eb863c2b28e8f91861",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/lecture-history-silkroad-01/老教授音/master/manifest.json",
+    "script_sha256": "acabe49998b5dbe57652659abacd36a6c44d4f1a095871256cb86080ec9346e8",
+    "duration_minutes": 13.74,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T09:15:06+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "lecture-history-buddhism-01",
+  "title": "佛教如何传入中国",
+  "kind": "lecture",
+  "series": "睡前讲堂",
+  "category": "culture-history",
+  "tags": [
+   "佛教史",
+   "翻译",
+   "石窟"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 15,
+  "han_chars": 2715,
+  "paragraphs": 50,
+  "estimated_minutes": 14.6,
+  "estimate_note": "按整体每分钟约186字估算（甜妹音实测，2026-10-30用户试听认可）；以TTS实测为准",
+  "script_path": "scripts/B-哲学宗教/lecture-history-buddhism-01.txt",
+  "facts_path": "scripts/B-哲学宗教/lecture-history-buddhism-01.facts.md",
+  "sha256": "da4d57262b84b1c51047cfeec90c97f3d681dc5345fefbbebcdf2634796b0a1a",
+  "generation": "Claude Opus 5.5（Claude Code 会话）撰写，2026-10-29；未检索原始文献，事实见核查清单",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "phase_time_share": {
+   "入场": 0.07,
+   "主体": 0.63,
+   "渐弱": 0.3
+  },
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS 前去掉",
+  "revised": "2026-10-29 三段式改写；2026-10-30 按实测语速扩写到约15分钟",
+  "clc": "B",
+  "clc_name": "哲学、宗教",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/lecture-history-buddhism-01/甜妹音",
+    "master": {
+     "path": "lectures/audio/lecture-history-buddhism-01/甜妹音/master/lecture-history-buddhism-01-甜妹音.wav",
+     "sha256": "49c3d456757c43b9a5673ea86ddab01863ab5665e2cc0c4ce8d85013bd99f3d6"
+    },
+    "distribution": {
+     "path": "lectures/audio/lecture-history-buddhism-01/甜妹音/master/lecture-history-buddhism-01-甜妹音.mp3",
+     "sha256": "a8762a5bbdc8094709b75bcfcf49a0ce49a0444df998a343109165a14ce08d97",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/lecture-history-buddhism-01/甜妹音/master/manifest.json",
+    "duration_minutes": 14.2,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-30T14:27:58+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   },
+   "老教授音": {
+    "workdir": "lectures/audio/lecture-history-buddhism-01/老教授音",
+    "master": {
+     "path": "lectures/audio/lecture-history-buddhism-01/老教授音/master/lecture-history-buddhism-01-老教授音.wav",
+     "sha256": "4ced68f3f142afbd4211ae64a6c5e1591ea1d9b5efe61c33de45556338557998"
+    },
+    "distribution": {
+     "path": "lectures/audio/lecture-history-buddhism-01/老教授音/master/lecture-history-buddhism-01-老教授音.mp3",
+     "sha256": "dbd26a11fc58b302566bc73e9402c44df96ce05967a0eff2451b3a201dad83d4",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/lecture-history-buddhism-01/老教授音/master/manifest.json",
+    "script_sha256": "da4d57262b84b1c51047cfeec90c97f3d681dc5345fefbbebcdf2634796b0a1a",
+    "duration_minutes": 13.66,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T08:08:23+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "lecture-history-textile-01",
+  "title": "英国工业革命里的纺织工坊",
+  "kind": "lecture",
+  "series": "睡前讲堂",
+  "category": "economic-history",
+  "tags": [
+   "工业革命",
+   "纺织",
+   "英国"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 15,
+  "han_chars": 2692,
+  "paragraphs": 56,
+  "estimated_minutes": 14.5,
+  "estimate_note": "按整体每分钟约186字估算（甜妹音实测，2026-10-30用户试听认可）；以TTS实测为准",
+  "script_path": "scripts/K-历史/lecture-history-textile-01.txt",
+  "facts_path": "scripts/K-历史/lecture-history-textile-01.facts.md",
+  "sha256": "58263962033b14db93b006a4c45e37f80c7d8fb24ac1ccf2ecf3024092839b2d",
+  "generation": "Claude Opus 5.5（Claude Code 会话）撰写，2026-10-29；未检索原始文献，事实见核查清单",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "phase_time_share": {
+   "入场": 0.07,
+   "主体": 0.64,
+   "渐弱": 0.29
+  },
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS 前去掉",
+  "revised": "2026-10-29 三段式改写；2026-10-30 按实测语速扩写到约15分钟",
+  "clc": "K",
+  "clc_name": "历史",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/lecture-history-textile-01/甜妹音",
+    "master": {
+     "path": "lectures/audio/lecture-history-textile-01/甜妹音/master/lecture-history-textile-01-甜妹音.wav",
+     "sha256": "8d5aa8d997bd17b330276ba243f4ccf4994155405d5786b3101c0a4c7b097f5c"
+    },
+    "distribution": {
+     "path": "lectures/audio/lecture-history-textile-01/甜妹音/master/lecture-history-textile-01-甜妹音.mp3",
+     "sha256": "0df2eb611d3ad69a1a60585808578053f7700d5581ca11bc1f6db02bfe32097b",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/lecture-history-textile-01/甜妹音/master/manifest.json",
+    "duration_minutes": 13.98,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-30T14:07:48+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   },
+   "御姐音": {
+    "workdir": "lectures/audio/lecture-history-textile-01/御姐音",
+    "master": {
+     "path": "lectures/audio/lecture-history-textile-01/御姐音/master/lecture-history-textile-01-御姐音.wav",
+     "sha256": "54e0517194d46fc0b085dab30c42422e752108c2aaeb4f8f1a22ea8f8e41416c"
+    },
+    "distribution": {
+     "path": "lectures/audio/lecture-history-textile-01/御姐音/master/lecture-history-textile-01-御姐音.mp3",
+     "sha256": "7adc154d8eee879fb89045934fb2cc00fcfd659b4612e1b2d61f651c27cb89a6",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/lecture-history-textile-01/御姐音/master/manifest.json",
+    "script_sha256": "58263962033b14db93b006a4c45e37f80c7d8fb24ac1ccf2ecf3024092839b2d",
+    "duration_minutes": 13.36,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T07:48:31+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "story-scifi-moonspring-01",
+  "title": "月球基地的第一个春天",
+  "kind": "story",
+  "form": "宁静科幻（慢故事）",
+  "series": "睡前讲堂",
+  "category": "I",
+  "tags": [
+   "科幻",
+   "未来日常",
+   "月球"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 15,
+  "han_chars": 2241,
+  "paragraphs": 54,
+  "estimated_minutes": 12.0,
+  "estimate_note": "按甜妹音历史整体约186字/分粗估；新稿未重新配音，其他音色及时长以实测为准",
+  "stimulation": 1,
+  "host": "甜妹（主版本：邻家甜妹）",
+  "script_path": "scripts/I-文学/科幻/story-scifi-moonspring-01.txt",
+  "review_path": "scripts/I-文学/科幻/story-scifi-moonspring-01.review.md",
+  "sha256": "7ac8a717f774d30c37ef83edd2a4efab278a72e6e61c9c0a8a0cc6edbcf6c663",
+  "generation": "Claude Opus 5.5（Claude Code 会话）撰写，2026-10-29；原创虚构",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "clc": "I",
+  "clc_name": "文学",
+  "genre": "科幻",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/story-scifi-moonspring-01/甜妹音",
+    "master": {
+     "path": "lectures/audio/story-scifi-moonspring-01/甜妹音/master/story-scifi-moonspring-01-甜妹音.wav",
+     "sha256": "86c608d57151ffff55fffd7d938069cc6635cfeeabd786542fbfe074a2d3ce08"
+    },
+    "distribution": {
+     "path": "lectures/audio/story-scifi-moonspring-01/甜妹音/master/story-scifi-moonspring-01-甜妹音.mp3",
+     "sha256": "691ff7056a453c4f85ef12aea7662bc1bb99bf56bacac9f1c1cad39005b3b89f",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/story-scifi-moonspring-01/甜妹音/master/manifest.json",
+    "script_sha256": "7ac8a717f774d30c37ef83edd2a4efab278a72e6e61c9c0a8a0cc6edbcf6c663",
+    "duration_minutes": 11.37,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T06:58:56+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "hook_first_sentence": "月球上的第一个春天，是林小满伸出手，拨亮了一格灯光。",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "editorial_revision": {
+   "date": "2026-10-30",
+   "editor": "Codex",
+   "skill": "op7418/Humanizer-zh",
+   "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+   "previous_script_sha256": "f1633b35dc87a252c6d163cb85e0ce5ebb5afc3d5a3b418e38c0d52080a4724a",
+   "human_review": "pending"
+  },
+  "phase_han_share": {
+   "入场": 0.071,
+   "主体": 0.632,
+   "渐弱": 0.296
+  }
+ },
+ {
+  "content_id": "story-mystery-bookshop-letter-01",
+  "title": "旧书店里夹着的一封信",
+  "kind": "story",
+  "form": "温和悬疑",
+  "series": "睡前讲堂",
+  "category": "I",
+  "tags": [
+   "悬疑",
+   "旧书店",
+   "雨夜",
+   "旧信"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 20,
+  "han_chars": 2217,
+  "paragraphs": 68,
+  "estimated_minutes": 11.9,
+  "estimate_note": "按甜妹音历史整体约186字/分粗估；新稿未重新配音，其他音色及时长以实测为准",
+  "stimulation": 2,
+  "information_density": "低",
+  "script_path": "scripts/I-文学/悬疑/story-mystery-bookshop-letter-01.txt",
+  "review_path": "scripts/I-文学/悬疑/story-mystery-bookshop-letter-01.review.md",
+  "sha256": "dcb65ccfae95e777482eb89c584f218ceec8c4977699316e0afb5f40ce153571",
+  "generation": "Codex（AI），2026-10-29；原创虚构样稿",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "structure": "three_phase_v1",
+  "clc": "I",
+  "clc_name": "文学",
+  "genre": "悬疑",
+  "hook_first_sentence": "那封夹在旧书里的信，没有写收信人的名字，只写着：给坐在窗边的人。",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "editorial_revision": {
+   "date": "2026-10-30",
+   "editor": "Codex",
+   "skill": "op7418/Humanizer-zh",
+   "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+   "previous_script_sha256": "b27ff962ed3a722fdb4b74e573fa903c74316bf8fd9061b817eb9cfaf98d4ca8",
+   "human_review": "pending"
+  },
+  "phase_han_share": {
+   "入场": 0.084,
+   "主体": 0.625,
+   "渐弱": 0.291
+  },
+  "audio": {
+   "御姐音": {
+    "workdir": "lectures/audio/story-mystery-bookshop-letter-01/御姐音",
+    "master": {
+     "path": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/master/story-mystery-bookshop-letter-01-御姐音.wav",
+     "sha256": "7dad85e1a53a7c0ad2b4abc2e820661f35a9a9173e264c97bd5af6e270767490"
+    },
+    "distribution": {
+     "path": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/master/story-mystery-bookshop-letter-01-御姐音.mp3",
+     "sha256": "1d43acd6239d8a7dfd96ed2beee2748ef93f5476313152786e13d33270f964d6",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/story-mystery-bookshop-letter-01/御姐音/master/manifest.json",
+    "script_sha256": "dcb65ccfae95e777482eb89c584f218ceec8c4977699316e0afb5f40ce153571",
+    "duration_minutes": 11.63,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T00:18:17+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "story-mystery-snow-watch-01",
+  "title": "雪夜山庄里消失的怀表",
+  "kind": "story",
+  "form": "温和悬疑",
+  "series": "睡前讲堂",
+  "category": "I",
+  "genre": "悬疑",
+  "tags": [
+   "悬疑",
+   "山庄",
+   "雪夜",
+   "怀表"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 20,
+  "han_chars": 2231,
+  "paragraphs": 59,
+  "estimated_minutes": 12.0,
+  "estimate_note": "按甜妹音历史整体约186字/分粗估；新稿未重新配音，其他音色及时长以实测为准",
+  "stimulation": 2,
+  "information_density": "低",
+  "script_path": "scripts/I-文学/悬疑/story-mystery-snow-watch-01.txt",
+  "review_path": "scripts/I-文学/悬疑/story-mystery-snow-watch-01.review.md",
+  "sha256": "c1cbc5c41f56a6019b0d7715bdb8cd308952b59dd07f835b2a012d31f8b2ae38",
+  "generation": "Codex（AI），2026-10-29；原创虚构样稿",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS前剔除",
+  "clc": "I",
+  "clc_name": "文学",
+  "hook_first_sentence": "怀表不见了，周先生却说，它大概只是找了个地方歇着。",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "editorial_revision": {
+   "date": "2026-10-30",
+   "editor": "Codex",
+   "skill": "op7418/Humanizer-zh",
+   "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+   "previous_script_sha256": "075e2d5bf5134e3353f60f0436cd86ce578f24ba62f1f54f5e03265d8c07bac2",
+   "human_review": "pending"
+  },
+  "phase_han_share": {
+   "入场": 0.078,
+   "主体": 0.628,
+   "渐弱": 0.294
+  },
+  "audio": {
+   "御姐音": {
+    "workdir": "lectures/audio/story-mystery-snow-watch-01/御姐音",
+    "master": {
+     "path": "lectures/audio/story-mystery-snow-watch-01/御姐音/master/story-mystery-snow-watch-01-御姐音.wav",
+     "sha256": "d9e47fa7b4561355879976e84330305700839bc0002abdadfab83f3c08d8c81e"
+    },
+    "distribution": {
+     "path": "lectures/audio/story-mystery-snow-watch-01/御姐音/master/story-mystery-snow-watch-01-御姐音.mp3",
+     "sha256": "893bbc2bccd93282fbee09ac3bc9f51735b1a9c838e1e7eb4a595fde3aef5582",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/story-mystery-snow-watch-01/御姐音/master/manifest.json",
+    "script_sha256": "c1cbc5c41f56a6019b0d7715bdb8cd308952b59dd07f835b2a012d31f8b2ae38",
+    "duration_minutes": 11.29,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T06:20:11+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "story-scifi-cargo-night-01",
+  "title": "星际货船上的夜班",
+  "kind": "story",
+  "form": "宁静科幻",
+  "series": "睡前讲堂",
+  "category": "I",
+  "genre": "科幻",
+  "tags": [
+   "科幻",
+   "货船",
+   "夜航",
+   "未来日常"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 20,
+  "han_chars": 2256,
+  "paragraphs": 57,
+  "estimated_minutes": 12.1,
+  "estimate_note": "按甜妹音历史整体约186字/分粗估；新稿未重新配音，其他音色及时长以实测为准",
+  "stimulation": 1,
+  "information_density": "低",
+  "script_path": "scripts/I-文学/科幻/story-scifi-cargo-night-01.txt",
+  "review_path": "scripts/I-文学/科幻/story-scifi-cargo-night-01.review.md",
+  "sha256": "47760209297b7812c4b6e6a3a1481c4d04d86b3ec641e0549a26f66b1a3f3220",
+  "generation": "Codex（AI），2026-10-29；原创虚构样稿",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS前剔除",
+  "clc": "I",
+  "clc_name": "文学",
+  "hook_first_sentence": "星际货船的货单背面，贴着一张照片，照片里的空位，正等着货舱里的一副木架。",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "editorial_revision": {
+   "date": "2026-10-30",
+   "editor": "Codex",
+   "skill": "op7418/Humanizer-zh",
+   "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+   "previous_script_sha256": "5e862e67d4b5da514a53e732bd2f1c0ce34d00d25c149ee3395634926f7f3586",
+   "human_review": "pending"
+  },
+  "phase_han_share": {
+   "入场": 0.084,
+   "主体": 0.623,
+   "渐弱": 0.293
+  },
+  "audio": {
+   "青年音": {
+    "workdir": "lectures/audio/story-scifi-cargo-night-01/青年音",
+    "master": {
+     "path": "lectures/audio/story-scifi-cargo-night-01/青年音/master/story-scifi-cargo-night-01-青年音.wav",
+     "sha256": "dfc32e0c1bdc8b55791ded6cac57a6d6f652ec969a1e5571ee62dfd524c247ff"
+    },
+    "distribution": {
+     "path": "lectures/audio/story-scifi-cargo-night-01/青年音/master/story-scifi-cargo-night-01-青年音.mp3",
+     "sha256": "dcad7855aae2206b7caf04f820c8b64998635626d4226541c25d1b9a720549de",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/story-scifi-cargo-night-01/青年音/master/manifest.json",
+    "script_sha256": "47760209297b7812c4b6e6a3a1481c4d04d86b3ec641e0549a26f66b1a3f3220",
+    "duration_minutes": 10.93,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T07:24:24+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "story-healing-snow-bakery-01",
+  "title": "雪天里的面包房",
+  "kind": "story",
+  "form": "慢故事",
+  "series": "睡前讲堂",
+  "category": "I",
+  "genre": "治愈",
+  "tags": [
+   "治愈",
+   "面包房",
+   "雪天",
+   "邻里"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 20,
+  "han_chars": 2241,
+  "paragraphs": 84,
+  "estimated_minutes": 12.0,
+  "estimate_note": "按甜妹音历史整体约186字/分粗估；新稿未重新配音，其他音色及时长以实测为准",
+  "stimulation": 1,
+  "information_density": "低",
+  "script_path": "scripts/I-文学/治愈/story-healing-snow-bakery-01.txt",
+  "review_path": "scripts/I-文学/治愈/story-healing-snow-bakery-01.review.md",
+  "sha256": "ea909ad0263fb17661700e7ba74cd38633e9c4648dfc62069846bb5fb4750a7d",
+  "generation": "Codex（AI），2026-10-29；原创虚构样稿",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS前剔除",
+  "clc": "I",
+  "clc_name": "文学",
+  "hook_first_sentence": "雪天里，一个来取面包的小女孩，给这家面包房送回了一只面包。",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "editorial_revision": {
+   "date": "2026-10-30",
+   "editor": "Codex",
+   "skill": "op7418/Humanizer-zh",
+   "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+   "previous_script_sha256": "d61778603d303f095dfd9a033aac3cec431d29f9a430bb6f52b77cbabd76ce2a",
+   "human_review": "pending"
+  },
+  "phase_han_share": {
+   "入场": 0.1,
+   "主体": 0.649,
+   "渐弱": 0.251
+  },
+  "audio": {
+   "老奶奶音": {
+    "workdir": "lectures/audio/story-healing-snow-bakery-01/老奶奶音",
+    "master": {
+     "path": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/master/story-healing-snow-bakery-01-老奶奶音.wav",
+     "sha256": "4b741985b3f4b6c5954eaf079808235d60d68db9a5f5313bae6343a380a67ce4"
+    },
+    "distribution": {
+     "path": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/master/story-healing-snow-bakery-01-老奶奶音.mp3",
+     "sha256": "e3d12af208483e37f4cdfd76f915d54baf260676ee88f796801a6fbc6017eab2",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/story-healing-snow-bakery-01/老奶奶音/master/manifest.json",
+    "script_sha256": "ea909ad0263fb17661700e7ba74cd38633e9c4648dfc62069846bb5fb4750a7d",
+    "duration_minutes": 19.01,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 3,
+    "generated_at": "2026-10-31T06:40:36+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "journey-snowfield-train-01",
+  "title": "穿过雪原的夜车",
+  "kind": "journey",
+  "form": "慢旅行",
+  "series": "睡前讲堂",
+  "category": "Z",
+  "genre": "慢旅行",
+  "tags": [
+   "慢旅行",
+   "夜车",
+   "雪原",
+   "卧铺"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 20,
+  "han_chars": 2179,
+  "paragraphs": 55,
+  "estimated_minutes": 11.7,
+  "estimate_note": "按甜妹音历史整体约186字/分粗估；新稿未重新配音，其他音色及时长以实测为准",
+  "stimulation": 1,
+  "information_density": "低",
+  "script_path": "scripts/Z-特色/慢旅行/journey-snowfield-train-01.txt",
+  "review_path": "scripts/Z-特色/慢旅行/journey-snowfield-train-01.review.md",
+  "sha256": "18d32b5258b105b86a341459404653d0050440811b1ad1d9a89e0d6a9d4e6ccc",
+  "generation": "Codex（AI），2026-10-29；原创虚构样稿",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS前剔除",
+  "clc": "Z",
+  "clc_name": "特色形态",
+  "hook_first_sentence": "这趟穿过雪原的夜车，给你留的是一张铺好的床，整夜都不用换乘。",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "editorial_revision": {
+   "date": "2026-10-30",
+   "editor": "Codex",
+   "skill": "op7418/Humanizer-zh",
+   "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+   "previous_script_sha256": "2e32ebc6ba8b01a0e7cd3a9d2802fd631545da2fd1034498ead04fe3f642b80e",
+   "human_review": "pending"
+  },
+  "phase_han_share": {
+   "入场": 0.081,
+   "主体": 0.651,
+   "渐弱": 0.268
+  },
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/journey-snowfield-train-01/甜妹音",
+    "master": {
+     "path": "lectures/audio/journey-snowfield-train-01/甜妹音/master/journey-snowfield-train-01-甜妹音.wav",
+     "sha256": "e6a1ddc49d0f09266e2f0c0ba204f9d6e8271e4320e00b8a33cd35967eaa4f9e"
+    },
+    "distribution": {
+     "path": "lectures/audio/journey-snowfield-train-01/甜妹音/master/journey-snowfield-train-01-甜妹音.mp3",
+     "sha256": "2f9bff711bd210d55975f2a25b0fe1e7bde2aec59f8edbeb9ef7fc09873bd92c",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/journey-snowfield-train-01/甜妹音/master/manifest.json",
+    "script_sha256": "18d32b5258b105b86a341459404653d0050440811b1ad1d9a89e0d6a9d4e6ccc",
+    "duration_minutes": 11.08,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T05:42:52+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "story-folklore-oldhouse-piano-01",
+  "title": "老宅里每晚准时响起的钢琴声",
+  "kind": "story",
+  "form": "温和怪谈",
+  "series": "睡前讲堂",
+  "category": "I",
+  "genre": "怪谈",
+  "tags": [
+   "怪谈",
+   "老宅",
+   "钢琴",
+   "日常解释"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 20,
+  "han_chars": 2222,
+  "paragraphs": 59,
+  "estimated_minutes": 11.9,
+  "estimate_note": "按甜妹音历史整体约186字/分粗估；新稿未重新配音，其他音色及时长以实测为准",
+  "stimulation": 3,
+  "information_density": "低",
+  "script_path": "scripts/I-文学/怪谈/story-folklore-oldhouse-piano-01.txt",
+  "review_path": "scripts/I-文学/怪谈/story-folklore-oldhouse-piano-01.review.md",
+  "sha256": "fee1a9374cdd5fbfc46ee1a6b394b4f8100254d7d43af7186730c48aa5896323",
+  "generation": "Codex（AI），2026-10-29；原创虚构样稿",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS前剔除",
+  "clc": "I",
+  "clc_name": "文学",
+  "recommendation_policy": "explicit_selection_only",
+  "default_recommendation": false,
+  "hook_first_sentence": "钢琴已经搬走了，老宅里却仍在傍晚响起同一段曲子，连中间那一下停顿都一样。",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "editorial_revision": {
+   "date": "2026-10-30",
+   "editor": "Codex",
+   "skill": "op7418/Humanizer-zh",
+   "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+   "previous_script_sha256": "c7d75fb3353bae02ff38867090b9b8709115f3c48c8bc5860e2847637072f624",
+   "human_review": "pending"
+  },
+  "phase_han_share": {
+   "入场": 0.081,
+   "主体": 0.628,
+   "渐弱": 0.29
+  },
+  "audio": {
+   "老奶奶音": {
+    "workdir": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音",
+    "master": {
+     "path": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/master/story-folklore-oldhouse-piano-01-老奶奶音.wav",
+     "sha256": "f9358cc53b39b632a8a6b747081234d345da6ecd5cd30ae3c4e29e0a9cb3844e"
+    },
+    "distribution": {
+     "path": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/master/story-folklore-oldhouse-piano-01-老奶奶音.mp3",
+     "sha256": "cf09768bdbe55d10e5df1addec9b04f8b16d632edb0e51ae52336418ae8a6b79",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/story-folklore-oldhouse-piano-01/老奶奶音/master/manifest.json",
+    "script_sha256": "fee1a9374cdd5fbfc46ee1a6b394b4f8100254d7d43af7186730c48aa5896323",
+    "duration_minutes": 17.55,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 4,
+    "generated_at": "2026-10-31T06:01:46+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "dialogue-interview-lighthouse-01",
+  "title": "守塔人老林",
+  "kind": "dialogue",
+  "form": "深夜访谈",
+  "series": "睡前讲堂",
+  "category": "U",
+  "clc": "U",
+  "clc_name": "交通运输",
+  "tags": [
+   "灯塔",
+   "海岛",
+   "职业"
+  ],
+  "language": "zh-CN",
+  "roles": [
+   "主持",
+   "嘉宾"
+  ],
+  "role_char_share": {
+   "主持": 0.21,
+   "嘉宾": 0.79
+  },
+  "voices": {
+   "主持": "甜妹音",
+   "嘉宾": "老教授音"
+  },
+  "han_chars": 1683,
+  "phase_char_share": {
+   "入场": 0.1,
+   "主体": 0.7,
+   "渐弱": 0.2
+  },
+  "estimated_minutes": 9.0,
+  "estimate_note": "按甜妹音历史整体约186字/分粗估；新稿未重新配音，其他音色及时长以实测为准",
+  "stimulation": 1,
+  "default_recommendation": true,
+  "script_path": "scripts/U-交通/dialogue-interview-lighthouse-01.txt",
+  "facts_path": "scripts/U-交通/dialogue-interview-lighthouse-01.facts.md",
+  "sha256": "287bb4548753c7c6a26766ed6ce0180694d65fa888b6b90b9c14b7e8e23a5da0",
+  "generation": "Claude Opus 5.5（Claude Code），2026-10-30；两位角色均为虚构，由同一模型分别撰写台词",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "甜妹音+青年音": {
+    "workdir": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+青年音",
+    "master": {
+     "path": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+青年音/master/dialogue-interview-lighthouse-01-甜妹音+青年音.wav",
+     "sha256": "cbd86fd019c4a44dfb974a3fe6d64d87a71e9d072d39dd582a6c10675521962c"
+    },
+    "distribution": {
+     "path": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+青年音/master/dialogue-interview-lighthouse-01-甜妹音+青年音.mp3",
+     "sha256": "8c822316a4e2e3e4194314d2e4ee098f00b12ca8272e36cd78793c328ed8465b",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+青年音/master/manifest.json",
+    "duration_minutes": 8.94,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-30T13:38:03+11:00",
+    "status": "stale_script_requires_regeneration",
+    "human_reviewer": null,
+    "voices": {
+     "主持": "甜妹音",
+     "嘉宾": "青年音"
+    },
+    "previous_status": "awaiting_human_review",
+    "script_revision_note": "2026-10-30首句hook改稿；此音频为旧稿，不代表新稿配音",
+    "script_sha256": "d32a624cae544bd3c4a857e6dd1ff01b08777f7dd64bdc9792aa0b3ba014fda7"
+   },
+   "甜妹音+老教授音": {
+    "workdir": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音",
+    "master": {
+     "path": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/master/dialogue-interview-lighthouse-01-甜妹音+老教授音.wav",
+     "sha256": "9b5e3132106e32f2d9b7741c9742ea3dd2ca5790d8ebc611b42bcf521c5f82df"
+    },
+    "distribution": {
+     "path": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/master/dialogue-interview-lighthouse-01-甜妹音+老教授音.mp3",
+     "sha256": "caf08836400e92b7758480a1ee093b860026e4ee5e50d07daae5b1c037fe90e6",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/dialogue-interview-lighthouse-01/甜妹音+老教授音/master/manifest.json",
+    "script_sha256": "287bb4548753c7c6a26766ed6ce0180694d65fa888b6b90b9c14b7e8e23a5da0",
+    "duration_minutes": 8.95,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T04:59:11+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null,
+    "voices": {
+     "主持": "甜妹音",
+     "嘉宾": "老教授音"
+    }
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 和 【角色】 都单独成行，TTS前剔除；【角色】标记换人",
+  "revised": "2026-10-30 老林改为不提年龄，青年音与老教授音版本通用",
+  "hook_first_sentence": "老林守了很多年灯塔，后来回到岸上，反而嫌夜里少了一种声音。",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "editorial_revision": {
+   "date": "2026-10-30",
+   "editor": "Codex",
+   "skill": "op7418/Humanizer-zh",
+   "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+   "previous_script_sha256": "3728729ab39a9b8f6150e0675665af8395c1700d744bedadc9f7ba3d39339b30",
+   "human_review": "pending"
+  },
+  "paragraphs": 57,
+  "phase_han_share": {
+   "入场": 0.114,
+   "主体": 0.696,
+   "渐弱": 0.19
+  },
+  "review_path": "scripts/U-交通/dialogue-interview-lighthouse-01.review.md"
+ },
+ {
+  "content_id": "dialogue-debate-books-01",
+  "title": "睡前读书：纸质书还是电子书",
+  "kind": "dialogue",
+  "form": "睡前慢辩",
+  "series": "睡前讲堂",
+  "category": "G",
+  "clc": "G",
+  "clc_name": "文化、科学、教育、体育",
+  "tags": [
+   "阅读",
+   "纸质书",
+   "电子书"
+  ],
+  "language": "zh-CN",
+  "roles": [
+   "甲",
+   "乙"
+  ],
+  "role_char_share": {
+   "甲": 0.54,
+   "乙": 0.46
+  },
+  "voices": {
+   "甲": "甜妹音",
+   "乙": "青年音"
+  },
+  "han_chars": 1634,
+  "phase_char_share": {
+   "入场": 0.11,
+   "主体": 0.67,
+   "渐弱": 0.22
+  },
+  "estimated_minutes": 8.8,
+  "estimate_note": "按甜妹音历史整体约186字/分粗估；新稿未重新配音，其他音色及时长以实测为准",
+  "stimulation": 2,
+  "default_recommendation": false,
+  "script_path": "scripts/G-文化教育/dialogue-debate-books-01.txt",
+  "facts_path": "scripts/G-文化教育/dialogue-debate-books-01.facts.md",
+  "sha256": "1b9c94331a56c90a2a10a43ab254b219135405a459854f9b9c8138619339df38",
+  "generation": "Claude Opus 5.5（Claude Code），2026-10-30；两位角色均为虚构，由同一模型分别撰写台词",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "甜妹音+青年音": {
+    "workdir": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音",
+    "master": {
+     "path": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/master/dialogue-debate-books-01-甜妹音+青年音.wav",
+     "sha256": "8869818e96fe549515a8a781daf87d7cbb6e7685e290ad205ec0b9e5dd98eecb"
+    },
+    "distribution": {
+     "path": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/master/dialogue-debate-books-01-甜妹音+青年音.mp3",
+     "sha256": "760c8d7c0255d0be413630de0628c4360b1746842b55622b6cd1b88c38e509a2",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/dialogue-debate-books-01/甜妹音+青年音/master/manifest.json",
+    "script_sha256": "1b9c94331a56c90a2a10a43ab254b219135405a459854f9b9c8138619339df38",
+    "duration_minutes": 8.16,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T04:45:11+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null,
+    "voices": {
+     "甲": "甜妹音",
+     "乙": "青年音"
+    }
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 和 【角色】 都单独成行，TTS前剔除；【角色】标记换人",
+  "hook_first_sentence": "我把旧车票夹进书里当书签，对面这位朋友，却把几百本书装进了一只手就能拿住的阅读器。",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "editorial_revision": {
+   "date": "2026-10-30",
+   "editor": "Codex",
+   "skill": "op7418/Humanizer-zh",
+   "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+   "previous_script_sha256": "25d5ba2e1c019ff8f717b19fdfe9aa0093cc63c48a9d7f1f324e839a61fd86a9",
+   "human_review": "pending"
+  },
+  "paragraphs": 57,
+  "phase_han_share": {
+   "入场": 0.108,
+   "主体": 0.668,
+   "渐弱": 0.224
+  },
+  "review_path": "scripts/G-文化教育/dialogue-debate-books-01.review.md"
+ },
+ {
+  "content_id": "story-mystery-lighthouse-log-01",
+  "title": "灯塔守护人的航海日志",
+  "kind": "story",
+  "form": "温和悬疑",
+  "series": "睡前讲堂",
+  "category": "I",
+  "genre": "悬疑",
+  "tags": [
+   "悬疑",
+   "灯塔",
+   "海岛",
+   "暗号",
+   "友情"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 30,
+  "han_chars": 5178,
+  "paragraphs": 172,
+  "estimated_minutes": 27.8,
+  "estimate_note": "按甜妹音历史整体约186字/分粗估；新稿未重新配音，其他音色及时长以实测为准",
+  "stimulation": 2,
+  "information_density": "低",
+  "script_path": "scripts/I-文学/悬疑/story-mystery-lighthouse-log-01.txt",
+  "review_path": "scripts/I-文学/悬疑/story-mystery-lighthouse-log-01.review.md",
+  "sha256": "458bbfe646c248d476b76b5b22783bd508ca720ca1e89cc8fd0a337de0323bb7",
+  "generation": "Claude Opus 5.5（Claude Code 会话），2026-10-30；原创虚构",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS前剔除",
+  "clc": "I",
+  "clc_name": "文学",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/story-mystery-lighthouse-log-01/甜妹音",
+    "master": {
+     "path": "lectures/audio/story-mystery-lighthouse-log-01/甜妹音/master/story-mystery-lighthouse-log-01-甜妹音.wav",
+     "sha256": "b078ca8da9d2007b8d1a0acdf07e1c07b83e451e6ed875427feeed19b14eba0b"
+    },
+    "distribution": {
+     "path": "lectures/audio/story-mystery-lighthouse-log-01/甜妹音/master/story-mystery-lighthouse-log-01-甜妹音.mp3",
+     "sha256": "268a34c7e0a91920fd7a3e157bb13ffd41a1149c6934eb455c9f6efc11697755",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/story-mystery-lighthouse-log-01/甜妹音/master/manifest.json",
+    "script_sha256": "a71c60d48184af35018e5b80c5b176e7f791096c8bef6603623f987df6e4a5ce",
+    "duration_minutes": 32.06,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 4,
+    "generated_at": "2026-10-30T16:04:43+11:00",
+    "status": "stale_script_requires_regeneration",
+    "human_reviewer": null,
+    "previous_status": "awaiting_human_review",
+    "script_revision_note": "2026-10-30首句hook改稿；此音频为旧稿，不代表新稿配音"
+   },
+   "御姐音": {
+    "workdir": "lectures/audio/story-mystery-lighthouse-log-01/御姐音",
+    "master": {
+     "path": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/master/story-mystery-lighthouse-log-01-御姐音.wav",
+     "sha256": "1098f6c40bec1ee2c74be2f1d85abfdcc991ab8d2555e8e42f26f4372ed53c52"
+    },
+    "distribution": {
+     "path": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/master/story-mystery-lighthouse-log-01-御姐音.mp3",
+     "sha256": "405c003f1015d158442df0a178ec103829f318351598162892d889cc5a897aab",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/story-mystery-lighthouse-log-01/御姐音/master/manifest.json",
+    "script_sha256": "458bbfe646c248d476b76b5b22783bd508ca720ca1e89cc8fd0a337de0323bb7",
+    "duration_minutes": 28.36,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 4,
+    "generated_at": "2026-10-31T14:56:57+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "hook_first_sentence": "守塔人的旧日志里，几乎每天都画着三个点、一个圈，旁边却写着：周，咳嗽。",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "editorial_revision": {
+   "date": "2026-10-30",
+   "editor": "Codex",
+   "skill": "op7418/Humanizer-zh",
+   "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+   "previous_script_sha256": "a71c60d48184af35018e5b80c5b176e7f791096c8bef6603623f987df6e4a5ce",
+   "human_review": "pending"
+  },
+  "phase_han_share": {
+   "入场": 0.036,
+   "主体": 0.741,
+   "渐弱": 0.223
+  }
+ },
+ {
+  "content_id": "story-folklore-inn-room13-01",
+  "title": "山村客栈的第十三间房",
+  "kind": "story",
+  "form": "温和怪谈",
+  "series": "睡前讲堂",
+  "category": "I",
+  "genre": "怪谈",
+  "tags": [
+   "怪谈",
+   "山村",
+   "客栈",
+   "雨夜",
+   "自然解释"
+  ],
+  "language": "zh-CN",
+  "target_minutes": 30,
+  "han_chars": 4872,
+  "paragraphs": 173,
+  "estimated_minutes": 26.2,
+  "estimate_note": "按甜妹音历史整体约186字/分粗估；新稿未重新配音，其他音色及时长以实测为准",
+  "stimulation": 3,
+  "information_density": "低",
+  "script_path": "scripts/I-文学/怪谈/story-folklore-inn-room13-01.txt",
+  "review_path": "scripts/I-文学/怪谈/story-folklore-inn-room13-01.review.md",
+  "sha256": "ff7ee7e2f328f8813f6ce7e25b0e4e92dd765a0e8cb3976d6699b7cf1c239f05",
+  "generation": "Claude Opus 5.5（Claude Code 会话），2026-10-30；原创虚构",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 单独成行，TTS前剔除",
+  "clc": "I",
+  "clc_name": "文学",
+  "recommendation_policy": "explicit_selection_only",
+  "default_recommendation": false,
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/story-folklore-inn-room13-01/甜妹音",
+    "master": {
+     "path": "lectures/audio/story-folklore-inn-room13-01/甜妹音/master/story-folklore-inn-room13-01-甜妹音.wav",
+     "sha256": "64cf05b0a7d89539dad12a9b48bf58235b0edabefe447529850969086439a4ac"
+    },
+    "distribution": {
+     "path": "lectures/audio/story-folklore-inn-room13-01/甜妹音/master/story-folklore-inn-room13-01-甜妹音.mp3",
+     "sha256": "470add8e8b93f85b291456365f28dca190f49dc8186bd579d9b1106d7a9ab631",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/story-folklore-inn-room13-01/甜妹音/master/manifest.json",
+    "script_sha256": "7a61896f9735602684c7ae48d5d6f9dcab1afcd8ecb4a0fa5ebbf0dcfb5aa172",
+    "duration_minutes": 30.64,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 4,
+    "generated_at": "2026-10-30T16:08:42+11:00",
+    "status": "stale_script_requires_regeneration",
+    "human_reviewer": null,
+    "previous_status": "awaiting_human_review",
+    "script_revision_note": "2026-10-30首句hook改稿；此音频为旧稿，不代表新稿配音"
+   },
+   "青年音": {
+    "workdir": "lectures/audio/story-folklore-inn-room13-01/青年音",
+    "master": {
+     "path": "lectures/audio/story-folklore-inn-room13-01/青年音/master/story-folklore-inn-room13-01-青年音.wav",
+     "sha256": "ed0119afc54b1a701f8cf3d7df7a35883683a145540b939c8bac5a2faf2793f6"
+    },
+    "distribution": {
+     "path": "lectures/audio/story-folklore-inn-room13-01/青年音/master/story-folklore-inn-room13-01-青年音.mp3",
+     "sha256": "18e74184a600267d51c92fc4c70410d7c4146fc667ce4ba9fcc59533c1d8b7e6",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/story-folklore-inn-room13-01/青年音/master/manifest.json",
+    "script_sha256": "ff7ee7e2f328f8813f6ce7e25b0e4e92dd765a0e8cb3976d6699b7cf1c239f05",
+    "duration_minutes": 26.09,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 1,
+    "generated_at": "2026-10-31T11:27:47+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "hook_first_sentence": "客栈的第十三间房从不租给客人，可一到雨夜，里面就亮着灯，还传出翻书声。",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "editorial_revision": {
+   "date": "2026-10-30",
+   "editor": "Codex",
+   "skill": "op7418/Humanizer-zh",
+   "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+   "previous_script_sha256": "7a61896f9735602684c7ae48d5d6f9dcab1afcd8ecb4a0fa5ebbf0dcfb5aa172",
+   "human_review": "pending"
+  },
+  "phase_han_share": {
+   "入场": 0.036,
+   "主体": 0.744,
+   "渐弱": 0.22
+  }
+ },
+ {
+  "content_id": "dialogue-life-librarian-canal-01",
+  "title": "周岚：在图书馆待了三十年，然后去走一条河",
+  "kind": "dialogue",
+  "form": "人生访谈",
+  "series": "睡前讲堂",
+  "category": "G",
+  "clc": "G",
+  "clc_name": "文化、科学、教育、体育",
+  "tags": [
+   "人生访谈",
+   "图书馆",
+   "运河",
+   "行走",
+   "读书"
+  ],
+  "language": "zh-CN",
+  "roles": [
+   "主持",
+   "嘉宾"
+  ],
+  "role_char_share": {
+   "主持": 0.15,
+   "嘉宾": 0.85
+  },
+  "voices": null,
+  "han_chars": 6211,
+  "phase_char_share": {
+   "入场": 0.04,
+   "主体": 0.87,
+   "渐弱": 0.1
+  },
+  "chapters": [
+   "第一部分　一本没有开头的书",
+   "第二部分　图书馆的三十年",
+   "第三部分　沿着一条河走",
+   "第四部分　现在",
+   "尾声　运河边的夜晚"
+  ],
+  "estimated_minutes": 33.4,
+  "estimate_note": "按甜妹音历史整体约186字/分粗估；新稿未重新配音，其他音色及时长以实测为准",
+  "stimulation": 1,
+  "default_recommendation": true,
+  "script_path": "scripts/G-文化教育/dialogue-life-librarian-canal-01.txt",
+  "facts_path": "scripts/G-文化教育/dialogue-life-librarian-canal-01.facts.md",
+  "shownotes_path": "scripts/G-文化教育/dialogue-life-librarian-canal-01.shownotes.md",
+  "sha256": "346f8df7d39f60b841056071a7a71e1658c543443737f7d600d1c7d8636cd294",
+  "generation": "Claude Opus 5.5（Claude Code），2026-10-30；参考用户喜欢的人生访谈播客的形式，人物与经历均为虚构",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio": null,
+  "preferred_casting_note": "用户偏好两位女声；建议等御姐音做好后试 主持=甜妹音、嘉宾=御姐音",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "structure": "three_phase_v1",
+  "markers": "[入场] [主体] [渐弱] 和 【角色】 都单独成行，TTS前剔除；【角色】标记换人",
+  "hook_first_sentence": "周岚每次沿运河出门，都带两本书，一本自己读，另一本却不知道会交到谁手里。",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "editorial_revision": {
+   "date": "2026-10-30",
+   "editor": "Codex",
+   "skill": "op7418/Humanizer-zh",
+   "scope": "首句hook、开场承接与中文轻润色；面包房采用已交付的整篇改写版",
+   "previous_script_sha256": "8410bf56f77533e05920c0b42d0ba6b037a7bfe233a477c9b71e7a0eae89c665",
+   "human_review": "pending"
+  },
+  "paragraphs": 201,
+  "phase_han_share": {
+   "入场": 0.035,
+   "主体": 0.867,
+   "渐弱": 0.098
+  },
+  "review_path": "scripts/G-文化教育/dialogue-life-librarian-canal-01.review.md"
+ },
+ {
+  "content_id": "fiction-daily-01",
+  "title": "修书铺的最后一盏灯",
+  "kind": "story",
+  "form": "早期短稿",
+  "series": "早期短稿",
+  "category": "I",
+  "clc": "I",
+  "clc_name": "文学",
+  "language": "zh-CN",
+  "han_chars": 1029,
+  "estimated_minutes": 5.5,
+  "estimate_note": "按约186字/分粗估",
+  "stimulation": 1,
+  "script_path": "../scripts/fiction/fiction-daily-01.txt",
+  "sha256": "ae36dfce9a2c617daaf85a1d77ba3a86547e69b24423c7b2c259c86dbd9b13dc",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "老奶奶音": {
+    "workdir": "lectures/audio/fiction-daily-01/老奶奶音",
+    "master": {
+     "path": "lectures/audio/fiction-daily-01/老奶奶音/master/fiction-daily-01-老奶奶音.wav",
+     "sha256": "01f9a4449ef00dd438211035cf8e0665a01b33fcfe32bdc31cb7686a540dfd7e"
+    },
+    "distribution": {
+     "path": "lectures/audio/fiction-daily-01/老奶奶音/master/fiction-daily-01-老奶奶音.mp3",
+     "sha256": "11a8e3e51a12d161def055fb50b05196c6592360f4cdaea4bddb4b0bb7ef9ceb",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/fiction-daily-01/老奶奶音/master/manifest.json",
+    "script_sha256": "ae36dfce9a2c617daaf85a1d77ba3a86547e69b24423c7b2c259c86dbd9b13dc",
+    "duration_minutes": 6.99,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 1,
+    "generated_at": "2026-10-31T01:08:31+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "review_path": "../scripts/fiction/fiction-daily-01.review.md",
+  "intro": "虚构。雨天的小店里，一本旧食谱得到修补。",
+  "tags": [
+   "虚构",
+   "小店",
+   "修补",
+   "雨夜"
+  ]
+ },
+ {
+  "content_id": "fiction-daily-02",
+  "title": "终点站的花盆",
+  "kind": "story",
+  "form": "早期短稿",
+  "series": "早期短稿",
+  "category": "I",
+  "clc": "I",
+  "clc_name": "文学",
+  "language": "zh-CN",
+  "han_chars": 1081,
+  "estimated_minutes": 5.8,
+  "estimate_note": "按约186字/分粗估",
+  "stimulation": 1,
+  "script_path": "../scripts/fiction/fiction-daily-02.txt",
+  "sha256": "f17a88817ffe7d4998702d0c6ca74fba6a4ed880156e9029d1b93d72fd712d8c",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/fiction-daily-02/甜妹音",
+    "master": {
+     "path": "lectures/audio/fiction-daily-02/甜妹音/master/fiction-daily-02-甜妹音.wav",
+     "sha256": "60d7011d3d53247d1a8fec2450d810d5e0c829c3e2eb794eeaae933c5ebd7cce"
+    },
+    "distribution": {
+     "path": "lectures/audio/fiction-daily-02/甜妹音/master/fiction-daily-02-甜妹音.mp3",
+     "sha256": "ff4ff500d162f404892e50f2de598582e559374e8c170a3dfbb6e10f34d27d32",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/fiction-daily-02/甜妹音/master/manifest.json",
+    "script_sha256": "f17a88817ffe7d4998702d0c6ca74fba6a4ed880156e9029d1b93d72fd712d8c",
+    "duration_minutes": 4.78,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T01:16:54+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "review_path": "../scripts/fiction/fiction-daily-02.review.md",
+  "intro": "虚构。一位末班车司机替小站安置了一盆薄荷。",
+  "tags": [
+   "虚构",
+   "公交",
+   "小镇",
+   "薄荷"
+  ]
+ },
+ {
+  "content_id": "fiction-horror-01",
+  "title": "走廊多出的一步",
+  "kind": "story",
+  "form": "早期短稿",
+  "series": "早期短稿",
+  "category": "I",
+  "clc": "I",
+  "clc_name": "文学",
+  "language": "zh-CN",
+  "han_chars": 1115,
+  "estimated_minutes": 6.0,
+  "estimate_note": "按约186字/分粗估",
+  "stimulation": 3,
+  "script_path": "../scripts/fiction/fiction-horror-01.txt",
+  "sha256": "4df08d64818adf510fe69e722db90cdaf984be3cc7da4a2a0db99f78aad0a9b0",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "御姐音": {
+    "workdir": "lectures/audio/fiction-horror-01/御姐音",
+    "master": {
+     "path": "lectures/audio/fiction-horror-01/御姐音/master/fiction-horror-01-御姐音.wav",
+     "sha256": "4100f0f89d7876e0eb02ecea5afcb80650d75f188bd3192b7342bbcfd1a9eea2"
+    },
+    "distribution": {
+     "path": "lectures/audio/fiction-horror-01/御姐音/master/fiction-horror-01-御姐音.mp3",
+     "sha256": "304a83423b76368924c04d4286d58cd781ea3a6318154b787a60e8f4478d1e24",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/fiction-horror-01/御姐音/master/manifest.json",
+    "script_sha256": "4df08d64818adf510fe69e722db90cdaf984be3cc7da4a2a0db99f78aad0a9b0",
+    "duration_minutes": 4.81,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T01:39:12+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "review_path": "../scripts/fiction/fiction-horror-01.review.md",
+  "intro": "虚构。管理员发现夜间巡楼的脚步，总比记录多出一步。",
+  "tags": [
+   "虚构",
+   "怪谈",
+   "走廊",
+   "轻度恐怖"
+  ]
+ },
+ {
+  "content_id": "fiction-horror-02",
+  "title": "没有住客的七号房",
+  "kind": "story",
+  "form": "早期短稿",
+  "series": "早期短稿",
+  "category": "I",
+  "clc": "I",
+  "clc_name": "文学",
+  "language": "zh-CN",
+  "han_chars": 1129,
+  "estimated_minutes": 6.1,
+  "estimate_note": "按约186字/分粗估",
+  "stimulation": 3,
+  "script_path": "../scripts/fiction/fiction-horror-02.txt",
+  "sha256": "26b2992d6b721acaafaa08f016f83092295c77b5c81aa8efb9e82f1c348cfba0",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "青年音": {
+    "workdir": "lectures/audio/fiction-horror-02/青年音",
+    "master": {
+     "path": "lectures/audio/fiction-horror-02/青年音/master/fiction-horror-02-青年音.wav",
+     "sha256": "20f0c496ff5732f31dbcbe8f967f73435794de41148ea7114219c94a4343c143"
+    },
+    "distribution": {
+     "path": "lectures/audio/fiction-horror-02/青年音/master/fiction-horror-02-青年音.mp3",
+     "sha256": "d719c5251edc98cc4fc1e30f89895c270865af0eeb97fb6e1aa3ae4097036ae2",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/fiction-horror-02/青年音/master/manifest.json",
+    "script_sha256": "26b2992d6b721acaafaa08f016f83092295c77b5c81aa8efb9e82f1c348cfba0",
+    "duration_minutes": 4.58,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T01:50:58+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "review_path": "../scripts/fiction/fiction-horror-02.review.md",
+  "intro": "虚构。海边旅店每到雾夜，空房里都会留下一个湿杯印。",
+  "tags": [
+   "虚构",
+   "海雾",
+   "空房",
+   "轻度恐怖"
+  ]
+ },
+ {
+  "content_id": "fiction-suspense-01",
+  "title": "借书卡背面的日期",
+  "kind": "story",
+  "form": "早期短稿",
+  "series": "早期短稿",
+  "category": "I",
+  "clc": "I",
+  "clc_name": "文学",
+  "language": "zh-CN",
+  "han_chars": 1111,
+  "estimated_minutes": 6.0,
+  "estimate_note": "按约186字/分粗估",
+  "stimulation": 2,
+  "script_path": "../scripts/fiction/fiction-suspense-01.txt",
+  "sha256": "4745b4b5d9d6b9c2f836035d7ee66bad07433cc7dd1946be890f7b483bed09b7",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "御姐音": {
+    "workdir": "lectures/audio/fiction-suspense-01/御姐音",
+    "master": {
+     "path": "lectures/audio/fiction-suspense-01/御姐音/master/fiction-suspense-01-御姐音.wav",
+     "sha256": "b21b4c8402580684ecdefecc682f0150db8d1b257e0a6329e762d6cc15069d0b"
+    },
+    "distribution": {
+     "path": "lectures/audio/fiction-suspense-01/御姐音/master/fiction-suspense-01-御姐音.mp3",
+     "sha256": "365d6ac6fa1fda82a897fa40f8e2706912c015710386a2f3c1085f3b24401df4",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/fiction-suspense-01/御姐音/master/manifest.json",
+    "script_sha256": "4745b4b5d9d6b9c2f836035d7ee66bad07433cc7dd1946be890f7b483bed09b7",
+    "duration_minutes": 4.72,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T01:28:58+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "review_path": "../scripts/fiction/fiction-suspense-01.review.md",
+  "intro": "虚构。图书馆员循着重复出现的日期，找到一份迟到的安排。",
+  "tags": [
+   "虚构",
+   "图书馆",
+   "旧信",
+   "温和悬疑"
+  ]
+ },
+ {
+  "content_id": "fiction-suspense-02",
+  "title": "储物柜里的第二把钥匙",
+  "kind": "story",
+  "form": "早期短稿",
+  "series": "早期短稿",
+  "category": "I",
+  "clc": "I",
+  "clc_name": "文学",
+  "language": "zh-CN",
+  "han_chars": 1136,
+  "estimated_minutes": 6.1,
+  "estimate_note": "按约186字/分粗估",
+  "stimulation": 2,
+  "script_path": "../scripts/fiction/fiction-suspense-02.txt",
+  "sha256": "66d7177c08114c6ddfea9e11973c791f83bdfe1997858c4dde2f8cb8968f2112",
+  "ai_disclosure_in_text": true,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "御姐音": {
+    "workdir": "lectures/audio/fiction-suspense-02/御姐音",
+    "master": {
+     "path": "lectures/audio/fiction-suspense-02/御姐音/master/fiction-suspense-02-御姐音.wav",
+     "sha256": "b2f3cb58259a51c35a02e2fc8fba735c91d2d94947e3a77558ff445bf74bcea7"
+    },
+    "distribution": {
+     "path": "lectures/audio/fiction-suspense-02/御姐音/master/fiction-suspense-02-御姐音.mp3",
+     "sha256": "84325dae4fdfb7674a141339b1eef06f86604a54dc93048283699c9d61ed9b7d",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/fiction-suspense-02/御姐音/master/manifest.json",
+    "script_sha256": "66d7177c08114c6ddfea9e11973c791f83bdfe1997858c4dde2f8cb8968f2112",
+    "duration_minutes": 4.87,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T02:01:41+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "review_path": "../scripts/fiction/fiction-suspense-02.review.md",
+  "intro": "虚构。旧车站的两把钥匙，打开一份没有寄出的告别。",
+  "tags": [
+   "虚构",
+   "车站",
+   "钥匙",
+   "悬疑"
+  ]
+ },
+ {
+  "content_id": "knowledge-business-01",
+  "title": "商品上的一行细线",
+  "kind": "lecture",
+  "form": "早期短稿",
+  "series": "早期短稿",
+  "category": "F",
+  "clc": "F",
+  "clc_name": "经济",
+  "language": "zh-CN",
+  "han_chars": 1175,
+  "estimated_minutes": 6.3,
+  "estimate_note": "按约186字/分粗估",
+  "stimulation": 1,
+  "script_path": "../scripts/knowledge/knowledge-business-01.txt",
+  "sha256": "3c5a3aa1d89e1bec28dc1d80a86a38699a5da1d8caba2f6c1c4ca8606f014434",
+  "ai_disclosure_in_text": false,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "御姐音": {
+    "workdir": "lectures/audio/knowledge-business-01/御姐音",
+    "master": {
+     "path": "lectures/audio/knowledge-business-01/御姐音/master/knowledge-business-01-御姐音.wav",
+     "sha256": "b8bb9ac60a4f0d651026433b89318b2fd6b0ad254dbb59a993933dd38b44c4e8"
+    },
+    "distribution": {
+     "path": "lectures/audio/knowledge-business-01/御姐音/master/knowledge-business-01-御姐音.mp3",
+     "sha256": "1676422022a88be4feec3ebca58c321135c96c2808386a66f1022d55cdefb0af",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/knowledge-business-01/御姐音/master/manifest.json",
+    "script_sha256": "3c5a3aa1d89e1bec28dc1d80a86a38699a5da1d8caba2f6c1c4ca8606f014434",
+    "duration_minutes": 4.84,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T03:14:51+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "review_path": "../scripts/knowledge/knowledge-business-01.review.md",
+  "intro": "从收银台的一次识别，理解条码与商品信息如何配合。",
+  "tags": [
+   "条码",
+   "零售",
+   "标准化"
+  ]
+ },
+ {
+  "content_id": "knowledge-business-02",
+  "title": "不用反复打开的箱子",
+  "kind": "lecture",
+  "form": "早期短稿",
+  "series": "早期短稿",
+  "category": "F",
+  "clc": "F",
+  "clc_name": "经济",
+  "language": "zh-CN",
+  "han_chars": 1186,
+  "estimated_minutes": 6.4,
+  "estimate_note": "按约186字/分粗估",
+  "stimulation": 1,
+  "script_path": "../scripts/knowledge/knowledge-business-02.txt",
+  "sha256": "597e5054741193aab1cb7f4dd61e2d3ebf4c4e9b549a8c29ac59f91434ed73bb",
+  "ai_disclosure_in_text": false,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "御姐音": {
+    "workdir": "lectures/audio/knowledge-business-02/御姐音",
+    "master": {
+     "path": "lectures/audio/knowledge-business-02/御姐音/master/knowledge-business-02-御姐音.wav",
+     "sha256": "703c40d19e9d90c14f82ac0a30ec8da63029b0b02249809c37ff7fbb6a00aa5a"
+    },
+    "distribution": {
+     "path": "lectures/audio/knowledge-business-02/御姐音/master/knowledge-business-02-御姐音.mp3",
+     "sha256": "436f7d754fc53b1f62a939bb224f481af1866524c497e7a200195860e3511d91",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/knowledge-business-02/御姐音/master/manifest.json",
+    "script_sha256": "597e5054741193aab1cb7f4dd61e2d3ebf4c4e9b549a8c29ac59f91434ed73bb",
+    "duration_minutes": 4.79,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T03:44:38+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "review_path": "../scripts/knowledge/knowledge-business-02.review.md",
+  "intro": "跟随一个虚构货箱经过卡车、码头和船舶，理解运输接口。",
+  "tags": [
+   "集装箱",
+   "物流",
+   "协作"
+  ]
+ },
+ {
+  "content_id": "knowledge-economy-01",
+  "title": "一只购物篮里的价格",
+  "kind": "lecture",
+  "form": "早期短稿",
+  "series": "早期短稿",
+  "category": "F",
+  "clc": "F",
+  "clc_name": "经济",
+  "language": "zh-CN",
+  "han_chars": 1193,
+  "estimated_minutes": 6.4,
+  "estimate_note": "按约186字/分粗估",
+  "stimulation": 1,
+  "script_path": "../scripts/knowledge/knowledge-economy-01.txt",
+  "sha256": "e16070a6c2bee120be22e2344be7673cd4091defc84f9301849bcf35b9375f8d",
+  "ai_disclosure_in_text": false,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "御姐音": {
+    "workdir": "lectures/audio/knowledge-economy-01/御姐音",
+    "master": {
+     "path": "lectures/audio/knowledge-economy-01/御姐音/master/knowledge-economy-01-御姐音.wav",
+     "sha256": "68300cc877226ffcaccf67ed8a8fb77c898821c689cb6ce34197a5d678efad43"
+    },
+    "distribution": {
+     "path": "lectures/audio/knowledge-economy-01/御姐音/master/knowledge-economy-01-御姐音.mp3",
+     "sha256": "94213ca06d28b7698f45838cec05e854bf57aaaeb58b48f23350ffb2ba6e4958",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/knowledge-economy-01/御姐音/master/manifest.json",
+    "script_sha256": "e16070a6c2bee120be22e2344be7673cd4091defc84f9301849bcf35b9375f8d",
+    "duration_minutes": 4.77,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T03:58:44+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "review_path": "../scripts/knowledge/knowledge-economy-01.review.md",
+  "intro": "从日常购买的不同东西，理解价格指数与个人感受为何不同。",
+  "tags": [
+   "通胀",
+   "价格指数",
+   "生活经济"
+  ]
+ },
+ {
+  "content_id": "knowledge-economy-02",
+  "title": "钱怎样让交换继续",
+  "kind": "lecture",
+  "form": "早期短稿",
+  "series": "早期短稿",
+  "category": "F",
+  "clc": "F",
+  "clc_name": "经济",
+  "language": "zh-CN",
+  "han_chars": 1227,
+  "estimated_minutes": 6.6,
+  "estimate_note": "按约186字/分粗估",
+  "stimulation": 1,
+  "script_path": "../scripts/knowledge/knowledge-economy-02.txt",
+  "sha256": "3b6eba6ac20d985aa98e3a8f918e54b8da7453ccaf5af64b2aafd2b62d209133",
+  "ai_disclosure_in_text": false,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "御姐音": {
+    "workdir": "lectures/audio/knowledge-economy-02/御姐音",
+    "master": {
+     "path": "lectures/audio/knowledge-economy-02/御姐音/master/knowledge-economy-02-御姐音.wav",
+     "sha256": "be94cb7a79190a63adc95bb02739d6ddd946dcebb6a4660a605c632f8ee2d025"
+    },
+    "distribution": {
+     "path": "lectures/audio/knowledge-economy-02/御姐音/master/knowledge-economy-02-御姐音.mp3",
+     "sha256": "30dd6534626a66ff34ad9071239c908007c7c4bdbc50ab470a54462dface3e49",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/knowledge-economy-02/御姐音/master/manifest.json",
+    "script_sha256": "3b6eba6ac20d985aa98e3a8f918e54b8da7453ccaf5af64b2aafd2b62d209133",
+    "duration_minutes": 4.97,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T04:12:44+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "review_path": "../scripts/knowledge/knowledge-economy-02.review.md",
+  "intro": "用一座虚构的小镇，说明货币的三项常见功能。",
+  "tags": [
+   "货币",
+   "交换",
+   "经济常识"
+  ]
+ },
+ {
+  "content_id": "knowledge-history-01",
+  "title": "带上船的一只钟",
+  "kind": "lecture",
+  "form": "早期短稿",
+  "series": "早期短稿",
+  "category": "K",
+  "clc": "K",
+  "clc_name": "历史、地理",
+  "language": "zh-CN",
+  "han_chars": 1144,
+  "estimated_minutes": 6.2,
+  "estimate_note": "按约186字/分粗估",
+  "stimulation": 1,
+  "script_path": "../scripts/knowledge/knowledge-history-01.txt",
+  "sha256": "d8a3d751d43cdfb8ea3426ad3379e865d0fac3e31f6d593ceaa5ab2a7b107fb4",
+  "ai_disclosure_in_text": false,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "老教授音": {
+    "workdir": "lectures/audio/knowledge-history-01/老教授音",
+    "master": {
+     "path": "lectures/audio/knowledge-history-01/老教授音/master/knowledge-history-01-老教授音.wav",
+     "sha256": "1da2308a167374de08a3c84ebf3d87203b8cc33b0cc0febb4ad348644bee8ae8"
+    },
+    "distribution": {
+     "path": "lectures/audio/knowledge-history-01/老教授音/master/knowledge-history-01-老教授音.mp3",
+     "sha256": "e6150a445bd6efbe4e0533f4a87f9015277105f1a9e873344223e63d81bd9be4",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/knowledge-history-01/老教授音/master/manifest.json",
+    "script_sha256": "d8a3d751d43cdfb8ea3426ad3379e865d0fac3e31f6d593ceaa5ab2a7b107fb4",
+    "duration_minutes": 4.84,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T02:11:36+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "review_path": "../scripts/knowledge/knowledge-history-01.review.md",
+  "intro": "从时间与经度的联系，讲到哈里森的航海计时器。",
+  "tags": [
+   "航海史",
+   "钟表",
+   "经度"
+  ]
+ },
+ {
+  "content_id": "knowledge-history-02",
+  "title": "纸卷末尾的一行日期",
+  "kind": "lecture",
+  "form": "早期短稿",
+  "series": "早期短稿",
+  "category": "K",
+  "clc": "K",
+  "clc_name": "历史、地理",
+  "language": "zh-CN",
+  "han_chars": 1153,
+  "estimated_minutes": 6.2,
+  "estimate_note": "按约186字/分粗估",
+  "stimulation": 1,
+  "script_path": "../scripts/knowledge/knowledge-history-02.txt",
+  "sha256": "4f5382516b40cf1ac76258675bc95d6099c55ac18fc7450046889eb1015b54e9",
+  "ai_disclosure_in_text": false,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "老教授音": {
+    "workdir": "lectures/audio/knowledge-history-02/老教授音",
+    "master": {
+     "path": "lectures/audio/knowledge-history-02/老教授音/master/knowledge-history-02-老教授音.wav",
+     "sha256": "55d02ffbefefe6eef1a53c3448e8d0b6c4ab3c5c6848b3e542fd7e789bf00b74"
+    },
+    "distribution": {
+     "path": "lectures/audio/knowledge-history-02/老教授音/master/knowledge-history-02-老教授音.mp3",
+     "sha256": "6d9ec8f50f59b4e2cd4f96063a91bfde70f7f16efa5d185c738f866873d633d5",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/knowledge-history-02/老教授音/master/manifest.json",
+    "script_sha256": "4f5382516b40cf1ac76258675bc95d6099c55ac18fc7450046889eb1015b54e9",
+    "duration_minutes": 4.82,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T02:34:34+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "review_path": "../scripts/knowledge/knowledge-history-02.review.md",
+  "intro": "从一件有明确纪年的唐代印刷品，理解史料能告诉我们什么。",
+  "tags": [
+   "印刷史",
+   "敦煌",
+   "史料"
+  ]
+ },
+ {
+  "content_id": "knowledge-science-01",
+  "title": "海岸缓慢升降的时候",
+  "kind": "lecture",
+  "form": "早期短稿",
+  "series": "早期短稿",
+  "category": "P",
+  "clc": "P",
+  "clc_name": "天文学、地球科学",
+  "language": "zh-CN",
+  "han_chars": 1163,
+  "estimated_minutes": 6.3,
+  "estimate_note": "按约186字/分粗估",
+  "stimulation": 1,
+  "script_path": "../scripts/knowledge/knowledge-science-01.txt",
+  "sha256": "3d5aab2a3835366a134ff2231399771d828d1d4b0cb5c4a58f240b1c72883d00",
+  "ai_disclosure_in_text": false,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "老教授音": {
+    "workdir": "lectures/audio/knowledge-science-01/老教授音",
+    "master": {
+     "path": "lectures/audio/knowledge-science-01/老教授音/master/knowledge-science-01-老教授音.wav",
+     "sha256": "b866baae8d390e6cc4402ed25d05b53e21764c8c7c10bb66c6a22b0e16c4f397"
+    },
+    "distribution": {
+     "path": "lectures/audio/knowledge-science-01/老教授音/master/knowledge-science-01-老教授音.mp3",
+     "sha256": "d46efc311783f00871e40a4a3281331b188d07cc5b75a087bf8758717294870c",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/knowledge-science-01/老教授音/master/manifest.json",
+    "script_sha256": "3d5aab2a3835366a134ff2231399771d828d1d4b0cb5c4a58f240b1c72883d00",
+    "duration_minutes": 4.85,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T02:47:32+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "review_path": "../scripts/knowledge/knowledge-science-01.review.md",
+  "intro": "把眼前的浪与更长时间尺度的潮汐分开，认识海岸水位变化。",
+  "tags": [
+   "海洋",
+   "潮汐",
+   "月球"
+  ]
+ },
+ {
+  "content_id": "knowledge-science-02",
+  "title": "阳光怎样走过四季",
+  "kind": "lecture",
+  "form": "早期短稿",
+  "series": "早期短稿",
+  "category": "P",
+  "clc": "P",
+  "clc_name": "天文学、地球科学",
+  "language": "zh-CN",
+  "han_chars": 1148,
+  "estimated_minutes": 6.2,
+  "estimate_note": "按约186字/分粗估",
+  "stimulation": 1,
+  "script_path": "../scripts/knowledge/knowledge-science-02.txt",
+  "sha256": "93ae6998400dffe2cdaccc2883b13bbdc2277a71a60204ba7deb16f21fdcf13e",
+  "ai_disclosure_in_text": false,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "老教授音": {
+    "workdir": "lectures/audio/knowledge-science-02/老教授音",
+    "master": {
+     "path": "lectures/audio/knowledge-science-02/老教授音/master/knowledge-science-02-老教授音.wav",
+     "sha256": "403f2114979ff7f7b6420fb0823eef863f0974d478623500748ae64a6d57e074"
+    },
+    "distribution": {
+     "path": "lectures/audio/knowledge-science-02/老教授音/master/knowledge-science-02-老教授音.mp3",
+     "sha256": "be053c6e5cdde9eefd8d64bfe3b68b1321333aa4d18719d39af54dcded596e12",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/knowledge-science-02/老教授音/master/manifest.json",
+    "script_sha256": "93ae6998400dffe2cdaccc2883b13bbdc2277a71a60204ba7deb16f21fdcf13e",
+    "duration_minutes": 4.95,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T02:22:16+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "review_path": "../scripts/knowledge/knowledge-science-02.review.md",
+  "intro": "从同一束光的入射角度，理解地轴倾斜与季节。",
+  "tags": [
+   "天文",
+   "四季",
+   "地球"
+  ]
+ },
+ {
+  "content_id": "knowledge-technology-01",
+  "title": "网页之间的一扇门",
+  "kind": "lecture",
+  "form": "早期短稿",
+  "series": "早期短稿",
+  "category": "T",
+  "clc": "T",
+  "clc_name": "工业技术",
+  "language": "zh-CN",
+  "han_chars": 1174,
+  "estimated_minutes": 6.3,
+  "estimate_note": "按约186字/分粗估",
+  "stimulation": 1,
+  "script_path": "../scripts/knowledge/knowledge-technology-01.txt",
+  "sha256": "7d5f72dbf6f7fe3aa2b3536911146f3a165576cb22e1f295841e37fc980a26f2",
+  "ai_disclosure_in_text": false,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "青年音": {
+    "workdir": "lectures/audio/knowledge-technology-01/青年音",
+    "master": {
+     "path": "lectures/audio/knowledge-technology-01/青年音/master/knowledge-technology-01-青年音.wav",
+     "sha256": "1cc596a01f48a351da3c63f51d923a44ef077140592d47bba5d330cbdc529e60"
+    },
+    "distribution": {
+     "path": "lectures/audio/knowledge-technology-01/青年音/master/knowledge-technology-01-青年音.mp3",
+     "sha256": "9c55c112e814863eb937d4166d13ba04a9441e1efe17537f2175f4ba81d99d10",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/knowledge-technology-01/青年音/master/manifest.json",
+    "script_sha256": "7d5f72dbf6f7fe3aa2b3536911146f3a165576cb22e1f295841e37fc980a26f2",
+    "duration_minutes": 4.64,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T03:01:58+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "review_path": "../scripts/knowledge/knowledge-technology-01.review.md",
+  "intro": "从科学家的资料共享需求，慢慢讲到网页链接与开放的软件。",
+  "tags": [
+   "互联网",
+   "万维网",
+   "信息共享"
+  ]
+ },
+ {
+  "content_id": "knowledge-technology-02",
+  "title": "卫星送来的时间",
+  "kind": "lecture",
+  "form": "早期短稿",
+  "series": "早期短稿",
+  "category": "T",
+  "clc": "T",
+  "clc_name": "工业技术",
+  "language": "zh-CN",
+  "han_chars": 1240,
+  "estimated_minutes": 6.7,
+  "estimate_note": "按约186字/分粗估",
+  "stimulation": 1,
+  "script_path": "../scripts/knowledge/knowledge-technology-02.txt",
+  "sha256": "94fb8b4e482c4a005700f2c7906efaf02d5076899ff5bd988afae6c9b9f0f905",
+  "ai_disclosure_in_text": false,
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "audio": {
+   "青年音": {
+    "workdir": "lectures/audio/knowledge-technology-02/青年音",
+    "master": {
+     "path": "lectures/audio/knowledge-technology-02/青年音/master/knowledge-technology-02-青年音.wav",
+     "sha256": "79c7c47bb1a60c90f740e236049904dde937813c1cfe4a17831c0ce7452eec1b"
+    },
+    "distribution": {
+     "path": "lectures/audio/knowledge-technology-02/青年音/master/knowledge-technology-02-青年音.mp3",
+     "sha256": "a83f4cb6845c706af6ddced10b6f1313d2ed22b92a8e6c7e7bfffbd4dd91deb1",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/knowledge-technology-02/青年音/master/manifest.json",
+    "script_sha256": "94fb8b4e482c4a005700f2c7906efaf02d5076899ff5bd988afae6c9b9f0f905",
+    "duration_minutes": 4.82,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T04:27:44+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  },
+  "human_reviewer": null,
+  "human_review_date": null,
+  "review_path": "../scripts/knowledge/knowledge-technology-02.review.md",
+  "intro": "不用地图画面，理解接收机如何从时间信号估计位置。",
+  "tags": [
+   "卫星",
+   "GPS",
+   "计时"
+  ]
+ },
+ {
+  "content_id": "batch50-philosophy-15",
+  "title": "庄子树下的一段闲谈",
+  "kind": "lecture",
+  "field": "philosophy",
+  "field_label": "B 哲学、宗教",
+  "clc": "B",
+  "clc_name": "哲学、宗教",
+  "target_minutes": 15,
+  "script_path": "scripts/B-哲学宗教/batch50-philosophy-15.txt",
+  "facts_path": "scripts/B-哲学宗教/batch50-philosophy-15.facts.md",
+  "han_chars": 2808,
+  "estimated_minutes": 15.1,
+  "estimate_note": "按正文汉字数除以整体约186汉字/分粗估；不含结构标记。渐弱按制作规范增加停顿，以未来TTS实测为准。",
+  "hook_first_sentence": "路旁那棵枝干弯曲的大树，因为做不成木料，留住了一片可以躺下的阴凉。",
+  "tags": [
+   "庄子",
+   "寓言",
+   "思想史",
+   "树下闲谈",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://zh.wikisource.org/wiki/莊子/逍遙遊",
+   "https://zh.wikisource.org/wiki/莊子/人間世",
+   "https://zh.wikisource.org/wiki/莊子/秋水"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创撰写，2026-10-31；本轮检索并实际打开所列来源，按humanizer-zh规范通读；待人工事实核查与试听。",
+  "sha256": "1bc169f74b29321a0325bc899ea40edef499383a8f3934ed8857bfbe9fb451ee",
+  "phase_han_chars": {
+   "入场": 269,
+   "主体": 1868,
+   "渐弱": 671
+  },
+  "fade_han_share": 0.239,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-philosophy-60",
+  "title": "古希腊柱廊里的一天",
+  "kind": "lecture",
+  "field": "philosophy",
+  "field_label": "B 哲学、宗教",
+  "clc": "B",
+  "clc_name": "哲学、宗教",
+  "target_minutes": 60,
+  "script_path": "scripts/B-哲学宗教/batch50-philosophy-60.txt",
+  "facts_path": "scripts/B-哲学宗教/batch50-philosophy-60.facts.md",
+  "han_chars": 10971,
+  "estimated_minutes": 58.98,
+  "estimate_note": "按正文汉字数除以整体约186汉字/分粗估；不含结构标记。渐弱按制作规范增加停顿，以未来TTS实测为准。",
+  "hook_first_sentence": "古希腊有一派哲学，把一段遮雨的柱廊留在了自己的名字里。",
+  "tags": [
+   "古希腊",
+   "柱廊",
+   "古代文本",
+   "思想史",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.ascsa.edu.gr/events/details/live-from-the-agora-the-royal-stoa",
+   "https://classics.mit.edu/Plato/euthyfro.html",
+   "https://classics.mit.edu/Plato/phaedrus.html",
+   "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/7/Zeno%2A.html",
+   "https://www.ascsa.edu.gr/uploads/media/hesperia/25068038.pdf"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创撰写，2026-10-31；本轮检索并实际打开所列来源，按humanizer-zh规范通读；待人工事实核查与试听。",
+  "sha256": "9de02a63f678aa0a150778d7113eb48bc91efc289b9e32cedfe7d6a0dbdf5e60",
+  "phase_han_chars": {
+   "入场": 481,
+   "主体": 7733,
+   "渐弱": 2762
+  },
+  "fade_han_share": 0.2516,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "editorial_note": "主代理复核首句具体性与正文中的写作过程残留",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-economy-15",
+  "title": "古代集市的一杆秤",
+  "kind": "lecture",
+  "field": "economy",
+  "field_label": "F 经济",
+  "clc": "F",
+  "clc_name": "经济",
+  "target_minutes": 15,
+  "script_path": "scripts/F-经济/batch50-economy-15.txt",
+  "facts_path": "scripts/F-经济/batch50-economy-15.facts.md",
+  "han_chars": 2799,
+  "estimated_minutes": 15.0,
+  "estimate_note": "按正文汉字数（不含结构标记）除以整体186汉字/分粗估；渐弱约四分之一字数，配音停顿需试听核实，以实际音频时长为准。",
+  "hook_first_sentence": "摊主还没有往秤盘里添豆子，秤杆就先轻轻抬起了头。",
+  "tags": [
+   "经济史",
+   "古代集市",
+   "计量器物"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.chnmuseum.cn/zp/zpml/kgfjp/202110/t20211027_251864.shtml",
+   "https://www.chnmuseum.cn/zp/zpml/csp/202008/t20200826_247418.shtml",
+   "https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33255.shtml"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex AI 原创撰写，2026-10-31；已实际检索并打开来源，按 Humanizer-zh 规则审稿；待人工事实核查与试听。",
+  "sha256": "06f7ce96dc1b95a3f20893836c86a3380f9b146e0222b5bdfcffd498c27d5504",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-economy-60",
+  "title": "茶叶沿水路经过的城镇",
+  "kind": "lecture",
+  "field": "economy",
+  "field_label": "F 经济",
+  "clc": "F",
+  "clc_name": "经济",
+  "target_minutes": 60,
+  "script_path": "scripts/F-经济/batch50-economy-60.txt",
+  "facts_path": "scripts/F-经济/batch50-economy-60.facts.md",
+  "han_chars": 11023,
+  "estimated_minutes": 59.3,
+  "estimate_note": "按正文汉字数（不含结构标记）除以整体186汉字/分粗估；渐弱约四分之一字数，配音停顿需试听核实，以实际音频时长为准。",
+  "hook_first_sentence": "那只茶箱已经换过搬运它的手，箱盖上的封记却还稳稳留着。",
+  "tags": [
+   "经济史",
+   "茶叶贸易",
+   "集散",
+   "水陆运输"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://wysgjgy.fujian.gov.cn/gygk/gygl/wlcx/201711/t20171114_5511798.htm",
+   "https://hbww.org.cn/lszl/p/6063.html",
+   "https://www.wuhan.gov.cn/sy/whyw/202605/t20260522_2767424.shtml",
+   "https://whc.unesco.org/en/tentativelists/6817",
+   "https://www.cdstm.cn/gallery/media/mkjx/bkzs/art/2016/art_f1dbc9f3649847a2b72dbff79e31cd79.html"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex AI 原创撰写，2026-10-31；已实际检索并打开来源，按 Humanizer-zh 规则审稿；待人工事实核查与试听。",
+  "sha256": "c0f8d7323df9c27b008fbdffef6c717e7e8ccbfa7bf04a22a1e57e1f14c49a0d",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-business-15",
+  "title": "老茶馆开门以前",
+  "kind": "lecture",
+  "field": "business",
+  "field_label": "F 商业",
+  "clc": "F",
+  "clc_name": "商业",
+  "target_minutes": 15,
+  "script_path": "scripts/F-商业/batch50-business-15.txt",
+  "facts_path": "scripts/F-商业/batch50-business-15.facts.md",
+  "han_chars": 2759,
+  "estimated_minutes": 14.83,
+  "estimate_note": "按净汉字数除以整体约186汉字/分粗估，不含结构标记；渐弱按制作规范增加停顿，以未来TTS实测为准。",
+  "hook_first_sentence": "老茶馆还没有开门，柜台上的茶盏已经先坐好了位置。",
+  "tags": [
+   "茶馆",
+   "宋代市井",
+   "商业文化史",
+   "茶具",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://zh.wikisource.org/wiki/夢粱錄/卷16",
+   "https://zh.wikisource.org/wiki/茶錄",
+   "https://zh.wikisource.org/wiki/東京夢華錄/卷三"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创撰写，2026-10-31；本轮检索并实际打开所列来源，依humanizer-zh规范通读；人工事实核查及试听待进行。",
+  "sha256": "52100e6053399afe90e13178c727af6ca28d088fbe10a133ab3189528ce3967c",
+  "phase_han_chars": {
+   "入场": 266,
+   "主体": 1738,
+   "渐弱": 755
+  },
+  "fade_han_share": 0.2736,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-business-60",
+  "title": "一份邮购目录怎样来到农场",
+  "kind": "lecture",
+  "field": "business",
+  "field_label": "F 商业",
+  "clc": "F",
+  "clc_name": "商业",
+  "target_minutes": 60,
+  "script_path": "scripts/F-商业/batch50-business-60.txt",
+  "facts_path": "scripts/F-商业/batch50-business-60.facts.md",
+  "han_chars": 11013,
+  "estimated_minutes": 59.21,
+  "estimate_note": "按净汉字数除以整体约186汉字/分粗估，不含结构标记；渐弱按制作规范增加停顿，以未来TTS实测为准。",
+  "hook_first_sentence": "一副还在远处仓库里的合页，先以小小的图画，来到农场的桌上。",
+  "tags": [
+   "邮购",
+   "目录",
+   "乡村投递",
+   "商业史",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://archive.org/details/ourspecialcatalo00sear",
+   "https://about.usps.com/who/profile/history/rural-free-delivery.htm",
+   "https://about.usps.com/who/profile/history/universal-service-postal-monopoly-history.htm",
+   "https://about.usps.com/who/profile/history/pdf/curbside-mailboxes-size-chronology.pdf",
+   "https://npgallery.nps.gov/GetAsset/abffcd1b-27a3-4fb2-bc75-cdeecdeb96f6/"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创撰写，2026-10-31；本轮检索并实际打开所列来源，依humanizer-zh规范通读；人工事实核查及试听待进行。",
+  "sha256": "1e8ef527b88004518d463ef0260c3ef747746752f1b14515542ed8223f40d649",
+  "phase_han_chars": {
+   "入场": 285,
+   "主体": 7992,
+   "渐弱": 2736
+  },
+  "fade_han_share": 0.2484,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-sports-15",
+  "title": "老体育馆里的清晨",
+  "kind": "journey",
+  "field": "sports",
+  "field_label": "G 体育与运动",
+  "clc": "G",
+  "clc_name": "体育与运动",
+  "genre": "体育场馆导览",
+  "target_minutes": 15,
+  "script_path": "scripts/G-体育/batch50-sports-15.txt",
+  "facts_path": "scripts/G-体育/batch50-sports-15.facts.md",
+  "han_chars": 2801,
+  "estimated_minutes": 15.1,
+  "estimate_note": "按正文净汉字数（排除三段结构标记）除以整体186汉字/分粗估；渐弱约四分之一字数，实际停顿与时长须待TTS生成后试听核实。",
+  "hook_first_sentence": "门还没有完全推开，木地板上的篮球就慢慢滚到了你脚边。",
+  "tags": [
+   "慢旅行",
+   "体育馆",
+   "器材",
+   "清晨"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://springfield.edu/about/birthplace-of-basketball",
+   "https://www.fivb.com/volleyball/the-game/history/",
+   "https://badminton.dk/wp-content/uploads/2025/11/Section-4.1-Laws-of-Badminton-26-April-2025-V5.0-1-.pdf"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex AI 原创撰写，2026-10-31；使用已检索并打开的机构资料，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
+  "sha256": "e561fd5f12b3b1a4f89658594aa19fb9c52ac50a829310687c1601c8dd267099",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-sports-60",
+  "title": "从木拍到球场：器物展厅慢行",
+  "kind": "journey",
+  "field": "sports",
+  "field_label": "G 体育与运动",
+  "clc": "G",
+  "clc_name": "体育与运动",
+  "genre": "体育器物导览",
+  "target_minutes": 60,
+  "script_path": "scripts/G-体育/batch50-sports-60.txt",
+  "facts_path": "scripts/G-体育/batch50-sports-60.facts.md",
+  "han_chars": 11010,
+  "estimated_minutes": 59.2,
+  "estimate_note": "按正文净汉字数（排除三段结构标记）除以整体186汉字/分粗估；渐弱约四分之一字数，实际停顿与时长须待TTS生成后试听核实。",
+  "hook_first_sentence": "那把看起来完整的木球拍，侧面露出了书页般细细的层纹。",
+  "tags": [
+   "慢旅行",
+   "运动器材",
+   "球拍",
+   "展厅"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.itftennis.com/media/2176/rackets-and-strings-history-of-rackets-and-strings.pdf",
+   "https://www.itftennis.com/media/2154/equipment-rackets.pdf",
+   "https://olympic-museum-artefacts.zetcom.net/en/collection/item/110711/",
+   "https://badminton.dk/wp-content/uploads/2025/11/Section-4.1-Laws-of-Badminton-26-April-2025-V5.0-1-.pdf",
+   "https://www.itftennis.com/en/about-us/organisation/tennis-glossary/"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex AI 原创撰写，2026-10-31；使用已检索并打开的机构资料，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
+  "sha256": "bd7164b3546acbf9faec6dcc500e5344c2befa2c88692572674d4805b971fbee",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-culture-15",
+  "title": "图书馆里的借书卡",
+  "kind": "lecture",
+  "field": "culture",
+  "field_label": "G 文化与教育",
+  "clc": "G",
+  "clc_name": "文化与教育",
+  "target_minutes": 15,
+  "script_path": "scripts/G-文化教育/batch50-culture-15.txt",
+  "facts_path": "scripts/G-文化教育/batch50-culture-15.facts.md",
+  "han_chars": 2805,
+  "estimated_minutes": 15.08,
+  "estimate_note": "按净汉字数除以整体约186汉字/分粗估，不含结构标记；渐弱按制作规范增加停顿，以未来TTS实测为准。",
+  "hook_first_sentence": "书跟着读者出了门，一张比书小得多的卡片却留在柜台后面。",
+  "tags": [
+   "图书馆",
+   "借书卡",
+   "借阅史",
+   "纸卡",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.gutenberg.org/files/15327/15327-h/15327-h.htm",
+   "https://guides.loc.gov/card-catalog/card-catalog-history",
+   "https://libraries.usc.edu/locations/special-collections/books-care-handling-guidelines"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创撰写，2026-10-31；本轮检索并实际打开所列来源，依humanizer-zh规范通读；人工事实核查与试听待进行。",
+  "sha256": "4f47dcf12fef9add0832f431c24bc863b859eb1d905b379c2a54df79a2486503",
+  "phase_han_chars": {
+   "入场": 262,
+   "主体": 1806,
+   "渐弱": 737
+  },
+  "fade_han_share": 0.2627,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-culture-60",
+  "title": "书页的住处：图书馆里的四段时光",
+  "kind": "lecture",
+  "field": "culture",
+  "field_label": "G 文化与教育",
+  "clc": "G",
+  "clc_name": "文化与教育",
+  "target_minutes": 60,
+  "script_path": "scripts/G-文化教育/batch50-culture-60.txt",
+  "facts_path": "scripts/G-文化教育/batch50-culture-60.facts.md",
+  "han_chars": 11003,
+  "estimated_minutes": 59.16,
+  "estimate_note": "按净汉字数除以整体约186汉字/分粗估，不含结构标记；渐弱按制作规范增加停顿，以未来TTS实测为准。",
+  "hook_first_sentence": "在这排旧书架上，朝外的是书页的边缘，书脊却安静地朝着里面。",
+  "tags": [
+   "图书馆",
+   "阅览空间",
+   "目录卡",
+   "书页保护",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.gutenberg.org/cache/epub/79115/pg79115-images.html",
+   "https://www.bpl.org/central-library-points-of-interest/",
+   "https://guides.loc.gov/card-catalog/card-catalog-history",
+   "https://www.gutenberg.org/files/15327/15327-h/15327-h.htm",
+   "https://libraries.usc.edu/locations/special-collections/books-care-handling-guidelines"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创撰写，2026-10-31；本轮检索并实际打开所列来源，依humanizer-zh规范通读；人工事实核查与试听待进行。",
+  "sha256": "0b6857d3c087c3e9d07f04ad1a953cea9c83053f99875daa13a00e4c3164cd91",
+  "phase_han_chars": {
+   "入场": 287,
+   "主体": 7958,
+   "渐弱": 2758
+  },
+  "fade_han_share": 0.2507,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-language-15",
+  "title": "字典里一个字的位置",
+  "kind": "lecture",
+  "field": "language",
+  "field_label": "H 语言文字",
+  "clc": "H",
+  "clc_name": "语言文字",
+  "target_minutes": 15,
+  "script_path": "scripts/H-语言文字/batch50-language-15.txt",
+  "facts_path": "scripts/H-语言文字/batch50-language-15.facts.md",
+  "han_chars": 2772,
+  "estimated_minutes": 14.9,
+  "estimate_note": "按净汉字数除以整体约186汉字/分粗估，不含结构标记；渐弱按制作规范增加停顿，以未来TTS实测为准。",
+  "hook_first_sentence": "纸上那个不会读的林字，先凭左边的木，找到了字典里的一小段路。",
+  "tags": [
+   "字典",
+   "部首检字",
+   "汉字",
+   "字书",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://zh.wikisource.org/wiki/說文解字/15",
+   "https://www.dpm.org.cn/ancient/mingqing/148562.html",
+   "https://stroke-order.learningweb.moe.edu.tw/searchR.jsp"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "generated",
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创撰写，2026-10-31；检索并实际打开所列来源，依humanizer-zh规范通读；按更新范围仅交付15分钟稿，人工事实核查与试听待进行。",
+  "sha256": "ee68dcaa8b0283a78893dd9d6e40263ebb94c9f37aff8d1836982ece2d74e211",
+  "phase_han_chars": {
+   "入场": 265,
+   "主体": 1819,
+   "渐弱": 688
+  },
+  "fade_han_share": 0.2482,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50",
+  "audio": {
+   "老教授音": {
+    "workdir": "lectures/audio/batch50-language-15/老教授音",
+    "master": {
+     "path": "lectures/audio/batch50-language-15/老教授音/master/batch50-language-15-老教授音.wav",
+     "sha256": "efd39851ef4dd134f5e4a704a076a6a617f39942a24310bdac34597b17abe349"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-language-15/老教授音/master/batch50-language-15-老教授音.mp3",
+     "sha256": "cd053ce09ef351cb3303c52a15e1b7a51c90c768fe34a1d6e2738d43f8ce1d92",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-language-15/老教授音/master/manifest.json",
+    "script_sha256": "ee68dcaa8b0283a78893dd9d6e40263ebb94c9f37aff8d1836982ece2d74e211",
+    "duration_minutes": 11.98,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T16:57:25+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "batch50-poetry-15",
+  "title": "唐诗里的一轮月亮",
+  "kind": "poetry",
+  "field": "poetry",
+  "field_label": "I 诗文慢读",
+  "clc": "I",
+  "clc_name": "文学",
+  "genre": "唐诗",
+  "target_minutes": 15,
+  "script_path": "scripts/I-文学/诗文/batch50-poetry-15.txt",
+  "facts_path": "scripts/I-文学/诗文/batch50-poetry-15.facts.md",
+  "han_chars": 2799,
+  "estimated_minutes": 15.05,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，含402汉字公版诗句及原创串联，不含结构标记；各诗仅读一次，待TTS实测。",
+  "hook_first_sentence": "书页上的月光，先照着江面，后来又安静地落到松枝之间。",
+  "tags": [
+   "唐诗",
+   "月亮",
+   "公版诗文",
+   "原创串联",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://zh.wikisource.org/wiki/春江花月夜_(張若虛)",
+   "https://zh.wikisource.org/wiki/月下獨酌四首",
+   "https://zh.wikisource.org/wiki/望月懷遠",
+   "https://zh.wikisource.org/wiki/山居秋暝"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "generated",
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创编排与串联，2026-10-31；所读唐诗为公版古代原文，已检索打开核对，按humanizer-zh通读；人工底本复核与试听待进行。",
+  "sha256": "2a157bb4b91e280e6a803a23bbd25fc82594c7f573afaf536ba89bb870ce4cbf",
+  "phase_han_chars": {
+   "入场": 229,
+   "主体": 1853,
+   "渐弱": 717
+  },
+  "fade_han_share": 0.2562,
+  "public_domain_poem_han_chars": 402,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50",
+  "audio": {
+   "老奶奶音": {
+    "workdir": "lectures/audio/batch50-poetry-15/老奶奶音",
+    "master": {
+     "path": "lectures/audio/batch50-poetry-15/老奶奶音/master/batch50-poetry-15-老奶奶音.wav",
+     "sha256": "ec5aa30a2b65075b033c8cd5a9aa9d4bcbf21dbb391972596c54eb5dcd61c43c"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-poetry-15/老奶奶音/master/batch50-poetry-15-老奶奶音.mp3",
+     "sha256": "ddbaddf4fd88f0257f44f0472f7be1a3125283f8512283f9a03e524dd080c26c",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-poetry-15/老奶奶音/master/manifest.json",
+    "script_sha256": "2a157bb4b91e280e6a803a23bbd25fc82594c7f573afaf536ba89bb870ce4cbf",
+    "duration_minutes": 22.31,
+    "integrated_lufs": -26.9,
+    "flagged_segments": 14,
+    "generated_at": "2026-10-31T19:39:28+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "batch50-mystery-15",
+  "title": "夜车上找回的失物",
+  "kind": "story",
+  "field": "mystery",
+  "field_label": "I 悬疑",
+  "clc": "I",
+  "clc_name": "文学",
+  "genre": "悬疑",
+  "target_minutes": 15,
+  "script_path": "scripts/I-文学/悬疑/batch50-mystery-15.txt",
+  "review_path": "scripts/I-文学/悬疑/batch50-mystery-15.review.md",
+  "han_chars": 2761,
+  "estimated_minutes": 14.84,
+  "estimate_note": "按正文汉字数／186粗估；渐弱段约四分之一，拟用较长停顿；未生成音频，实际时长待合成测量。",
+  "hook_first_sentence": "那只重新回到座位上的蓝布袋里，少了一只木头燕子，却多了一块叠好的花手帕。",
+  "tags": [
+   "悬疑",
+   "原创虚构",
+   "夜车",
+   "失物",
+   "手作",
+   "低信息密度"
+  ],
+  "stimulation": 2,
+  "source_urls": [],
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）撰写，2026-10-31；原创虚构；按 Humanizer-zh 自检，待人工编辑审阅",
+  "sha256": "1ed81acc19f4a783e2e85fc7695e943d17794f0ecdbd8b5310fc65ef05df342f",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-mystery-60",
+  "title": "海边修表铺里的三封旧信",
+  "kind": "story",
+  "field": "mystery",
+  "field_label": "I 悬疑",
+  "clc": "I",
+  "clc_name": "文学",
+  "genre": "悬疑",
+  "target_minutes": 60,
+  "script_path": "scripts/I-文学/悬疑/batch50-mystery-60.txt",
+  "review_path": "scripts/I-文学/悬疑/batch50-mystery-60.review.md",
+  "han_chars": 10937,
+  "estimated_minutes": 58.8,
+  "estimate_note": "按正文汉字数／186粗估；渐弱段约四分之一，拟用较长停顿；未生成音频，实际时长待合成测量。",
+  "hook_first_sentence": "海边修表铺里的三封旧信，信封上写着同一个门牌，画的却是三种完全不同的窗。",
+  "tags": [
+   "悬疑",
+   "原创虚构",
+   "旧信",
+   "海边小镇",
+   "座钟",
+   "社区小屋",
+   "低信息密度"
+  ],
+  "stimulation": 2,
+  "source_urls": [],
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）撰写，2026-10-31；原创虚构；按 Humanizer-zh 自检，待人工编辑审阅",
+  "sha256": "a6af619ed82354d000acf8be960fe4a936f2c30160f6b14314744296cb9c31bc",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-folklore-15",
+  "title": "雨夜末班车的空座位",
+  "kind": "story",
+  "field": "folklore",
+  "field_label": "I 恐怖与怪谈",
+  "clc": "I",
+  "clc_name": "文学",
+  "genre": "怪谈",
+  "target_minutes": 15,
+  "script_path": "scripts/I-文学/怪谈/batch50-folklore-15.txt",
+  "review_path": "scripts/I-文学/怪谈/batch50-folklore-15.review.md",
+  "han_chars": 2815,
+  "estimated_minutes": 15.13,
+  "estimate_note": "按正文汉字数／186粗估；渐弱约四分之一，拟用较多停顿；尚未生成音频，实际时长待合成测量。",
+  "hook_first_sentence": "末班车的那张座位明明空着，雨湿的车窗上，却一直映着一个戴宽檐帽的轮廓。",
+  "tags": [
+   "怪谈",
+   "原创虚构",
+   "雨夜",
+   "末班车",
+   "倒影",
+   "仅主动选择"
+  ],
+  "stimulation": 3,
+  "source_urls": [],
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）撰写，2026-10-31；原创虚构；按 Humanizer-zh 自检，待人工编辑审阅",
+  "sha256": "f73ad153cde0a8aa14433f4538c5dae1f791aaafa2c64f38d62ae884fec642a5",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-folklore-60",
+  "title": "老院回廊里的脚步声",
+  "kind": "story",
+  "field": "folklore",
+  "field_label": "I 恐怖与怪谈",
+  "clc": "I",
+  "clc_name": "文学",
+  "genre": "怪谈",
+  "target_minutes": 60,
+  "script_path": "scripts/I-文学/怪谈/batch50-folklore-60.txt",
+  "review_path": "scripts/I-文学/怪谈/batch50-folklore-60.review.md",
+  "han_chars": 11021,
+  "estimated_minutes": 59.25,
+  "estimate_note": "按正文汉字数／186粗估；渐弱约四分之一，拟用较多停顿；尚未生成音频，实际时长待合成测量。",
+  "hook_first_sentence": "老院的回廊里响着缓缓的脚步声，可林禾站在两端都看得见的地方，廊上并没有人。",
+  "tags": [
+   "怪谈",
+   "原创虚构",
+   "老院",
+   "回廊",
+   "布艺工坊",
+   "自然化解",
+   "仅主动选择"
+  ],
+  "stimulation": 3,
+  "source_urls": [],
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）撰写，2026-10-31；原创虚构；按 Humanizer-zh 自检，待人工编辑审阅",
+  "sha256": "c26adfe58c6e4f9221c286a0ce4b068605dff4d09a0518ebc31dc2fc6c36cf39",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-scifi-15",
+  "title": "会做梦的图书馆",
+  "kind": "story",
+  "field": "scifi",
+  "field_label": "I 科幻",
+  "clc": "I",
+  "clc_name": "文学",
+  "genre": "科幻",
+  "target_minutes": 15,
+  "script_path": "scripts/I-文学/科幻/batch50-scifi-15.txt",
+  "review_path": "scripts/I-文学/科幻/batch50-scifi-15.review.md",
+  "han_chars": 2813,
+  "estimated_minutes": 15.12,
+  "estimate_note": "按正文汉字数／186粗估；渐弱约四分之一，拟用较多停顿；尚未生成音频，实际时长待合成测量。",
+  "hook_first_sentence": "闭馆以后，图书馆在空着的阅览桌上，投出了一条找不到河岸的小河。",
+  "tags": [
+   "科幻",
+   "原创虚构",
+   "图书馆",
+   "纸艺",
+   "梦稿",
+   "低信息密度"
+  ],
+  "stimulation": 1,
+  "source_urls": [],
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）撰写，2026-10-31；原创虚构；按 Humanizer-zh 自检，待人工编辑审阅",
+  "sha256": "4a6338d88759bae2fbd73b9ca03fcbbf1ddf8d9b3f870acdbe5232e3de0824c2",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-healing-15",
+  "title": "云上邮局的一封慢信",
+  "kind": "story",
+  "field": "healing",
+  "field_label": "I 奇幻与治愈",
+  "clc": "I",
+  "clc_name": "文学",
+  "genre": "治愈",
+  "target_minutes": 15,
+  "script_path": "scripts/I-文学/治愈/batch50-healing-15.txt",
+  "review_path": "scripts/I-文学/治愈/batch50-healing-15.review.md",
+  "han_chars": 2807,
+  "estimated_minutes": 15.09,
+  "estimate_note": "按正文汉字数／186粗估；渐弱约四分之一，拟用较多停顿；未配音，实际时长待合成测量。",
+  "hook_first_sentence": "那封在云上邮局歇了很久的信，信封里装着一小块晚霞。",
+  "tags": [
+   "治愈",
+   "原创虚构",
+   "奇幻",
+   "云上邮局",
+   "慢信",
+   "晚霞"
+  ],
+  "stimulation": 1,
+  "source_urls": [],
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）撰写，2026-10-31；原创虚构；按 Humanizer-zh 自检，待人工编辑审阅",
+  "sha256": "68e3ecad861781bd047ee10a36ea24dc74fed31c994df036d70f8204722d2b2d",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-art-15",
+  "title": "园林窗里的一幅画",
+  "kind": "lecture",
+  "field": "art",
+  "field_label": "J 艺术",
+  "clc": "J",
+  "clc_name": "艺术",
+  "target_minutes": 15,
+  "script_path": "scripts/J-艺术/batch50-art-15.txt",
+  "facts_path": "scripts/J-艺术/batch50-art-15.facts.md",
+  "han_chars": 2769,
+  "estimated_minutes": 14.9,
+  "estimate_note": "按正文净汉字数（不含三段结构标记）除以整体186汉字/分粗估；末尾渐弱约四分之一字数并需较多停顿，最终以TTS生成后的实测和试听为准。",
+  "hook_first_sentence": "窗外那块湖石没有移动，你向旁边挪了一点，它却像换进了另一幅画。",
+  "tags": [
+   "园林艺术",
+   "框景",
+   "漏窗",
+   "空间构图"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://ylj.suzhou.gov.cn/szsylj/ylys/201903/484421d38f504f5787a8f307925e3ad7.shtml",
+   "https://ylj.suzhou.gov.cn/szsylj/ylys/202404/613a96d3071d489d82e3b0f303e41754.shtml",
+   "https://whc.unesco.org/en/list/813/"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "generated",
+  "ai_disclosure_in_text": true,
+  "generation": "Codex AI 原创撰写，2026-10-31；来源已检索并实际打开，按 Humanizer-zh 规则审稿；待人工事实核查与试听。",
+  "sha256": "890d293cb0b1e617a43deaab0e1a5aac2da68fa0fdb5b9241d85fe815a0b5c43",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/batch50-art-15/甜妹音",
+    "master": {
+     "path": "lectures/audio/batch50-art-15/甜妹音/master/batch50-art-15-甜妹音.wav",
+     "sha256": "85d9bf2f9cc5d32eaba1a53896110489749820e30cb106f96157a6f42df2973c"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-art-15/甜妹音/master/batch50-art-15-甜妹音.mp3",
+     "sha256": "c3c0a3a24dfb8bb81e6abc81628f955462b7bc41cfc9e659812b1778e41ec84e",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-art-15/甜妹音/master/manifest.json",
+    "script_sha256": "890d293cb0b1e617a43deaab0e1a5aac2da68fa0fdb5b9241d85fe815a0b5c43",
+    "duration_minutes": 12.43,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T16:21:09+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "batch50-art-60",
+  "title": "展开山水长卷的一夜",
+  "kind": "lecture",
+  "field": "art",
+  "field_label": "J 艺术",
+  "clc": "J",
+  "clc_name": "艺术",
+  "target_minutes": 60,
+  "script_path": "scripts/J-艺术/batch50-art-60.txt",
+  "facts_path": "scripts/J-艺术/batch50-art-60.facts.md",
+  "han_chars": 10983,
+  "estimated_minutes": 59.0,
+  "estimate_note": "按正文净汉字数（不含三段结构标记）除以整体186汉字/分粗估；末尾渐弱约四分之一字数并需较多停顿，最终以TTS生成后的实测和试听为准。",
+  "hook_first_sentence": "桌上明明只展开了一小段绢，里面的山路却已经绕到了看不见的地方。",
+  "tags": [
+   "山水画",
+   "手卷",
+   "笔墨",
+   "青绿设色"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.metmuseum.org/essays/chinese-handscrolls",
+   "https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33370.shtml",
+   "https://www.dpm.org.cn/collection/paint/228354.html",
+   "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F1916.538/"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex AI 原创撰写，2026-10-31；来源已检索并实际打开，按 Humanizer-zh 规则审稿；待人工事实核查与试听。",
+  "sha256": "8b06657363c57224af32d7ff5c113939f58894e0c2583b116fcc6f4b7a8fdd24",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-history-15",
+  "title": "抄书人桌上的一盏灯",
+  "kind": "lecture",
+  "field": "history",
+  "field_label": "K 历史",
+  "clc": "K",
+  "clc_name": "历史",
+  "target_minutes": 15,
+  "script_path": "scripts/K-历史/batch50-history-15.txt",
+  "facts_path": "scripts/K-历史/batch50-history-15.facts.md",
+  "han_chars": 2796,
+  "estimated_minutes": 15.03,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱增加自然停顿，待TTS实测。",
+  "hook_first_sentence": "第一个字还没有落下，抄书人灯下的空白页上，已经排好了淡淡的横线。",
+  "tags": [
+   "抄书人",
+   "中世纪",
+   "手抄本",
+   "书写器物",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.corpus.cam.ac.uk/articles/making-medieval-manuscripts",
+   "https://www.library.wales/discover-learn/education/learning-resources/manuscripts-in-the-middle-ages",
+   "https://www.bl.uk/stories/blogs/posts/the-burden-of-writing-scribes-in-medieval-manuscripts",
+   "https://www.getty.edu/news/making-a-medieval-manuscript-from-raw-materials-to-illuminated-masterpiece/",
+   "https://rcmss.osu.edu/sites/default/files/2024-05/Transcript%20of%20Making%20Manuscripts_0.pdf"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "generated",
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创知识讲述与想象导览，2026-10-31；五份机构资料已检索打开核对，按humanizer-zh通读；人工事实复核与试听待进行。",
+  "sha256": "04b64929a643cdedcbd53096149ca2158923afe5b33ca95409ba1b4f37952297",
+  "phase_han_chars": {
+   "入场": 197,
+   "主体": 1893,
+   "渐弱": 706
+  },
+  "fade_han_share": 0.2525,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50",
+  "audio": {
+   "老教授音": {
+    "workdir": "lectures/audio/batch50-history-15/老教授音",
+    "master": {
+     "path": "lectures/audio/batch50-history-15/老教授音/master/batch50-history-15-老教授音.wav",
+     "sha256": "52bec05982bc1cf8f18f9606e2b198ddcfc46c51a7dfb3315f23ef806abc0ddf"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-history-15/老教授音/master/batch50-history-15-老教授音.mp3",
+     "sha256": "ee301ee3f30cfe7e7698bfc4c3dce2012e985d18540124277989c9e656ad3162",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-history-15/老教授音/master/manifest.json",
+    "script_sha256": "04b64929a643cdedcbd53096149ca2158923afe5b33ca95409ba1b4f37952297",
+    "duration_minutes": 12.22,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T18:05:39+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "batch50-geography-15",
+  "title": "一条河怎样绕过弯道",
+  "kind": "lecture",
+  "field": "geography",
+  "field_label": "K9 地理",
+  "clc": "K9",
+  "clc_name": "地理",
+  "target_minutes": 15,
+  "script_path": "scripts/K9-地理/batch50-geography-15.txt",
+  "facts_path": "scripts/K9-地理/batch50-geography-15.facts.md",
+  "han_chars": 2802,
+  "estimated_minutes": 15.1,
+  "estimate_note": "按正文净汉字数（排除三段结构标记）除以整体186汉字/分粗估；末尾渐弱约四分之一字数，最终以TTS生成后的实测及试听为准。",
+  "hook_first_sentence": "同一个河弯，一边露着浅浅的沙滩，另一边的岸却显得更陡一些。",
+  "tags": [
+   "地理",
+   "河流",
+   "曲流",
+   "侵蚀与沉积"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.nps.gov/articles/meandering-stream.htm",
+   "https://www.usgs.gov/special-topics/water-science-school/science/sediment-and-suspended-sediment",
+   "https://www.nps.gov/subjects/geology/fluvial-landforms.htm"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex AI 原创撰写，2026-10-31；已检索并实际打开来源，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
+  "sha256": "30a28514582a89a4cc760c327f1d2cd748867ff5ab672a5ff11324451d346da0",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-science-15",
+  "title": "雪花留在窗边的六个角",
+  "kind": "lecture",
+  "field": "science",
+  "field_label": "N/O 自然科学与数理",
+  "clc": "N/O",
+  "clc_name": "自然科学与数理",
+  "target_minutes": 15,
+  "script_path": "scripts/N-数理/batch50-science-15.txt",
+  "facts_path": "scripts/N-数理/batch50-science-15.facts.md",
+  "han_chars": 2812,
+  "estimated_minutes": 15.1,
+  "estimate_note": "按正文净汉字数（不含三段结构标记）除以整体186汉字/分粗估；渐弱需较多停顿，最终以TTS生成后的实测和试听为准。",
+  "hook_first_sentence": "窗外冷台面上的那枚雪晶，细枝围着中心，像一颗小小的六角星。",
+  "tags": [
+   "自然科学",
+   "雪晶",
+   "晶体结构",
+   "形状"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.its.caltech.edu/~atomic/snowcrystals/faceting/faceting.htm",
+   "https://www.its.caltech.edu/~atomic/snowcrystals/faqs/faqs.htm",
+   "https://scied.ucar.edu/learning-zone/storms/snowflakes"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex AI 原创撰写，2026-10-31；已实际检索打开来源，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
+  "sha256": "c9622e5985346f2d46ced4279daf01f88241a80da4458093cae591f1591c260c",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-astronomy-15",
+  "title": "月亮换了一半的光",
+  "kind": "lecture",
+  "field": "astronomy",
+  "field_label": "P 天文与地球科学",
+  "clc": "P",
+  "clc_name": "天文与地球科学",
+  "target_minutes": 15,
+  "script_path": "scripts/P-天文地球/batch50-astronomy-15.txt",
+  "facts_path": "scripts/P-天文地球/batch50-astronomy-15.facts.md",
+  "han_chars": 2763,
+  "estimated_minutes": 14.9,
+  "estimate_note": "按正文净汉字数（不含三段结构标记）除以整体186汉字/分粗估；渐弱需较多停顿，最终以TTS生成后的实测和试听为准。",
+  "hook_first_sentence": "窗外的月亮像被轻轻分成两半，一边明亮，另一边融进了夜色。",
+  "tags": [
+   "天文",
+   "月相",
+   "日照",
+   "月亮"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://science.nasa.gov/moon/moon-phases/",
+   "https://aa.usno.navy.mil/faq/moon_phases",
+   "https://science.nasa.gov/moon/eclipses/",
+   "https://www.jpl.nasa.gov/edu/resources/lesson-plan/moon-phases/",
+   "https://science.nasa.gov/moon/moonlight/"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "generated",
+  "ai_disclosure_in_text": true,
+  "generation": "Codex AI 原创撰写，2026-10-31；已实际检索打开来源，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
+  "sha256": "95180a47278fba94a519ea7c4eb49bba8c9b3fbaea0cc2f45e669690224f138d",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/batch50-astronomy-15/甜妹音",
+    "master": {
+     "path": "lectures/audio/batch50-astronomy-15/甜妹音/master/batch50-astronomy-15-甜妹音.wav",
+     "sha256": "b9a4cfd57e3f0d39c52687a1ab08e9c28c6110844bfef0ac1749e64fd695e151"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-astronomy-15/甜妹音/master/batch50-astronomy-15-甜妹音.mp3",
+     "sha256": "fdc94a51bb81344111e4918eeb9aacd526b51c8662b19e723f562d7688ad89f9",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-astronomy-15/甜妹音/master/manifest.json",
+    "script_sha256": "95180a47278fba94a519ea7c4eb49bba8c9b3fbaea0cc2f45e669690224f138d",
+    "duration_minutes": 11.91,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T15:51:06+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "batch50-biology-15",
+  "title": "一棵树把春天藏在哪里",
+  "kind": "lecture",
+  "field": "biology",
+  "field_label": "Q 生物科学",
+  "clc": "Q",
+  "clc_name": "生物科学",
+  "target_minutes": 15,
+  "script_path": "scripts/Q-生物/batch50-biology-15.txt",
+  "facts_path": "scripts/Q-生物/batch50-biology-15.facts.md",
+  "han_chars": 2797,
+  "estimated_minutes": 15.0,
+  "estimate_note": "按正文净汉字数（排除三段结构标记）除以整体186汉字/分粗估；末尾渐弱约四分之一字数，最终以TTS生成后的实测及试听为准。",
+  "hook_first_sentence": "树枝还没有长出绿叶，枝端那枚褐色的小芽已经鼓起了一点。",
+  "tags": [
+   "生物",
+   "树芽",
+   "预成叶",
+   "季节节律"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://arboretum.harvard.edu/arnoldia-stories/bud-morphology/",
+   "https://forestry.extension.wisc.edu/learn/tree-identification/",
+   "https://www.kew.org/read-and-watch/why-are-blossoms-early",
+   "https://extension.umn.edu/about/our-stories/news/yard-and-garden-news/how-does-a-warm-winter-affect-my-plants"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "generated",
+  "ai_disclosure_in_text": true,
+  "generation": "Codex AI 原创撰写，2026-10-31；已检索并实际打开来源，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
+  "sha256": "df18025a5b85fcc5fb31632a89cb2570f75314a734c0e81f0e84d710d94bf3b8",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/batch50-biology-15/甜妹音",
+    "master": {
+     "path": "lectures/audio/batch50-biology-15/甜妹音/master/batch50-biology-15-甜妹音.wav",
+     "sha256": "5e609927a09e2db562e0d9a439ff59757a8dbb8fbf93d02947c636a1faba0225"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-biology-15/甜妹音/master/batch50-biology-15-甜妹音.mp3",
+     "sha256": "4adbeb22e4a79a523c021e95854f8cf051e28e2e30cbab2cdd44286ccd87bd48",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-biology-15/甜妹音/master/manifest.json",
+    "script_sha256": "df18025a5b85fcc5fb31632a89cb2570f75314a734c0e81f0e84d710d94bf3b8",
+    "duration_minutes": 11.9,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T19:08:07+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "batch50-health-15",
+  "title": "入睡以后，夜晚怎样换班",
+  "kind": "lecture",
+  "field": "health",
+  "field_label": "R 医药卫生",
+  "clc": "R",
+  "clc_name": "医药卫生",
+  "target_minutes": 15,
+  "script_path": "scripts/R-医药卫生/batch50-health-15.txt",
+  "facts_path": "scripts/R-医药卫生/batch50-health-15.facts.md",
+  "han_chars": 2815,
+  "estimated_minutes": 15.13,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱增加自然停顿，待TTS实测。",
+  "hook_first_sentence": "房间里已经没有人说话，屏幕上记录眼动的那条线，却又轻轻摆动起来。",
+  "tags": [
+   "睡眠阶段",
+   "科研观测",
+   "虚构实验室",
+   "科普",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+   "https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms",
+   "https://www.nhlbi.nih.gov/health/sleep-studies",
+   "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+   "https://www.nhlbi.nih.gov/files/docs/public/sleep/healthy_sleep.pdf"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创科普与虚构实验室导览，2026-10-31；五份NIH机构资料已实际打开核对，按humanizer-zh通读；人工医学事实复核与试听待进行。",
+  "sha256": "dc0851a0cb78589658ba2f8bded8cac29efc6bb54accf1e0408c49c0dd37c772",
+  "phase_han_chars": {
+   "入场": 205,
+   "主体": 1894,
+   "渐弱": 716
+  },
+  "fade_han_share": 0.2544,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-agriculture-15",
+  "title": "一片茶叶离开枝头以后",
+  "kind": "lecture",
+  "field": "agriculture",
+  "field_label": "S 农业",
+  "clc": "S",
+  "clc_name": "农业科学",
+  "target_minutes": 15,
+  "script_path": "scripts/S-农业/batch50-agriculture-15.txt",
+  "facts_path": "scripts/S-农业/batch50-agriculture-15.facts.md",
+  "han_chars": 2796,
+  "estimated_minutes": 15.03,
+  "estimate_note": "按正文汉字数／186粗估；渐弱约四分之一，拟用较多停顿；尚未配音，实际时长待合成测量。",
+  "hook_first_sentence": "同样刚离开枝头的茶叶，有的较早遇到热，有的先在通风处慢慢变软。",
+  "tags": [
+   "讲堂",
+   "茶叶加工",
+   "农业",
+   "工艺差异",
+   "低信息密度"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://img.dpm.org.cn/Uploads/File/2023/08/29/u64ed579217527.pdf",
+   "https://www.gdaas.cn/fwsnn/ztjs/content/post_1017757.html",
+   "https://www.tea-a.gr.jp/knowledge/tea_production/",
+   "https://www.naro.go.jp/project/results/5th_laboratory/nifts/2021/nifts21_s12.html",
+   "https://www.maff.go.jp/j/pr/aff/2204/spe1_02.html"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "generated",
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）撰写，2026-10-31；五项机构一手来源已实际打开，按 Humanizer-zh 自检，待人工事实核查",
+  "sha256": "44936f2778d3149dd786ee2d3c3a24fa012c1c27be805459eeb716dddfdd75ae",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50",
+  "audio": {
+   "老教授音": {
+    "workdir": "lectures/audio/batch50-agriculture-15/老教授音",
+    "master": {
+     "path": "lectures/audio/batch50-agriculture-15/老教授音/master/batch50-agriculture-15-老教授音.wav",
+     "sha256": "cd28a6c06409ff2ddd0bd4e94cd3344ae3ad52858159af1aba640783e95f776d"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-agriculture-15/老教授音/master/batch50-agriculture-15-老教授音.mp3",
+     "sha256": "d272c24e151baa4a150363e9f8d9e1a7833c76e060be91af86dc663c2a604fa2",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-agriculture-15/老教授音/master/manifest.json",
+    "script_sha256": "44936f2778d3149dd786ee2d3c3a24fa012c1c27be805459eeb716dddfdd75ae",
+    "duration_minutes": 12.6,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T18:36:52+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "batch50-technology-15",
+  "title": "一张纸从水里升起来",
+  "kind": "lecture",
+  "field": "technology",
+  "field_label": "T 工业技术",
+  "clc": "T",
+  "clc_name": "工业技术",
+  "target_minutes": 15,
+  "script_path": "scripts/T-工业技术/batch50-technology-15.txt",
+  "facts_path": "scripts/T-工业技术/batch50-technology-15.facts.md",
+  "han_chars": 2804,
+  "estimated_minutes": 15.08,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱有较多停顿，待TTS实测。",
+  "hook_first_sentence": "帘面刚刚离开水槽，上面明明没有放过纸，却已经托住了一层薄薄的白。",
+  "tags": [
+   "手工造纸",
+   "纤维",
+   "抄纸",
+   "工艺导览",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://paper.gatech.edu/early-papermaking",
+   "https://paper.gatech.edu/washi/washi-sheet-formation",
+   "https://technikmuseum.berlin/en/program/permanent-exhibitions/papermaking",
+   "https://awagami.com/pages/washi-paper-basics",
+   "https://paper.gatech.edu/washi/washi-finishing"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创知识讲述与想象工艺导览，2026-10-31；五页机构或工坊一手资料已实际打开核对，按humanizer-zh通读；人工事实复核与试听待进行。",
+  "sha256": "321d54535f88c97c8b32b3d4dc8645bfb5cc1a30947e3ce3bb49c237e68806ac",
+  "phase_han_chars": {
+   "入场": 184,
+   "主体": 1911,
+   "渐弱": 709
+  },
+  "fade_han_share": 0.2529,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-transport-15",
+  "title": "帆船怎样借风转个弯",
+  "kind": "lecture",
+  "field": "transport",
+  "field_label": "U 交通运输",
+  "clc": "U",
+  "clc_name": "交通运输",
+  "target_minutes": 15,
+  "script_path": "scripts/U-交通/batch50-transport-15.txt",
+  "facts_path": "scripts/U-交通/batch50-transport-15.facts.md",
+  "han_chars": 2790,
+  "estimated_minutes": 15.0,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱增加自然停顿，待TTS实测。",
+  "hook_first_sentence": "岸上的小旗一直朝同一边飘，湾里的白帆小船，却转向了另一侧。",
+  "tags": [
+   "帆船",
+   "风与水",
+   "船模",
+   "虚构港湾",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.vikingeskibsmuseet.dk/en/professions/education/knowledge-of-sailing/sail-and-trim",
+   "https://newt.phys.unsw.edu.au/~jw/sailing.html",
+   "https://web.mit.edu/blossoms/sites/default/files/video/guide/SailingTeacherGuide_0.pdf",
+   "https://www.discoverboating.com/resources/how-does-the-rudder-work"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创科普与虚构港湾导览，2026-10-31；四份大学、博物馆与行业协会原始教育资料已实际打开核对，按humanizer-zh通读；人工事实复核与试听待进行。",
+  "sha256": "af41fe0318ef11c9b7e7520267d7a13ed788e88bc327df46c88ed6ef174bbb0f",
+  "phase_han_chars": {
+   "入场": 192,
+   "主体": 1888,
+   "渐弱": 710
+  },
+  "fade_han_share": 0.2545,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-aerospace-15-v2",
+  "title": "一架滑翔机等待的风",
+  "kind": "lecture",
+  "field": "aerospace",
+  "field_label": "V 航空航天",
+  "clc": "V",
+  "clc_name": "航空航天",
+  "target_minutes": 15,
+  "script_path": "scripts/V-航空航天/batch50-aerospace-15-v2.txt",
+  "facts_path": "scripts/V-航空航天/batch50-aerospace-15-v2.facts.md",
+  "han_chars": 2798,
+  "estimated_minutes": 15.04,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱增加自然停顿，待TTS实测。",
+  "hook_first_sentence": "地面的风向袋已经动了，那架白色滑翔机却还安静地停在草边。",
+  "tags": [
+   "滑翔机",
+   "空气运动",
+   "飞行原理",
+   "想象机场",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gliders/",
+   "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/",
+   "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_1.pdf",
+   "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_3.pdf",
+   "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_9.pdf"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创知识讲述与想象机场走访，2026-10-31；五份NASA/FAA原始机构资料已实际打开核对，按humanizer-zh通读；人工航空事实复核与试听待进行。 整合时独立保存为v2，保留原仓库未附旁稿草稿。",
+  "sha256": "76387e2af8ab370383d0f5b74fd671e0d78e46666feaec0017574ff379b925ef",
+  "phase_han_chars": {
+   "入场": 190,
+   "主体": 1896,
+   "渐弱": 712
+  },
+  "fade_han_share": 0.2545,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-journey-15",
+  "title": "闭馆后的博物馆长廊",
+  "kind": "journey",
+  "field": "journey",
+  "field_label": "Z 慢旅行",
+  "clc": "Z",
+  "clc_name": "特色",
+  "genre": "想象旅行",
+  "series": "慢旅行",
+  "target_minutes": 15,
+  "script_path": "scripts/Z-特色/慢旅行/batch50-journey-15.txt",
+  "review_path": "scripts/Z-特色/慢旅行/batch50-journey-15.review.md",
+  "han_chars": 2765,
+  "estimated_minutes": 14.87,
+  "estimate_note": "净汉字排除三段结构标记，按整体186汉字/分钟粗估；渐弱增加自然停顿，实际时长待合成验证。",
+  "hook_first_sentence": "闭馆后的博物馆里，展柜中的小船都停好了，长廊尽头却还有一只在慢慢移动。",
+  "tags": [
+   "慢旅行",
+   "原创虚构",
+   "博物馆",
+   "长廊",
+   "纸船",
+   "夜间"
+  ],
+  "stimulation": 1,
+  "source_urls": [],
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创虚构，2026-10-31；使用Humanizer-zh审稿并完成作者自检，人工编辑审阅与试听待进行。",
+  "sha256": "d06f89eec9f455325290679360c5cd4295219db330b2571acb9f55bcd205fd2e",
+  "phase_han_chars": {
+   "入场": 193,
+   "主体": 1904,
+   "渐弱": 668
+  },
+  "fade_han_share": 0.2416,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-shuffle-15",
+  "title": "文具盒里的中性小物",
+  "kind": "shuffle",
+  "field": "shuffle",
+  "field_label": "Z 认知洗牌",
+  "clc": "Z",
+  "clc_name": "特色形态",
+  "form": "认知洗牌",
+  "target_minutes": 15,
+  "script_path": "scripts/Z-特色/认知洗牌/batch50-shuffle-15.txt",
+  "review_path": "scripts/Z-特色/认知洗牌/batch50-shuffle-15.review.md",
+  "timing_path": "scripts/Z-特色/认知洗牌/batch50-shuffle-15.timing.json",
+  "han_chars": 1965,
+  "estimated_minutes": 15.0,
+  "estimate_note": "238汉字/分有效发声+40幅画面各10.12秒留白；需额外调度，未配音实测",
+  "hook_first_sentence": "信封没有收信人的名字，里面只放着一张还没有写字的白纸。",
+  "tags": [
+   "原创想象",
+   "认知洗牌",
+   "中性物件"
+  ],
+  "stimulation": 1,
+  "source_urls": [],
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex原创中文画面，2026-10-31；按Humanizer-zh校订；未调用TTS",
+  "sha256": "65fd2c70a7f43830195ac07905a3b7aef942c8647a914cfa153a8fa3eb59e238",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-shuffle-60",
+  "title": "森林、纸页与海边的中性画面",
+  "kind": "shuffle",
+  "field": "shuffle",
+  "field_label": "Z 认知洗牌",
+  "clc": "Z",
+  "clc_name": "特色形态",
+  "form": "认知洗牌",
+  "target_minutes": 60,
+  "script_path": "scripts/Z-特色/认知洗牌/batch50-shuffle-60.txt",
+  "review_path": "scripts/Z-特色/认知洗牌/batch50-shuffle-60.review.md",
+  "timing_path": "scripts/Z-特色/认知洗牌/batch50-shuffle-60.timing.json",
+  "han_chars": 6933,
+  "estimated_minutes": 59.99,
+  "estimate_note": "238汉字/分有效发声+168幅画面各11.02秒留白；需额外调度，未配音实测",
+  "hook_first_sentence": "一枚松果、一小片海玻璃和一只空纸匣，今晚可以出现在同一段声音里，彼此却不必认识。",
+  "tags": [
+   "原创想象",
+   "认知洗牌",
+   "中性物件"
+  ],
+  "stimulation": 1,
+  "source_urls": [],
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex原创中文画面，2026-10-31；按Humanizer-zh校订；未调用TTS",
+  "sha256": "5c929a259bdb85fc36828d3ba22bfe011544442e7681214d11578d69d3a58772",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-bulletin-15",
+  "title": "群岛海区的夜间记录",
+  "kind": "bulletin",
+  "field": "bulletin",
+  "field_label": "Z 夜间播报",
+  "clc": "Z",
+  "clc_name": "特色形态",
+  "form": "夜间播报",
+  "target_minutes": 15,
+  "script_path": "scripts/Z-特色/夜间播报/batch50-bulletin-15.txt",
+  "review_path": "scripts/Z-特色/夜间播报/batch50-bulletin-15.review.md",
+  "han_chars": 2780,
+  "estimated_minutes": 14.95,
+  "estimate_note": "186汉字/分粗估；实际以TTS试听时长为准",
+  "hook_first_sentence": "海湾里最后一条小船已经系好，岸上的值守册，还要再写一页。",
+  "tags": [
+   "原创虚构",
+   "海区播报",
+   "近岸收工"
+  ],
+  "stimulation": 1,
+  "source_urls": [],
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "generated",
+  "ai_disclosure_in_text": true,
+  "generation": "Codex原创，2026-10-31；按Humanizer-zh校订；未配音",
+  "sha256": "b1809d9d4c26370132e3be7c16e7f890ec0c7b1a8382ce612c8048d34bc07414",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50",
+  "audio": {
+   "青年音": {
+    "workdir": "lectures/audio/batch50-bulletin-15/青年音",
+    "master": {
+     "path": "lectures/audio/batch50-bulletin-15/青年音/master/batch50-bulletin-15-青年音.wav",
+     "sha256": "0ae58a7b5d96319d7cd27f05d6dd202596a6333ca21ab04f5f4afd6398142b53"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-bulletin-15/青年音/master/batch50-bulletin-15-青年音.mp3",
+     "sha256": "db1f7e3c244bd4f975cbc439ff612c7f48dae8f67c032438e63ebbcbf768367c",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-bulletin-15/青年音/master/manifest.json",
+    "script_sha256": "b1809d9d4c26370132e3be7c16e7f890ec0c7b1a8382ce612c8048d34bc07414",
+    "duration_minutes": 11.98,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T17:36:13+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
+ },
+ {
+  "content_id": "batch50-bulletin-60",
+  "title": "山间小站一夜的值守播报",
+  "kind": "bulletin",
+  "field": "bulletin",
+  "field_label": "Z 夜间播报",
+  "clc": "Z",
+  "clc_name": "特色形态",
+  "form": "夜间播报",
+  "target_minutes": 60,
+  "script_path": "scripts/Z-特色/夜间播报/batch50-bulletin-60.txt",
+  "review_path": "scripts/Z-特色/夜间播报/batch50-bulletin-60.review.md",
+  "han_chars": 10947,
+  "estimated_minutes": 58.85,
+  "estimate_note": "按186汉字/分粗估；实际以TTS配音和试听验证为准",
+  "hook_first_sentence": "山间小站的末班车已经走远，值守册上，却还留着一盏要亮到收工的灯。",
+  "tags": [
+   "原创虚构",
+   "夜间播报",
+   "山间小站"
+  ],
+  "stimulation": 1,
+  "source_urls": [],
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex原创，2026-10-31；按Humanizer-zh审校，未配音",
+  "sha256": "9be25305d37640baaf08cd062ca342f674a9c1e84357f7103dd7b72cb019e747",
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "human_reviewer": null,
+  "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "kind": "poetry",
+  "field": "poetry",
+  "field_label": "I 诗文慢读",
+  "clc": "I",
+  "clc_name": "文学",
+  "stimulation": 1,
+  "genre": "唐诗",
+  "content_id": "batch50-poetry-60",
+  "title": "宋词里的江南雨与旧庭院",
+  "target_minutes": 60,
+  "script_path": "scripts/I-文学/诗文/batch50-poetry-60.txt",
+  "facts_path": "scripts/I-文学/诗文/batch50-poetry-60.facts.md",
+  "han_chars": 10908,
+  "estimated_minutes": 58.65,
+  "estimate_note": "净汉字排除结构标记，按整体186汉字/分钟粗估；渐弱增加自然停顿，实际总时长待配音验证。",
+  "hook_first_sentence": "卷帘的人说海棠依旧，帘子里面却有人觉得，花和叶已经悄悄换了轻重。",
+  "tags": [
+   "I 诗文慢读",
+   "60分钟",
+   "慢读"
+  ],
+  "source_urls": [
+   "https://zh.wikisource.org/zh-hans/如夢令_(李清照)/如夢令_(昨夜雨疏風驟)",
+   "https://zh.wikisource.org/zh-hans/浣溪沙_(李清照)",
+   "https://zh.wikisource.org/zh-hans/浣溪沙_(秦觀)",
+   "https://zh.wikisource.org/wiki/浣溪沙_(晏殊)",
+   "https://zh.wikisource.org/zh-hans/浣溪沙（元豐七年十月二十四日，從泗州劉倩叔遊南山）",
+   "https://zh.wikisource.org/zh-hans/卜算子_(王觀)",
+   "https://zh.wikisource.org/zh-hans/唐宋諸賢絶妙詞選_(四部叢刊本)/卷三",
+   "https://zh.wikisource.org/zh-hans/如夢令_(李清照)/如夢令_(常記溪亭日暮)"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创或续写，2026-10-31；按Humanizer-zh完成作者自检；主代理核对结构、净汉字、旁稿与哈希，人工事实或编辑审阅及试听待进行。",
+  "sha256": "d9116b5fbadf3f178c4a0557ae19a0d7a59856fe397a1d8f6a1d9556e599ef7e",
+  "phase_han_chars": {
+   "入场": 269,
+   "主体": 7963,
+   "渐弱": 2676
+  },
+  "fade_han_share": 0.2453,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "诗文慢读",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-scifi-60",
+  "title": "森林机器人漫长的休息日",
+  "kind": "story",
+  "field": "scifi",
+  "field_label": "I 科幻",
+  "clc": "I",
+  "clc_name": "科幻",
+  "target_minutes": 60,
+  "script_path": "scripts/I-文学/科幻/batch50-scifi-60.txt",
+  "review_path": "scripts/I-文学/科幻/batch50-scifi-60.review.md",
+  "han_chars": 11066,
+  "estimated_minutes": 59.49,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含三段标记；渐弱增加自然停顿，真实时长待配音实测。",
+  "hook_first_sentence": "森林机器人的休息日里，最先停下来的，是胸前那张总在往前画路的地图。",
+  "tags": [
+   "森林机器人",
+   "休息日",
+   "原创科幻",
+   "日常互助",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [],
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创虚构长篇，2026-10-31；已按humanizer-zh通读，人工编辑审阅及试听待进行。",
+  "sha256": "088eeea31c8ab7503337db9f5be59d9eeda752e3e654f525e19a50e54bdd2253",
+  "phase_han_chars": {
+   "入场": 279,
+   "主体": 7988,
+   "渐弱": 2799
+  },
+  "fade_han_share": 0.2529,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "genre": "科幻",
+  "language": "zh-CN",
+  "series": "慢故事",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "kind": "lecture",
+  "field": "technology",
+  "field_label": "T 工业技术",
+  "clc": "T",
+  "clc_name": "工业技术",
+  "stimulation": 1,
+  "content_id": "batch50-technology-60",
+  "title": "泥土、火与釉：瓷器的一段旅程",
+  "target_minutes": 60,
+  "script_path": "scripts/T-工业技术/batch50-technology-60.txt",
+  "facts_path": "scripts/T-工业技术/batch50-technology-60.facts.md",
+  "han_chars": 11021,
+  "estimated_minutes": 59.25,
+  "estimate_note": "净汉字排除结构标记，按整体186汉字/分钟粗估；渐弱增加自然停顿，实际总时长待配音验证。",
+  "hook_first_sentence": "白瓷碗的内外都亮着柔和的釉光，翻过来，碗底却留了一圈没有釉的地方。",
+  "tags": [
+   "T 工业技术",
+   "60分钟",
+   "长篇"
+  ],
+  "source_urls": [
+   "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/videos/porcelain/",
+   "https://www.moco.or.jp/en/intro/guidance/",
+   "https://www.vam.ac.uk/articles/richard-batterham-methods-of-making",
+   "https://holst-porcelain.com/porcelain-guide/characteristics/foot-rings/",
+   "https://www.vam.ac.uk/articles/ceramics-a-risky-business",
+   "https://vanda-production-assets.s3.amazonaws.com/2024/10/31/11/58/25/fb19e2f2-d253-41da-bf11-6d051089ff7d/V%26A-ExploringCeramics_A4.pdf"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创或续写，2026-10-31；按Humanizer-zh完成作者自检；主代理核对结构、净汉字、旁稿与哈希，人工事实或编辑审阅及试听待进行。",
+  "sha256": "378be98578fff260f4df604136cfd0743d0f62e0af1a418ee01fbc807e2cfd46",
+  "phase_han_chars": {
+   "入场": 401,
+   "主体": 7785,
+   "渐弱": 2835
+  },
+  "fade_han_share": 0.2572,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "kind": "lecture",
+  "field": "aerospace",
+  "field_label": "V 航空航天",
+  "clc": "V",
+  "clc_name": "航空航天",
+  "stimulation": 1,
+  "content_id": "batch50-aerospace-60",
+  "title": "从地面到舷窗：飞行过程慢讲",
+  "target_minutes": 60,
+  "script_path": "scripts/V-航空航天/batch50-aerospace-60.txt",
+  "facts_path": "scripts/V-航空航天/batch50-aerospace-60.facts.md",
+  "han_chars": 11026,
+  "estimated_minutes": 59.28,
+  "estimate_note": "净汉字排除结构标记，按整体186汉字/分钟粗估；渐弱增加自然停顿，实际总时长待配音验证。",
+  "hook_first_sentence": "还没有离开地面，模型飞机的机翼，已经在桌灯下悄悄换了一种形状。",
+  "tags": [
+   "V 航空航天",
+   "60分钟",
+   "长篇"
+  ],
+  "source_urls": [
+   "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/airplane-parts-function/",
+   "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+   "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/",
+   "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/flaps-and-slats/",
+   "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "https://www.grc.nasa.gov/WWW/K-12/airplane/atmosphere"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创或续写，2026-10-31；按Humanizer-zh完成作者自检；主代理核对结构、净汉字、旁稿与哈希，人工事实或编辑审阅及试听待进行。",
+  "sha256": "b5799306a00f4373e0ad339eff884e406ad25e7693cc70f4a7f66e894f12dffe",
+  "phase_han_chars": {
+   "入场": 302,
+   "主体": 8029,
+   "渐弱": 2695
+  },
+  "fade_han_share": 0.2444,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-healing-60",
+  "title": "海边小镇修钟人的四季",
+  "kind": "story",
+  "field": "healing",
+  "field_label": "I 奇幻与治愈",
+  "clc": "I",
+  "clc_name": "奇幻与治愈",
+  "target_minutes": 60,
+  "script_path": "scripts/I-文学/治愈/batch50-healing-60.txt",
+  "review_path": "scripts/I-文学/治愈/batch50-healing-60.review.md",
+  "han_chars": 10914,
+  "estimated_minutes": 58.68,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含三段标记；渐弱增加自然停顿，真实时长待配音实测。",
+  "hook_first_sentence": "送来修理的小木钟重新走动以后，主人却请陆宁把报时的声音，留在桌上的盒子里。",
+  "tags": [
+   "海边小镇",
+   "修钟人",
+   "四季",
+   "旧物修补",
+   "原创治愈"
+  ],
+  "stimulation": 1,
+  "source_urls": [],
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创虚构长篇，2026-10-31；已按humanizer-zh通读，人工编辑审阅及试听待进行。",
+  "sha256": "49d402d93b4ae85b2f555dd77e0bd0d244b36d9bcbbf1cf823a415e3d14f8fe4",
+  "phase_han_chars": {
+   "入场": 239,
+   "主体": 7996,
+   "渐弱": 2679
+  },
+  "fade_han_share": 0.2455,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "genre": "奇幻与治愈",
+  "language": "zh-CN",
+  "series": "慢故事",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-astronomy-60",
+  "title": "太阳系外窗的一次慢旅行",
+  "kind": "lecture",
+  "field": "astronomy",
+  "field_label": "P 天文与地球科学",
+  "clc": "P",
+  "clc_name": "天文与地球科学",
+  "target_minutes": 60,
+  "script_path": "scripts/P-天文地球/batch50-astronomy-60.txt",
+  "facts_path": "scripts/P-天文地球/batch50-astronomy-60.facts.md",
+  "han_chars": 10993,
+  "estimated_minutes": 59.1,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱增加自然停顿，待TTS实测。",
+  "hook_first_sentence": "窗里的行星看着紧挨，导览图一展开，空白却比星球占的地方宽得多。",
+  "tags": [
+   "太阳系",
+   "图像比例",
+   "行星",
+   "虚构观测廊",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://science.nasa.gov/solar-system/solar-system-facts/",
+   "https://science.nasa.gov/sun/facts/",
+   "https://science.nasa.gov/jupiter/jupiter-facts/",
+   "https://science.nasa.gov/saturn/facts/",
+   "https://science.nasa.gov/uranus/facts/",
+   "https://science.nasa.gov/solar-system/kuiper-belt/facts/"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创知识讲述与虚构观测廊导览，2026-10-31；六份NASA原始机构资料已实际打开核对，按humanizer-zh通读；人工天文事实复核与试听待进行。",
+  "sha256": "a0d7e9ac1de820c3641db3c23eda8e1d336e205ad40fe346668b647f0bbfe522",
+  "phase_han_chars": {
+   "入场": 307,
+   "主体": 7983,
+   "渐弱": 2703
+  },
+  "fade_han_share": 0.2459,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "kind": "lecture",
+  "field": "health",
+  "field_label": "R 医药卫生",
+  "clc": "R",
+  "clc_name": "医药卫生",
+  "stimulation": 1,
+  "content_id": "batch50-health-60",
+  "title": "睡眠实验室里的一夜观察",
+  "target_minutes": 60,
+  "script_path": "scripts/R-医药卫生/batch50-health-60.txt",
+  "facts_path": "scripts/R-医药卫生/batch50-health-60.facts.md",
+  "han_chars": 10938,
+  "estimated_minutes": 58.81,
+  "estimate_note": "净汉字排除结构标记，按整体186汉字/分钟粗估；渐弱增加自然停顿，实际总时长待配音验证。",
+  "hook_first_sentence": "同一段夜晚，在这张图上是起伏的细线，换到旁边那张图上，却成了一格格台阶。",
+  "tags": [
+   "R 医药卫生",
+   "60分钟",
+   "长篇"
+  ],
+  "source_urls": [
+   "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+   "https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms",
+   "https://www.nhlbi.nih.gov/health/sleep-studies",
+   "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+   "https://www.nhlbi.nih.gov/files/docs/public/sleep/healthy_sleep.pdf"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创或续写，2026-10-31；按Humanizer-zh完成作者自检；主代理核对结构、净汉字、旁稿与哈希，人工事实或编辑审阅及试听待进行。",
+  "sha256": "03b34efeaa15ebf6589837a5c8c58762e457a0a957346031de5f41825cf66b58",
+  "phase_han_chars": {
+   "入场": 212,
+   "主体": 7908,
+   "渐弱": 2818
+  },
+  "fade_han_share": 0.2576,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-agriculture-60",
+  "title": "田埂上的四季农事",
+  "kind": "lecture",
+  "field": "agriculture",
+  "field_label": "S 农业",
+  "clc": "S",
+  "clc_name": "农业",
+  "target_minutes": 60,
+  "script_path": "scripts/S-农业/batch50-agriculture-60.txt",
+  "facts_path": "scripts/S-农业/batch50-agriculture-60.facts.md",
+  "han_chars": 10992,
+  "estimated_minutes": 59.1,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱需较多停顿，以未来TTS实测为准。",
+  "hook_first_sentence": "田里还没有一棵秧苗，田埂上的小水口，已经先有了自己的位置。",
+  "tags": [
+   "单季稻",
+   "田埂",
+   "农事过程",
+   "虚构田园",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.fao.org/4/t7202e/t7202e07.htm",
+   "https://rkb-odisha.in/rice-in-odisha/step-by-step-production/growth/water-management/",
+   "https://rkb-odisha.in/rice-in-odisha/step-by-step-production/growth/planting/",
+   "https://rcef.philmech.gov.ph/?action=harvesting_threshing&page=knowledgeBank",
+   "https://rkb-odisha.in/rice-in-odisha/step-by-step-production/post-production/drying/",
+   "https://rkb-odisha.in/rice-in-odisha/step-by-step-production/post-production/milling-and-processing/"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创跨季农事知识与虚构田园导览，2026-10-31；六份机构一手资料已实际打开核对，按humanizer-zh通读；人工农业事实复核与试听待进行。",
+  "sha256": "bfc1cbb8774dea1cd3e3277d998d8f2dc15429490bd81fe61b5da47792c8849e",
+  "phase_han_chars": {
+   "入场": 332,
+   "主体": 7893,
+   "渐弱": 2767
+  },
+  "fade_han_share": 0.2517,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-transport-60",
+  "title": "沿着铁路走进一座老车站",
+  "kind": "lecture",
+  "field": "transport",
+  "field_label": "U 交通运输",
+  "clc": "U",
+  "clc_name": "交通运输",
+  "target_minutes": 60,
+  "script_path": "scripts/U-交通/batch50-transport-60.txt",
+  "facts_path": "scripts/U-交通/batch50-transport-60.facts.md",
+  "han_chars": 11081,
+  "estimated_minutes": 59.58,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含三段标记；渐弱增加自然停顿，真实时长待配音实测。",
+  "hook_first_sentence": "小硬纸车票还没有交到旅客手里，它的号码就已经在这一叠票里，排好了队。",
+  "tags": [
+   "旧车站",
+   "铁路器物",
+   "硬纸车票",
+   "车站建筑",
+   "想象展馆"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.nymr.co.uk/museum-collection/tracks-tales/edmondson-tickets/",
+   "https://blog.railwaymuseum.org.uk/time-detectives-discovering-the-history-of-railway-clocks/",
+   "https://www.rmg.co.uk/stories/space-astronomy/history-royal-observatory",
+   "https://www.networkrail.co.uk/who-we-are/our-history/iconic-infrastructure/the-history-of-london-st-pancras-international-station",
+   "https://historicengland.org.uk/images-books/publications/iha-signal-boxes/heag137-signal-boxes-iha/",
+   "https://www.scienceandindustrymuseum.org.uk/objects-and-stories/introducing-liverpool-road-station"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创知识讲述与想象旧站展馆，2026-10-31；六份博物馆、遗产与基础设施机构资料已实际打开核对，已按humanizer-zh通读；人工历史事实复核与试听待进行。",
+  "sha256": "8c1346e7400ffc46c9ec7bbfcffd7dff3082b136112d081b6c29da083b0bd8ac",
+  "phase_han_chars": {
+   "入场": 271,
+   "主体": 7912,
+   "渐弱": 2898
+  },
+  "fade_han_share": 0.2615,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ }
+]

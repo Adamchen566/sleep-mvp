@@ -2431,8 +2431,7 @@
    "https://libraries.usc.edu/locations/special-collections/books-care-handling-guidelines"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）原创撰写，2026-10-31；本轮检索并实际打开所列来源，依humanizer-zh规范通读；人工事实核查与试听待进行。",
   "sha256": "4f47dcf12fef9add0832f431c24bc863b859eb1d905b379c2a54df79a2486503",
@@ -2447,7 +2446,29 @@
   "language": "zh-CN",
   "series": "睡前讲堂",
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/batch50-culture-15/甜妹音",
+    "master": {
+     "path": "lectures/audio/batch50-culture-15/甜妹音/master/batch50-culture-15-甜妹音.wav",
+     "sha256": "bceadb3f4c72614b4b8d8e0857a6e9fabfcd176ec59bfe382c5bc32492c4e513"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-culture-15/甜妹音/master/batch50-culture-15-甜妹音.mp3",
+     "sha256": "68e896bcab7061f5ff619b6eeacdf33f165a76f5e987aeb10c4f12f3bbccb13e",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-culture-15/甜妹音/master/manifest.json",
+    "script_sha256": "4f47dcf12fef9add0832f431c24bc863b859eb1d905b379c2a54df79a2486503",
+    "duration_minutes": 12.29,
+    "integrated_lufs": -26.9,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T20:42:24+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-culture-60",
@@ -2527,8 +2548,7 @@
    "https://stroke-order.learningweb.moe.edu.tw/searchR.jsp"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）原创撰写，2026-10-31；检索并实际打开所列来源，依humanizer-zh规范通读；按更新范围仅交付15分钟稿，人工事实核查与试听待进行。",
   "sha256": "ee68dcaa8b0283a78893dd9d6e40263ebb94c9f37aff8d1836982ece2d74e211",
@@ -2543,7 +2563,29 @@
   "language": "zh-CN",
   "series": "睡前讲堂",
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "老教授音": {
+    "workdir": "lectures/audio/batch50-language-15/老教授音",
+    "master": {
+     "path": "lectures/audio/batch50-language-15/老教授音/master/batch50-language-15-老教授音.wav",
+     "sha256": "efd39851ef4dd134f5e4a704a076a6a617f39942a24310bdac34597b17abe349"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-language-15/老教授音/master/batch50-language-15-老教授音.mp3",
+     "sha256": "cd053ce09ef351cb3303c52a15e1b7a51c90c768fe34a1d6e2738d43f8ce1d92",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-language-15/老教授音/master/manifest.json",
+    "script_sha256": "ee68dcaa8b0283a78893dd9d6e40263ebb94c9f37aff8d1836982ece2d74e211",
+    "duration_minutes": 11.98,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T16:57:25+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-poetry-15",
@@ -2576,8 +2618,7 @@
    "https://zh.wikisource.org/wiki/山居秋暝"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）原创编排与串联，2026-10-31；所读唐诗为公版古代原文，已检索打开核对，按humanizer-zh通读；人工底本复核与试听待进行。",
   "sha256": "2a157bb4b91e280e6a803a23bbd25fc82594c7f573afaf536ba89bb870ce4cbf",
@@ -2593,7 +2634,29 @@
   "language": "zh-CN",
   "series": "睡前讲堂",
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "老奶奶音": {
+    "workdir": "lectures/audio/batch50-poetry-15/老奶奶音",
+    "master": {
+     "path": "lectures/audio/batch50-poetry-15/老奶奶音/master/batch50-poetry-15-老奶奶音.wav",
+     "sha256": "ec5aa30a2b65075b033c8cd5a9aa9d4bcbf21dbb391972596c54eb5dcd61c43c"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-poetry-15/老奶奶音/master/batch50-poetry-15-老奶奶音.mp3",
+     "sha256": "ddbaddf4fd88f0257f44f0472f7be1a3125283f8512283f9a03e524dd080c26c",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-poetry-15/老奶奶音/master/manifest.json",
+    "script_sha256": "2a157bb4b91e280e6a803a23bbd25fc82594c7f573afaf536ba89bb870ce4cbf",
+    "duration_minutes": 22.31,
+    "integrated_lufs": -26.9,
+    "flagged_segments": 14,
+    "generated_at": "2026-10-31T19:39:28+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-mystery-15",
@@ -2819,8 +2882,7 @@
   "stimulation": 1,
   "source_urls": [],
   "status": "draft_awaiting_editorial_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）撰写，2026-10-31；原创虚构；按 Humanizer-zh 自检，待人工编辑审阅",
   "sha256": "68e3ecad861781bd047ee10a36ea24dc74fed31c994df036d70f8204722d2b2d",
@@ -2829,7 +2891,29 @@
   "human_reviewer": null,
   "human_review_date": null,
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "老奶奶音": {
+    "workdir": "lectures/audio/batch50-healing-15/老奶奶音",
+    "master": {
+     "path": "lectures/audio/batch50-healing-15/老奶奶音/master/batch50-healing-15-老奶奶音.wav",
+     "sha256": "02ff49739b0ea4ec0c3bc3c0244693d0c9a8081eef03062f8e24c8db9d038eda"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-healing-15/老奶奶音/master/batch50-healing-15-老奶奶音.mp3",
+     "sha256": "8d54d39efc0cc41bf44b2175320f0ad513804a83f13d64f1f0bc633e2a0f6790",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-healing-15/老奶奶音/master/manifest.json",
+    "script_sha256": "68e3ecad861781bd047ee10a36ea24dc74fed31c994df036d70f8204722d2b2d",
+    "duration_minutes": 20.2,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T21:06:09+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-art-15",
@@ -2859,8 +2943,7 @@
    "https://whc.unesco.org/en/list/813/"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex AI 原创撰写，2026-10-31；来源已检索并实际打开，按 Humanizer-zh 规则审稿；待人工事实核查与试听。",
   "sha256": "890d293cb0b1e617a43deaab0e1a5aac2da68fa0fdb5b9241d85fe815a0b5c43",
@@ -2869,7 +2952,29 @@
   "human_reviewer": null,
   "human_review_date": null,
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/batch50-art-15/甜妹音",
+    "master": {
+     "path": "lectures/audio/batch50-art-15/甜妹音/master/batch50-art-15-甜妹音.wav",
+     "sha256": "85d9bf2f9cc5d32eaba1a53896110489749820e30cb106f96157a6f42df2973c"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-art-15/甜妹音/master/batch50-art-15-甜妹音.mp3",
+     "sha256": "c3c0a3a24dfb8bb81e6abc81628f955462b7bc41cfc9e659812b1778e41ec84e",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-art-15/甜妹音/master/manifest.json",
+    "script_sha256": "890d293cb0b1e617a43deaab0e1a5aac2da68fa0fdb5b9241d85fe815a0b5c43",
+    "duration_minutes": 12.43,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T16:21:09+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-art-60",
@@ -2943,8 +3048,7 @@
    "https://rcmss.osu.edu/sites/default/files/2024-05/Transcript%20of%20Making%20Manuscripts_0.pdf"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）原创知识讲述与想象导览，2026-10-31；五份机构资料已检索打开核对，按humanizer-zh通读；人工事实复核与试听待进行。",
   "sha256": "04b64929a643cdedcbd53096149ca2158923afe5b33ca95409ba1b4f37952297",
@@ -2959,7 +3063,29 @@
   "language": "zh-CN",
   "series": "睡前讲堂",
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "老教授音": {
+    "workdir": "lectures/audio/batch50-history-15/老教授音",
+    "master": {
+     "path": "lectures/audio/batch50-history-15/老教授音/master/batch50-history-15-老教授音.wav",
+     "sha256": "52bec05982bc1cf8f18f9606e2b198ddcfc46c51a7dfb3315f23ef806abc0ddf"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-history-15/老教授音/master/batch50-history-15-老教授音.mp3",
+     "sha256": "ee301ee3f30cfe7e7698bfc4c3dce2012e985d18540124277989c9e656ad3162",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-history-15/老教授音/master/manifest.json",
+    "script_sha256": "04b64929a643cdedcbd53096149ca2158923afe5b33ca95409ba1b4f37952297",
+    "duration_minutes": 12.22,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T18:05:39+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-geography-15",
@@ -2989,8 +3115,7 @@
    "https://www.nps.gov/subjects/geology/fluvial-landforms.htm"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex AI 原创撰写，2026-10-31；已检索并实际打开来源，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
   "sha256": "30a28514582a89a4cc760c327f1d2cd748867ff5ab672a5ff11324451d346da0",
@@ -2999,7 +3124,29 @@
   "human_reviewer": null,
   "human_review_date": null,
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "青年音": {
+    "workdir": "lectures/audio/batch50-geography-15/青年音",
+    "master": {
+     "path": "lectures/audio/batch50-geography-15/青年音/master/batch50-geography-15-青年音.wav",
+     "sha256": "469bc36b2f429c5c4e563f1239e6458bcc2a7e6ebf1a94485ca60f1ad907ffda"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-geography-15/青年音/master/batch50-geography-15-青年音.mp3",
+     "sha256": "ec95b6b6a9973d28364e41cff87aad5627e13cdac71a1a7b4b62de51a7777bc9",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-geography-15/青年音/master/manifest.json",
+    "script_sha256": "30a28514582a89a4cc760c327f1d2cd748867ff5ab672a5ff11324451d346da0",
+    "duration_minutes": 11.42,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T20:15:57+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-science-15",
@@ -3071,8 +3218,7 @@
    "https://science.nasa.gov/moon/moonlight/"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex AI 原创撰写，2026-10-31；已实际检索打开来源，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
   "sha256": "95180a47278fba94a519ea7c4eb49bba8c9b3fbaea0cc2f45e669690224f138d",
@@ -3081,7 +3227,29 @@
   "human_reviewer": null,
   "human_review_date": null,
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/batch50-astronomy-15/甜妹音",
+    "master": {
+     "path": "lectures/audio/batch50-astronomy-15/甜妹音/master/batch50-astronomy-15-甜妹音.wav",
+     "sha256": "b9a4cfd57e3f0d39c52687a1ab08e9c28c6110844bfef0ac1749e64fd695e151"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-astronomy-15/甜妹音/master/batch50-astronomy-15-甜妹音.mp3",
+     "sha256": "fdc94a51bb81344111e4918eeb9aacd526b51c8662b19e723f562d7688ad89f9",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-astronomy-15/甜妹音/master/manifest.json",
+    "script_sha256": "95180a47278fba94a519ea7c4eb49bba8c9b3fbaea0cc2f45e669690224f138d",
+    "duration_minutes": 11.91,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T15:51:06+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-biology-15",
@@ -3112,8 +3280,7 @@
    "https://extension.umn.edu/about/our-stories/news/yard-and-garden-news/how-does-a-warm-winter-affect-my-plants"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex AI 原创撰写，2026-10-31；已检索并实际打开来源，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
   "sha256": "df18025a5b85fcc5fb31632a89cb2570f75314a734c0e81f0e84d710d94bf3b8",
@@ -3122,7 +3289,29 @@
   "human_reviewer": null,
   "human_review_date": null,
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/batch50-biology-15/甜妹音",
+    "master": {
+     "path": "lectures/audio/batch50-biology-15/甜妹音/master/batch50-biology-15-甜妹音.wav",
+     "sha256": "5e609927a09e2db562e0d9a439ff59757a8dbb8fbf93d02947c636a1faba0225"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-biology-15/甜妹音/master/batch50-biology-15-甜妹音.mp3",
+     "sha256": "4adbeb22e4a79a523c021e95854f8cf051e28e2e30cbab2cdd44286ccd87bd48",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-biology-15/甜妹音/master/manifest.json",
+    "script_sha256": "df18025a5b85fcc5fb31632a89cb2570f75314a734c0e81f0e84d710d94bf3b8",
+    "duration_minutes": 11.9,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T19:08:07+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-health-15",
@@ -3204,8 +3393,7 @@
    "https://www.maff.go.jp/j/pr/aff/2204/spe1_02.html"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）撰写，2026-10-31；五项机构一手来源已实际打开，按 Humanizer-zh 自检，待人工事实核查",
   "sha256": "44936f2778d3149dd786ee2d3c3a24fa012c1c27be805459eeb716dddfdd75ae",
@@ -3214,7 +3402,29 @@
   "human_reviewer": null,
   "human_review_date": null,
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "老教授音": {
+    "workdir": "lectures/audio/batch50-agriculture-15/老教授音",
+    "master": {
+     "path": "lectures/audio/batch50-agriculture-15/老教授音/master/batch50-agriculture-15-老教授音.wav",
+     "sha256": "cd28a6c06409ff2ddd0bd4e94cd3344ae3ad52858159af1aba640783e95f776d"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-agriculture-15/老教授音/master/batch50-agriculture-15-老教授音.mp3",
+     "sha256": "d272c24e151baa4a150363e9f8d9e1a7833c76e060be91af86dc663c2a604fa2",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-agriculture-15/老教授音/master/manifest.json",
+    "script_sha256": "44936f2778d3149dd786ee2d3c3a24fa012c1c27be805459eeb716dddfdd75ae",
+    "duration_minutes": 12.6,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T18:36:52+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-technology-15",
@@ -3295,8 +3505,7 @@
    "https://www.discoverboating.com/resources/how-does-the-rudder-work"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）原创科普与虚构港湾导览，2026-10-31；四份大学、博物馆与行业协会原始教育资料已实际打开核对，按humanizer-zh通读；人工事实复核与试听待进行。",
   "sha256": "af41fe0318ef11c9b7e7520267d7a13ed788e88bc327df46c88ed6ef174bbb0f",
@@ -3311,7 +3520,29 @@
   "language": "zh-CN",
   "series": "睡前讲堂",
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "青年音": {
+    "workdir": "lectures/audio/batch50-transport-15/青年音",
+    "master": {
+     "path": "lectures/audio/batch50-transport-15/青年音/master/batch50-transport-15-青年音.wav",
+     "sha256": "bd55f87c951005e2c43ea6d56b5d410ee95ede2ce4961f2f8ac085d3e1667595"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-transport-15/青年音/master/batch50-transport-15-青年音.mp3",
+     "sha256": "81163c0379c5f908983656f77546c865829b3249ecd000ed2110dca2b4095c07",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-transport-15/青年音/master/manifest.json",
+    "script_sha256": "af41fe0318ef11c9b7e7520267d7a13ed788e88bc327df46c88ed6ef174bbb0f",
+    "duration_minutes": 11.72,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T22:21:58+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-aerospace-15-v2",
@@ -3344,8 +3575,7 @@
    "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_9.pdf"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）原创知识讲述与想象机场走访，2026-10-31；五份NASA/FAA原始机构资料已实际打开核对，按humanizer-zh通读；人工航空事实复核与试听待进行。 整合时独立保存为v2，保留原仓库未附旁稿草稿。",
   "sha256": "76387e2af8ab370383d0f5b74fd671e0d78e46666feaec0017574ff379b925ef",
@@ -3360,7 +3590,29 @@
   "language": "zh-CN",
   "series": "睡前讲堂",
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "青年音": {
+    "workdir": "lectures/audio/batch50-aerospace-15-v2/青年音",
+    "master": {
+     "path": "lectures/audio/batch50-aerospace-15-v2/青年音/master/batch50-aerospace-15-v2-青年音.wav",
+     "sha256": "4263cc0bc350f4e07c52210ba54f088b452184cc5294ab041d6e5762380f1948"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-aerospace-15-v2/青年音/master/batch50-aerospace-15-v2-青年音.mp3",
+     "sha256": "5e9f234113805f2646bd3774546123dd972a6bb87f17c83f4660d3010de515e7",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-aerospace-15-v2/青年音/master/manifest.json",
+    "script_sha256": "76387e2af8ab370383d0f5b74fd671e0d78e46666feaec0017574ff379b925ef",
+    "duration_minutes": 11.25,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T23:02:57+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-journey-15",
@@ -3390,8 +3642,7 @@
   "stimulation": 1,
   "source_urls": [],
   "status": "draft_awaiting_editorial_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）原创虚构，2026-10-31；使用Humanizer-zh审稿并完成作者自检，人工编辑审阅与试听待进行。",
   "sha256": "d06f89eec9f455325290679360c5cd4295219db330b2571acb9f55bcd205fd2e",
@@ -3405,7 +3656,29 @@
   "human_review_date": null,
   "language": "zh-CN",
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/batch50-journey-15/甜妹音",
+    "master": {
+     "path": "lectures/audio/batch50-journey-15/甜妹音/master/batch50-journey-15-甜妹音.wav",
+     "sha256": "fa4a031cf636322de8ebf3644768a580cc80fea8833df513d5f86ee01bdf6250"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-journey-15/甜妹音/master/batch50-journey-15-甜妹音.mp3",
+     "sha256": "9a85006e56d23bbd2728adfeb11bb6bca10d9af06e5d83cd4acdaa65c41e7e3a",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-journey-15/甜妹音/master/manifest.json",
+    "script_sha256": "d06f89eec9f455325290679360c5cd4295219db330b2571acb9f55bcd205fd2e",
+    "duration_minutes": 12.3,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T21:40:19+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-shuffle-15",
@@ -3505,8 +3778,7 @@
   "stimulation": 1,
   "source_urls": [],
   "status": "draft_awaiting_editorial_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex原创，2026-10-31；按Humanizer-zh校订；未配音",
   "sha256": "b1809d9d4c26370132e3be7c16e7f890ec0c7b1a8382ce612c8048d34bc07414",
@@ -3515,7 +3787,29 @@
   "human_reviewer": null,
   "human_review_date": null,
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "青年音": {
+    "workdir": "lectures/audio/batch50-bulletin-15/青年音",
+    "master": {
+     "path": "lectures/audio/batch50-bulletin-15/青年音/master/batch50-bulletin-15-青年音.wav",
+     "sha256": "0ae58a7b5d96319d7cd27f05d6dd202596a6333ca21ab04f5f4afd6398142b53"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-bulletin-15/青年音/master/batch50-bulletin-15-青年音.mp3",
+     "sha256": "db1f7e3c244bd4f975cbc439ff612c7f48dae8f67c032438e63ebbcbf768367c",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-bulletin-15/青年音/master/manifest.json",
+    "script_sha256": "b1809d9d4c26370132e3be7c16e7f890ec0c7b1a8382ce612c8048d34bc07414",
+    "duration_minutes": 11.98,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T17:36:13+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-bulletin-60",
@@ -3550,6 +3844,727 @@
   "series": "睡前讲堂",
   "human_reviewer": null,
   "human_review_date": null,
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "kind": "poetry",
+  "field": "poetry",
+  "field_label": "I 诗文慢读",
+  "clc": "I",
+  "clc_name": "文学",
+  "stimulation": 1,
+  "genre": "宋词",
+  "content_id": "batch50-poetry-60",
+  "title": "宋词里的江南雨与旧庭院",
+  "target_minutes": 60,
+  "script_path": "scripts/I-文学/诗文/batch50-poetry-60.txt",
+  "facts_path": "scripts/I-文学/诗文/batch50-poetry-60.facts.md",
+  "han_chars": 10908,
+  "estimated_minutes": 58.65,
+  "estimate_note": "净汉字排除结构标记，按整体186汉字/分钟粗估；渐弱增加自然停顿，实际总时长待配音验证。",
+  "hook_first_sentence": "卷帘的人说海棠依旧，帘子里面却有人觉得，花和叶已经悄悄换了轻重。",
+  "tags": [
+   "I 诗文慢读",
+   "60分钟",
+   "慢读"
+  ],
+  "source_urls": [
+   "https://zh.wikisource.org/zh-hans/如夢令_(李清照)/如夢令_(昨夜雨疏風驟)",
+   "https://zh.wikisource.org/zh-hans/浣溪沙_(李清照)",
+   "https://zh.wikisource.org/zh-hans/浣溪沙_(秦觀)",
+   "https://zh.wikisource.org/wiki/浣溪沙_(晏殊)",
+   "https://zh.wikisource.org/zh-hans/浣溪沙（元豐七年十月二十四日，從泗州劉倩叔遊南山）",
+   "https://zh.wikisource.org/zh-hans/卜算子_(王觀)",
+   "https://zh.wikisource.org/zh-hans/唐宋諸賢絶妙詞選_(四部叢刊本)/卷三",
+   "https://zh.wikisource.org/zh-hans/如夢令_(李清照)/如夢令_(常記溪亭日暮)"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创或续写，2026-10-31；按Humanizer-zh完成作者自检；主代理核对结构、净汉字、旁稿与哈希，人工事实或编辑审阅及试听待进行。",
+  "sha256": "d9116b5fbadf3f178c4a0557ae19a0d7a59856fe397a1d8f6a1d9556e599ef7e",
+  "phase_han_chars": {
+   "入场": 269,
+   "主体": 7963,
+   "渐弱": 2676
+  },
+  "fade_han_share": 0.2453,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "诗文慢读",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-scifi-60",
+  "title": "森林机器人漫长的休息日",
+  "kind": "story",
+  "field": "scifi",
+  "field_label": "I 科幻",
+  "clc": "I",
+  "clc_name": "科幻",
+  "target_minutes": 60,
+  "script_path": "scripts/I-文学/科幻/batch50-scifi-60.txt",
+  "review_path": "scripts/I-文学/科幻/batch50-scifi-60.review.md",
+  "han_chars": 11066,
+  "estimated_minutes": 59.49,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含三段标记；渐弱增加自然停顿，真实时长待配音实测。",
+  "hook_first_sentence": "森林机器人的休息日里，最先停下来的，是胸前那张总在往前画路的地图。",
+  "tags": [
+   "森林机器人",
+   "休息日",
+   "原创科幻",
+   "日常互助",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [],
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创虚构长篇，2026-10-31；已按humanizer-zh通读，人工编辑审阅及试听待进行。",
+  "sha256": "088eeea31c8ab7503337db9f5be59d9eeda752e3e654f525e19a50e54bdd2253",
+  "phase_han_chars": {
+   "入场": 279,
+   "主体": 7988,
+   "渐弱": 2799
+  },
+  "fade_han_share": 0.2529,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "genre": "科幻",
+  "language": "zh-CN",
+  "series": "慢故事",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "kind": "lecture",
+  "field": "technology",
+  "field_label": "T 工业技术",
+  "clc": "T",
+  "clc_name": "工业技术",
+  "stimulation": 1,
+  "content_id": "batch50-technology-60",
+  "title": "泥土、火与釉：瓷器的一段旅程",
+  "target_minutes": 60,
+  "script_path": "scripts/T-工业技术/batch50-technology-60.txt",
+  "facts_path": "scripts/T-工业技术/batch50-technology-60.facts.md",
+  "han_chars": 11021,
+  "estimated_minutes": 59.25,
+  "estimate_note": "净汉字排除结构标记，按整体186汉字/分钟粗估；渐弱增加自然停顿，实际总时长待配音验证。",
+  "hook_first_sentence": "白瓷碗的内外都亮着柔和的釉光，翻过来，碗底却留了一圈没有釉的地方。",
+  "tags": [
+   "T 工业技术",
+   "60分钟",
+   "长篇"
+  ],
+  "source_urls": [
+   "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/videos/porcelain/",
+   "https://www.moco.or.jp/en/intro/guidance/",
+   "https://www.vam.ac.uk/articles/richard-batterham-methods-of-making",
+   "https://holst-porcelain.com/porcelain-guide/characteristics/foot-rings/",
+   "https://www.vam.ac.uk/articles/ceramics-a-risky-business",
+   "https://vanda-production-assets.s3.amazonaws.com/2024/10/31/11/58/25/fb19e2f2-d253-41da-bf11-6d051089ff7d/V%26A-ExploringCeramics_A4.pdf"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创或续写，2026-10-31；按Humanizer-zh完成作者自检；主代理核对结构、净汉字、旁稿与哈希，人工事实或编辑审阅及试听待进行。",
+  "sha256": "378be98578fff260f4df604136cfd0743d0f62e0af1a418ee01fbc807e2cfd46",
+  "phase_han_chars": {
+   "入场": 401,
+   "主体": 7785,
+   "渐弱": 2835
+  },
+  "fade_han_share": 0.2572,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "kind": "lecture",
+  "field": "aerospace",
+  "field_label": "V 航空航天",
+  "clc": "V",
+  "clc_name": "航空航天",
+  "stimulation": 1,
+  "content_id": "batch50-aerospace-60",
+  "title": "从地面到舷窗：飞行过程慢讲",
+  "target_minutes": 60,
+  "script_path": "scripts/V-航空航天/batch50-aerospace-60.txt",
+  "facts_path": "scripts/V-航空航天/batch50-aerospace-60.facts.md",
+  "han_chars": 11026,
+  "estimated_minutes": 59.28,
+  "estimate_note": "净汉字排除结构标记，按整体186汉字/分钟粗估；渐弱增加自然停顿，实际总时长待配音验证。",
+  "hook_first_sentence": "还没有离开地面，模型飞机的机翼，已经在桌灯下悄悄换了一种形状。",
+  "tags": [
+   "V 航空航天",
+   "60分钟",
+   "长篇"
+  ],
+  "source_urls": [
+   "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/airplane-parts-function/",
+   "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+   "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/",
+   "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/flaps-and-slats/",
+   "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+   "https://www.grc.nasa.gov/WWW/K-12/airplane/atmosphere"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创或续写，2026-10-31；按Humanizer-zh完成作者自检；主代理核对结构、净汉字、旁稿与哈希，人工事实或编辑审阅及试听待进行。",
+  "sha256": "b5799306a00f4373e0ad339eff884e406ad25e7693cc70f4a7f66e894f12dffe",
+  "phase_han_chars": {
+   "入场": 302,
+   "主体": 8029,
+   "渐弱": 2695
+  },
+  "fade_han_share": 0.2444,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-healing-60",
+  "title": "海边小镇修钟人的四季",
+  "kind": "story",
+  "field": "healing",
+  "field_label": "I 奇幻与治愈",
+  "clc": "I",
+  "clc_name": "奇幻与治愈",
+  "target_minutes": 60,
+  "script_path": "scripts/I-文学/治愈/batch50-healing-60.txt",
+  "review_path": "scripts/I-文学/治愈/batch50-healing-60.review.md",
+  "han_chars": 10914,
+  "estimated_minutes": 58.68,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含三段标记；渐弱增加自然停顿，真实时长待配音实测。",
+  "hook_first_sentence": "送来修理的小木钟重新走动以后，主人却请陆宁把报时的声音，留在桌上的盒子里。",
+  "tags": [
+   "海边小镇",
+   "修钟人",
+   "四季",
+   "旧物修补",
+   "原创治愈"
+  ],
+  "stimulation": 1,
+  "source_urls": [],
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创虚构长篇，2026-10-31；已按humanizer-zh通读，人工编辑审阅及试听待进行。",
+  "sha256": "49d402d93b4ae85b2f555dd77e0bd0d244b36d9bcbbf1cf823a415e3d14f8fe4",
+  "phase_han_chars": {
+   "入场": 239,
+   "主体": 7996,
+   "渐弱": 2679
+  },
+  "fade_han_share": 0.2455,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "genre": "奇幻与治愈",
+  "language": "zh-CN",
+  "series": "慢故事",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-astronomy-60",
+  "title": "太阳系外窗的一次慢旅行",
+  "kind": "lecture",
+  "field": "astronomy",
+  "field_label": "P 天文与地球科学",
+  "clc": "P",
+  "clc_name": "天文与地球科学",
+  "target_minutes": 60,
+  "script_path": "scripts/P-天文地球/batch50-astronomy-60.txt",
+  "facts_path": "scripts/P-天文地球/batch50-astronomy-60.facts.md",
+  "han_chars": 10993,
+  "estimated_minutes": 59.1,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱增加自然停顿，待TTS实测。",
+  "hook_first_sentence": "窗里的行星看着紧挨，导览图一展开，空白却比星球占的地方宽得多。",
+  "tags": [
+   "太阳系",
+   "图像比例",
+   "行星",
+   "虚构观测廊",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://science.nasa.gov/solar-system/solar-system-facts/",
+   "https://science.nasa.gov/sun/facts/",
+   "https://science.nasa.gov/jupiter/jupiter-facts/",
+   "https://science.nasa.gov/saturn/facts/",
+   "https://science.nasa.gov/uranus/facts/",
+   "https://science.nasa.gov/solar-system/kuiper-belt/facts/"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创知识讲述与虚构观测廊导览，2026-10-31；六份NASA原始机构资料已实际打开核对，按humanizer-zh通读；人工天文事实复核与试听待进行。",
+  "sha256": "a0d7e9ac1de820c3641db3c23eda8e1d336e205ad40fe346668b647f0bbfe522",
+  "phase_han_chars": {
+   "入场": 307,
+   "主体": 7983,
+   "渐弱": 2703
+  },
+  "fade_han_share": 0.2459,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "kind": "lecture",
+  "field": "health",
+  "field_label": "R 医药卫生",
+  "clc": "R",
+  "clc_name": "医药卫生",
+  "stimulation": 1,
+  "content_id": "batch50-health-60",
+  "title": "睡眠实验室里的一夜观察",
+  "target_minutes": 60,
+  "script_path": "scripts/R-医药卫生/batch50-health-60.txt",
+  "facts_path": "scripts/R-医药卫生/batch50-health-60.facts.md",
+  "han_chars": 10938,
+  "estimated_minutes": 58.81,
+  "estimate_note": "净汉字排除结构标记，按整体186汉字/分钟粗估；渐弱增加自然停顿，实际总时长待配音验证。",
+  "hook_first_sentence": "同一段夜晚，在这张图上是起伏的细线，换到旁边那张图上，却成了一格格台阶。",
+  "tags": [
+   "R 医药卫生",
+   "60分钟",
+   "长篇"
+  ],
+  "source_urls": [
+   "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+   "https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms",
+   "https://www.nhlbi.nih.gov/health/sleep-studies",
+   "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+   "https://www.nhlbi.nih.gov/files/docs/public/sleep/healthy_sleep.pdf"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创或续写，2026-10-31；按Humanizer-zh完成作者自检；主代理核对结构、净汉字、旁稿与哈希，人工事实或编辑审阅及试听待进行。",
+  "sha256": "03b34efeaa15ebf6589837a5c8c58762e457a0a957346031de5f41825cf66b58",
+  "phase_han_chars": {
+   "入场": 212,
+   "主体": 7908,
+   "渐弱": 2818
+  },
+  "fade_han_share": 0.2576,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-agriculture-60",
+  "title": "田埂上的四季农事",
+  "kind": "lecture",
+  "field": "agriculture",
+  "field_label": "S 农业",
+  "clc": "S",
+  "clc_name": "农业",
+  "target_minutes": 60,
+  "script_path": "scripts/S-农业/batch50-agriculture-60.txt",
+  "facts_path": "scripts/S-农业/batch50-agriculture-60.facts.md",
+  "han_chars": 10992,
+  "estimated_minutes": 59.1,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱需较多停顿，以未来TTS实测为准。",
+  "hook_first_sentence": "田里还没有一棵秧苗，田埂上的小水口，已经先有了自己的位置。",
+  "tags": [
+   "单季稻",
+   "田埂",
+   "农事过程",
+   "虚构田园",
+   "平静"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.fao.org/4/t7202e/t7202e07.htm",
+   "https://rkb-odisha.in/rice-in-odisha/step-by-step-production/growth/water-management/",
+   "https://rkb-odisha.in/rice-in-odisha/step-by-step-production/growth/planting/",
+   "https://rcef.philmech.gov.ph/?action=harvesting_threshing&page=knowledgeBank",
+   "https://rkb-odisha.in/rice-in-odisha/step-by-step-production/post-production/drying/",
+   "https://rkb-odisha.in/rice-in-odisha/step-by-step-production/post-production/milling-and-processing/"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创跨季农事知识与虚构田园导览，2026-10-31；六份机构一手资料已实际打开核对，按humanizer-zh通读；人工农业事实复核与试听待进行。",
+  "sha256": "bfc1cbb8774dea1cd3e3277d998d8f2dc15429490bd81fe61b5da47792c8849e",
+  "phase_han_chars": {
+   "入场": 332,
+   "主体": 7893,
+   "渐弱": 2767
+  },
+  "fade_han_share": 0.2517,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-transport-60",
+  "title": "沿着铁路走进一座老车站",
+  "kind": "lecture",
+  "field": "transport",
+  "field_label": "U 交通运输",
+  "clc": "U",
+  "clc_name": "交通运输",
+  "target_minutes": 60,
+  "script_path": "scripts/U-交通/batch50-transport-60.txt",
+  "facts_path": "scripts/U-交通/batch50-transport-60.facts.md",
+  "han_chars": 11081,
+  "estimated_minutes": 59.58,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含三段标记；渐弱增加自然停顿，真实时长待配音实测。",
+  "hook_first_sentence": "小硬纸车票还没有交到旅客手里，它的号码就已经在这一叠票里，排好了队。",
+  "tags": [
+   "旧车站",
+   "铁路器物",
+   "硬纸车票",
+   "车站建筑",
+   "想象展馆"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.nymr.co.uk/museum-collection/tracks-tales/edmondson-tickets/",
+   "https://blog.railwaymuseum.org.uk/time-detectives-discovering-the-history-of-railway-clocks/",
+   "https://www.rmg.co.uk/stories/space-astronomy/history-royal-observatory",
+   "https://www.networkrail.co.uk/who-we-are/our-history/iconic-infrastructure/the-history-of-london-st-pancras-international-station",
+   "https://historicengland.org.uk/images-books/publications/iha-signal-boxes/heag137-signal-boxes-iha/",
+   "https://www.scienceandindustrymuseum.org.uk/objects-and-stories/introducing-liverpool-road-station"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创知识讲述与想象旧站展馆，2026-10-31；六份博物馆、遗产与基础设施机构资料已实际打开核对，已按humanizer-zh通读；人工历史事实复核与试听待进行。",
+  "sha256": "8c1346e7400ffc46c9ec7bbfcffd7dff3082b136112d081b6c29da083b0bd8ac",
+  "phase_han_chars": {
+   "入场": 271,
+   "主体": 7912,
+   "渐弱": 2898
+  },
+  "fade_han_share": 0.2615,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-language-60",
+  "title": "从甲骨到纸页：字形的慢旅",
+  "kind": "lecture",
+  "field": "language",
+  "field_label": "H 语言文字",
+  "clc": "H",
+  "clc_name": "语言文字",
+  "target_minutes": 60,
+  "script_path": "scripts/H-语言文字/batch50-language-60.txt",
+  "facts_path": "scripts/H-语言文字/batch50-language-60.facts.md",
+  "han_chars": 10972,
+  "estimated_minutes": 58.99,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱有较多停顿，实际时长以未来TTS实测为准。",
+  "hook_first_sentence": "一片牛骨上的字，既刻进了骨面，也被填上朱色。",
+  "tags": [
+   "汉字",
+   "书写材料",
+   "简牍",
+   "拓本",
+   "纸本墨迹"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.chnmuseum.cn/zp/zpml/201812/t20181218_26026.shtml",
+   "https://www.dpm.org.cn/collection/impres/228598.html",
+   "https://zh.wikisource.org/wiki/說文解字/15",
+   "https://www.chnmuseum.cn/zl/gbxz/202104/t20210425_249933.shtml",
+   "https://www.ctwx.tsinghua.edu.cn/__local/0/2D/E2/A59AF6EBCA12F0A129D900AFD78_D03F121D_863BC7.pdf?e=.pdf",
+   "https://www.dpm.org.cn/collection/handwriting/234553.html"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）继承原未登记草稿并原创续写语言文字导览，2026-10-31；六份馆藏、古籍与研究资料已实际打开核对，按humanizer-zh通读；人工事实复核与试听待进行。",
+  "sha256": "62cf0d8531ba411d7f23f9a8acb87d7ca5bfc477072ae0cd238294ac880f3ca9",
+  "phase_han_chars": {
+   "入场": 269,
+   "主体": 7870,
+   "渐弱": 2833
+  },
+  "fade_han_share": 0.2582,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-history-60",
+  "title": "宋代市井的一天：桥、茶与夜灯",
+  "kind": "lecture",
+  "field": "history",
+  "field_label": "K 历史",
+  "clc": "K",
+  "clc_name": "历史",
+  "target_minutes": 60,
+  "script_path": "scripts/K-历史/batch50-history-60.txt",
+  "facts_path": "scripts/K-历史/batch50-history-60.facts.md",
+  "han_chars": 10964,
+  "estimated_minutes": 58.95,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱有较多停顿，实际时长以未来TTS实测为准。",
+  "hook_first_sentence": "天还没有亮透，桥边的画摊已经摆开，画里的那座桥，却比眼前安静得多。",
+  "tags": [
+   "宋代市井",
+   "桥与水路",
+   "纸画",
+   "茶坊",
+   "虚构导览"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.dpm.org.cn/vr/stone-moat/wyd_17.html",
+   "https://zh.wikisource.org/wiki/東京夢華錄/卷二",
+   "https://zh.wikisource.org/wiki/東京夢華錄/卷三",
+   "https://www.chnmuseum.cn/zp/zpml/csp/202008/t20200825_247299.shtml"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创宋代市井知识与虚构一日导览，2026-10-31；两份博物馆资料及两卷公版古籍已实际打开核对，按humanizer-zh通读；人工历史事实复核与试听待进行。",
+  "sha256": "ac63e153963b7f1d38b7f2f9961bf84df17d23fdb21e8c963d3d0c6c83bb1f7d",
+  "phase_han_chars": {
+   "入场": 356,
+   "主体": 7870,
+   "渐弱": 2738
+  },
+  "fade_han_share": 0.2497,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-geography-60",
+  "title": "从山谷到河口的缓慢旅程",
+  "kind": "lecture",
+  "field": "geography",
+  "field_label": "K9 地理",
+  "clc": "K9",
+  "clc_name": "地理",
+  "target_minutes": 60,
+  "script_path": "scripts/K9-地理/batch50-geography-60.txt",
+  "facts_path": "scripts/K9-地理/batch50-geography-60.facts.md",
+  "han_chars": 11060,
+  "estimated_minutes": 59.46,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱增加自然停顿，待TTS实测。",
+  "hook_first_sentence": "山谷里的细流仍在向前走，眼前却没有刚刚落下的雨。",
+  "tags": [
+   "河流",
+   "地下水",
+   "曲流",
+   "河口",
+   "虚构地形导览"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://www.usgs.gov/water-science-school/science/groundwater-flow-and-water-cycle",
+   "https://www.usgs.gov/special-topics/water-science-school/science/sediment-and-suspended-sediment",
+   "https://www.nps.gov/subjects/geology/fluvial-landforms.htm",
+   "https://www.nps.gov/articles/meandering-stream.htm",
+   "https://oceanservice.noaa.gov/education/tutorial_estuaries/est01_whatis.html",
+   "https://oceanservice.noaa.gov/education/tutorial_estuaries/est05_circulation.html"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）继承未登记草稿并完成独立知识长稿，2026-10-31；六份USGS/NPS/NOAA原始资料已实际打开核对，按humanizer-zh通读；人工地理事实复核与试听待进行。",
+  "sha256": "63b61735d427032507704081010928b05e95e0669ef027811db64d31a917d607",
+  "phase_han_chars": {
+   "入场": 310,
+   "主体": 8022,
+   "渐弱": 2728
+  },
+  "fade_han_share": 0.2467,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-science-60",
+  "title": "光、影与水的安静实验室",
+  "kind": "lecture",
+  "field": "science",
+  "field_label": "N/O 自然科学与数理",
+  "clc": "N/O",
+  "clc_name": "自然科学与数理",
+  "target_minutes": 60,
+  "script_path": "scripts/N-数理/batch50-science-60.txt",
+  "facts_path": "scripts/N-数理/batch50-science-60.facts.md",
+  "han_chars": 10942,
+  "estimated_minutes": 58.83,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱增加自然停顿，待TTS实测。",
+  "hook_first_sentence": "那根完好的铅笔，明明没有折断，浸在水里的部分却像在水面附近错开了一小截。",
+  "tags": [
+   "基础物理",
+   "折射与反射",
+   "影子",
+   "水的性质",
+   "虚构实验室"
+  ],
+  "stimulation": 1,
+  "source_urls": [
+   "https://openstax.org/books/college-physics-2e/pages/25-1-the-ray-aspect-of-light",
+   "https://openstax.org/books/college-physics-2e/pages/25-2-the-law-of-reflection",
+   "https://openstax.org/books/college-physics-2e/pages/25-3-the-law-of-refraction",
+   "https://www.usgs.gov/special-topics/water-science-school/science/surface-tension-and-water",
+   "https://www.usgs.gov/special-topics/water-science-school/science/adhesion-and-cohesion-water",
+   "https://www.usgs.gov/special-topics/water-science-school/science/capillary-action-and-water"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创基础物理讲述与虚构实验室导览，2026-10-31；六份作者/机构原始教学资料已实际打开核对，按humanizer-zh通读；人工物理事实复核与试听待进行。",
+  "sha256": "3d8cbcf8cefdd8f150fc59420b4c6c1b01b80b14b4bd78ba26206ce4bf863291",
+  "phase_han_chars": {
+   "入场": 336,
+   "主体": 7940,
+   "渐弱": 2666
+  },
+  "fade_han_share": 0.2436,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "kind": "lecture",
+  "field": "biology",
+  "field_label": "Q 生物科学",
+  "clc": "Q",
+  "clc_name": "生物科学",
+  "stimulation": 1,
+  "content_id": "batch50-biology-60",
+  "title": "树下的一年：叶、花与种子",
+  "target_minutes": 60,
+  "script_path": "scripts/Q-生物/batch50-biology-60.txt",
+  "facts_path": "scripts/Q-生物/batch50-biology-60.facts.md",
+  "han_chars": 10933,
+  "estimated_minutes": 58.78,
+  "estimate_note": "净汉字排除结构标记，按整体186汉字/分钟粗估；渐弱增加自然停顿，实际总时长待配音验证。",
+  "hook_first_sentence": "那片旋转着落下的小翅膀，其实是一枚把种子包在里面的果实。",
+  "tags": [
+   "Q 生物科学",
+   "60分钟",
+   "长篇"
+  ],
+  "source_urls": [
+   "https://arboretum.harvard.edu/arnoldia-stories/bud-morphology/",
+   "https://arboretum.harvard.edu/arnoldia-stories/model-maples/",
+   "https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprd3817419.pdf",
+   "https://www.kew.org/read-and-watch/plant-seed-dispersal-animal-poo",
+   "https://arboretum.harvard.edu/stories/samaras-in-the-sun/",
+   "https://www.fs.usda.gov/wildflowers/pollinators/documents/simpletruthbrochure.pdf"
+  ],
+  "status": "draft_awaiting_fact_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创或续写，2026-10-31；按Humanizer-zh完成作者自检；主代理核对结构、净汉字、旁稿与哈希，人工事实或编辑审阅及试听待进行。",
+  "sha256": "3191b38aee264c98983a34c45d8391b1549e66eeff50c0aec82af9544bbdf58b",
+  "phase_han_chars": {
+   "入场": 210,
+   "主体": 7916,
+   "渐弱": 2807
+  },
+  "fade_han_share": 0.2567,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "睡前讲堂",
+  "opening_policy": "hook_first_disclosure_next_v1",
+  "batch": "batch-20261030-50"
+ },
+ {
+  "content_id": "batch50-journey-60",
+  "title": "江南古镇从傍晚到入夜",
+  "kind": "journey",
+  "field": "journey",
+  "field_label": "Z 慢旅行",
+  "clc": "Z",
+  "clc_name": "慢旅行",
+  "target_minutes": 60,
+  "script_path": "scripts/Z-特色/慢旅行/batch50-journey-60.txt",
+  "review_path": "scripts/Z-特色/慢旅行/batch50-journey-60.review.md",
+  "han_chars": 10927,
+  "estimated_minutes": 58.75,
+  "estimate_note": "按净汉字数除以约186汉字/分粗估，不含三段标记；渐弱增加自然停顿，真实时长待配音实测。",
+  "hook_first_sentence": "桥栏上的灯还没有亮，河边那扇半开的窗，已经在水上放好了一小片暖色。",
+  "tags": [
+   "江南风格",
+   "虚构水乡",
+   "傍晚散步",
+   "取布看画",
+   "第二人称慢旅行"
+  ],
+  "stimulation": 1,
+  "source_urls": [],
+  "status": "draft_awaiting_editorial_review",
+  "tts_status": "not_generated",
+  "audio_path": null,
+  "ai_disclosure_in_text": true,
+  "generation": "Codex（AI）原创虚构长篇，2026-10-31；已按humanizer-zh通读，人工编辑审阅及试听待进行。",
+  "sha256": "3d989385233bd922c583d8c902eb625b4cbbba9d320a72d45a1d3a44e9445ed2",
+  "phase_han_chars": {
+   "入场": 254,
+   "主体": 7897,
+   "渐弱": 2776
+  },
+  "fade_han_share": 0.254,
+  "human_reviewer": null,
+  "human_review_date": null,
+  "language": "zh-CN",
+  "series": "慢旅行",
   "opening_policy": "hook_first_disclosure_next_v1",
   "batch": "batch-20261030-50"
  }

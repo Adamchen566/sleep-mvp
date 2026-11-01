@@ -31,5 +31,49 @@
     "ai_disclosure_in_text": true,
     "generation": "Codex（AI）撰写，2026-10-31；原创虚构；按 Humanizer-zh 自检，待人工编辑审阅",
     "sha256": "4a6338d88759bae2fbd73b9ca03fcbbf1ddf8d9b3f870acdbe5232e3de0824c2"
+  },
+  {
+    "content_id": "batch50-scifi-60",
+    "title": "森林机器人漫长的休息日",
+    "kind": "story",
+    "field": "scifi",
+    "field_label": "I 科幻",
+    "clc": "I",
+    "clc_name": "科幻",
+    "target_minutes": 60,
+    "script_path": "scripts/I-文学/科幻/batch50-scifi-60.txt",
+    "review_path": "scripts/I-文学/科幻/batch50-scifi-60.review.md",
+    "han_chars": 11066,
+    "estimated_minutes": 59.49,
+    "estimate_note": "按净汉字数除以约186汉字/分粗估，不含三段标记；渐弱增加自然停顿，真实时长待配音实测。",
+    "hook_first_sentence": "森林机器人的休息日里，最先停下来的，是胸前那张总在往前画路的地图。",
+    "tags": [
+      "森林机器人",
+      "休息日",
+      "原创科幻",
+      "日常互助",
+      "平静"
+    ],
+    "stimulation": 1,
+    "source_urls": [],
+    "status": "draft_awaiting_editorial_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创虚构长篇，2026-10-31；已按humanizer-zh通读，人工编辑审阅及试听待进行。",
+    "sha256": "088eeea31c8ab7503337db9f5be59d9eeda752e3e654f525e19a50e54bdd2253",
+    "phase_han_chars": {
+      "入场": 279,
+      "主体": 7988,
+      "渐弱": 2799
+    },
+    "fade_han_share": 0.2529,
+    "human_reviewer": null,
+    "human_review_date": null,
+    "genre": "科幻",
+    "language": "zh-CN",
+    "series": "慢故事",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "batch": "batch-20261030-50"
   }
 ]

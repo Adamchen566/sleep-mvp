@@ -1,0 +1,36 @@
+[
+  {
+    "content_id": "batch50-geography-15",
+    "title": "一条河怎样绕过弯道",
+    "kind": "lecture",
+    "field": "geography",
+    "field_label": "K9 地理",
+    "clc": "K9",
+    "clc_name": "地理",
+    "target_minutes": 15,
+    "script_path": "scripts/K9-地理/batch50-geography-15.txt",
+    "facts_path": "scripts/K9-地理/batch50-geography-15.facts.md",
+    "han_chars": 2802,
+    "estimated_minutes": 15.1,
+    "estimate_note": "按正文净汉字数（排除三段结构标记）除以整体186汉字/分粗估；末尾渐弱约四分之一字数，最终以TTS生成后的实测及试听为准。",
+    "hook_first_sentence": "同一个河弯，一边露着浅浅的沙滩，另一边的岸却显得更陡一些。",
+    "tags": [
+      "地理",
+      "河流",
+      "曲流",
+      "侵蚀与沉积"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www.nps.gov/articles/meandering-stream.htm",
+      "https://www.usgs.gov/special-topics/water-science-school/science/sediment-and-suspended-sediment",
+      "https://www.nps.gov/subjects/geology/fluvial-landforms.htm"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex AI 原创撰写，2026-10-31；已检索并实际打开来源，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
+    "sha256": "30a28514582a89a4cc760c327f1d2cd748867ff5ab672a5ff11324451d346da0"
+  }
+]

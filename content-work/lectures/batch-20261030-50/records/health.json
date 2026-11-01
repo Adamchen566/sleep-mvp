@@ -43,5 +43,52 @@
     "fade_han_share": 0.2544,
     "human_reviewer": null,
     "human_review_date": null
+  },
+  {
+    "kind": "lecture",
+    "field": "health",
+    "field_label": "R 医药卫生",
+    "clc": "R",
+    "clc_name": "医药卫生",
+    "stimulation": 1,
+    "content_id": "batch50-health-60",
+    "title": "睡眠实验室里的一夜观察",
+    "target_minutes": 60,
+    "script_path": "scripts/R-医药卫生/batch50-health-60.txt",
+    "facts_path": "scripts/R-医药卫生/batch50-health-60.facts.md",
+    "han_chars": 10938,
+    "estimated_minutes": 58.81,
+    "estimate_note": "净汉字排除结构标记，按整体186汉字/分钟粗估；渐弱增加自然停顿，实际总时长待配音验证。",
+    "hook_first_sentence": "同一段夜晚，在这张图上是起伏的细线，换到旁边那张图上，却成了一格格台阶。",
+    "tags": [
+      "R 医药卫生",
+      "60分钟",
+      "长篇"
+    ],
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms",
+      "https://www.nhlbi.nih.gov/health/sleep-studies",
+      "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+      "https://www.nhlbi.nih.gov/files/docs/public/sleep/healthy_sleep.pdf"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创或续写，2026-10-31；按Humanizer-zh完成作者自检；主代理核对结构、净汉字、旁稿与哈希，人工事实或编辑审阅及试听待进行。",
+    "sha256": "03b34efeaa15ebf6589837a5c8c58762e457a0a957346031de5f41825cf66b58",
+    "phase_han_chars": {
+      "入场": 212,
+      "主体": 7908,
+      "渐弱": 2818
+    },
+    "fade_han_share": 0.2576,
+    "human_reviewer": null,
+    "human_review_date": null,
+    "language": "zh-CN",
+    "series": "睡前讲堂",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "batch": "batch-20261030-50"
   }
 ]

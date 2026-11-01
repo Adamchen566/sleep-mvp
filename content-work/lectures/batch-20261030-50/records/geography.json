@@ -32,5 +32,55 @@
     "ai_disclosure_in_text": true,
     "generation": "Codex AI 原创撰写，2026-10-31；已检索并实际打开来源，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
     "sha256": "30a28514582a89a4cc760c327f1d2cd748867ff5ab672a5ff11324451d346da0"
+  },
+  {
+    "content_id": "batch50-geography-60",
+    "title": "从山谷到河口的缓慢旅程",
+    "kind": "lecture",
+    "field": "geography",
+    "field_label": "K9 地理",
+    "clc": "K9",
+    "clc_name": "地理",
+    "target_minutes": 60,
+    "script_path": "scripts/K9-地理/batch50-geography-60.txt",
+    "facts_path": "scripts/K9-地理/batch50-geography-60.facts.md",
+    "han_chars": 11060,
+    "estimated_minutes": 59.46,
+    "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱增加自然停顿，待TTS实测。",
+    "hook_first_sentence": "山谷里的细流仍在向前走，眼前却没有刚刚落下的雨。",
+    "tags": [
+      "河流",
+      "地下水",
+      "曲流",
+      "河口",
+      "虚构地形导览"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www.usgs.gov/water-science-school/science/groundwater-flow-and-water-cycle",
+      "https://www.usgs.gov/special-topics/water-science-school/science/sediment-and-suspended-sediment",
+      "https://www.nps.gov/subjects/geology/fluvial-landforms.htm",
+      "https://www.nps.gov/articles/meandering-stream.htm",
+      "https://oceanservice.noaa.gov/education/tutorial_estuaries/est01_whatis.html",
+      "https://oceanservice.noaa.gov/education/tutorial_estuaries/est05_circulation.html"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）继承未登记草稿并完成独立知识长稿，2026-10-31；六份USGS/NPS/NOAA原始资料已实际打开核对，按humanizer-zh通读；人工地理事实复核与试听待进行。",
+    "sha256": "63b61735d427032507704081010928b05e95e0669ef027811db64d31a917d607",
+    "phase_han_chars": {
+      "入场": 310,
+      "主体": 8022,
+      "渐弱": 2728
+    },
+    "fade_han_share": 0.2467,
+    "human_reviewer": null,
+    "human_review_date": null,
+    "language": "zh-CN",
+    "series": "睡前讲堂",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "batch": "batch-20261030-50"
   }
 ]

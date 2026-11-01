@@ -1,0 +1,876 @@
+{
+ "content_id": "batch50-transport-60",
+ "script_sha256": "8c1346e7400ffc46c9ec7bbfcffd7dff3082b136112d081b6c29da083b0bd8ac",
+ "author": "auto-rules",
+ "note": "配音导演表：按规则自动生成的每段情绪和段后停顿。只影响配音，不改稿子；稿子改过后会自动重新生成。",
+ "segments": [
+  {
+   "id": "001",
+   "mood": "hook",
+   "text": "小硬纸车票还没有交到旅客手里，它的号",
+   "pause_after_s": 1.4
+  },
+  {
+   "id": "002",
+   "mood": "plain",
+   "text": "本篇由人工智能撰写，并将使用人工智能",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "003",
+   "mood": "narrate",
+   "text": "可以想象一座已经作为展馆使用的老站房",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "004",
+   "mood": "narrate",
+   "text": "先停在售票窗旁。窗里有木格、有纸册，",
+   "pause_after_s": 1.8
+  },
+  {
+   "id": "005",
+   "mood": "narrate",
+   "text": "我们的第一段停留，从票柜里那一小片硬",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "006",
+   "mood": "tender",
+   "text": "英国北约克郡荒原铁路的馆藏介绍，保存",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "007",
+   "mood": "narrate",
+   "text": "在这类票出现以前，曾使用手写的纸质票",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "008",
+   "mood": "narrate",
+   "text": "这里讲的是一种具体的票制，不是说所有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "009",
+   "mood": "narrate",
+   "text": "票上的连续号码，也在印制时便有了位置",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "010",
+   "mood": "curious",
+   "text": "可以把想象中的票叠放平，手指只扶住外",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "011",
+   "mood": "curious",
+   "text": "号码与目的地做的事并不一样。目的地帮",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "012",
+   "mood": "narrate",
+   "text": "想象售票窗内有人翻开账册，纸面分着较",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "013",
+   "mood": "narrate",
+   "text": "这套联系藏在旅客通常不会停下来看的地",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "014",
+   "mood": "narrate",
+   "text": "日期又是另一层信息。机构所介绍的硬纸",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "015",
+   "mood": "tender",
+   "text": "我们可以在想象中把打日期的器具放到纸",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "016",
+   "mood": "curious",
+   "text": "日期不会把整张票重新印一遍，编号也不",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "017",
+   "mood": "curious",
+   "text": "馆藏还保存了与售票有关的账册。纸票和",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "018",
+   "mood": "narrate",
+   "text": "这些材料的保存程度并不相同，也不能从",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "019",
+   "mood": "narrate",
+   "text": "想象柜台靠窗的一侧较亮，票面的浅色便",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "020",
+   "mood": "curious",
+   "text": "从这个角度，取票、看票、盖日期与记账",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "021",
+   "mood": "tender",
+   "text": "票还会有不同的种类，印刷与分放也会随",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "022",
+   "mood": "narrate",
+   "text": "在我们的想象展柜中，各叠票之间留着隔",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "023",
+   "mood": "curious",
+   "text": "纸票的边可能因为使用而变软，保存在册",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "024",
+   "mood": "curious",
+   "text": "售票窗旁有张示意图，线从街门经过票房",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "025",
+   "mood": "narrate",
+   "text": "回头看开头那张小卡，号码为什么预先印",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "026",
+   "mood": "tender",
+   "text": "这一段到票房便收好了。票叠仍在柜内，",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "027",
+   "mood": "curious",
+   "text": "接下来，抬起头，看一看车站里为什么有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "028",
+   "mood": "narrate",
+   "text": "英国国家铁路博物馆的馆藏说明提到，铁",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "029",
+   "mood": "tender",
+   "text": "站台上的人不必为看钟走回办公室，候车",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "030",
+   "mood": "narrate",
+   "text": "想象我们站在候车室门内，墙上那只钟面",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "031",
+   "mood": "narrate",
+   "text": "钟面各自能看见，还需要显示相同的标准",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "032",
+   "mood": "tender",
+   "text": "格林尼治皇家天文台的机构介绍，讲到铁",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "033",
+   "mood": "narrate",
+   "text": "当地看太阳确定的时间，与铁路采用的统",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "034",
+   "mood": "narrate",
+   "text": "后来，电报线能够传递校时信号。格林尼",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "035",
+   "mood": "narrate",
+   "text": "可以想象一张图：一边画天文台，一边画",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "036",
+   "mood": "curious",
+   "text": "我们把目光收回钟面。旅客通常只看指针",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "037",
+   "mood": "narrate",
+   "text": "铁路博物馆保存的材料中，有按号码登记",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "038",
+   "mood": "tender",
+   "text": "有些登记会留下钟的位置、钟面大小等信",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "039",
+   "mood": "narrate",
+   "text": "这个时候，车票上的编号与钟册里的编号",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "040",
+   "mood": "tender",
+   "text": "想象有张空白的展示卡放在图旁，只画一",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "041",
+   "mood": "narrate",
+   "text": "站里还有时刻表。钟显示眼前的时刻，表",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "042",
+   "mood": "curious",
+   "text": "在这间想象的旧候车室里，我们不列真实",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "043",
+   "mood": "curious",
+   "text": "如果从房间另一端看，钟面显得小些，候",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "044",
+   "mood": "narrate",
+   "text": "我们慢慢走到钟册的展示页旁。纸边有宽",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "045",
+   "mood": "curious",
+   "text": "几只示意钟在不同图格里，朝向各自的房",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "046",
+   "mood": "narrate",
+   "text": "这一段的知识，说到这里便够了。许多钟",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "047",
+   "mood": "narrate",
+   "text": "我们离开钟面下面，候车椅仍在原处，纸",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "048",
+   "mood": "narrate",
+   "text": "屋顶这一段，可以先从一张画着大拱的旧",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "049",
+   "mood": "narrate",
+   "text": "不是每座车站都有同样宽大的顶。小站可",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "050",
+   "mood": "curious",
+   "text": "英国铁路基础设施机构介绍圣潘克拉斯站",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "051",
+   "mood": "narrate",
+   "text": "列车棚采用铁与玻璃构成的单跨拱形结构",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "052",
+   "mood": "reveal",
+   "text": "我们不必记下它具体多宽多高，只把画纸",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "053",
+   "mood": "narrate",
+   "text": "剖面像在纸上把建筑轻轻切开，让内部的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "054",
+   "mood": "narrate",
+   "text": "可以把视线留在拱脚附近。弧并非浮在空",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "055",
+   "mood": "narrate",
+   "text": "玻璃让光能够进入棚内，铁构件则留出重",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "056",
+   "mood": "narrate",
+   "text": "想象一张浅色纸只画屋顶，一张较深的纸",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "057",
+   "mood": "narrate",
+   "text": "这是一种看模型的办法，不是建筑的施工",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "058",
+   "mood": "narrate",
+   "text": "这座车站的站台还因为线路需要跨过附近",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "059",
+   "mood": "narrate",
+   "text": "我们可以把模型的侧面转向自己。上面是",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "060",
+   "mood": "narrate",
+   "text": "资料中还有个具体细节：下方柱距的安排",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "061",
+   "mood": "curious",
+   "text": "这一点很具体，却不用拿来解释所有车站",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "062",
+   "mood": "narrate",
+   "text": "想象模型里放着几只圆桶轮廓，它们挨着",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "063",
+   "mood": "narrate",
+   "text": "回到我们所在的想象展馆，候车椅仍在较",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "064",
+   "mood": "narrate",
+   "text": "大屋顶下面，也不是每一处都用来走动。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "065",
+   "mood": "curious",
+   "text": "我们在想象图上把候车椅放稳，不再挪来",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "066",
+   "mood": "narrate",
+   "text": "这一段回到大拱下面便完整了。我们看过",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "067",
+   "mood": "narrate",
+   "text": "接下来，沿着展馆里的模型线，看看车站",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "068",
+   "mood": "narrate",
+   "text": "这座小楼代表英国历史上常见的一类机械",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "069",
+   "mood": "curious",
+   "text": "较高的视线帮助工作人员留意周围线路，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "070",
+   "mood": "narrate",
+   "text": "房间里曾通过操纵杆控制道岔与信号。道",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "071",
+   "mood": "narrate",
+   "text": "这里认识的是它们在系统中的用途，不是",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "072",
+   "mood": "narrate",
+   "text": "联锁所体现的，是操作之间存在联系与约",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "073",
+   "mood": "curious",
+   "text": "我们可以将模型侧面的一块盖板拿开，露",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "074",
+   "mood": "narrate",
+   "text": "从远处看，小楼像一间窗很多的屋子；靠",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "075",
+   "mood": "narrate",
+   "text": "机构资料也提醒我们，不同铁路公司的信",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "076",
+   "mood": "narrate",
+   "text": "想象展墙上排着几张轮廓图。有的楼身较",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "077",
+   "mood": "curious",
+   "text": "我们可以从楼侧的模型阶梯看上去。阶梯",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "078",
+   "mood": "curious",
+   "text": "信号楼与车站站房不是一回事。站房里有",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "079",
+   "mood": "narrate",
+   "text": "在我们的展馆图上，票房、候车室与信号",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "080",
+   "mood": "narrate",
+   "text": "从小楼窗里望出去的视线，也在模型上用",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "081",
+   "mood": "narrate",
+   "text": "这个细节可以与票柜的示意图放在一起看",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "082",
+   "mood": "narrate",
+   "text": "我们没有在小楼模型旁设置急促的演示声",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "083",
+   "mood": "narrate",
+   "text": "英国机械信号楼的形式随技术发展而改变",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "084",
+   "mood": "reveal",
+   "text": "这一段结束时，操纵杆安稳留在模型里，",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "085",
+   "mood": "narrate",
+   "text": "最后一段，我们在旧货仓的图前停一停，",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "086",
+   "mood": "narrate",
+   "text": "铁路送来的不只有旅客。英国曼彻斯特的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "087",
+   "mood": "narrate",
+   "text": "这座机构介绍自己的建筑时，把车站、仓",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "088",
+   "mood": "narrate",
+   "text": "该站早期仓库的设计，参考过当地运河仓",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "089",
+   "mood": "tender",
+   "text": "我们不必把它们说成完全相同。运河里的",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "090",
+   "mood": "narrate",
+   "text": "想象模型中有一段进入库房的短线，旁边",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "091",
+   "mood": "curious",
+   "text": "库房需要存放，也需要让东西继续出去。",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "092",
+   "mood": "narrate",
+   "text": "博物馆保存的货物账册，记下过接收、储",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "093",
+   "mood": "curious",
+   "text": "馆方举过的储存物包括水果、桶装货与成",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "094",
+   "mood": "narrate",
+   "text": "在我们的想象模型上，圆轮廓与方轮廓彼",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "095",
+   "mood": "narrate",
+   "text": "如果从模型顶上看，货物像几处静止的小",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "096",
+   "mood": "narrate",
+   "text": "资料还介绍过货物在轨道层面、仓库内部",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "097",
+   "mood": "narrate",
+   "text": "这样看，车站便不只是列车到达又离开的",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "098",
+   "mood": "tender",
+   "text": "我们站在展馆平面图旁，可以看见公共参",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "099",
+   "mood": "reveal",
+   "text": "利物浦路站后来转为博物馆，说明旧建筑",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "100",
+   "mood": "reveal",
+   "text": "我们的想象展馆也在这样的状态里。售票",
+   "pause_after_s": 1.1
+  },
+  {
+   "id": "101",
+   "mood": "curious",
+   "text": "现在从货仓图旁转回来，最初那只矮柜重",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "102",
+   "mood": "tender",
+   "text": "一张票从柜里取出，旅客沿门厅进入候车",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "103",
+   "mood": "narrate",
+   "text": "开头的号码，不再是留给结尾的疑问。它",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "104",
+   "mood": "narrate",
+   "text": "想象馆内的光从高窗落下，经过屋顶模型",
+   "pause_after_s": 1.0
+  },
+  {
+   "id": "105",
+   "mood": "tender",
+   "text": "候车室的木椅很宽，靠背平稳。我们坐到",
+   "pause_after_s": 1.3
+  },
+  {
+   "id": "106",
+   "mood": "narrate",
+   "text": "参观到这里结束了。没有车要赶，没有票",
+   "pause_after_s": 2.8
+  },
+  {
+   "id": "107",
+   "mood": "tender",
+   "text": "木椅的靠背承着肩头，平缓的木面贴近衣",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "108",
+   "mood": "tender",
+   "text": "窗边的亮落在地面，离脚有一点距离。光",
+   "pause_after_s": 2.2
+  },
+  {
+   "id": "109",
+   "mood": "fade",
+   "text": "票柜留在房间较远的一侧。玻璃接住高窗"
+  },
+  {
+   "id": "110",
+   "mood": "fade",
+   "text": "那些印好的号码，可以留在纸上。我们不"
+  },
+  {
+   "id": "111",
+   "mood": "fade",
+   "text": "钟面在墙上，距离不近。黑色与浅色慢慢"
+  },
+  {
+   "id": "112",
+   "mood": "fade",
+   "text": "薄外套的布面很软，袖子顺着腿旁垂下。"
+  },
+  {
+   "id": "113",
+   "mood": "fade",
+   "text": "高窗的边框留在上方，浅色向屋内慢慢展"
+  },
+  {
+   "id": "114",
+   "mood": "fade",
+   "text": "模型台在通道另一边。屋顶的弧还朝着原"
+  },
+  {
+   "id": "115",
+   "mood": "fade",
+   "text": "靠背沿着肩头留出安稳的接触，衣领没有"
+  },
+  {
+   "id": "116",
+   "mood": "fade",
+   "text": "候车室的木纹在椅面上延伸，到了身侧较"
+  },
+  {
+   "id": "117",
+   "mood": "fade",
+   "text": "窗光从票柜旁边经过，玻璃上的亮便浅了"
+  },
+  {
+   "id": "118",
+   "mood": "fade",
+   "text": "通道空着，地面在近处显得宽。我们不再"
+  },
+  {
+   "id": "119",
+   "mood": "fade",
+   "text": "屋顶模型的弧没有变化。即使不再逐段辨"
+  },
+  {
+   "id": "120",
+   "mood": "fade",
+   "text": "肩头向靠背轻轻落下，手掌也跟着衣料放"
+  },
+  {
+   "id": "121",
+   "mood": "fade",
+   "text": "远处小楼模型的窗面暗了些，从这里已经"
+  },
+  {
+   "id": "122",
+   "mood": "fade",
+   "text": "站名牌的边缘藏在柔光里。文字不用逐字"
+  },
+  {
+   "id": "123",
+   "mood": "fade",
+   "text": "椅旁留着足够的空处，衣袖可以自然垂着"
+  },
+  {
+   "id": "124",
+   "mood": "fade",
+   "text": "窗外的亮透进来，经过玻璃，便成了更柔"
+  },
+  {
+   "id": "125",
+   "mood": "fade",
+   "text": "地面从近处慢慢延伸到远处，到了矮柜下"
+  },
+  {
+   "id": "126",
+   "mood": "fade",
+   "text": "钟的轮廓慢慢淡了。原先帮助人读时间的"
+  },
+  {
+   "id": "127",
+   "mood": "fade",
+   "text": "手背旁的光移得很轻。衣料的颜色在亮处"
+  },
+  {
+   "id": "128",
+   "mood": "fade",
+   "text": "图板朝着原来的方向，纸页平放在展示中"
+  },
+  {
+   "id": "129",
+   "mood": "fade",
+   "text": "木椅较远的一端空着。椅面上的光从近到"
+  },
+  {
+   "id": "130",
+   "mood": "fade",
+   "text": "高窗与模型台之间，留着宽宽的空气。明"
+  },
+  {
+   "id": "131",
+   "mood": "fade",
+   "text": "外套的袖口靠在膝旁，没有压到手掌。柔"
+  },
+  {
+   "id": "132",
+   "mood": "fade",
+   "text": "票窗已经离得很远，只剩木框朝外的轮廓"
+  },
+  {
+   "id": "133",
+   "mood": "fade",
+   "text": "近处的椅面温和，远处的玻璃柜温和，墙"
+  },
+  {
+   "id": "134",
+   "mood": "fade",
+   "text": "脚掌仍然平放，膝部没有向前伸。肩头靠"
+  },
+  {
+   "id": "135",
+   "mood": "fade",
+   "text": "屋顶的弧从远处望去，边线已经很轻。它"
+  },
+  {
+   "id": "136",
+   "mood": "fade",
+   "text": "窗边的亮没有向谁招手，只在地面与木面"
+  },
+  {
+   "id": "137",
+   "mood": "fade",
+   "text": "图板上的小木块仍留在旧货仓旁，隔着这"
+  },
+  {
+   "id": "138",
+   "mood": "fade",
+   "text": "身体不用一直朝着展柜，头也可以自然停"
+  },
+  {
+   "id": "139",
+   "mood": "fade",
+   "text": "让手心在布面上轻轻歇着。这里不需要握"
+  },
+  {
+   "id": "140",
+   "mood": "fade",
+   "text": "最后可以只看见候车椅前那片空地。那里"
+  },
+  {
+   "id": "141",
+   "mood": "fade",
+   "text": "我们仍坐在靠窗的一端，让这间安稳的旧"
+  },
+  {
+   "id": "142",
+   "mood": "fade",
+   "text": "椅背的木边从身后延伸过去，到了看不清"
+  },
+  {
+   "id": "143",
+   "mood": "fade",
+   "text": "近处的布面有松软的折，远处的窗面有柔"
+  },
+  {
+   "id": "144",
+   "mood": "fade",
+   "text": "玻璃上偶尔留着高窗淡淡的影，重叠在柜"
+  },
+  {
+   "id": "145",
+   "mood": "fade",
+   "text": "肩头与靠背之间没有需要补上的空处。坐"
+  },
+  {
+   "id": "146",
+   "mood": "fade",
+   "text": "窗光在地面上铺开的样子，离木椅有近有"
+  },
+  {
+   "id": "147",
+   "mood": "fade",
+   "text": "那些关于车站的名称，可以渐渐留在话语"
+  },
+  {
+   "id": "148",
+   "mood": "fade",
+   "text": "薄外套的边自然垂向椅前，留出柔和的弧"
+  },
+  {
+   "id": "149",
+   "mood": "fade",
+   "text": "远处的模型台与墙面渐渐靠近。高低仍在"
+  },
+  {
+   "id": "150",
+   "mood": "fade",
+   "text": "木椅另一端的空处仍然宽松。那里没有等"
+  },
+  {
+   "id": "151",
+   "mood": "fade",
+   "text": "声音也慢慢离开细节。衣料偶尔很轻地擦"
+  },
+  {
+   "id": "152",
+   "mood": "fade",
+   "text": "晚安。"
+  }
+ ]
+}

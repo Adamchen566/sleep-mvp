@@ -41,5 +41,55 @@
     "fade_han_share": 0.2482,
     "human_reviewer": null,
     "human_review_date": null
+  },
+  {
+    "content_id": "batch50-language-60",
+    "title": "从甲骨到纸页：字形的慢旅",
+    "kind": "lecture",
+    "field": "language",
+    "field_label": "H 语言文字",
+    "clc": "H",
+    "clc_name": "语言文字",
+    "target_minutes": 60,
+    "script_path": "scripts/H-语言文字/batch50-language-60.txt",
+    "facts_path": "scripts/H-语言文字/batch50-language-60.facts.md",
+    "han_chars": 10972,
+    "estimated_minutes": 58.99,
+    "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱有较多停顿，实际时长以未来TTS实测为准。",
+    "hook_first_sentence": "一片牛骨上的字，既刻进了骨面，也被填上朱色。",
+    "tags": [
+      "汉字",
+      "书写材料",
+      "简牍",
+      "拓本",
+      "纸本墨迹"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www.chnmuseum.cn/zp/zpml/201812/t20181218_26026.shtml",
+      "https://www.dpm.org.cn/collection/impres/228598.html",
+      "https://zh.wikisource.org/wiki/說文解字/15",
+      "https://www.chnmuseum.cn/zl/gbxz/202104/t20210425_249933.shtml",
+      "https://www.ctwx.tsinghua.edu.cn/__local/0/2D/E2/A59AF6EBCA12F0A129D900AFD78_D03F121D_863BC7.pdf?e=.pdf",
+      "https://www.dpm.org.cn/collection/handwriting/234553.html"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）继承原未登记草稿并原创续写语言文字导览，2026-10-31；六份馆藏、古籍与研究资料已实际打开核对，按humanizer-zh通读；人工事实复核与试听待进行。",
+    "sha256": "62cf0d8531ba411d7f23f9a8acb87d7ca5bfc477072ae0cd238294ac880f3ca9",
+    "phase_han_chars": {
+      "入场": 269,
+      "主体": 7870,
+      "渐弱": 2833
+    },
+    "fade_han_share": 0.2582,
+    "human_reviewer": null,
+    "human_review_date": null,
+    "language": "zh-CN",
+    "series": "睡前讲堂",
+    "opening_policy": "hook_first_disclosure_next_v1",
+    "batch": "batch-20261030-50"
   }
 ]

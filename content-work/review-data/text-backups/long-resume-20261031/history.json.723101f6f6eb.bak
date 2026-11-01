@@ -1,0 +1,47 @@
+[
+  {
+    "content_id": "batch50-history-15",
+    "title": "抄书人桌上的一盏灯",
+    "kind": "lecture",
+    "field": "history",
+    "field_label": "K 历史",
+    "clc": "K",
+    "clc_name": "历史",
+    "target_minutes": 15,
+    "script_path": "scripts/K-历史/batch50-history-15.txt",
+    "facts_path": "scripts/K-历史/batch50-history-15.facts.md",
+    "han_chars": 2796,
+    "estimated_minutes": 15.03,
+    "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱增加自然停顿，待TTS实测。",
+    "hook_first_sentence": "第一个字还没有落下，抄书人灯下的空白页上，已经排好了淡淡的横线。",
+    "tags": [
+      "抄书人",
+      "中世纪",
+      "手抄本",
+      "书写器物",
+      "平静"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www.corpus.cam.ac.uk/articles/making-medieval-manuscripts",
+      "https://www.library.wales/discover-learn/education/learning-resources/manuscripts-in-the-middle-ages",
+      "https://www.bl.uk/stories/blogs/posts/the-burden-of-writing-scribes-in-medieval-manuscripts",
+      "https://www.getty.edu/news/making-a-medieval-manuscript-from-raw-materials-to-illuminated-masterpiece/",
+      "https://rcmss.osu.edu/sites/default/files/2024-05/Transcript%20of%20Making%20Manuscripts_0.pdf"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创知识讲述与想象导览，2026-10-31；五份机构资料已检索打开核对，按humanizer-zh通读；人工事实复核与试听待进行。",
+    "sha256": "04b64929a643cdedcbd53096149ca2158923afe5b33ca95409ba1b4f37952297",
+    "phase_han_chars": {
+      "入场": 197,
+      "主体": 1893,
+      "渐弱": 706
+    },
+    "fade_han_share": 0.2525,
+    "human_reviewer": null,
+    "human_review_date": null
+  }
+]

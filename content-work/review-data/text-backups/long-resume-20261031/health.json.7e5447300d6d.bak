@@ -1,0 +1,47 @@
+[
+  {
+    "content_id": "batch50-health-15",
+    "title": "入睡以后，夜晚怎样换班",
+    "kind": "lecture",
+    "field": "health",
+    "field_label": "R 医药卫生",
+    "clc": "R",
+    "clc_name": "医药卫生",
+    "target_minutes": 15,
+    "script_path": "scripts/R-医药卫生/batch50-health-15.txt",
+    "facts_path": "scripts/R-医药卫生/batch50-health-15.facts.md",
+    "han_chars": 2815,
+    "estimated_minutes": 15.13,
+    "estimate_note": "按净汉字数除以约186汉字/分粗估，不含结构标记；渐弱增加自然停顿，待TTS实测。",
+    "hook_first_sentence": "房间里已经没有人说话，屏幕上记录眼动的那条线，却又轻轻摆动起来。",
+    "tags": [
+      "睡眠阶段",
+      "科研观测",
+      "虚构实验室",
+      "科普",
+      "平静"
+    ],
+    "stimulation": 1,
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms",
+      "https://www.nhlbi.nih.gov/health/sleep-studies",
+      "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+      "https://www.nhlbi.nih.gov/files/docs/public/sleep/healthy_sleep.pdf"
+    ],
+    "status": "draft_awaiting_fact_review",
+    "tts_status": "not_generated",
+    "audio_path": null,
+    "ai_disclosure_in_text": true,
+    "generation": "Codex（AI）原创科普与虚构实验室导览，2026-10-31；五份NIH机构资料已实际打开核对，按humanizer-zh通读；人工医学事实复核与试听待进行。",
+    "sha256": "dc0851a0cb78589658ba2f8bded8cac29efc6bb54accf1e0408c49c0dd37c772",
+    "phase_han_chars": {
+      "入场": 205,
+      "主体": 1894,
+      "渐弱": 716
+    },
+    "fade_han_share": 0.2544,
+    "human_reviewer": null,
+    "human_review_date": null
+  }
+]
