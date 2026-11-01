@@ -7,6 +7,7 @@ import com.sleepmvp.app.audio.SleepAudioPlugin;
 public class MainActivity extends BridgeActivity {
     @Override public void onCreate(Bundle savedInstanceState) {
         registerPlugin(SleepAudioPlugin.class);
+        registerPlugin(AppUpdatePlugin.class);
         super.onCreate(savedInstanceState);
     }
 }

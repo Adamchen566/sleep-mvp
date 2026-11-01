@@ -4,7 +4,7 @@ import type {Mood} from './recommendations';
 
 export type Rating='fast'|'ok'|'none';
 export type ListeningSession={key:string;startedAt:number;contentIds:string[];mood:Mood|null;playedMs:number;state:'open'|'rated'|'skipped'};
-export const ratings:[Rating,string][]=[['fast','很快睡着'],['ok','还不错'],['none','没帮上']];
+export const ratings:[Rating,string][]=[['fast','合适'],['ok','一般'],['none','不合适']];
 // How far one answer moves the weight of every sound category heard that night.
 export const ratingShift:Record<Rating,number>={fast:6,ok:2,none:-8};
 // Playback separated by less than this counts as the same night.

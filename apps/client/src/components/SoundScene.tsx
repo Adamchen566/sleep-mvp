@@ -9,7 +9,7 @@ export function SoundScene({id,ambient=false}:{id:string;ambient?:boolean}){
   const contentId=id;
   if(id.startsWith('nature-')){const kind=id.split('-')[1];id=kind==='ocean'?'waves':kind;}
   else if(id.startsWith('noise-')||id.startsWith('asmr-'))id=id.split('-')[1];
-  else if(id.startsWith('interview-'))id='voice';
+  else if(/^(interview|dialogue|lecture|story|journey|knowledge|fiction|batch50)-/.test(id))id='voice';
   const key=useId().replace(/:/g,'');const [top,bottom,accent]=palettes[id]??palettes.rain;
   const sky=`sky-${key}`,glow=`glow-${key}`;
   return <svg className={`sound-scene scene-${id}`} data-sound-scene={id} data-content-id={contentId} viewBox="0 0 520 320" preserveAspectRatio="xMidYMid slice" role={ambient?undefined:'img'} aria-hidden={ambient||undefined} aria-label={ambient?undefined:labels[id]??'声音场景'}>

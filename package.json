@@ -11,7 +11,10 @@
     "android:sync":"npm run typecheck --workspace @sleep/api && npm run build --workspace @sleep/client -- --mode android && npm exec --workspace @sleep/client -- cap sync android",
     "android:debug":"node tools/android-build.mjs",
     "android:release":"node tools/android-build.mjs --release",
-    "audio:generate":"node tools/generate-audio.mjs"
+    "audio:generate":"node tools/generate-audio.mjs",
+    "audio:publish":"node tools/publish-audio.mjs",
+    "app:publish":"node tools/publish-app.mjs",
+    "db:backup":"node tools/backup-db.mjs"
   },
   "devDependencies":{"vitest":"5.0.5","typescript":"7.0.2"}
 }
