@@ -1172,7 +1172,10 @@
    "主持": 0.15,
    "嘉宾": 0.85
   },
-  "voices": null,
+  "voices": {
+   "主持": "甜妹音",
+   "嘉宾": "老奶奶音"
+  },
   "han_chars": 6211,
   "phase_char_share": {
    "入场": 0.04,
@@ -1197,8 +1200,33 @@
   "generation": "Claude Opus 5.5（Claude Code），2026-10-30；参考用户喜欢的人生访谈播客的形式，人物与经历均为虚构",
   "ai_disclosure_in_text": true,
   "status": "draft_awaiting_editorial_review",
-  "tts_status": "not_generated",
-  "audio": null,
+  "tts_status": "generated",
+  "audio": {
+   "甜妹音+老奶奶音": {
+    "workdir": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音",
+    "master": {
+     "path": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/master/dialogue-life-librarian-canal-01-甜妹音+老奶奶音.wav",
+     "sha256": "8a9b87b8910eacd1b882a6f2f6f2368ba9978ff66bf2b68515580ca06634be67"
+    },
+    "distribution": {
+     "path": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/master/dialogue-life-librarian-canal-01-甜妹音+老奶奶音.mp3",
+     "sha256": "b952c10d8cc02ce0dc87258c30658a937f4c9adc353186fb98dec250221f00cd",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/dialogue-life-librarian-canal-01/甜妹音+老奶奶音/master/manifest.json",
+    "script_sha256": "346f8df7d39f60b841056071a7a71e1658c543443737f7d600d1c7d8636cd294",
+    "duration_minutes": 46.57,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 9,
+    "generated_at": "2026-11-01T02:33:49+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null,
+    "voices": {
+     "主持": "甜妹音",
+     "嘉宾": "老奶奶音"
+    }
+   }
+  },
   "preferred_casting_note": "用户偏好两位女声；建议等御姐音做好后试 主持=甜妹音、嘉宾=御姐音",
   "human_reviewer": null,
   "human_review_date": null,
@@ -2725,8 +2753,7 @@
   "stimulation": 2,
   "source_urls": [],
   "status": "draft_awaiting_editorial_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）撰写，2026-10-31；原创虚构；按 Humanizer-zh 自检，待人工编辑审阅",
   "sha256": "a6af619ed82354d000acf8be960fe4a936f2c30160f6b14314744296cb9c31bc",
@@ -2735,7 +2762,29 @@
   "human_reviewer": null,
   "human_review_date": null,
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "御姐音": {
+    "workdir": "lectures/audio/batch50-mystery-60/御姐音",
+    "master": {
+     "path": "lectures/audio/batch50-mystery-60/御姐音/master/batch50-mystery-60-御姐音.wav",
+     "sha256": "06cc37c38c8c8bbacadd3bf23265b91f51e1c9349e0e9ae0cfd3ca2ae28c2b35"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-mystery-60/御姐音/master/batch50-mystery-60-御姐音.mp3",
+     "sha256": "5cd7d95020d51e1a28c1d03e66782549acb155865460522db29e92f65952500a",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-mystery-60/御姐音/master/manifest.json",
+    "script_sha256": "a6af619ed82354d000acf8be960fe4a936f2c30160f6b14314744296cb9c31bc",
+    "duration_minutes": 49.3,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-11-01T13:22:44+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-folklore-15",
@@ -2764,8 +2813,7 @@
   "stimulation": 3,
   "source_urls": [],
   "status": "draft_awaiting_editorial_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）撰写，2026-10-31；原创虚构；按 Humanizer-zh 自检，待人工编辑审阅",
   "sha256": "f73ad153cde0a8aa14433f4538c5dae1f791aaafa2c64f38d62ae884fec642a5",
@@ -2774,7 +2822,29 @@
   "human_reviewer": null,
   "human_review_date": null,
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "青年音": {
+    "workdir": "lectures/audio/batch50-folklore-15/青年音",
+    "master": {
+     "path": "lectures/audio/batch50-folklore-15/青年音/master/batch50-folklore-15-青年音.wav",
+     "sha256": "e4d8026c799f5f0408382f5d4571556ac87186a4ffda7608a82b2b42a7f7523f"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-folklore-15/青年音/master/batch50-folklore-15-青年音.mp3",
+     "sha256": "d69c0d297f094a96e105d95c35dc8d934ea8d28ce2fcc79f655a1b4b2360d565",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-folklore-15/青年音/master/manifest.json",
+    "script_sha256": "f73ad153cde0a8aa14433f4538c5dae1f791aaafa2c64f38d62ae884fec642a5",
+    "duration_minutes": 12.27,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-11-01T01:17:47+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-folklore-60",
@@ -2843,8 +2913,7 @@
   "stimulation": 1,
   "source_urls": [],
   "status": "draft_awaiting_editorial_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）撰写，2026-10-31；原创虚构；按 Humanizer-zh 自检，待人工编辑审阅",
   "sha256": "4a6338d88759bae2fbd73b9ca03fcbbf1ddf8d9b3f870acdbe5232e3de0824c2",
@@ -2853,7 +2922,29 @@
   "human_reviewer": null,
   "human_review_date": null,
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/batch50-scifi-15/甜妹音",
+    "master": {
+     "path": "lectures/audio/batch50-scifi-15/甜妹音/master/batch50-scifi-15-甜妹音.wav",
+     "sha256": "d8e0d5f99054b81d07031bfd6c2df8f4ca8d9778ddd879ff29891be83d028f46"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-scifi-15/甜妹音/master/batch50-scifi-15-甜妹音.mp3",
+     "sha256": "b302e8222c1a305dcc354075ff86705fcbcaf23b739798cb8a02e21a3e69e079",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-scifi-15/甜妹音/master/manifest.json",
+    "script_sha256": "4a6338d88759bae2fbd73b9ca03fcbbf1ddf8d9b3f870acdbe5232e3de0824c2",
+    "duration_minutes": 13.04,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-11-01T00:41:04+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-healing-15",
@@ -3176,8 +3267,7 @@
    "https://scied.ucar.edu/learning-zone/storms/snowflakes"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex AI 原创撰写，2026-10-31；已实际检索打开来源，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
   "sha256": "c9622e5985346f2d46ced4279daf01f88241a80da4458093cae591f1591c260c",
@@ -3186,7 +3276,29 @@
   "human_reviewer": null,
   "human_review_date": null,
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "青年音": {
+    "workdir": "lectures/audio/batch50-science-15/青年音",
+    "master": {
+     "path": "lectures/audio/batch50-science-15/青年音/master/batch50-science-15-青年音.wav",
+     "sha256": "9e448306c53c99553848e611333db9b8d1dfda541a0170b68fe414094f60de30"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-science-15/青年音/master/batch50-science-15-青年音.mp3",
+     "sha256": "627f85f35691c77c2a0d0e02415b15e9527dfc37378ebccd7f868483b330a564",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-science-15/青年音/master/manifest.json",
+    "script_sha256": "c9622e5985346f2d46ced4279daf01f88241a80da4458093cae591f1591c260c",
+    "duration_minutes": 11.22,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-11-01T00:19:27+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-astronomy-15",
@@ -3344,8 +3456,7 @@
    "https://www.nhlbi.nih.gov/files/docs/public/sleep/healthy_sleep.pdf"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）原创科普与虚构实验室导览，2026-10-31；五份NIH机构资料已实际打开核对，按humanizer-zh通读；人工医学事实复核与试听待进行。",
   "sha256": "dc0851a0cb78589658ba2f8bded8cac29efc6bb54accf1e0408c49c0dd37c772",
@@ -3360,7 +3471,29 @@
   "language": "zh-CN",
   "series": "睡前讲堂",
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "御姐音": {
+    "workdir": "lectures/audio/batch50-health-15/御姐音",
+    "master": {
+     "path": "lectures/audio/batch50-health-15/御姐音/master/batch50-health-15-御姐音.wav",
+     "sha256": "c32566d691e53ebb4f45e9f5974c2228bd76a72a8da324c1bb62225fb6cf9a39"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-health-15/御姐音/master/batch50-health-15-御姐音.mp3",
+     "sha256": "f272e3a039d15510e81a30bcde40f5decdf2595ba6ff39ab2278c0a8f4651df0",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-health-15/御姐音/master/manifest.json",
+    "script_sha256": "dc0851a0cb78589658ba2f8bded8cac29efc6bb54accf1e0408c49c0dd37c772",
+    "duration_minutes": 12.04,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-11-01T01:48:59+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-agriculture-15",
@@ -3457,8 +3590,7 @@
    "https://paper.gatech.edu/washi/washi-finishing"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）原创知识讲述与想象工艺导览，2026-10-31；五页机构或工坊一手资料已实际打开核对，按humanizer-zh通读；人工事实复核与试听待进行。",
   "sha256": "321d54535f88c97c8b32b3d4dc8645bfb5cc1a30947e3ce3bb49c237e68806ac",
@@ -3473,7 +3605,29 @@
   "language": "zh-CN",
   "series": "睡前讲堂",
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "青年音": {
+    "workdir": "lectures/audio/batch50-technology-15/青年音",
+    "master": {
+     "path": "lectures/audio/batch50-technology-15/青年音/master/batch50-technology-15-青年音.wav",
+     "sha256": "814abb0deaeebc2ddc8413972e413f4019b085bd34e78b65b5f925d3e8aa680e"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-technology-15/青年音/master/batch50-technology-15-青年音.mp3",
+     "sha256": "b7f7bc8e0c1ecc4d4a9c9c151cec27c7c76a767aa3b94b1397e0bfc810079015",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-technology-15/青年音/master/manifest.json",
+    "script_sha256": "321d54535f88c97c8b32b3d4dc8645bfb5cc1a30947e3ce3bb49c237e68806ac",
+    "duration_minutes": 11.81,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-10-31T23:45:26+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-transport-15",
@@ -3742,8 +3896,7 @@
   "stimulation": 1,
   "source_urls": [],
   "status": "draft_awaiting_editorial_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex原创中文画面，2026-10-31；按Humanizer-zh校订；未调用TTS",
   "sha256": "5c929a259bdb85fc36828d3ba22bfe011544442e7681214d11578d69d3a58772",
@@ -3752,7 +3905,29 @@
   "human_reviewer": null,
   "human_review_date": null,
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/batch50-shuffle-60/甜妹音",
+    "master": {
+     "path": "lectures/audio/batch50-shuffle-60/甜妹音/master/batch50-shuffle-60-甜妹音.wav",
+     "sha256": "47d3c3d963acad1a3c46a6671023444e9377283c574c76be8d3d07936d58c62c"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-shuffle-60/甜妹音/master/batch50-shuffle-60-甜妹音.mp3",
+     "sha256": "ace52513695f0dc7eae893da44500fbf2aa656b0fdec1e75ab192c92fa4f46fc",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-shuffle-60/甜妹音/master/manifest.json",
+    "script_sha256": "5c929a259bdb85fc36828d3ba22bfe011544442e7681214d11578d69d3a58772",
+    "duration_minutes": 62.27,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-11-01T04:24:30+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-bulletin-15",
@@ -3880,8 +4055,7 @@
    "https://zh.wikisource.org/zh-hans/如夢令_(李清照)/如夢令_(常記溪亭日暮)"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）原创或续写，2026-10-31；按Humanizer-zh完成作者自检；主代理核对结构、净汉字、旁稿与哈希，人工事实或编辑审阅及试听待进行。",
   "sha256": "d9116b5fbadf3f178c4a0557ae19a0d7a59856fe397a1d8f6a1d9556e599ef7e",
@@ -3896,7 +4070,29 @@
   "language": "zh-CN",
   "series": "诗文慢读",
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "老奶奶音": {
+    "workdir": "lectures/audio/batch50-poetry-60/老奶奶音",
+    "master": {
+     "path": "lectures/audio/batch50-poetry-60/老奶奶音/master/batch50-poetry-60-老奶奶音.wav",
+     "sha256": "cd8959f95591c8e2564ee420831d719b9d2742f1c2247115f7a545fe22d0a9e1"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-poetry-60/老奶奶音/master/batch50-poetry-60-老奶奶音.mp3",
+     "sha256": "f6af479a573a6abf4ebc0e9e567856ac2279148bc33737241335f2a63962c05a",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-poetry-60/老奶奶音/master/manifest.json",
+    "script_sha256": "d9116b5fbadf3f178c4a0557ae19a0d7a59856fe397a1d8f6a1d9556e599ef7e",
+    "duration_minutes": 76.13,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 12,
+    "generated_at": "2026-11-01T05:55:30+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-scifi-60",
@@ -4063,8 +4259,7 @@
   "stimulation": 1,
   "source_urls": [],
   "status": "draft_awaiting_editorial_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）原创虚构长篇，2026-10-31；已按humanizer-zh通读，人工编辑审阅及试听待进行。",
   "sha256": "49d402d93b4ae85b2f555dd77e0bd0d244b36d9bcbbf1cf823a415e3d14f8fe4",
@@ -4080,7 +4275,29 @@
   "language": "zh-CN",
   "series": "慢故事",
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "老奶奶音": {
+    "workdir": "lectures/audio/batch50-healing-60/老奶奶音",
+    "master": {
+     "path": "lectures/audio/batch50-healing-60/老奶奶音/master/batch50-healing-60-老奶奶音.wav",
+     "sha256": "39eaaf8aeca11308e9a3222da7fceff7b6c1a2ae5f0b3a56b50b40646f99de10"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-healing-60/老奶奶音/master/batch50-healing-60-老奶奶音.mp3",
+     "sha256": "29b4e5442a2fc6b28128eb7e485dc051768470f2af2124b6ffd3f2cd06886833",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-healing-60/老奶奶音/master/manifest.json",
+    "script_sha256": "49d402d93b4ae85b2f555dd77e0bd0d244b36d9bcbbf1cf823a415e3d14f8fe4",
+    "duration_minutes": 75.93,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 4,
+    "generated_at": "2026-11-01T07:25:34+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-astronomy-60",
@@ -4507,8 +4724,7 @@
    "https://www.fs.usda.gov/wildflowers/pollinators/documents/simpletruthbrochure.pdf"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）原创或续写，2026-10-31；按Humanizer-zh完成作者自检；主代理核对结构、净汉字、旁稿与哈希，人工事实或编辑审阅及试听待进行。",
   "sha256": "3191b38aee264c98983a34c45d8391b1549e66eeff50c0aec82af9544bbdf58b",
@@ -4523,7 +4739,29 @@
   "language": "zh-CN",
   "series": "睡前讲堂",
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/batch50-biology-60/甜妹音",
+    "master": {
+     "path": "lectures/audio/batch50-biology-60/甜妹音/master/batch50-biology-60-甜妹音.wav",
+     "sha256": "62ef857c450a42d567bdff587e36541e26a2bef20d89a8f2ec612cf6625129d3"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-biology-60/甜妹音/master/batch50-biology-60-甜妹音.mp3",
+     "sha256": "cb45958bea98948d73cdd00adb56d7d52399f71987621274ed336ded201d8f10",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-biology-60/甜妹音/master/manifest.json",
+    "script_sha256": "3191b38aee264c98983a34c45d8391b1549e66eeff50c0aec82af9544bbdf58b",
+    "duration_minutes": 47.05,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-11-01T11:00:13+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-journey-60",
@@ -4550,8 +4788,7 @@
   "stimulation": 1,
   "source_urls": [],
   "status": "draft_awaiting_editorial_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）原创虚构长篇，2026-10-31；已按humanizer-zh通读，人工编辑审阅及试听待进行。",
   "sha256": "3d989385233bd922c583d8c902eb625b4cbbba9d320a72d45a1d3a44e9445ed2",
@@ -4566,6 +4803,28 @@
   "language": "zh-CN",
   "series": "慢旅行",
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/batch50-journey-60/甜妹音",
+    "master": {
+     "path": "lectures/audio/batch50-journey-60/甜妹音/master/batch50-journey-60-甜妹音.wav",
+     "sha256": "8592893fea8310b78f25572d4a8bc8de325369c14bb579ff73154c446483b4b0"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-journey-60/甜妹音/master/batch50-journey-60-甜妹音.mp3",
+     "sha256": "33ba8da69abc9688aa7b64cce47b3e944e615421fb9f5b3d0a010db41f7d2ad5",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-journey-60/甜妹音/master/manifest.json",
+    "script_sha256": "3d989385233bd922c583d8c902eb625b4cbbba9d320a72d45a1d3a44e9445ed2",
+    "duration_minutes": 48.98,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-11-01T09:04:50+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  }
 ]
