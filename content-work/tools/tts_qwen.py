@@ -226,6 +226,13 @@ def take_penalty(path,text,cfg,guard):
  p+=max(0,lo-r['f0_median_hz'])/lo+max(0,r['f0_median_hz']-hi)/hi
  return round(float(p),3)
 
+def take_token_cap(text,guard):
+ """一遍最多生成多少个 token（12 Hz，1 秒 12 个）。按这位主播最低语速的三分之二留时长，再多给 5 秒；
+ 模型偶尔停不下来，会一直生成到默认上限（约 170 秒），超出这个时长的一遍本来就会因为太慢被扣分。
+ 2026-11-03 核对 4856 段已配片段，最长的也只用到上限的四成。"""
+ n=narration.han(text)+2*len(narration.re.findall(r'[A-Za-z]+|\d',text))
+ return int(12*(n*90/guard['min_cpm']+5))
+
 def narrate(a):
  script=Path(a.script);cid=script.stem
  casting,voices=cast(a,script)
@@ -288,7 +295,8 @@ def narrate(a):
      moods=load_moods(d);takes=[]
      for k in range(3):
       n=v['clone']['seed']+int(s['id'])+(a.retry*1000)+k*100;seed(n)
-      wavs,sr=m.generate_voice_clone(text=s['text'],language=v['language'],voice_clone_prompt=mood_prompt(r,s['mood']),**v['clone'].get('generate_kwargs',{}))
+      gk=dict(max_new_tokens=take_token_cap(s['text'],moods['_guard']));gk.update(v['clone'].get('generate_kwargs',{}))
+      wavs,sr=m.generate_voice_clone(text=s['text'],language=v['language'],voice_clone_prompt=mood_prompt(r,s['mood']),**gk)
       tp=segdir/f'{s["id"]}.take{k}.wav';sf.write(tp,wavs[0],sr);takes.append((take_penalty(tp,s['text'],moods[s['mood']],moods['_guard']),k,n,tp,wavs[0]))
       if takes[-1][0]==0:break
      best=min(takes,key=lambda t:t[0]);n=best[2];wavs=[best[4]]
