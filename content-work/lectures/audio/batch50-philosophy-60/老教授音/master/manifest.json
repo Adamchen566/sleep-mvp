@@ -1,0 +1,1142 @@
+{
+ "content_id": "batch50-philosophy-60",
+ "voice": "老教授音",
+ "script_sha256": "9de02a63f678aa0a150778d7113eb48bc91efc289b9e32cedfe7d6a0dbdf5e60",
+ "segments_total": 137,
+ "segments_missing": [],
+ "duration_seconds": 2816.6,
+ "duration_minutes": 46.94,
+ "speech_seconds": 2544.0,
+ "median_chars_per_min": 257,
+ "part_median_chars_per_min": {
+  "intro/hook": 258,
+  "body/curious": 285,
+  "body/narrate": 263,
+  "fade/tender": 230,
+  "fade/fade": 239,
+  "body/tender": 258,
+  "intro/curious": 295,
+  "body/reveal": 254,
+  "intro/narrate": 264,
+  "body/letter": 295,
+  "intro/tender": 265,
+  "intro/plain": 269
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -1.3,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 9.4,
+  "true_peak_dbtp": -4.5
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-philosophy-60/老教授音/master/batch50-philosophy-60-老教授音.wav",
+  "sha256": "bf724abc21ec4c5fb39b2467b47b47cfd4255535086a4355edc55526a55b9fd4"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-philosophy-60/老教授音/master/batch50-philosophy-60-老教授音.mp3",
+  "sha256": "687a45fca63ee46c3d17559b48061a2c10ab63ed790f3ddd45a8bbe8c92d187e",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/001.wav",
+   "source_sha256": "c08b4d20e025f15dbc7bb1d7c264f6decabf028816673b772a962f37bca4200e",
+   "speech_seconds": 5.82,
+   "chars_per_min": 258,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/002.wav",
+   "source_sha256": "baace779793302647a0707b3da3e20e16b5007a9d6f7466596a319063376bf8f",
+   "speech_seconds": 14.74,
+   "chars_per_min": 269,
+   "start_s": 8.72
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/003.wav",
+   "source_sha256": "3a5c97f6f43863d3d5bcb0f4c5a687b6da6fe27613c74540d3972c169c71628f",
+   "speech_seconds": 23.24,
+   "chars_per_min": 274,
+   "start_s": 24.46
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/004.wav",
+   "source_sha256": "dae1d805244532d5ccbb8e1d73cb88c5e71032a587ece6361d0b08b086522f1f",
+   "speech_seconds": 22.16,
+   "chars_per_min": 265,
+   "start_s": 48.7
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/005.wav",
+   "source_sha256": "dd1730607b6219aacc7a5a94d0c0fd0c69003a56dacae104e90b8e840aa7b0bb",
+   "speech_seconds": 19.76,
+   "chars_per_min": 295,
+   "start_s": 72.16
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/006.wav",
+   "source_sha256": "b1af1ccdad600f9907e7155fed36645bcd5e19f810252801564db355e743dfd6",
+   "speech_seconds": 19.78,
+   "chars_per_min": 255,
+   "start_s": 92.92
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/007.wav",
+   "source_sha256": "9023b4a98acbdd493dfad4ea45a4d29e2b44d3247f30f96eac61338b6e0578de",
+   "speech_seconds": 4.46,
+   "chars_per_min": 256,
+   "start_s": 114.5
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/008.wav",
+   "source_sha256": "695b288ab9659be074a3c4d6275effc8365f475cd3af58a1a085dcade87ab686",
+   "speech_seconds": 21.9,
+   "chars_per_min": 263,
+   "start_s": 119.96
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/009.wav",
+   "source_sha256": "f581dfb2899e7edce6c02d95d4ee6b439ab6ff77414f028a799010db31a1300a",
+   "speech_seconds": 20.84,
+   "chars_per_min": 279,
+   "start_s": 142.86
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/010.wav",
+   "source_sha256": "355617f03a31a8b573ec0ad93cf19ada0ad374df90bf2579428be008dbdc3569",
+   "speech_seconds": 23.16,
+   "chars_per_min": 251,
+   "start_s": 164.7
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/011.wav",
+   "source_sha256": "5a65d436d49d63bffda3843ee9c2b95d76e2d34812b85abf5a6830134a458465",
+   "speech_seconds": 23.0,
+   "chars_per_min": 277,
+   "start_s": 189.16
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/012.wav",
+   "source_sha256": "8abf00d38885d31c51c8a8d66520d04317d1aee7496c43b67e6db6b6bc359ebc",
+   "speech_seconds": 24.7,
+   "chars_per_min": 253,
+   "start_s": 213.16
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/013.wav",
+   "source_sha256": "df7e8e904506b79aa816eff4355f1aa9c5423ee052a54801fc7500a69ea90de5",
+   "speech_seconds": 19.4,
+   "chars_per_min": 306,
+   "start_s": 238.86
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/014.wav",
+   "source_sha256": "d1466a65b997f2b052ec07f5b3d95e57c6bc32c332bcdd9423d59cb18c9a9f2e",
+   "speech_seconds": 25.0,
+   "chars_per_min": 247,
+   "start_s": 259.26
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/015.wav",
+   "source_sha256": "d686d79505c7c2d9f4babb6649c349288bac002361504380723988dedb014b8d",
+   "speech_seconds": 21.66,
+   "chars_per_min": 280,
+   "start_s": 285.56
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/016.wav",
+   "source_sha256": "99bb56705ac48d2dc820cb43463f7e45a36d6d8698f6efd77c21d80a71de7fa0",
+   "speech_seconds": 20.76,
+   "chars_per_min": 301,
+   "start_s": 308.22
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/017.wav",
+   "source_sha256": "e6796c0e3107d59e9f468ef150cd02d498b7160226b78af9d0af5dd35b45dd60",
+   "speech_seconds": 23.14,
+   "chars_per_min": 264,
+   "start_s": 329.98
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/018.wav",
+   "source_sha256": "3898dde7498e00edf8dbd9f7c8bbde70d729cd083f23549bd3829838a375353b",
+   "speech_seconds": 21.82,
+   "chars_per_min": 269,
+   "start_s": 354.12
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/019.wav",
+   "source_sha256": "31ac463a355239967e02ade65759e570255f53e06df57dacbf01591bcae37da4",
+   "speech_seconds": 22.4,
+   "chars_per_min": 268,
+   "start_s": 376.94
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/020.wav",
+   "source_sha256": "86090c08ff86460530b92aa72b27be354ae76fdc1d5c57eab0d5ea2977f3ff13",
+   "speech_seconds": 19.3,
+   "chars_per_min": 292,
+   "start_s": 400.34
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/021.wav",
+   "source_sha256": "6ce41043a97e7700bc4919d03cb1d0ede45fb4402d9c3b615add1702ec96f71a",
+   "speech_seconds": 22.04,
+   "chars_per_min": 261,
+   "start_s": 420.64
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/022.wav",
+   "source_sha256": "9b7b035b776b9e78e6694a6b4e5c80303f5acccf34f4d282c6a6db65b884b662",
+   "speech_seconds": 24.62,
+   "chars_per_min": 239,
+   "start_s": 443.68
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/023.wav",
+   "source_sha256": "13726e4cd58fc1c0624e90594f772223ec9f5d2e797ab1047e7463319781d8a0",
+   "speech_seconds": 23.1,
+   "chars_per_min": 265,
+   "start_s": 469.3
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/024.wav",
+   "source_sha256": "0b248393f274b2304bdd632b2ba4cf193727deaecd8cc17188c4009a51b9bdc0",
+   "speech_seconds": 18.6,
+   "chars_per_min": 268,
+   "start_s": 493.4
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/025.wav",
+   "source_sha256": "13bd9864c4cfc2764d2e79cebf6167de2e4b04e91b390b882550ee56713da866",
+   "speech_seconds": 16.5,
+   "chars_per_min": 280,
+   "start_s": 513.0
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/026.wav",
+   "source_sha256": "13a5a3ca70a74cdf023132706caf6b29fa8fdbe10a7397f263b0beeaef9b3c81",
+   "speech_seconds": 15.62,
+   "chars_per_min": 234,
+   "start_s": 530.8
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/027.wav",
+   "source_sha256": "51df57ba4a8c089cfabd84b72f0256c0ac2950d3820e384b4ea28a3e136fbe8e",
+   "speech_seconds": 6.3,
+   "chars_per_min": 248,
+   "start_s": 547.42
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/028.wav",
+   "source_sha256": "71bed6c6d5a4c94f3c9c5a521d05fc610d40610dc062de54e9b1b71200006a93",
+   "speech_seconds": 20.04,
+   "chars_per_min": 305,
+   "start_s": 554.72
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/029.wav",
+   "source_sha256": "89c0174038698f603264e7c72a92a426cd44d4d5b05858b6680afc297f96dcc4",
+   "speech_seconds": 22.52,
+   "chars_per_min": 274,
+   "start_s": 575.76
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/030.wav",
+   "source_sha256": "6ce38c1a45b29ffd84fe41508fc3db7ec16f37c54370b0aa5941397e378bcda2",
+   "speech_seconds": 23.08,
+   "chars_per_min": 273,
+   "start_s": 599.28
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/031.wav",
+   "source_sha256": "7b751608f1345033d16691bcb3d169b7a28c816c1568914a2cffa6ab5bd169d2",
+   "speech_seconds": 21.2,
+   "chars_per_min": 275,
+   "start_s": 623.36
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/032.wav",
+   "source_sha256": "18b79b9b6f818194b65b1fda8379c6d118579fd139ea464ae0c3534289b7eb69",
+   "speech_seconds": 24.06,
+   "chars_per_min": 247,
+   "start_s": 645.56
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/033.wav",
+   "source_sha256": "f54af13fd9346697e5b2405980814d379d2bffc2eac44842a28680e052c0340d",
+   "speech_seconds": 24.54,
+   "chars_per_min": 257,
+   "start_s": 670.72
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/034.wav",
+   "source_sha256": "3f388a7158a6a1d61ec2ce3cb425827eba960251fcb55674ae9c5cc2f563ffe9",
+   "speech_seconds": 20.44,
+   "chars_per_min": 261,
+   "start_s": 696.26
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/035.wav",
+   "source_sha256": "20932e96c0687b56ebdf3f6abafa15acfcc902d97e41db205dec5fd520f854df",
+   "speech_seconds": 22.12,
+   "chars_per_min": 266,
+   "start_s": 717.7
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/036.wav",
+   "source_sha256": "422bcd69ced9bbb867b8fb9e24a237afc7bba3b26f76619993eca8aae149309a",
+   "speech_seconds": 22.3,
+   "chars_per_min": 253,
+   "start_s": 740.82
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/037.wav",
+   "source_sha256": "1fc30cc8dc6b69d25ea5ebc644be168a74e78439f16007aac5f509459c5086e9",
+   "speech_seconds": 22.34,
+   "chars_per_min": 266,
+   "start_s": 764.12
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/038.wav",
+   "source_sha256": "edb4b14ad2391bc8b37d9b3c159f9875a7ce303244d83de40090ce8e7a92c28c",
+   "speech_seconds": 23.66,
+   "chars_per_min": 251,
+   "start_s": 787.76
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/039.wav",
+   "source_sha256": "e4bddcbd44ab288550f82f039e2b73a5f533d6d2a20e78027577e90fd48e856a",
+   "speech_seconds": 22.08,
+   "chars_per_min": 261,
+   "start_s": 812.52
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/040.wav",
+   "source_sha256": "ff8921e400d8389885eeb68b2ac3384535f3d7089e2e2ed69aa2a021137ac1dc",
+   "speech_seconds": 20.86,
+   "chars_per_min": 273,
+   "start_s": 835.7
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/041.wav",
+   "source_sha256": "12b12d1e2b11e7c2838efa6127815d305de2a254dcf6c6c1d610bc5c448fd0dd",
+   "speech_seconds": 21.82,
+   "chars_per_min": 269,
+   "start_s": 857.56
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/042.wav",
+   "source_sha256": "3bff7083dd6c3785ad42c7a41b3adac85fb93b441d6cc93778c6ea2b70bcf30b",
+   "speech_seconds": 22.4,
+   "chars_per_min": 271,
+   "start_s": 880.38
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/043.wav",
+   "source_sha256": "9ba71ad1fa80af199e557361665db8b9e18571a54d8924b5607e3893d135be78",
+   "speech_seconds": 19.12,
+   "chars_per_min": 248,
+   "start_s": 903.78
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/044.wav",
+   "source_sha256": "0112261f76b9d9e0a55c8837252f89e9a80621afde75741427faf528e2694b53",
+   "speech_seconds": 7.06,
+   "chars_per_min": 297,
+   "start_s": 923.6
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/045.wav",
+   "source_sha256": "7bad051e5ea33b854a1b8229c20a4af46286dede0f78847ea56d92c008c251c9",
+   "speech_seconds": 23.82,
+   "chars_per_min": 249,
+   "start_s": 931.66
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/046.wav",
+   "source_sha256": "0af3261c728e8e6a39fb769f887f985fac6141ed603b92fa0dcad863f8a22021",
+   "speech_seconds": 22.78,
+   "chars_per_min": 258,
+   "start_s": 956.58
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/047.wav",
+   "source_sha256": "3237b9efeca6f18266dd586c48ac426d5ec6b5df1a52dd34228e52abf48450af",
+   "speech_seconds": 16.42,
+   "chars_per_min": 263,
+   "start_s": 980.66
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/048.wav",
+   "source_sha256": "85ddfd25b33d5298a17848b5433a6c56779b0bcb7252e4d4143f51225ed5ffb9",
+   "speech_seconds": 17.36,
+   "chars_per_min": 245,
+   "start_s": 998.08
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/049.wav",
+   "source_sha256": "2db1f207b083ef58e793d5cba0c5df79509185baf811481b7ce1f7150c6d1992",
+   "speech_seconds": 5.64,
+   "chars_per_min": 245,
+   "start_s": 1016.44
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/050.wav",
+   "source_sha256": "83a43764fe7dd8dd57a84773a27ec23314adbc8c8a145ce1f6eec1e5a8d9e31b",
+   "speech_seconds": 22.36,
+   "chars_per_min": 266,
+   "start_s": 1023.08
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/051.wav",
+   "source_sha256": "af51cfe430acd30da31e80e7462d0d7192189bdfc61e5891771a0ec2b082c1ba",
+   "speech_seconds": 20.2,
+   "chars_per_min": 285,
+   "start_s": 1046.44
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/052.wav",
+   "source_sha256": "530a032981c9c949026bec4c6a4c60ed0a3b9d2dd360498636e822c226a3a81f",
+   "speech_seconds": 18.9,
+   "chars_per_min": 295,
+   "start_s": 1067.64
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/053.wav",
+   "source_sha256": "460e5116fdf735d8d11bc08d636af8d3d6f274f35934e3a643e772a3952acf8b",
+   "speech_seconds": 22.36,
+   "chars_per_min": 255,
+   "start_s": 1088.44
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/054.wav",
+   "source_sha256": "452d5e2d3b3dc4087349e5fae61c4a46efd908f89a2e8cd77678bbac0e7047a4",
+   "speech_seconds": 20.86,
+   "chars_per_min": 285,
+   "start_s": 1111.8
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/055.wav",
+   "source_sha256": "e713ae38c5c05b89560ba1cffe55eb6f161c8ecc065cf133525962dc358842f1",
+   "speech_seconds": 24.76,
+   "chars_per_min": 235,
+   "start_s": 1133.66
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/056.wav",
+   "source_sha256": "2d1f312aee85521d347ca59096d95e1fb50fa1ded71632e129354c040fd746c9",
+   "speech_seconds": 21.42,
+   "chars_per_min": 269,
+   "start_s": 1159.72
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/057.wav",
+   "source_sha256": "ae85f34da062ef1b8dc02ae71c4fb4475d183e8f14a2617de77934eff48765da",
+   "speech_seconds": 23.08,
+   "chars_per_min": 270,
+   "start_s": 1182.14
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/058.wav",
+   "source_sha256": "1e7807d7aed48809b88700b83a8cba07fe77314572df8162155e77f643dff8c2",
+   "speech_seconds": 23.52,
+   "chars_per_min": 258,
+   "start_s": 1206.22
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/059.wav",
+   "source_sha256": "9ed884a609b6985702cbc15d25b901333520a8750485df33cc73c978de14f9e9",
+   "speech_seconds": 21.34,
+   "chars_per_min": 276,
+   "start_s": 1230.74
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/060.wav",
+   "source_sha256": "d91009d6b3329b9e0ad86667c3af119e5c4b8a48a01b29f25604034a92094aa2",
+   "speech_seconds": 22.2,
+   "chars_per_min": 262,
+   "start_s": 1253.08
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/061.wav",
+   "source_sha256": "5128fc12b21c893ce1110f1e4039fc5a7b038c057d861ba773dd6e301157f398",
+   "speech_seconds": 23.18,
+   "chars_per_min": 261,
+   "start_s": 1276.28
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/062.wav",
+   "source_sha256": "0429d219b33a4b2d63a39239e557efc511de5f20baf370b8dcbe7088f79f66c5",
+   "speech_seconds": 23.86,
+   "chars_per_min": 256,
+   "start_s": 1300.56
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/063.wav",
+   "source_sha256": "60bc1ca63c84b0e8ac39c33a4d5d4fe7c60ece7567c21c8241ba2f92263e77c0",
+   "speech_seconds": 19.98,
+   "chars_per_min": 288,
+   "start_s": 1325.42
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/064.wav",
+   "source_sha256": "7ae19dc317cfe071c5296bcb8c378b94d12874b61cb25be5c28b422a6c2c49e6",
+   "speech_seconds": 17.72,
+   "chars_per_min": 278,
+   "start_s": 1346.4
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/065.wav",
+   "source_sha256": "481f551f9698ae5ca5c3d29b1aa4aba71e01f62038bd502cf7121caabbfd51a4",
+   "speech_seconds": 24.74,
+   "chars_per_min": 247,
+   "start_s": 1365.12
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/066.wav",
+   "source_sha256": "1847d6975cc0787af3648779e4473bc268c0e7557c8ad6feebf410691229aa9b",
+   "speech_seconds": 24.46,
+   "chars_per_min": 260,
+   "start_s": 1390.86
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/067.wav",
+   "source_sha256": "05d0c37cac62defd7c16729084b4d27c69232125cb23cfcca117cef4bea1eb8f",
+   "speech_seconds": 20.8,
+   "chars_per_min": 257,
+   "start_s": 1416.42
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/068.wav",
+   "source_sha256": "e5b4dbce4ba7062491de10639cb86bff534f6b7b80dc569a10e84ce9f223c46c",
+   "speech_seconds": 20.5,
+   "chars_per_min": 258,
+   "start_s": 1438.22
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/069.wav",
+   "source_sha256": "5664d079a70da325a5dc8c4ffd4e34f6f6dc890ea88275e35afe294358a32a97",
+   "speech_seconds": 19.76,
+   "chars_per_min": 237,
+   "start_s": 1460.02
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/070.wav",
+   "source_sha256": "f253f9f8f47a9650a232684a82acff2aca5ac1dd47398caa2874479b773d7c66",
+   "speech_seconds": 5.98,
+   "chars_per_min": 251,
+   "start_s": 1480.78
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/071.wav",
+   "source_sha256": "c85eb585547421366b2715f3a2fd1fa8cad2292ee12675256eae3c3811b75912",
+   "speech_seconds": 22.22,
+   "chars_per_min": 267,
+   "start_s": 1487.76
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/072.wav",
+   "source_sha256": "d94e80c74e59dac94e3bba65c33b8ca159ae9ab64193cfb02786eb43a4b4a15d",
+   "speech_seconds": 21.66,
+   "chars_per_min": 296,
+   "start_s": 1510.98
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/073.wav",
+   "source_sha256": "c6c4ef9487e3a91d349f1c1ac1249f7bc5eae188d56c437ca66072c83eeec444",
+   "speech_seconds": 22.88,
+   "chars_per_min": 265,
+   "start_s": 1533.64
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/074.wav",
+   "source_sha256": "47503416f88998b48e830104c5e03ac21e70ef17b781736009e7ca7d3dd28f6c",
+   "speech_seconds": 23.22,
+   "chars_per_min": 282,
+   "start_s": 1557.52
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/075.wav",
+   "source_sha256": "5faf5537830854140e9c22f3ee3793033d129b52b54fd2ede6a4d92ad49a6bee",
+   "speech_seconds": 21.9,
+   "chars_per_min": 274,
+   "start_s": 1581.74
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/076.wav",
+   "source_sha256": "cf0694557bcd340d74c0baefa4938388a9bb5d4dbb20737e9f25304349de0ea7",
+   "speech_seconds": 20.8,
+   "chars_per_min": 262,
+   "start_s": 1604.64
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/077.wav",
+   "source_sha256": "e437c4c4fe0f2a8ef89ea533b6964af47a4af0515a2cdfb88ad0be06afbc240c",
+   "speech_seconds": 22.84,
+   "chars_per_min": 252,
+   "start_s": 1626.44
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/078.wav",
+   "source_sha256": "9b0c0bfd5d21e32b6e1e69ad3492721b75d9bbe5f410bae5fbbefe88df57916f",
+   "speech_seconds": 22.38,
+   "chars_per_min": 284,
+   "start_s": 1650.38
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/079.wav",
+   "source_sha256": "49b8722edf4a6e717378ed108402c705fec8b2fd97e22592ab5c4baa8560f877",
+   "speech_seconds": 22.98,
+   "chars_per_min": 279,
+   "start_s": 1674.06
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/080.wav",
+   "source_sha256": "154f76cde27d1b0a7a071f63970193f55a75fe7691844f9e3fe70534d56c49af",
+   "speech_seconds": 19.56,
+   "chars_per_min": 301,
+   "start_s": 1698.04
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/081.wav",
+   "source_sha256": "8b8d8e75e375f0e4709adc3385a8e5a1574fb05b34c2461812fdcb34dc440736",
+   "speech_seconds": 22.32,
+   "chars_per_min": 255,
+   "start_s": 1718.6
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/082.wav",
+   "source_sha256": "cde03e003ce9997b0bebebc2ccf97ab8bb4bf6b6d98bf2ba645aa6f96dd8f9d0",
+   "speech_seconds": 21.16,
+   "chars_per_min": 261,
+   "start_s": 1742.22
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/083.wav",
+   "source_sha256": "8c2d0129bfcb87a6aba526a2614ac91bd1ce8288cb1978dc07dcd754ff208bd3",
+   "speech_seconds": 22.38,
+   "chars_per_min": 257,
+   "start_s": 1764.38
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/084.wav",
+   "source_sha256": "9223e396a0fb59845a8a1a7bcfa84979f7cc79212766b797c6d573272cb8693d",
+   "speech_seconds": 21.66,
+   "chars_per_min": 280,
+   "start_s": 1787.76
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/085.wav",
+   "source_sha256": "419789bd031414d7052100634ff69f5f33072a4d0d75d68894715cbfc75fc6ac",
+   "speech_seconds": 25.0,
+   "chars_per_min": 257,
+   "start_s": 1810.42
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/086.wav",
+   "source_sha256": "b3409fb4ee444367022d9a1b8c249e45f710f0b0225e20b665a327338cc0e506",
+   "speech_seconds": 21.52,
+   "chars_per_min": 287,
+   "start_s": 1836.52
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/087.wav",
+   "source_sha256": "a3e5dd6e7801422d118d6d7b1ca5619afc7687de1a642a8c90bef92bb7d54ef3",
+   "speech_seconds": 21.48,
+   "chars_per_min": 271,
+   "start_s": 1859.04
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/088.wav",
+   "source_sha256": "a830d3889217e3813bea104bafedb0986221f98bf65fe20252a6e3d34165cab6",
+   "speech_seconds": 20.66,
+   "chars_per_min": 285,
+   "start_s": 1881.52
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/089.wav",
+   "source_sha256": "99afd8ceebc6036a9133814ec41b2bc382c1df4e41b734e33727ad60e3874a99",
+   "speech_seconds": 20.54,
+   "chars_per_min": 260,
+   "start_s": 1903.48
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/090.wav",
+   "source_sha256": "7dca5daf4e1f4f7642b991757f3de5fa5b17dc0e608177be8c46af80bcd9848f",
+   "speech_seconds": 17.56,
+   "chars_per_min": 263,
+   "start_s": 1925.02
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/091.wav",
+   "source_sha256": "54a3096c3a2fbfff6effff538c07fc2039b19f6c6cb6ddeaa5b6b8b15bc0aa13",
+   "speech_seconds": 15.46,
+   "chars_per_min": 221,
+   "start_s": 1945.38
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/092.wav",
+   "source_sha256": "1e29007c4f7270e6d1c8d46a144a09b1148dfe6aed5c2cc5c3df64597410cd9f",
+   "speech_seconds": 16.5,
+   "chars_per_min": 240,
+   "start_s": 1963.04
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/093.wav",
+   "source_sha256": "112c607f3c5a1ff4c49c325553bd8a349fa8fe001a7bdd91aef0351429a7bfd3",
+   "speech_seconds": 16.44,
+   "chars_per_min": 219,
+   "start_s": 1981.74
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/094.wav",
+   "source_sha256": "5f996efacf6f2c527237322aa154f667c6d0c5638389ab4e50a8069771b38240",
+   "speech_seconds": 14.3,
+   "chars_per_min": 231,
+   "start_s": 2001.93
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/095.wav",
+   "source_sha256": "233209bf7580e835851c676fcf21baeb343d849c4fecb56a551eecef59b43d1a",
+   "speech_seconds": 16.1,
+   "chars_per_min": 250,
+   "start_s": 2019.98
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/096.wav",
+   "source_sha256": "172b6d43496341141ebdc4cff01270b0bf30ec9b9df8902876a896b8015f29bd",
+   "speech_seconds": 14.96,
+   "chars_per_min": 253,
+   "start_s": 2039.83
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/097.wav",
+   "source_sha256": "97fc3cb5f22b51a27e3b7ed3a85dcf3bfefc121c3c326797c29f1965b5e39aef",
+   "speech_seconds": 16.02,
+   "chars_per_min": 228,
+   "start_s": 2058.54
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/098.wav",
+   "source_sha256": "c489163e4c32592f6472e28d39c8ec92c2d0e72dbc9ae3f90b0bc9c853014148",
+   "speech_seconds": 15.24,
+   "chars_per_min": 228,
+   "start_s": 2078.31
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/099.wav",
+   "source_sha256": "ad7e19f1e9e380c4bc1177c885f616dd274e561ce4d61b2ff989224462898782",
+   "speech_seconds": 15.06,
+   "chars_per_min": 255,
+   "start_s": 2097.3
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/100.wav",
+   "source_sha256": "6e2686260d3bbe09ebb71fbbb46c5b50d66c819084a07c1009d222de51300236",
+   "speech_seconds": 14.44,
+   "chars_per_min": 245,
+   "start_s": 2116.11
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/101.wav",
+   "source_sha256": "90d3808434ec6978c4dd1d14f2bf5b1a5f6521731c111e334de6ea1de165678b",
+   "speech_seconds": 14.76,
+   "chars_per_min": 260,
+   "start_s": 2134.3
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/102.wav",
+   "source_sha256": "fe421e7a4926e5162ea90d710e666ae805c7b024a58a5490ca08cc75505ff63b",
+   "speech_seconds": 15.42,
+   "chars_per_min": 222,
+   "start_s": 2152.81
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/103.wav",
+   "source_sha256": "7cc95b574a29512516adcf8e93e167a42a64d0647861739e89caa38d4fbe09af",
+   "speech_seconds": 15.82,
+   "chars_per_min": 243,
+   "start_s": 2171.98
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/104.wav",
+   "source_sha256": "2814e32badcb9fc6d460bf341003cd2e4d30f58642129f92422f7aff068dd4b4",
+   "speech_seconds": 15.62,
+   "chars_per_min": 242,
+   "start_s": 2191.55
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/105.wav",
+   "source_sha256": "bfc69dfd140043f1ed4a5b88b89a8c8a5901d3df2f9d7176595c28435f052f61",
+   "speech_seconds": 15.06,
+   "chars_per_min": 227,
+   "start_s": 2210.92
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/106.wav",
+   "source_sha256": "f2e94d69e4cb5251c15ffa45c00e57d446e1c9d4f843bab5f003d52a05e744d5",
+   "speech_seconds": 15.6,
+   "chars_per_min": 246,
+   "start_s": 2229.73
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/107.wav",
+   "source_sha256": "d1a5a759ace3cb01978a8366e351c6b96c6ef0d4a334c3c10671be98d42f4c17",
+   "speech_seconds": 14.82,
+   "chars_per_min": 231,
+   "start_s": 2249.08
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/108.wav",
+   "source_sha256": "b8c1d77fda81768001496623d66149202dde51f3fcc1991ffbd52933799fd88a",
+   "speech_seconds": 15.06,
+   "chars_per_min": 239,
+   "start_s": 2267.65
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/109.wav",
+   "source_sha256": "1c1e5c4a647e9cf1436110dc091d045431fec8010979355f0b57418fd358f249",
+   "speech_seconds": 14.78,
+   "chars_per_min": 240,
+   "start_s": 2286.46
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/110.wav",
+   "source_sha256": "96f44c83bba1afe607bc6e8d995fb4b95686c95c1afd16dd05ca67047339e3f5",
+   "speech_seconds": 15.06,
+   "chars_per_min": 239,
+   "start_s": 2304.99
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/111.wav",
+   "source_sha256": "de19f34c2ad599b18b0f70d2a53356fa46bdd7624b5b06a84bd224c67c1de79d",
+   "speech_seconds": 13.98,
+   "chars_per_min": 236,
+   "start_s": 2323.8
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/112.wav",
+   "source_sha256": "28fdfa516c64d7ddf0d545a0aa29c1e7109f6e320f34d4c0174a23520deccaf3",
+   "speech_seconds": 13.56,
+   "chars_per_min": 257,
+   "start_s": 2341.53
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/113.wav",
+   "source_sha256": "eb7c7ae4e2b1321670e68964eeb7269e31d030b0ebf227fd50b60f871a5c7c12",
+   "speech_seconds": 14.72,
+   "chars_per_min": 245,
+   "start_s": 2358.84
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/114.wav",
+   "source_sha256": "bdd8d13ed55e64de0d801898f67fce83501acb93ba67260d40c5bfbe1b24caa2",
+   "speech_seconds": 14.28,
+   "chars_per_min": 252,
+   "start_s": 2377.31
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/115.wav",
+   "source_sha256": "87643d509b9c9aaa05e690b970bd03b3ebf67aac1533a3e24bb943aac4550580",
+   "speech_seconds": 14.9,
+   "chars_per_min": 246,
+   "start_s": 2395.34
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/116.wav",
+   "source_sha256": "c4567bc8ab3ea9c281188e8d29f77aeafd91c4c83e49e0433279ea15749c922d",
+   "speech_seconds": 15.14,
+   "chars_per_min": 222,
+   "start_s": 2413.99
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/117.wav",
+   "source_sha256": "c0e8721a09bd757c6be3bc4492a9cf62c1fdb5be6a860b582482a4d0125415cb",
+   "speech_seconds": 14.62,
+   "chars_per_min": 238,
+   "start_s": 2432.88
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/118.wav",
+   "source_sha256": "2cf413a7b3a9520bb97001c961042eb739aa03b890ffd9e3889759008c7c6c5e",
+   "speech_seconds": 13.9,
+   "chars_per_min": 242,
+   "start_s": 2451.25
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/119.wav",
+   "source_sha256": "9dc3562d8586f8310ad9d45566eded9656b027b4fab00cb9345b0ce1bf1e9767",
+   "speech_seconds": 16.4,
+   "chars_per_min": 227,
+   "start_s": 2468.9
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/120.wav",
+   "source_sha256": "69a2af3f9eb017ac2f5a641671090a32d7b84f37950af1da09daba797ec3f9b6",
+   "speech_seconds": 14.26,
+   "chars_per_min": 240,
+   "start_s": 2489.05
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/121.wav",
+   "source_sha256": "68c8fce5f5599cc2f71c99541ad4976f0f9da209ab243f24934886a86f6480db",
+   "speech_seconds": 16.02,
+   "chars_per_min": 240,
+   "start_s": 2507.06
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/122.wav",
+   "source_sha256": "399a0bbfcd6efe4e2641ae295b84c0ccb8686067ecac25a3459dcf763e9ac395",
+   "speech_seconds": 16.12,
+   "chars_per_min": 223,
+   "start_s": 2526.83
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/123.wav",
+   "source_sha256": "ce006c6b318bbae4f5d69aeda20024a568850a8c2462eabf2ba5784b9c5ef911",
+   "speech_seconds": 14.86,
+   "chars_per_min": 246,
+   "start_s": 2546.7
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/124.wav",
+   "source_sha256": "911b5d4d1da6833ec0d809b6b5060da8881983af530a440832ea4f44b6193914",
+   "speech_seconds": 16.44,
+   "chars_per_min": 241,
+   "start_s": 2565.31
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/125.wav",
+   "source_sha256": "bd70f3f43018edc63374e71aa0756515ee774a4c9cee8c26321c4c005d1a3078",
+   "speech_seconds": 15.5,
+   "chars_per_min": 236,
+   "start_s": 2585.5
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/126.wav",
+   "source_sha256": "a0e9cae500ad3d068a5b05c18e1fcb1bcb60fea5b6c279a317b884d1a0f62c6d",
+   "speech_seconds": 16.98,
+   "chars_per_min": 226,
+   "start_s": 2604.75
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/127.wav",
+   "source_sha256": "cb81649ec03743c3178f31e671cf02259ac6b658218695cb71d0600ca451d4a4",
+   "speech_seconds": 16.82,
+   "chars_per_min": 218,
+   "start_s": 2625.48
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/128.wav",
+   "source_sha256": "77f42cae67c447ada6a3f9260c254dc4c4baf172caf1e5d1451063c78492b824",
+   "speech_seconds": 15.16,
+   "chars_per_min": 245,
+   "start_s": 2646.05
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/129.wav",
+   "source_sha256": "11541eaa3e2ee1a2575c2ea53ae66cff6d7847ad5336e353f8ae2c72782ac378",
+   "speech_seconds": 15.2,
+   "chars_per_min": 253,
+   "start_s": 2664.96
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/130.wav",
+   "source_sha256": "7b74a44a0dca57d5d618ed9f35799059fce8a4da1606b7706a42dbc11cb03d63",
+   "speech_seconds": 15.26,
+   "chars_per_min": 232,
+   "start_s": 2683.91
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/131.wav",
+   "source_sha256": "f361a04677cd29ef6edbd4653c4ce441849aec663b670227835c447771f447a9",
+   "speech_seconds": 15.48,
+   "chars_per_min": 229,
+   "start_s": 2702.92
+  },
+  {
+   "id": "132",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/132.wav",
+   "source_sha256": "4228d5b6907f9e8da89cc930dbf867981d90db1c825209a32da660a135a1ce6d",
+   "speech_seconds": 15.32,
+   "chars_per_min": 235,
+   "start_s": 2722.15
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/133.wav",
+   "source_sha256": "d31191fff0821acf944c4d7df8d9913502a36cd507a205ee7bf7d3dafe282088",
+   "speech_seconds": 14.8,
+   "chars_per_min": 239,
+   "start_s": 2741.22
+  },
+  {
+   "id": "134",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/134.wav",
+   "source_sha256": "73596bd8ad574e389cfad1a6a11ec55c4c24639e1bbd7cb0fae15fcdc47bc005",
+   "speech_seconds": 14.74,
+   "chars_per_min": 252,
+   "start_s": 2759.77
+  },
+  {
+   "id": "135",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/135.wav",
+   "source_sha256": "f84a58e6ab332c0324885a7d5bedeefe14dd37bca0307e0aab4e8c86dcb45793",
+   "speech_seconds": 16.12,
+   "chars_per_min": 231,
+   "start_s": 2778.26
+  },
+  {
+   "id": "136",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/136.wav",
+   "source_sha256": "66aeacb6b512b2e498dccc4f128b84c6bb23fbfca1e12a8395cc490cddbea814",
+   "speech_seconds": 9.98,
+   "chars_per_min": 228,
+   "start_s": 2798.13
+  },
+  {
+   "id": "137",
+   "file": "lectures/audio/batch50-philosophy-60/老教授音/segments/137.wav",
+   "source_sha256": "eafa23bbba8edcdd819b9af06cea30305470f188574c4d579034cbdd6278ba78",
+   "speech_seconds": 0.76,
+   "chars_per_min": 158,
+   "start_s": 2811.86
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

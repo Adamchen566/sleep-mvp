@@ -1,0 +1,1084 @@
+{
+ "content_id": "batch50-health-60",
+ "voice": "御姐音",
+ "script_sha256": "03b34efeaa15ebf6589837a5c8c58762e457a0a957346031de5f41825cf66b58",
+ "segments_total": 130,
+ "segments_missing": [],
+ "duration_seconds": 2762.5,
+ "duration_minutes": 46.04,
+ "speech_seconds": 2523.3,
+ "median_chars_per_min": 260,
+ "part_median_chars_per_min": {
+  "intro/plain": 290,
+  "intro/narrate": 257,
+  "intro/hook": 226,
+  "body/curious": 282,
+  "fade/tender": 256,
+  "body/reveal": 268,
+  "body/narrate": 258,
+  "body/tender": 274,
+  "body/letter": 262,
+  "fade/fade": 254
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -8.5,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 4.5,
+  "true_peak_dbtp": -11.5
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-health-60/御姐音/master/batch50-health-60-御姐音.wav",
+  "sha256": "a5019d41847c40667cea8e515d1e5d8754206cbd8f48a8c4c435b6d3f4dc6c99"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-health-60/御姐音/master/batch50-health-60-御姐音.mp3",
+  "sha256": "69acaa6cfeace33b9578dc0714b4772fa1ebcfb165be2d79b37173e80ab8bccc",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/001.wav",
+   "source_sha256": "58fdffcfebccc08bae79dabe801cb7f7c6a0ff8932ec2201884233f6d149b83f",
+   "speech_seconds": 8.5,
+   "chars_per_min": 226,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/002.wav",
+   "source_sha256": "73c8730cf626bc1bb267e1decde51caf3da3f50eee1919db6356c517017cc349",
+   "speech_seconds": 19.04,
+   "chars_per_min": 290,
+   "start_s": 11.4
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/003.wav",
+   "source_sha256": "71e9a6b7e6220e613da8ecc67ffb26c3f1e456dbac7c9a9a2c76bd2273a66247",
+   "speech_seconds": 20.58,
+   "chars_per_min": 257,
+   "start_s": 31.44
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/004.wav",
+   "source_sha256": "8ffcd5965a90533e9c5577733a027e2fb58863359a04c58eb4ba5b83d8825412",
+   "speech_seconds": 20.3,
+   "chars_per_min": 239,
+   "start_s": 53.82
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/005.wav",
+   "source_sha256": "5bb1c9f55f2ec82d19782d78dc1e51af855896e6fe935d61107ef2939867ff31",
+   "speech_seconds": 23.9,
+   "chars_per_min": 246,
+   "start_s": 75.12
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/006.wav",
+   "source_sha256": "bea9631f9f4b0072b3ae2494a69c3d20c29b5f4ec44f8c0be8b21d2ee5b94115",
+   "speech_seconds": 20.28,
+   "chars_per_min": 260,
+   "start_s": 100.02
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/007.wav",
+   "source_sha256": "af37a6060d67cf0954a9b37ab09805840aec1464a8ee9dba136aabb72aaeeff8",
+   "speech_seconds": 23.62,
+   "chars_per_min": 257,
+   "start_s": 121.3
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/008.wav",
+   "source_sha256": "298ff23e7f00234a70d980a05637629c807695a47283381e07e281a6ec5e8840",
+   "speech_seconds": 22.42,
+   "chars_per_min": 262,
+   "start_s": 145.92
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/009.wav",
+   "source_sha256": "7fde046d203766c96325cbc195a09992fa66cc9179bcf2f1909085e7c19cf561",
+   "speech_seconds": 17.42,
+   "chars_per_min": 265,
+   "start_s": 169.34
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/010.wav",
+   "source_sha256": "7c09d9fbc0ca72cc6d35b1bfc90ae09c7fc8950b3464a05fc18439b7cc22ca2b",
+   "speech_seconds": 21.26,
+   "chars_per_min": 262,
+   "start_s": 187.76
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/011.wav",
+   "source_sha256": "5b28d0ba6001c0719f4f672fed19b28f032fa1f1678f3ae6a91449d1854ae2bf",
+   "speech_seconds": 19.76,
+   "chars_per_min": 291,
+   "start_s": 210.12
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/012.wav",
+   "source_sha256": "b02723e9d7420f01429cb94817acc650d5796fbe2b86bf350f1fb44b742c5d3e",
+   "speech_seconds": 24.06,
+   "chars_per_min": 267,
+   "start_s": 230.88
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/013.wav",
+   "source_sha256": "eed5e2fc8018a7e20e7efcba6c1d61fc697bd8efd1f07618becc8faa1ae9aec7",
+   "speech_seconds": 22.24,
+   "chars_per_min": 278,
+   "start_s": 255.94
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/014.wav",
+   "source_sha256": "5ad9f5f4533b704d81139c6badcc4571787b6fea38c199f37390168bf9804906",
+   "speech_seconds": 22.04,
+   "chars_per_min": 259,
+   "start_s": 279.18
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/015.wav",
+   "source_sha256": "a60980dc2519729de196e12b80d2025792783c669c932a5c103a79ea8e84843a",
+   "speech_seconds": 22.36,
+   "chars_per_min": 263,
+   "start_s": 302.22
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/016.wav",
+   "source_sha256": "3921483615486aef49653824762a353e5c2cd865dc1d64492ac9d4ee77dcde9d",
+   "speech_seconds": 19.46,
+   "chars_per_min": 256,
+   "start_s": 325.58
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/017.wav",
+   "source_sha256": "7dd02da290497cf7bf4733535f7f502965c05b72f2925c38b9680855cd61650a",
+   "speech_seconds": 18.78,
+   "chars_per_min": 262,
+   "start_s": 346.04
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/018.wav",
+   "source_sha256": "9ed3baeb35abbef894fc3eca8ce6b0e17713cedef4056d9b91d033ddf0d1a4f6",
+   "speech_seconds": 19.44,
+   "chars_per_min": 275,
+   "start_s": 365.82
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/019.wav",
+   "source_sha256": "4a8e7f88de9975e1b088e16e76cdd3bd716713be6271fc5b80570f1014e78598",
+   "speech_seconds": 21.72,
+   "chars_per_min": 246,
+   "start_s": 386.36
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/020.wav",
+   "source_sha256": "abac92fb29fc5be60193c41f0e2ff6c030811f77f4a6d556622d31acea15bb86",
+   "speech_seconds": 21.68,
+   "chars_per_min": 263,
+   "start_s": 409.08
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/021.wav",
+   "source_sha256": "a1ab349d28b79a4576f81b8dea4c7bd442532c9b53a680d6bd8d83a5243540b9",
+   "speech_seconds": 21.46,
+   "chars_per_min": 254,
+   "start_s": 431.76
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/022.wav",
+   "source_sha256": "9b75711e00972be068dc69e685d051a1e820e72be02eebb7226f96bfc4c0cea3",
+   "speech_seconds": 22.58,
+   "chars_per_min": 244,
+   "start_s": 454.22
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/023.wav",
+   "source_sha256": "3cf6ac433997f80d8709ae6a1328c7a7a5916a7c64e3ede94532af1d706475bd",
+   "speech_seconds": 22.72,
+   "chars_per_min": 238,
+   "start_s": 477.9
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/024.wav",
+   "source_sha256": "a34336beb1b75c056d2c40c3006d9edf5188a3471654516406d9d0a5925e7d1b",
+   "speech_seconds": 18.5,
+   "chars_per_min": 276,
+   "start_s": 501.62
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/025.wav",
+   "source_sha256": "c80e69a8f66ec5f97c79529301d781733e1892953357635d905294ee8c0a836e",
+   "speech_seconds": 20.34,
+   "chars_per_min": 263,
+   "start_s": 521.12
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/026.wav",
+   "source_sha256": "b38db48a70d11d2f0ea2030d9e2d734b6b80675a3c281633ea25f4b104d36bd0",
+   "speech_seconds": 19.58,
+   "chars_per_min": 264,
+   "start_s": 542.46
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/027.wav",
+   "source_sha256": "fdda0c9886ac092d0fea8d2c8959f94a9935e4930a8a87061e5c14dd100fff79",
+   "speech_seconds": 16.44,
+   "chars_per_min": 296,
+   "start_s": 563.04
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/028.wav",
+   "source_sha256": "62a179be0113ab4b15229f3f2d47b0b5ac11d1afc8486b04ee1cf4dbb02673d6",
+   "speech_seconds": 17.86,
+   "chars_per_min": 259,
+   "start_s": 580.48
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/029.wav",
+   "source_sha256": "cf1a36dac0127b7f8cf16d14fc7eaaac153dd1bf44cdcdf77de0371b4f6b803c",
+   "speech_seconds": 18.68,
+   "chars_per_min": 260,
+   "start_s": 599.34
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/030.wav",
+   "source_sha256": "905ba5918b4e734dd9994411b7fc68c8727af366f18aa34c4cd24427675793d5",
+   "speech_seconds": 18.22,
+   "chars_per_min": 283,
+   "start_s": 619.02
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/031.wav",
+   "source_sha256": "43eea08b0ad2b076de614272ae2085547344e7dfb0bca6bc4bb3f296f919a018",
+   "speech_seconds": 20.5,
+   "chars_per_min": 269,
+   "start_s": 638.24
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/032.wav",
+   "source_sha256": "f097159d4a4926a44a20aba9d3c7d7ca6066babe149643e68e41cfdeaee3a714",
+   "speech_seconds": 18.58,
+   "chars_per_min": 262,
+   "start_s": 660.04
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/033.wav",
+   "source_sha256": "6123e832f3d641756ce40d1df2c9579e2466407efb53502f73f0eb593e8c218c",
+   "speech_seconds": 18.74,
+   "chars_per_min": 282,
+   "start_s": 679.62
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/034.wav",
+   "source_sha256": "f293afb8b451307e1bd91796ed43b038904e3f64bd255679018bdc74a4187a58",
+   "speech_seconds": 19.04,
+   "chars_per_min": 252,
+   "start_s": 699.36
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/035.wav",
+   "source_sha256": "698c53e5ae821caa74567d0e780bbc466d3afbc0217674b437061fea6740717b",
+   "speech_seconds": 21.84,
+   "chars_per_min": 264,
+   "start_s": 719.4
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/036.wav",
+   "source_sha256": "2dafa67854c2ca4fef6000961eb8eb812023d1ce824711a8b00e757a6ce26c88",
+   "speech_seconds": 22.4,
+   "chars_per_min": 249,
+   "start_s": 742.24
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/037.wav",
+   "source_sha256": "3030a6dad2bf843efaed77186d9f6dd45d77d7df3e7e09e97ef3813b2e992da5",
+   "speech_seconds": 19.18,
+   "chars_per_min": 294,
+   "start_s": 765.64
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/038.wav",
+   "source_sha256": "c8b9a40a8411edcd3c3e170afff12c3014c0cce1c89fd8082b6885d09ff03506",
+   "speech_seconds": 14.98,
+   "chars_per_min": 288,
+   "start_s": 785.82
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/039.wav",
+   "source_sha256": "261a34d67e5d0dab0ad04ee625f9b990f6655bc4ef3b14f174949b193db9144d",
+   "speech_seconds": 18.22,
+   "chars_per_min": 260,
+   "start_s": 801.8
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/040.wav",
+   "source_sha256": "db0fe81e93fed61fb8ef68ab7cdec33edfa5991b4f39ec6f345b11ab1f6dccd8",
+   "speech_seconds": 19.78,
+   "chars_per_min": 264,
+   "start_s": 821.02
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/041.wav",
+   "source_sha256": "d8bb0565497ca49c49df93d5d30e0bcfdbe1dfeb7c02d5314fdded48b46c6377",
+   "speech_seconds": 19.64,
+   "chars_per_min": 244,
+   "start_s": 841.8
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/042.wav",
+   "source_sha256": "83c1c93db881beca973c340733b4cb3793ff58047b14feddd1f9e8af6a69454c",
+   "speech_seconds": 20.92,
+   "chars_per_min": 250,
+   "start_s": 862.44
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/043.wav",
+   "source_sha256": "83efefe59b33f0116338cceccb30819d972105d9a73ed61eb10b954c3f0d98ce",
+   "speech_seconds": 20.6,
+   "chars_per_min": 253,
+   "start_s": 884.36
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/044.wav",
+   "source_sha256": "a3055f71c3cddb38019ac4c39c0a183d0b73ebb7fbb3815c6913f0840cab2c21",
+   "speech_seconds": 19.74,
+   "chars_per_min": 280,
+   "start_s": 905.96
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/045.wav",
+   "source_sha256": "37909949eeb35c39a5fc4fc2a551c084bb33384a4c0a05649e8dac8108be14a0",
+   "speech_seconds": 18.38,
+   "chars_per_min": 264,
+   "start_s": 926.7
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/046.wav",
+   "source_sha256": "0e498ba6481907117eea7b6cf0bec566fcec1e3364ef888c08d3c33e7dfe281b",
+   "speech_seconds": 18.42,
+   "chars_per_min": 270,
+   "start_s": 946.08
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/047.wav",
+   "source_sha256": "fab75fea15c9b2d7b3e4e29e562cca9de909253b457f4f98967d7f44d8873785",
+   "speech_seconds": 19.28,
+   "chars_per_min": 277,
+   "start_s": 965.5
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/048.wav",
+   "source_sha256": "9426883b3b0a5f9fa0702c50f6e4cb9f3187cb302b9008da047b620d96154b75",
+   "speech_seconds": 23.0,
+   "chars_per_min": 253,
+   "start_s": 985.88
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/049.wav",
+   "source_sha256": "b70e1f14e07736bf26598af12c4efa40abb34af0aff94aa68ae06e7ad30378ab",
+   "speech_seconds": 19.38,
+   "chars_per_min": 307,
+   "start_s": 1009.88
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/050.wav",
+   "source_sha256": "8cf1a9b4c6a1f41d6441d31870453bf2b65ec40458a575bfa7765e96e766751c",
+   "speech_seconds": 18.78,
+   "chars_per_min": 252,
+   "start_s": 1030.26
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/051.wav",
+   "source_sha256": "3712ed6f112a6c332b7509cf07c72dc8038a0035db7e4d8dcc5551379e3ae08f",
+   "speech_seconds": 19.82,
+   "chars_per_min": 260,
+   "start_s": 1050.04
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/052.wav",
+   "source_sha256": "233f903499fa35ff217668977069693ed393ef81e90d91aee5841e25527234bc",
+   "speech_seconds": 21.76,
+   "chars_per_min": 251,
+   "start_s": 1070.86
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/053.wav",
+   "source_sha256": "f378e4649e1d7047496532ce37ed87795c12e79cfd081b479597ecd3a2233e04",
+   "speech_seconds": 22.04,
+   "chars_per_min": 256,
+   "start_s": 1093.62
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/054.wav",
+   "source_sha256": "1bf9df1d21f22d7d1906fed1e7969714f8b31508f77742512a36526cd251d997",
+   "speech_seconds": 21.26,
+   "chars_per_min": 262,
+   "start_s": 1116.66
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/055.wav",
+   "source_sha256": "f992fe542eb53e63e62e615b24c04f043120ccbeaeb15c80cda00fdac0c53c49",
+   "speech_seconds": 20.36,
+   "chars_per_min": 271,
+   "start_s": 1139.82
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/056.wav",
+   "source_sha256": "385f8d660cd4f58e632bf508f124ea7aa0276fee21411ecaa67667eda96a53f1",
+   "speech_seconds": 23.3,
+   "chars_per_min": 255,
+   "start_s": 1161.28
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/057.wav",
+   "source_sha256": "0bec42a0084214bf9b9286e4d384e01ac33c2e77078af2d4e5b7cc3eeaccb259",
+   "speech_seconds": 22.22,
+   "chars_per_min": 240,
+   "start_s": 1185.58
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/058.wav",
+   "source_sha256": "171191012e447614b9113b19abeb35d5503834c99aad62aec84f5433736b504c",
+   "speech_seconds": 19.16,
+   "chars_per_min": 263,
+   "start_s": 1208.8
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/059.wav",
+   "source_sha256": "ea4149a436102d3a0436229f1f1374b6e742f8e5b1b87ba871b90104f8c78424",
+   "speech_seconds": 21.42,
+   "chars_per_min": 258,
+   "start_s": 1228.96
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/060.wav",
+   "source_sha256": "fa7e672f01e3f21f4b6dff201049ee6d277ce6442e6733d1de3b68a9b5e39c1b",
+   "speech_seconds": 19.36,
+   "chars_per_min": 267,
+   "start_s": 1251.38
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/061.wav",
+   "source_sha256": "9d178e6a54bb6054506e7a2caa1d1c7ee2e10025f87b5f8100ae6dc0ef226da3",
+   "speech_seconds": 19.94,
+   "chars_per_min": 259,
+   "start_s": 1271.74
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/062.wav",
+   "source_sha256": "ffdfa34ef5a72741d07fda264eded612b8988c729d47e150c1148b1b99bd5036",
+   "speech_seconds": 20.44,
+   "chars_per_min": 270,
+   "start_s": 1292.68
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/063.wav",
+   "source_sha256": "aa2f86c84fcf84419b348093ccadc81db7078275a28e294a6c81946bbc7fb482",
+   "speech_seconds": 20.4,
+   "chars_per_min": 279,
+   "start_s": 1314.12
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/064.wav",
+   "source_sha256": "099b7b0174bd206dd138ab3154987eed7a85460915b522ccc9ab9e3053da33ed",
+   "speech_seconds": 21.28,
+   "chars_per_min": 271,
+   "start_s": 1335.52
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/065.wav",
+   "source_sha256": "bc716bb88709cd46d45ce7360b3cce07ae0bdc80d87cf5a8be0afa26b39feec6",
+   "speech_seconds": 24.24,
+   "chars_per_min": 240,
+   "start_s": 1357.8
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/066.wav",
+   "source_sha256": "7248e8207d119971138f234993af61ffbe9b16a220282ec5013441bfa80585c8",
+   "speech_seconds": 21.0,
+   "chars_per_min": 243,
+   "start_s": 1383.04
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/067.wav",
+   "source_sha256": "327d3f0a2806c1471b6879fd8d434ebfe3ce460ac58785f80babbdc5a6620f4c",
+   "speech_seconds": 18.48,
+   "chars_per_min": 263,
+   "start_s": 1405.04
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/068.wav",
+   "source_sha256": "6d57000917dd6b39b70e7e9378aa05309df4d81bcc1eb7ba5a554ed4ff188c4a",
+   "speech_seconds": 19.58,
+   "chars_per_min": 276,
+   "start_s": 1424.52
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/069.wav",
+   "source_sha256": "157d7437d9040952399f7bb273f7f3bd1a82a29841f92ec142e599a94cbf5946",
+   "speech_seconds": 18.84,
+   "chars_per_min": 277,
+   "start_s": 1445.4
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/070.wav",
+   "source_sha256": "dbfd4e0ff5c4f70cb46fc7768ff218e8e657f3debfcf9da588309761cdc1b4eb",
+   "speech_seconds": 20.9,
+   "chars_per_min": 253,
+   "start_s": 1465.24
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/071.wav",
+   "source_sha256": "aee933fb10584ec4d5df836557a53f5e351d7b9af4a29953cb7b10c0299844b3",
+   "speech_seconds": 20.24,
+   "chars_per_min": 258,
+   "start_s": 1487.14
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/072.wav",
+   "source_sha256": "a20bbfb98b3d60e016712ee917c3b9b7991b15f9e8c87a37bd3f4ed218a14528",
+   "speech_seconds": 18.54,
+   "chars_per_min": 256,
+   "start_s": 1508.38
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/073.wav",
+   "source_sha256": "b191c0d15607a465a2597c38765c9d27f428269afd31671e22bfc73436652f52",
+   "speech_seconds": 22.9,
+   "chars_per_min": 252,
+   "start_s": 1527.92
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/074.wav",
+   "source_sha256": "80d19863794896d95f9c2e11934a45a27bfc9c1b685fea05d28b93fcfb932c2a",
+   "speech_seconds": 20.94,
+   "chars_per_min": 261,
+   "start_s": 1551.82
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/075.wav",
+   "source_sha256": "74442aa525a7b7a6761493b2c441ee31179451676fa6db029026bbc4f072738a",
+   "speech_seconds": 18.26,
+   "chars_per_min": 253,
+   "start_s": 1573.76
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/076.wav",
+   "source_sha256": "bb322fb9bbd0e26b8faf483dd77f3051064c19e092f2fd324ff9c03f0e704cf0",
+   "speech_seconds": 22.16,
+   "chars_per_min": 265,
+   "start_s": 1593.02
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/077.wav",
+   "source_sha256": "41e237ea501cdc15e266a64a6eb6450ee9a3d3dc12b8d840cf18be4ac14802fa",
+   "speech_seconds": 18.74,
+   "chars_per_min": 295,
+   "start_s": 1616.18
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/078.wav",
+   "source_sha256": "7e89f9d046485f47a51762bf51b2a121069a5d13ebb2ec758b0d81d2ebe5945c",
+   "speech_seconds": 19.74,
+   "chars_per_min": 252,
+   "start_s": 1635.92
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/079.wav",
+   "source_sha256": "9c44316b75dfee7d9b555bd6d685bf363db371c036494508fb4bd2e07eca9842",
+   "speech_seconds": 21.48,
+   "chars_per_min": 265,
+   "start_s": 1656.66
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/080.wav",
+   "source_sha256": "6cce89acc223ebf3e36ffcede53e5db9769aa5ecb16e6825dedec56a87ef6e00",
+   "speech_seconds": 19.78,
+   "chars_per_min": 276,
+   "start_s": 1679.14
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/081.wav",
+   "source_sha256": "59710703aaf84c2dff87230c64f54c53b75abb10ba50135b14f84c2526f742b5",
+   "speech_seconds": 19.72,
+   "chars_per_min": 268,
+   "start_s": 1699.92
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/082.wav",
+   "source_sha256": "594bbdb8fbdbd58a39b757d40d2f9c6789c61df6ec776c184bc52087fc4b27d2",
+   "speech_seconds": 19.18,
+   "chars_per_min": 269,
+   "start_s": 1720.74
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/083.wav",
+   "source_sha256": "ea7d9105cd30ccdd1c66ec4db321cb32af2ba7345cdc128e93d174eb5bffb298",
+   "speech_seconds": 21.4,
+   "chars_per_min": 244,
+   "start_s": 1741.02
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/084.wav",
+   "source_sha256": "27a6551f7fb5a29854bb7947b88084399eeb923e636a179357a23425bc7ddb73",
+   "speech_seconds": 18.04,
+   "chars_per_min": 306,
+   "start_s": 1763.42
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/085.wav",
+   "source_sha256": "acc61911860008651c82f7fc05431946e3621418fdebf2fd80c68f63b6438464",
+   "speech_seconds": 22.4,
+   "chars_per_min": 236,
+   "start_s": 1782.76
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/086.wav",
+   "source_sha256": "c083b8520845b88ce330a549cfe9ec65bf3692927a62ae23f5a4d3b5b634d6e9",
+   "speech_seconds": 21.46,
+   "chars_per_min": 260,
+   "start_s": 1806.16
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/087.wav",
+   "source_sha256": "46844397bfbbf85375ccea7b75db72696610d759673cc331b8c304ee080ee798",
+   "speech_seconds": 18.64,
+   "chars_per_min": 258,
+   "start_s": 1828.62
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/088.wav",
+   "source_sha256": "f74f465618153d1d48c3b20ad2d090f28f88abcf54ce8583202620dcf6e73883",
+   "speech_seconds": 18.74,
+   "chars_per_min": 272,
+   "start_s": 1848.36
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/089.wav",
+   "source_sha256": "d5b968a87de2a49d82285e00cc11783ef98ecfa10a68b50d682c0cb3349d06d1",
+   "speech_seconds": 19.72,
+   "chars_per_min": 280,
+   "start_s": 1868.4
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/090.wav",
+   "source_sha256": "47b5df48e7c873474b03322a95925795295eec1dda821c42a5b77ce74f3b0c2e",
+   "speech_seconds": 18.82,
+   "chars_per_min": 277,
+   "start_s": 1889.12
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/091.wav",
+   "source_sha256": "c157970f785cae06df3a6a1c6d668abd78446d80242b968e1774bdc45fe9af77",
+   "speech_seconds": 18.82,
+   "chars_per_min": 252,
+   "start_s": 1908.94
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/092.wav",
+   "source_sha256": "d29e3250f7b7468267d9e973e501da761845442215a098813e16959e9431778d",
+   "speech_seconds": 21.78,
+   "chars_per_min": 253,
+   "start_s": 1928.86
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/093.wav",
+   "source_sha256": "8f22a55f6eec8d6f73ac102c946c844d1b5498373618aa2e7ea0ae314e9bc73a",
+   "speech_seconds": 17.76,
+   "chars_per_min": 250,
+   "start_s": 1953.44
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/094.wav",
+   "source_sha256": "205c8d5888074307ff0c1de7a78a6b1bf574397fa140a73512b03959633be4f1",
+   "speech_seconds": 17.78,
+   "chars_per_min": 263,
+   "start_s": 1973.4
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/095.wav",
+   "source_sha256": "e55e3f7f8c420135e854996c93ff5cc4a5fdf27319248f9c2642f7cb3f12f8e8",
+   "speech_seconds": 18.86,
+   "chars_per_min": 261,
+   "start_s": 1993.38
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/096.wav",
+   "source_sha256": "3fb6136351d5b56b5fe13ca09d0f9a2a7f4f9b7ed682996200373010d93be884",
+   "speech_seconds": 19.04,
+   "chars_per_min": 249,
+   "start_s": 2015.99
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/097.wav",
+   "source_sha256": "4d7e3a3e82a61ccaa3567f34aa07d4120631540d5636dff80978166ad12c2497",
+   "speech_seconds": 17.74,
+   "chars_per_min": 257,
+   "start_s": 2038.78
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/098.wav",
+   "source_sha256": "0e8228d485365696bcaade1354fc7082275ff5261a174332c5f442cdc595ad23",
+   "speech_seconds": 18.46,
+   "chars_per_min": 247,
+   "start_s": 2060.27
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/099.wav",
+   "source_sha256": "91fd88269ce291073f4f2d20d80dc50612cbd8f0506505e7d82d9ca7dea1b73e",
+   "speech_seconds": 18.92,
+   "chars_per_min": 260,
+   "start_s": 2082.48
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/100.wav",
+   "source_sha256": "57059ea5a85853e1925cc4bc3947d4c3cc813035b252ad28c47a225812a4b5bb",
+   "speech_seconds": 19.42,
+   "chars_per_min": 235,
+   "start_s": 2105.15
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/101.wav",
+   "source_sha256": "3da22345a73917017d137354a9ffe0cf093a922bc5201d81beba79ef2605a42c",
+   "speech_seconds": 19.74,
+   "chars_per_min": 261,
+   "start_s": 2128.32
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/102.wav",
+   "source_sha256": "3bf412b0aa59657ebee1f687b3af6316848d41ce716bb131016331c65f48e46e",
+   "speech_seconds": 18.56,
+   "chars_per_min": 262,
+   "start_s": 2151.81
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/103.wav",
+   "source_sha256": "2fe9cacd7a87a3bf583a148c8c34fccc8223f2cd9d771eecc8ba41daa42470b8",
+   "speech_seconds": 18.22,
+   "chars_per_min": 270,
+   "start_s": 2174.12
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/104.wav",
+   "source_sha256": "f04b6a9c8791804bbf30106f86620a1f4f3ea5e970ee9cccf40375ce9ba3310c",
+   "speech_seconds": 19.88,
+   "chars_per_min": 238,
+   "start_s": 2196.09
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/105.wav",
+   "source_sha256": "ce60a985b356bcb6a754fa4cf300fb3a14c064f61fa5c797cd3a01807f826297",
+   "speech_seconds": 18.46,
+   "chars_per_min": 260,
+   "start_s": 2219.72
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/106.wav",
+   "source_sha256": "ee80f1aa38771eb74d5bbe16790d807bccba9f547becd6b366a844491ddcc9e6",
+   "speech_seconds": 18.2,
+   "chars_per_min": 257,
+   "start_s": 2241.93
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/107.wav",
+   "source_sha256": "9b68378ad136a7bd61f1cceda4815d5397062973c28b841775442e96ff185d1e",
+   "speech_seconds": 20.26,
+   "chars_per_min": 231,
+   "start_s": 2263.88
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/108.wav",
+   "source_sha256": "9864bcf48a953ebfcce219046a66f5c105ef66d99239a81d4b10f177fdff60fc",
+   "speech_seconds": 17.4,
+   "chars_per_min": 259,
+   "start_s": 2287.89
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/109.wav",
+   "source_sha256": "e06c42680891d8596a5cf29c65271697a629cff63b26030a9ec2480d5f24b488",
+   "speech_seconds": 17.16,
+   "chars_per_min": 269,
+   "start_s": 2309.04
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/110.wav",
+   "source_sha256": "064bf89e5b94dd0d27372619d6359519c11cd2043301768ca7ff9da12cfb9acb",
+   "speech_seconds": 19.42,
+   "chars_per_min": 244,
+   "start_s": 2329.95
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/111.wav",
+   "source_sha256": "a77975524a9ccae832e86ef208928aee55f87320a3be7a4a8e5841ed34746dba",
+   "speech_seconds": 18.26,
+   "chars_per_min": 253,
+   "start_s": 2353.12
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/112.wav",
+   "source_sha256": "197d151f6aa5630eaf70acaaa5bd72a47ff9236f7407e58d23fa1868e0ddd164",
+   "speech_seconds": 21.2,
+   "chars_per_min": 232,
+   "start_s": 2375.13
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/113.wav",
+   "source_sha256": "eb9bed8dd8f6bab40b3b1443a7826a5f7d9a64b683f25aaefd051af3af197bfb",
+   "speech_seconds": 16.88,
+   "chars_per_min": 281,
+   "start_s": 2400.08
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/114.wav",
+   "source_sha256": "1d42c3705cca9c4f419f27089988579d3dcec2f259ef9622469bb9361ffc870e",
+   "speech_seconds": 18.1,
+   "chars_per_min": 242,
+   "start_s": 2420.71
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/115.wav",
+   "source_sha256": "f0af572bdf770e16e32f5ee9d7b0f10d9415fd891b283a03347f414e81ce48d4",
+   "speech_seconds": 17.28,
+   "chars_per_min": 260,
+   "start_s": 2442.56
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/116.wav",
+   "source_sha256": "26d1cd82835610a507e327b89f235c13ca1d1a016db73e2abe75630ddebfac61",
+   "speech_seconds": 18.22,
+   "chars_per_min": 254,
+   "start_s": 2463.59
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/117.wav",
+   "source_sha256": "bc1c8ede4f1d2b204bb06dd1b1d891539f1f6def9956a9872cb414e9d1a2ded7",
+   "speech_seconds": 18.22,
+   "chars_per_min": 260,
+   "start_s": 2485.56
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/118.wav",
+   "source_sha256": "64e869f4fdb4feba0219e97ac367e9b54a01bfccf7a2329dd4e7eb8ab0dacadd",
+   "speech_seconds": 17.26,
+   "chars_per_min": 254,
+   "start_s": 2507.53
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/119.wav",
+   "source_sha256": "d3f8ad03557cd57034edde7f833503f6adfa7371cfb5286b6f33d72359cbd405",
+   "speech_seconds": 18.72,
+   "chars_per_min": 247,
+   "start_s": 2528.54
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/120.wav",
+   "source_sha256": "a4fbe9493ffad7295e9e6ed105e3ed1280ade885d25a9e096004c39cb7202cb3",
+   "speech_seconds": 19.34,
+   "chars_per_min": 245,
+   "start_s": 2551.01
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/121.wav",
+   "source_sha256": "9e72e4420bf21eca47e77228afb21e62498f23a04b65d5a60de3f6f8a182a444",
+   "speech_seconds": 18.0,
+   "chars_per_min": 250,
+   "start_s": 2574.1
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/122.wav",
+   "source_sha256": "4387c582af2b6dbaa0f14216f2f95e93bad46b5532d8fbff370b9b217f69130c",
+   "speech_seconds": 14.5,
+   "chars_per_min": 240,
+   "start_s": 2595.85
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/123.wav",
+   "source_sha256": "6117d0ce55227b9389caf339123104ea2ef0b6ff2dc4073dc90afa1f0fefd7cc",
+   "speech_seconds": 4.32,
+   "chars_per_min": 250,
+   "start_s": 2614.1
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/124.wav",
+   "source_sha256": "5e73e0e3c8868d1e0808e350cd69d7d2a443b2f44a50e2ffec26500ca0bdd037",
+   "speech_seconds": 19.32,
+   "chars_per_min": 248,
+   "start_s": 2622.17
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/125.wav",
+   "source_sha256": "e6d5f0c0d5c5e7e05ad86dc3577adb1cfc1a87d024e62aa836d551fe8fb36e3c",
+   "speech_seconds": 18.46,
+   "chars_per_min": 263,
+   "start_s": 2645.24
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/126.wav",
+   "source_sha256": "7fb8247c55778057eaa152f7182c4ac3bc41e07a85e1ac8671fc8da71082ca74",
+   "speech_seconds": 18.46,
+   "chars_per_min": 254,
+   "start_s": 2667.45
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/127.wav",
+   "source_sha256": "b28688c53111ef668711d79836c46e7791da1753b592194137a59e43142ceaf4",
+   "speech_seconds": 19.06,
+   "chars_per_min": 249,
+   "start_s": 2689.66
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/128.wav",
+   "source_sha256": "3a568716ba43c040db0ae75f5f0001f8a92413bce17b776f643f892adc5e593a",
+   "speech_seconds": 19.42,
+   "chars_per_min": 260,
+   "start_s": 2712.47
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/129.wav",
+   "source_sha256": "734da762d3782a5445910d8a2e0c8da633b8f66ff53e7d75416186f63c498ad5",
+   "speech_seconds": 18.42,
+   "chars_per_min": 241,
+   "start_s": 2735.64
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/batch50-health-60/御姐音/segments/130.wav",
+   "source_sha256": "f8a8e804ddec63415294c6d851d5b91f2ea1753bed399d6600b1f7d99c3ef1f8",
+   "speech_seconds": 0.68,
+   "chars_per_min": 176,
+   "start_s": 2757.81
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

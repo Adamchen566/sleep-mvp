@@ -1,0 +1,1397 @@
+{
+ "content_id": "batch50-folklore-60",
+ "voice": "御姐音",
+ "script_sha256": "c26adfe58c6e4f9221c286a0ce4b068605dff4d09a0518ebc31dc2fc6c36cf39",
+ "segments_total": 169,
+ "segments_missing": [],
+ "duration_seconds": 3033.0,
+ "duration_minutes": 50.55,
+ "speech_seconds": 2706.2,
+ "median_chars_per_min": 244,
+ "part_median_chars_per_min": {
+  "intro/hook": 260,
+  "body/curious": 267,
+  "body/narrate": 244,
+  "fade/tender": 250,
+  "fade/fade": 230,
+  "body/tense": 261,
+  "body/tender": 262,
+  "body/reveal": 256,
+  "intro/narrate": 256,
+  "body/chat": 256,
+  "intro/plain": 278
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -8.3,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 4.7,
+  "true_peak_dbtp": -10.7
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-folklore-60/御姐音/master/batch50-folklore-60-御姐音.wav",
+  "sha256": "607045d09a57e39b06ff207e304db4f1cd3fc33cf1109b871a1f5056de438bdf"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-folklore-60/御姐音/master/batch50-folklore-60-御姐音.mp3",
+  "sha256": "06abaa8b1dc872603f4e4e1f245390b6e8a52411ef58e20a15738302bab6053f",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/001.wav",
+   "source_sha256": "d9af1aaa992ea9e1a7575b9e49fd5f95bf2e88ddff5c0178bb817172f2b9ed4e",
+   "speech_seconds": 7.86,
+   "chars_per_min": 260,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/002.wav",
+   "source_sha256": "5c917bea4121a052b6e5b4cef6298c6f80cf6e2b1bef217acc73f495495eb496",
+   "speech_seconds": 19.64,
+   "chars_per_min": 278,
+   "start_s": 10.76
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/003.wav",
+   "source_sha256": "298b7af2977f0eeab3bfaf4c94e4587b750513deec74f1776b274e1cd258900f",
+   "speech_seconds": 16.0,
+   "chars_per_min": 262,
+   "start_s": 31.4
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/004.wav",
+   "source_sha256": "86e144649fb42b213c2f283e3a0ed400c40f1452500cf3ac7763557831d6ba13",
+   "speech_seconds": 18.96,
+   "chars_per_min": 256,
+   "start_s": 48.4
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/005.wav",
+   "source_sha256": "5fc9040f048300211eada5f7f4e466b05d2bb2c34070e200d923ff23e83c0660",
+   "speech_seconds": 11.38,
+   "chars_per_min": 243,
+   "start_s": 68.36
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/006.wav",
+   "source_sha256": "9937bc814dedd1d01d1aba96b4e016502339f1c92dd57f9c0073d2c7cbb2890d",
+   "speech_seconds": 5.0,
+   "chars_per_min": 252,
+   "start_s": 81.54
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/007.wav",
+   "source_sha256": "a49907d1f15271436e00324bf400e98b858f308041ea43b569bbc250619b974d",
+   "speech_seconds": 16.1,
+   "chars_per_min": 261,
+   "start_s": 87.54
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/008.wav",
+   "source_sha256": "fa3aa24d6b89bb71503ef0373e762137d17fc458e76a3487a7b0a8cc93f1c148",
+   "speech_seconds": 18.64,
+   "chars_per_min": 261,
+   "start_s": 104.64
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/009.wav",
+   "source_sha256": "7c326cad8eec923feae656206415469a47a53c8c8689ac22a2120eb36c11b75e",
+   "speech_seconds": 11.84,
+   "chars_per_min": 264,
+   "start_s": 124.58
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/010.wav",
+   "source_sha256": "b38c5131bea6c9bf6a5de57e38aefcf27cb679964c83baa2e5be6a66dcf4ef9f",
+   "speech_seconds": 17.72,
+   "chars_per_min": 244,
+   "start_s": 137.42
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/011.wav",
+   "source_sha256": "9f26184ecb06feff3facb0123a4172703486664fbf91d3718e2b5db7933f587a",
+   "speech_seconds": 14.44,
+   "chars_per_min": 270,
+   "start_s": 156.14
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/012.wav",
+   "source_sha256": "8a27dcabccb68f523e5430c68b168a93fb3c55e794d02750b59dc2a2573816b5",
+   "speech_seconds": 15.64,
+   "chars_per_min": 253,
+   "start_s": 171.58
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/013.wav",
+   "source_sha256": "e11c334719cf0915e3bbb77b6a626f5970128f1a0bbc4dddfed90d55dca09511",
+   "speech_seconds": 17.96,
+   "chars_per_min": 227,
+   "start_s": 188.22
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/014.wav",
+   "source_sha256": "6d40d6e672a0eebce11cf2f4e397a60a73c9125d714bfe50dc5bc0bc83508b2b",
+   "speech_seconds": 15.72,
+   "chars_per_min": 256,
+   "start_s": 207.18
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/015.wav",
+   "source_sha256": "635fe1fb08727437f98688d353258c115117fd000d5892de819f946d1cfca303",
+   "speech_seconds": 17.8,
+   "chars_per_min": 270,
+   "start_s": 223.9
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/016.wav",
+   "source_sha256": "541df3a331f84c302ecfdfe4590e5244ee78775886ce2a5f052c84463fd1fbe0",
+   "speech_seconds": 18.82,
+   "chars_per_min": 239,
+   "start_s": 242.8
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/017.wav",
+   "source_sha256": "454d570ea6141ce3e4196751912b28adc5704fdb2b72af399d767f00eda787e2",
+   "speech_seconds": 19.32,
+   "chars_per_min": 261,
+   "start_s": 262.62
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/018.wav",
+   "source_sha256": "783266b46cfc24cfb31034bfe0be5cf2fd43448fafcedf7ebacde6c33abcec8a",
+   "speech_seconds": 17.88,
+   "chars_per_min": 262,
+   "start_s": 282.94
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/019.wav",
+   "source_sha256": "3526d077c0ae5391e9130b702f6ef013e31b35e9b480e4667e3462ecb0c5c12d",
+   "speech_seconds": 17.62,
+   "chars_per_min": 259,
+   "start_s": 301.82
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/020.wav",
+   "source_sha256": "8bfcf9c61938bf4ed8a488ad74ca74bc2fc07d086f5a7a328ac595724d4dae44",
+   "speech_seconds": 20.36,
+   "chars_per_min": 253,
+   "start_s": 320.44
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/021.wav",
+   "source_sha256": "47891a18bc2ed1c68b521c9c4e378db0df69ca8482ea5d55fcee963fbe0ce922",
+   "speech_seconds": 15.76,
+   "chars_per_min": 266,
+   "start_s": 341.8
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/022.wav",
+   "source_sha256": "1cc438347c13e80eb6abfbff4e3534618afbc835eff002b5aeb15a11faf12458",
+   "speech_seconds": 18.84,
+   "chars_per_min": 248,
+   "start_s": 358.86
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/023.wav",
+   "source_sha256": "1c7d70e6d50a9cbc1c3befcc186f4e949cc5b3dd5dd42ca0693953f44844bf93",
+   "speech_seconds": 17.72,
+   "chars_per_min": 234,
+   "start_s": 378.7
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/024.wav",
+   "source_sha256": "ec967be7fa91d82eb8e0f69a8f396b7a59dead8d7d5dd2c71a48066922ae5398",
+   "speech_seconds": 18.92,
+   "chars_per_min": 241,
+   "start_s": 397.42
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/025.wav",
+   "source_sha256": "a5bb620377b72bb33ba4ed3267214e658e9eb8934dbd81cfae1a624de0f00320",
+   "speech_seconds": 17.68,
+   "chars_per_min": 248,
+   "start_s": 417.34
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/026.wav",
+   "source_sha256": "3b071879c01550d4e3a2efdd63ae1a99225036f666a070a10351ee95657c0526",
+   "speech_seconds": 20.7,
+   "chars_per_min": 255,
+   "start_s": 436.02
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/027.wav",
+   "source_sha256": "5739fd80d94cd95e9c2fb75b20497a85985314fe4aa4ff6def6afe4b226641a0",
+   "speech_seconds": 4.36,
+   "chars_per_min": 248,
+   "start_s": 457.72
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/028.wav",
+   "source_sha256": "766ae2afa2859cd43a6e7b3236bb4fff6bc1ae92c908837e8b9b67526ad135bb",
+   "speech_seconds": 15.5,
+   "chars_per_min": 267,
+   "start_s": 463.18
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/029.wav",
+   "source_sha256": "ee0288824e2461c588f95bad23b1ce5fc1189396ff2e9ed91515fb3bdc349d8f",
+   "speech_seconds": 19.32,
+   "chars_per_min": 236,
+   "start_s": 479.68
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/030.wav",
+   "source_sha256": "4d2cd807dd85019dc38824c43ff509e3bad7627b29e1414c76731c2b0c9705fa",
+   "speech_seconds": 16.36,
+   "chars_per_min": 246,
+   "start_s": 500.0
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/031.wav",
+   "source_sha256": "fe205be3d8cfacc01f4a3604a0e7a711dc83c6126d08246cbeab4101dc2b5175",
+   "speech_seconds": 17.48,
+   "chars_per_min": 261,
+   "start_s": 517.36
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/032.wav",
+   "source_sha256": "4f0eeeff32dc457a6020f8708f9e5e16dda898d87cfa673af8bfe3be2ff261cc",
+   "speech_seconds": 16.32,
+   "chars_per_min": 276,
+   "start_s": 536.14
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/033.wav",
+   "source_sha256": "ed8d9059732352786ef9ea400fe93305c77b376807c9cd47a6efda146f55c85a",
+   "speech_seconds": 17.18,
+   "chars_per_min": 244,
+   "start_s": 553.46
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/034.wav",
+   "source_sha256": "b20428fb1ef141595ff8aa6488241a950d5b686930867cb389f45c5b17df0f5c",
+   "speech_seconds": 19.5,
+   "chars_per_min": 234,
+   "start_s": 571.64
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/035.wav",
+   "source_sha256": "e2d7d3110a16a6aec53438f9c97e3951ee0e5d9a50622f0abf84d629e0660b0c",
+   "speech_seconds": 17.5,
+   "chars_per_min": 267,
+   "start_s": 592.14
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/036.wav",
+   "source_sha256": "91f3e45444efbc21db899e3c28fa717bd0e96e13da9b12ea298639c99b556299",
+   "speech_seconds": 21.06,
+   "chars_per_min": 234,
+   "start_s": 610.64
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/037.wav",
+   "source_sha256": "0f68396a079e7e80eaae3ca9deaf65e42a878bd2edbe280955adacb0a7a60d8f",
+   "speech_seconds": 18.58,
+   "chars_per_min": 249,
+   "start_s": 632.7
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/038.wav",
+   "source_sha256": "0937ae3f182dbdac1965e1b7db1d16094256f5ac805cbbab24390f065e2c7d35",
+   "speech_seconds": 6.18,
+   "chars_per_min": 223,
+   "start_s": 652.28
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/039.wav",
+   "source_sha256": "c3e74e0958a1be67cef092d5917443fcd35be705d154fb79890b4e7cb63c8ff4",
+   "speech_seconds": 17.26,
+   "chars_per_min": 264,
+   "start_s": 659.46
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/040.wav",
+   "source_sha256": "0e5eadc9c14118e1ec297d5e8340cbb0ef1ad33e8172c065bb16b197b988fbdd",
+   "speech_seconds": 20.8,
+   "chars_per_min": 257,
+   "start_s": 678.02
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/041.wav",
+   "source_sha256": "95a5b2b40dddfd62d955eb9d027aba663616e595dacd6950b3039138d1c2e0d0",
+   "speech_seconds": 17.5,
+   "chars_per_min": 254,
+   "start_s": 699.82
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/042.wav",
+   "source_sha256": "cdca86e59777048043393c77cf2b5a37e01ad005b66a8dc3d4cc29044ce3f8cc",
+   "speech_seconds": 19.04,
+   "chars_per_min": 239,
+   "start_s": 718.32
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/043.wav",
+   "source_sha256": "88b51bb314d0ede14a8691cf7ac8960f3583a86629b3ae580744b20bfe7d760d",
+   "speech_seconds": 18.52,
+   "chars_per_min": 249,
+   "start_s": 738.36
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/044.wav",
+   "source_sha256": "bce7e2698b1c251ac460bb840fbfcd1146b4efce30f6690b6e67235f4184dbc2",
+   "speech_seconds": 20.56,
+   "chars_per_min": 245,
+   "start_s": 758.18
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/045.wav",
+   "source_sha256": "dcc324f17ceeb38799f6ca54f2577a78c6d059478c9b87f2a00bfbfa7a303865",
+   "speech_seconds": 17.56,
+   "chars_per_min": 256,
+   "start_s": 779.74
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/046.wav",
+   "source_sha256": "9d7c9609fd002926e25b48ac5c1271f1735f35cd5b9fd43c8c4ffda02f80d882",
+   "speech_seconds": 18.26,
+   "chars_per_min": 237,
+   "start_s": 798.4
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/047.wav",
+   "source_sha256": "a70bac163575ac3e96437e8bb0229d7a9c68291640de1145916e4fffe655b1e9",
+   "speech_seconds": 17.54,
+   "chars_per_min": 243,
+   "start_s": 817.66
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/048.wav",
+   "source_sha256": "4033d449d3966fd7804ec03c74cf50f3845a6dd8624d799d1053e95c04647dcf",
+   "speech_seconds": 18.34,
+   "chars_per_min": 236,
+   "start_s": 836.2
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/049.wav",
+   "source_sha256": "735673c9287fe2cd08feef756a8a774a0dd4a3595d96cf428bc74e0a48533a3e",
+   "speech_seconds": 15.6,
+   "chars_per_min": 246,
+   "start_s": 855.54
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/050.wav",
+   "source_sha256": "8d6c9df714d645f61492f342680537ec3a51eea90cb5795c214cffc98ebea70d",
+   "speech_seconds": 16.12,
+   "chars_per_min": 257,
+   "start_s": 872.14
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/051.wav",
+   "source_sha256": "9c1b8f96302727d51201089cc51e4cbaeca64c0c290270dff5ecb164cfe73ef9",
+   "speech_seconds": 20.44,
+   "chars_per_min": 208,
+   "start_s": 889.56
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/052.wav",
+   "source_sha256": "66fd62919f9069009d55a8aa750e230ea679c4c6f6a03b160f5a516b6add2948",
+   "speech_seconds": 18.08,
+   "chars_per_min": 282,
+   "start_s": 911.0
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/053.wav",
+   "source_sha256": "d8d580d631bd86fb650c8cccde338131b8928a16c4e50c0c46e8160eccc00c73",
+   "speech_seconds": 5.44,
+   "chars_per_min": 243,
+   "start_s": 930.38
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/054.wav",
+   "source_sha256": "a821ed68827c6ce15754f6b3c3a0e67d49d693731e886441eaba6b6967768319",
+   "speech_seconds": 18.52,
+   "chars_per_min": 246,
+   "start_s": 936.92
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/055.wav",
+   "source_sha256": "077b92c1a2ea6122fdbf9a691c64cd7ab013cecb94e7f8a37a7d1ef3375e2da6",
+   "speech_seconds": 16.02,
+   "chars_per_min": 277,
+   "start_s": 956.44
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/056.wav",
+   "source_sha256": "d69c1d14669bcf998b5c3cb9d779a2ec8d204792b4bc53057af4338b8f3f0a17",
+   "speech_seconds": 15.46,
+   "chars_per_min": 256,
+   "start_s": 973.76
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/057.wav",
+   "source_sha256": "3bb0e873d355d0e7e13c50f1c91210859145f4d73cf851d917c55df81a788cad",
+   "speech_seconds": 18.82,
+   "chars_per_min": 249,
+   "start_s": 990.22
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/058.wav",
+   "source_sha256": "aa5c4dcd261cafa96839b9a2c256d554adfc54d02fcdbf3b58c24cfe0dc9cc22",
+   "speech_seconds": 21.8,
+   "chars_per_min": 253,
+   "start_s": 1010.04
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/059.wav",
+   "source_sha256": "68f1fca8cfa073c12e825ce2d7844b8f0a0a05f63b8b4ca92b317c441162afd3",
+   "speech_seconds": 19.4,
+   "chars_per_min": 244,
+   "start_s": 1032.84
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/060.wav",
+   "source_sha256": "8ff42d8fdff5034d4c151dbb2c4d2f8213e367674cb7c16e90fd0f5cb939f7de",
+   "speech_seconds": 18.68,
+   "chars_per_min": 270,
+   "start_s": 1053.24
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/061.wav",
+   "source_sha256": "5f05aa110f6728686aefaec1b350f5dbb2e4fcf685c3a4a26aedcab88e5434d4",
+   "speech_seconds": 18.72,
+   "chars_per_min": 247,
+   "start_s": 1073.22
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/062.wav",
+   "source_sha256": "f58260ace957d126cf2e7e5c0047282500756ff17b5a57eb8d83225aba3a4ceb",
+   "speech_seconds": 16.84,
+   "chars_per_min": 264,
+   "start_s": 1092.94
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/063.wav",
+   "source_sha256": "25d1826be22100840e1253b648bd3217f4a2cb70cd5307a2e29cf8c506dc44d1",
+   "speech_seconds": 19.82,
+   "chars_per_min": 242,
+   "start_s": 1110.78
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/064.wav",
+   "source_sha256": "5ea26c6c9d180d49d5e59896308455cfae94991be124744de4f037ce7410aae3",
+   "speech_seconds": 19.06,
+   "chars_per_min": 239,
+   "start_s": 1131.7
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/065.wav",
+   "source_sha256": "1e977830fb2f2f902c8b49ff5092d614dd21f5353f952e90240bf32a31d8c6c8",
+   "speech_seconds": 18.22,
+   "chars_per_min": 263,
+   "start_s": 1151.76
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/066.wav",
+   "source_sha256": "d20ce4a1188029a2cfdc97ee94c70be7f10e1c098986dcfeca0ffa7e9b0cf766",
+   "speech_seconds": 19.56,
+   "chars_per_min": 239,
+   "start_s": 1170.98
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/067.wav",
+   "source_sha256": "86b2a43e78f594da3d6b8c62082f64863d529d41806b6da03a45dd1b518af4c4",
+   "speech_seconds": 21.1,
+   "chars_per_min": 245,
+   "start_s": 1191.54
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/068.wav",
+   "source_sha256": "19541325920b92baaf1ad63908657cf13f09641651479444e1aa3caa55be99a2",
+   "speech_seconds": 20.28,
+   "chars_per_min": 246,
+   "start_s": 1213.64
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/069.wav",
+   "source_sha256": "0354782bdce960c6d4021eec1c45a68eb55e5e728d4a794c43e73014d1ae79c9",
+   "speech_seconds": 19.34,
+   "chars_per_min": 254,
+   "start_s": 1234.92
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/070.wav",
+   "source_sha256": "dd0ef4d89a906839bc0d039224a8b06212b9525d3d8c08537d02a256d395618a",
+   "speech_seconds": 16.76,
+   "chars_per_min": 272,
+   "start_s": 1255.26
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/071.wav",
+   "source_sha256": "ec7cc07816c398c2c3b3b6357eefb1c9ab4a9dd6402cd8de1733a2d56db175e4",
+   "speech_seconds": 19.2,
+   "chars_per_min": 244,
+   "start_s": 1273.32
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/072.wav",
+   "source_sha256": "4f8cd68d2d5c6a0eea884ea955c825a30817309c67ca5a806afba71feb4b490c",
+   "speech_seconds": 20.16,
+   "chars_per_min": 232,
+   "start_s": 1293.52
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/073.wav",
+   "source_sha256": "f14fc706e9becc61b8bb844353feccdd0b4ddce4b9bb07e4593d82e195633dc8",
+   "speech_seconds": 17.66,
+   "chars_per_min": 241,
+   "start_s": 1314.68
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/074.wav",
+   "source_sha256": "e30e02f553b59af0cb6ec950f971062f556085f43d09a2568880ec0faadf83e4",
+   "speech_seconds": 18.64,
+   "chars_per_min": 238,
+   "start_s": 1333.34
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/075.wav",
+   "source_sha256": "7459f89a6849629cb2664c6e91f7c4deba48fdec753f2e0f5a45641431a3bfd7",
+   "speech_seconds": 17.28,
+   "chars_per_min": 229,
+   "start_s": 1352.98
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/076.wav",
+   "source_sha256": "e4b931dc301c374eba348d9e6e3e2b6f9521bd5057c1de23cf7ec6d38132a7f8",
+   "speech_seconds": 18.94,
+   "chars_per_min": 272,
+   "start_s": 1371.26
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/077.wav",
+   "source_sha256": "249547a5568240c0654829373e9ca1c931112b6c15b651aaacc931b9cfb071fe",
+   "speech_seconds": 22.02,
+   "chars_per_min": 253,
+   "start_s": 1391.3
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/078.wav",
+   "source_sha256": "3c88b00fb24e0ee4179e18722fea1845b5e9ea9292fc63c70de75e4602d0eaa3",
+   "speech_seconds": 5.34,
+   "chars_per_min": 258,
+   "start_s": 1414.32
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/079.wav",
+   "source_sha256": "90f866b168d4c66b7030f1fd3e9dc2eca1e2037c1be19616f79cfebfb78b9c7d",
+   "speech_seconds": 17.3,
+   "chars_per_min": 253,
+   "start_s": 1420.66
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/080.wav",
+   "source_sha256": "e291de3fcf09d253812ca5f6450e5af69ae7a63c8d12d4e54065fa8ffd634d14",
+   "speech_seconds": 16.68,
+   "chars_per_min": 245,
+   "start_s": 1439.06
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/081.wav",
+   "source_sha256": "ceeee2d52c8a1424e234a6ab643fdcda000f9d784f2736e04da8023a85c0b064",
+   "speech_seconds": 22.3,
+   "chars_per_min": 226,
+   "start_s": 1456.74
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/082.wav",
+   "source_sha256": "d2604e0d199187773471e6fb78fb87e857df867772a67bcb88a807f7d6aeb904",
+   "speech_seconds": 18.22,
+   "chars_per_min": 231,
+   "start_s": 1480.04
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/083.wav",
+   "source_sha256": "651f7462db64b32887290d139e8c8ac92701766e6c0c55edb943313ca8b3e711",
+   "speech_seconds": 18.98,
+   "chars_per_min": 237,
+   "start_s": 1499.26
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/084.wav",
+   "source_sha256": "ed1ab49f07e2acdecc7e353a858d5090088206c067f2c04a941f553518194425",
+   "speech_seconds": 18.48,
+   "chars_per_min": 273,
+   "start_s": 1519.34
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/085.wav",
+   "source_sha256": "4b1a69d7c1582b763a61ae428b5cd5027681110d411d581442fab4656b26cb21",
+   "speech_seconds": 16.6,
+   "chars_per_min": 246,
+   "start_s": 1538.82
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/086.wav",
+   "source_sha256": "a180464caa94e212b1e81487174fd5c62898d43b023fdce732d8246882fa7fa8",
+   "speech_seconds": 18.18,
+   "chars_per_min": 244,
+   "start_s": 1556.42
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/087.wav",
+   "source_sha256": "7cb4e2c3c24621f948c38e0eafa6326100ff9b790ee4c7b8ad2b56c1842738bb",
+   "speech_seconds": 18.8,
+   "chars_per_min": 236,
+   "start_s": 1575.6
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/088.wav",
+   "source_sha256": "7311b6ad57add749295dbb36ec9e31790df724057c81651488879975856ad863",
+   "speech_seconds": 19.02,
+   "chars_per_min": 237,
+   "start_s": 1595.4
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/089.wav",
+   "source_sha256": "01bcd4e52417aa5bb1a81d47ca7b8c379df4873b9b91c3fd46f76a3c71392469",
+   "speech_seconds": 17.94,
+   "chars_per_min": 261,
+   "start_s": 1615.42
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/090.wav",
+   "source_sha256": "4a14c45a799bd26190b3de57bafd591ab10a85196ff62982c7443ce4166fbeac",
+   "speech_seconds": 18.68,
+   "chars_per_min": 241,
+   "start_s": 1634.46
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/091.wav",
+   "source_sha256": "87ed4762e90f5f836e7c00f1ae8ecba3996a104bef6277f1f4df0ea653c081f1",
+   "speech_seconds": 20.88,
+   "chars_per_min": 236,
+   "start_s": 1654.14
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/092.wav",
+   "source_sha256": "d065d77e515cdd3ad2f263332d7a7eef39d1198083c6b321ccb7762270c506ca",
+   "speech_seconds": 17.92,
+   "chars_per_min": 224,
+   "start_s": 1676.02
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/093.wav",
+   "source_sha256": "d1028891cf577182ff36f6bd77d6b06f13cd598150c3f39b34de928c0f6d7442",
+   "speech_seconds": 17.24,
+   "chars_per_min": 258,
+   "start_s": 1694.94
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/094.wav",
+   "source_sha256": "56e404ada32c0f351b0b6da0777de2e14d0a851e0cc0655cff33a7b9dacafdfc",
+   "speech_seconds": 19.22,
+   "chars_per_min": 247,
+   "start_s": 1713.18
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/095.wav",
+   "source_sha256": "415d68f63be73f4ae471f2ab371e9f67e2231c9d3f262074da374d8b9563bd44",
+   "speech_seconds": 16.66,
+   "chars_per_min": 248,
+   "start_s": 1733.4
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/096.wav",
+   "source_sha256": "31f67a113520a0c935350ebc61126a4bc5aa98c01286116a8eb22108bdf7c952",
+   "speech_seconds": 15.72,
+   "chars_per_min": 237,
+   "start_s": 1751.16
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/097.wav",
+   "source_sha256": "b02fe5ad85d365926922981586531332fcb221a412a831a361b238db9198bc12",
+   "speech_seconds": 17.26,
+   "chars_per_min": 236,
+   "start_s": 1767.88
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/098.wav",
+   "source_sha256": "b09fa25d435af4a747a5579a3ed7832ea5367cf7ccf7bb5537ad7b3238de6dbc",
+   "speech_seconds": 17.22,
+   "chars_per_min": 258,
+   "start_s": 1786.14
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/099.wav",
+   "source_sha256": "e2ac5e431e25638da5d54aafbd91d083b4ae1c9f8bb4145a25b3cde9b376a5fe",
+   "speech_seconds": 17.62,
+   "chars_per_min": 252,
+   "start_s": 1804.66
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/100.wav",
+   "source_sha256": "3142420fbdc50a6616b123f22073cf312151fc73ff50fa3c08893d25cd05d146",
+   "speech_seconds": 19.54,
+   "chars_per_min": 246,
+   "start_s": 1823.28
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/101.wav",
+   "source_sha256": "7b02dde8f8130ebcf2a5fa759b6df50a0560b6293a3c4ca4aca9902bdb406466",
+   "speech_seconds": 4.02,
+   "chars_per_min": 239,
+   "start_s": 1843.82
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/102.wav",
+   "source_sha256": "5b443606c15ce378dc3f24f3ba15cba0ffaae2f7ee2a211335815cf3267b7609",
+   "speech_seconds": 18.92,
+   "chars_per_min": 228,
+   "start_s": 1848.84
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/103.wav",
+   "source_sha256": "7bafaa6152702a51086917551855f7230474cab420495806cbefdcb97397c0f6",
+   "speech_seconds": 20.16,
+   "chars_per_min": 253,
+   "start_s": 1868.76
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/104.wav",
+   "source_sha256": "f1e387010c9db3bb6dfb7323eba9776af378d5f47da1edbacb9bcb229f1ab3c0",
+   "speech_seconds": 21.14,
+   "chars_per_min": 261,
+   "start_s": 1890.22
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/105.wav",
+   "source_sha256": "3a653b2dc466d53bcd9e8ef7dd4d5d159a70eb4a86429b5981a0a3da83b506ab",
+   "speech_seconds": 17.64,
+   "chars_per_min": 265,
+   "start_s": 1912.46
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/106.wav",
+   "source_sha256": "8dde3cf9f048d88136bf92edcf3e9ed15ed2ea3eb39a994a4fef643f392d772a",
+   "speech_seconds": 17.12,
+   "chars_per_min": 256,
+   "start_s": 1931.2
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/107.wav",
+   "source_sha256": "65fa54e07731966553436d72cf7fb80c409355400153a00a1b2722128ca7276e",
+   "speech_seconds": 18.4,
+   "chars_per_min": 238,
+   "start_s": 1949.32
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/108.wav",
+   "source_sha256": "6c0a843128c1a4ed43ce38cb6fd19339369fda974b87244c95513e987415b778",
+   "speech_seconds": 20.08,
+   "chars_per_min": 257,
+   "start_s": 1968.72
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/109.wav",
+   "source_sha256": "e67910a36035d399a13f5417765071aacc8ee53e189e7e816ed026763ed73503",
+   "speech_seconds": 19.34,
+   "chars_per_min": 223,
+   "start_s": 1989.9
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/110.wav",
+   "source_sha256": "11fb9301ec686c54e69ea9fa32c67c6a42f1f2406a00b0cb44546d991bb2ce50",
+   "speech_seconds": 20.1,
+   "chars_per_min": 233,
+   "start_s": 2010.24
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/111.wav",
+   "source_sha256": "627b21fd17bda9c9d471d041d0ebd40eccea6c07be416958f6f32c3273616d40",
+   "speech_seconds": 18.08,
+   "chars_per_min": 236,
+   "start_s": 2031.34
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/112.wav",
+   "source_sha256": "fa5fa239b2562397a4494f58b6f20f4b03fb6e0602f5633efd659193f06b973a",
+   "speech_seconds": 19.92,
+   "chars_per_min": 268,
+   "start_s": 2050.42
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/113.wav",
+   "source_sha256": "fd9493e2611a7f85fba2bf21b269b054dafa005876114745093ea92ad5ebdf79",
+   "speech_seconds": 15.26,
+   "chars_per_min": 260,
+   "start_s": 2071.34
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/114.wav",
+   "source_sha256": "b061b36cf6f8a9cbb4f3bf36f4688a95bd93b7a29728ff14cbb9e57db0de2515",
+   "speech_seconds": 14.08,
+   "chars_per_min": 247,
+   "start_s": 2087.6
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/115.wav",
+   "source_sha256": "12e836b4ae19d3a1a341d67ce407f457f4fdc32d16f78e22a8c4277c61b52813",
+   "speech_seconds": 11.5,
+   "chars_per_min": 245,
+   "start_s": 2104.48
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/116.wav",
+   "source_sha256": "2da2106d8fe463cdd0cb3972425bb0fe64e73a8bcf69237d5f22c0baeda28136",
+   "speech_seconds": 11.34,
+   "chars_per_min": 254,
+   "start_s": 2118.18
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/117.wav",
+   "source_sha256": "9e00fb9392c6a2532654a5933dacc49298df749eacf278ce170e17b92f176e99",
+   "speech_seconds": 14.2,
+   "chars_per_min": 245,
+   "start_s": 2131.72
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/118.wav",
+   "source_sha256": "6f8aaedc582391628ea97e2034af9d10449a319d4a640f2bf89b6d73288532e8",
+   "speech_seconds": 12.12,
+   "chars_per_min": 223,
+   "start_s": 2149.67
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/119.wav",
+   "source_sha256": "25edf7c257585dc1664497db0dce4855b85fa873880324766123b623dc9172a5",
+   "speech_seconds": 13.38,
+   "chars_per_min": 242,
+   "start_s": 2165.54
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/120.wav",
+   "source_sha256": "72e3a4211961c9105927511fc473b12722f12d3d96d3fd69167ea073d8338c87",
+   "speech_seconds": 12.92,
+   "chars_per_min": 223,
+   "start_s": 2182.67
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/121.wav",
+   "source_sha256": "234aedc486b11c683e27acf1f5b4ddee54787f134ac316427b805cff0ace74e8",
+   "speech_seconds": 14.9,
+   "chars_per_min": 242,
+   "start_s": 2199.34
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/122.wav",
+   "source_sha256": "7cd873bab2c75a6bb8d54f75c9b693adc7bad25e08841640829f9ee8427ec7db",
+   "speech_seconds": 13.52,
+   "chars_per_min": 204,
+   "start_s": 2217.99
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/123.wav",
+   "source_sha256": "4f73cd30fee41af6a0485bf3988f27c2ec642e07e2c65dbf8aa5b452a15c7f43",
+   "speech_seconds": 12.26,
+   "chars_per_min": 220,
+   "start_s": 2235.26
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/124.wav",
+   "source_sha256": "c58a640959f8625f94cdd4d9398a82ff451c274746a880011ff974a83da79273",
+   "speech_seconds": 13.28,
+   "chars_per_min": 248,
+   "start_s": 2251.27
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/125.wav",
+   "source_sha256": "a3a10895d9567844d7386eea97d764c94938b249b0cf88010b70b22284da0669",
+   "speech_seconds": 12.06,
+   "chars_per_min": 229,
+   "start_s": 2268.3
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/126.wav",
+   "source_sha256": "b7d11d483198523c387df325aa1f17ac1c85f0da8b7d45661eb35003b5833b0e",
+   "speech_seconds": 12.92,
+   "chars_per_min": 237,
+   "start_s": 2284.11
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/127.wav",
+   "source_sha256": "f594b0b93a0e3b3d7f783d45ce5ea53f3376c5659971705c7d47570cd575c95d",
+   "speech_seconds": 13.52,
+   "chars_per_min": 235,
+   "start_s": 2300.78
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/128.wav",
+   "source_sha256": "357e021ac0513c008114d5dc2ccf0f55bcc588a543841a8a31a039d7b7ed9862",
+   "speech_seconds": 13.54,
+   "chars_per_min": 222,
+   "start_s": 2318.05
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/129.wav",
+   "source_sha256": "2ce97ad34258d2a8e5ef759f5ca5a8d140366cf8a831013b0e517752a9592ecb",
+   "speech_seconds": 13.04,
+   "chars_per_min": 235,
+   "start_s": 2335.34
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/130.wav",
+   "source_sha256": "86147c158d0658082af16947c0d365cbf9b4e3966270ef4ed0a2e8bbe6a9366b",
+   "speech_seconds": 13.0,
+   "chars_per_min": 208,
+   "start_s": 2352.13
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/131.wav",
+   "source_sha256": "7bfd11d92ee3c6473596fa3390bc606917383ce7a5ac088622b9e31e491d18e3",
+   "speech_seconds": 13.78,
+   "chars_per_min": 231,
+   "start_s": 2368.88
+  },
+  {
+   "id": "132",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/132.wav",
+   "source_sha256": "fe21a4934111689cce8ab020a7dab6be279af1c57a34c140d68af53702f22398",
+   "speech_seconds": 12.14,
+   "chars_per_min": 252,
+   "start_s": 2386.41
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/133.wav",
+   "source_sha256": "c10c8c69c76543b05c4cef74d65d40118f426d749d4ba9dba1862a22a232c4e9",
+   "speech_seconds": 13.96,
+   "chars_per_min": 228,
+   "start_s": 2402.3
+  },
+  {
+   "id": "134",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/134.wav",
+   "source_sha256": "8e877b4c51f9180f4319fbfbcf4ba71fe50e7023511a06149177606e43799cc7",
+   "speech_seconds": 13.36,
+   "chars_per_min": 220,
+   "start_s": 2420.01
+  },
+  {
+   "id": "135",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/135.wav",
+   "source_sha256": "12f41a88b4cd03402d817f95bc64177a3da6f7a0a852f740201c1b80dd7ee9b1",
+   "speech_seconds": 12.1,
+   "chars_per_min": 203,
+   "start_s": 2437.12
+  },
+  {
+   "id": "136",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/136.wav",
+   "source_sha256": "170348d6b0c4288ca0b515631afdfe3d7a06d2f830b9ecec6b63d812822d5d85",
+   "speech_seconds": 13.46,
+   "chars_per_min": 218,
+   "start_s": 2452.97
+  },
+  {
+   "id": "137",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/137.wav",
+   "source_sha256": "850055d3f1636ef873d283c6e2d9e2f88761068ef524767483c468ecd6ce129a",
+   "speech_seconds": 14.7,
+   "chars_per_min": 245,
+   "start_s": 2470.18
+  },
+  {
+   "id": "138",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/138.wav",
+   "source_sha256": "203c758fed96bb7e1c3a613be751ee5e2ca67de2d0f739a5feec18c4d65b38e7",
+   "speech_seconds": 12.76,
+   "chars_per_min": 226,
+   "start_s": 2488.63
+  },
+  {
+   "id": "139",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/139.wav",
+   "source_sha256": "ac9a154e60a1a641005f6ca72730eeb92bb17c98253f37c96cfb9b113350ab60",
+   "speech_seconds": 12.42,
+   "chars_per_min": 237,
+   "start_s": 2505.14
+  },
+  {
+   "id": "140",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/140.wav",
+   "source_sha256": "9fb32ddcdcaebc21152558677d4b82e8e7f403aa709d9b9147da6e2178d9eb4f",
+   "speech_seconds": 12.94,
+   "chars_per_min": 218,
+   "start_s": 2521.31
+  },
+  {
+   "id": "141",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/141.wav",
+   "source_sha256": "1f02c7e1f2f39b9fd2001eb7592d3c4754ffa29b6266b1f661ffe51f96163524",
+   "speech_seconds": 14.5,
+   "chars_per_min": 244,
+   "start_s": 2538.0
+  },
+  {
+   "id": "142",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/142.wav",
+   "source_sha256": "ffcdfe0db084ef13122da4a5b2150323ff7319fc575433386996278fa311041b",
+   "speech_seconds": 13.46,
+   "chars_per_min": 232,
+   "start_s": 2556.25
+  },
+  {
+   "id": "143",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/143.wav",
+   "source_sha256": "c58dbcac6ca08d35fbd6c9cfc6c6074c69df5c618b71ffa8b96ba1620605d9bc",
+   "speech_seconds": 13.56,
+   "chars_per_min": 212,
+   "start_s": 2573.46
+  },
+  {
+   "id": "144",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/144.wav",
+   "source_sha256": "6e975ea6bb4c8c427282f68c7581c49b180bb9e844cda424350ee62299783241",
+   "speech_seconds": 13.24,
+   "chars_per_min": 254,
+   "start_s": 2590.77
+  },
+  {
+   "id": "145",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/145.wav",
+   "source_sha256": "10c51fc3e227844e0a2502eb981ff3a459cbcbdef943ceb144a40a1f18030c7d",
+   "speech_seconds": 12.5,
+   "chars_per_min": 221,
+   "start_s": 2607.76
+  },
+  {
+   "id": "146",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/146.wav",
+   "source_sha256": "cb7fd29bbccdff614b212c20f2520cf2798d3efab18b677a6349965b928b8b8f",
+   "speech_seconds": 13.4,
+   "chars_per_min": 233,
+   "start_s": 2624.01
+  },
+  {
+   "id": "147",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/147.wav",
+   "source_sha256": "c579f56b2c7c5f2975f351d74360b5735f3df0024a64d744a863e05a35f5183b",
+   "speech_seconds": 13.02,
+   "chars_per_min": 226,
+   "start_s": 2641.16
+  },
+  {
+   "id": "148",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/148.wav",
+   "source_sha256": "60ff3884d0153ec97b6f2f84fc6159856d7477c11ddae9a345924d790ab87132",
+   "speech_seconds": 12.46,
+   "chars_per_min": 236,
+   "start_s": 2657.93
+  },
+  {
+   "id": "149",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/149.wav",
+   "source_sha256": "4bbb15c4f0fdf1f54be8d7198fa9bb71049d7794b34d3fdcf9abaf6c8717f525",
+   "speech_seconds": 16.66,
+   "chars_per_min": 230,
+   "start_s": 2674.14
+  },
+  {
+   "id": "150",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/150.wav",
+   "source_sha256": "3ff2ae98fda3680f9628e09c16a40c19d07feae6238d8dfa3f8a55b5918eb10a",
+   "speech_seconds": 13.92,
+   "chars_per_min": 246,
+   "start_s": 2694.55
+  },
+  {
+   "id": "151",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/151.wav",
+   "source_sha256": "a242a7ee14bf206ba3d39dadda04fe64f2b326766d21e68e1482711efcbd7589",
+   "speech_seconds": 13.18,
+   "chars_per_min": 214,
+   "start_s": 2712.22
+  },
+  {
+   "id": "152",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/152.wav",
+   "source_sha256": "04ab957dd4e32a1136b5c9aeb2cb644dfe9dd4d319c7f6d10f81c044ed49e78f",
+   "speech_seconds": 12.52,
+   "chars_per_min": 244,
+   "start_s": 2729.15
+  },
+  {
+   "id": "153",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/153.wav",
+   "source_sha256": "192369f73d56826464e7a941d3150fa273b21b08d767b6e4a20e25d2b1d89531",
+   "speech_seconds": 12.38,
+   "chars_per_min": 242,
+   "start_s": 2745.42
+  },
+  {
+   "id": "154",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/154.wav",
+   "source_sha256": "e190ebf4784c5b148cc8a6d13571bc8d8ee4003de5ba02f5f1eb1f76c718fe0d",
+   "speech_seconds": 14.44,
+   "chars_per_min": 241,
+   "start_s": 2761.55
+  },
+  {
+   "id": "155",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/155.wav",
+   "source_sha256": "99fef9cb3f4070d751d0e9fa2e90ce70bb72f243e462f799339202549b0de708",
+   "speech_seconds": 13.9,
+   "chars_per_min": 229,
+   "start_s": 2779.74
+  },
+  {
+   "id": "156",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/156.wav",
+   "source_sha256": "dc413d8b69c7eb80c40c66d6fb1aec5751f2b22936c7ece42c1933187302c138",
+   "speech_seconds": 14.14,
+   "chars_per_min": 216,
+   "start_s": 2797.39
+  },
+  {
+   "id": "157",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/157.wav",
+   "source_sha256": "40bb52964682b69cb18940c6c1a2da846b4a6f2e976da3d51a1c6339d0921a48",
+   "speech_seconds": 12.48,
+   "chars_per_min": 236,
+   "start_s": 2815.28
+  },
+  {
+   "id": "158",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/158.wav",
+   "source_sha256": "92f1b7e304c97ec0d4b4fc1144ff79e1685d391c0421dd5a8098303b68217216",
+   "speech_seconds": 12.42,
+   "chars_per_min": 232,
+   "start_s": 2831.51
+  },
+  {
+   "id": "159",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/159.wav",
+   "source_sha256": "33a735bd91a39c7dc931f3cdac9a72a1441c712b0e400154db886e646f4ffbd9",
+   "speech_seconds": 14.68,
+   "chars_per_min": 221,
+   "start_s": 2847.68
+  },
+  {
+   "id": "160",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/160.wav",
+   "source_sha256": "f4defee8ea6f0c9869f7c290db17d8f4bd36aec4205af72abb7f269d142a1464",
+   "speech_seconds": 14.3,
+   "chars_per_min": 227,
+   "start_s": 2866.11
+  },
+  {
+   "id": "161",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/161.wav",
+   "source_sha256": "c9089b640e8ba5e3a3fa8e2bf68f868cc68e7b87d3383ff72ab33110c2e38535",
+   "speech_seconds": 13.48,
+   "chars_per_min": 227,
+   "start_s": 2884.16
+  },
+  {
+   "id": "162",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/162.wav",
+   "source_sha256": "a40efa9ed46386297ddd4549be8a9b578512d7548d3afce06f048fc6a236d0c0",
+   "speech_seconds": 14.1,
+   "chars_per_min": 230,
+   "start_s": 2901.39
+  },
+  {
+   "id": "163",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/163.wav",
+   "source_sha256": "1d6f15c173f1ab58c792f02efdf781d2b4e6e6267b9e51b45f8c94504fe4dad6",
+   "speech_seconds": 13.56,
+   "chars_per_min": 230,
+   "start_s": 2919.24
+  },
+  {
+   "id": "164",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/164.wav",
+   "source_sha256": "049c6370f2fb7de96aa476ad484a034180ec8bdbf1150f07f15abc177d24a25c",
+   "speech_seconds": 16.26,
+   "chars_per_min": 225,
+   "start_s": 2936.55
+  },
+  {
+   "id": "165",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/165.wav",
+   "source_sha256": "b7fcd7f00c92c6fc17857c52a830c61999960f31161be657024e526f1a844344",
+   "speech_seconds": 13.22,
+   "chars_per_min": 259,
+   "start_s": 2956.56
+  },
+  {
+   "id": "166",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/166.wav",
+   "source_sha256": "889b8e946261dfde70dc28ff3f209dedef7e2cd6ce495dc76544d50a61d31c41",
+   "speech_seconds": 14.8,
+   "chars_per_min": 243,
+   "start_s": 2973.53
+  },
+  {
+   "id": "167",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/167.wav",
+   "source_sha256": "876775eb4691f3b232efc8c90f47f6ceebda2703d738e0bd5aea199f2342dfe6",
+   "speech_seconds": 14.2,
+   "chars_per_min": 228,
+   "start_s": 2992.08
+  },
+  {
+   "id": "168",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/168.wav",
+   "source_sha256": "30eb20f1c68862746ae77dfc475aa31db3237ade1a8f4adbf1fd0d59fea28d47",
+   "speech_seconds": 14.68,
+   "chars_per_min": 221,
+   "start_s": 3010.03
+  },
+  {
+   "id": "169",
+   "file": "lectures/audio/batch50-folklore-60/御姐音/segments/169.wav",
+   "source_sha256": "8c0b874b7915f5b15ac380636cad05221d1e72a9d8347424406198e9c809bffa",
+   "speech_seconds": 0.58,
+   "chars_per_min": 207,
+   "start_s": 3028.46
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

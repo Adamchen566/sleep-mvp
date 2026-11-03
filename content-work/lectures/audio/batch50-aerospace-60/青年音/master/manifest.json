@@ -1,0 +1,1107 @@
+{
+ "content_id": "batch50-aerospace-60",
+ "voice": "青年音",
+ "script_sha256": "b5799306a00f4373e0ad339eff884e406ad25e7693cc70f4a7f66e894f12dffe",
+ "segments_total": 133,
+ "segments_missing": [],
+ "duration_seconds": 2611.5,
+ "duration_minutes": 43.52,
+ "speech_seconds": 2384.1,
+ "median_chars_per_min": 278,
+ "part_median_chars_per_min": {
+  "intro/hook": 290,
+  "body/tender": 273,
+  "intro/narrate": 276,
+  "fade/fade": 262,
+  "body/narrate": 282,
+  "intro/plain": 283,
+  "body/curious": 294,
+  "fade/tender": 270,
+  "body/reveal": 270
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -5.5,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 3.6,
+  "true_peak_dbtp": -7.3
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-aerospace-60/青年音/master/batch50-aerospace-60-青年音.wav",
+  "sha256": "1642ff2ad8125247bf09279e876d16c142f376305882f0cbfafe50cebd841b00"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-aerospace-60/青年音/master/batch50-aerospace-60-青年音.mp3",
+  "sha256": "081e6e73050d8bbf2d7489ba8352f013da1021c34abee7bd9dfcd020eb25b931",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/001.wav",
+   "source_sha256": "fb90dddffc8c6063b71f5cde642bd68dae46341dec11b653880543580ac62176",
+   "speech_seconds": 5.8,
+   "chars_per_min": 290,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/002.wav",
+   "source_sha256": "97909b2a7bab552ed2e8a1f1b8d3e95b2b374c1ac38c79de0e744a6e91e432b4",
+   "speech_seconds": 21.2,
+   "chars_per_min": 283,
+   "start_s": 8.7
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/003.wav",
+   "source_sha256": "8f9eed24ee71c025b3bb796c8fed3235380eefeb2eb13c939fef0e45ca16b732",
+   "speech_seconds": 17.04,
+   "chars_per_min": 278,
+   "start_s": 30.9
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/004.wav",
+   "source_sha256": "94e918c1d7a14cc9da41281defd1a0721ad9065e5f9fffa19074ce9caa0735df",
+   "speech_seconds": 20.72,
+   "chars_per_min": 275,
+   "start_s": 48.94
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/005.wav",
+   "source_sha256": "62cb925cfc02ae32e3779366f3c4012756ced23808313b8596e1c27220f77659",
+   "speech_seconds": 3.68,
+   "chars_per_min": 277,
+   "start_s": 71.46
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/006.wav",
+   "source_sha256": "190b549447772e8332b6483b09701da76eaa10c54de0a1fed93b293855bd58dc",
+   "speech_seconds": 22.5,
+   "chars_per_min": 275,
+   "start_s": 76.14
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/007.wav",
+   "source_sha256": "5e3771b1273021e4f93ca736f24d4df60e2acb2a96cb5ce9fbb79c4f04241e04",
+   "speech_seconds": 19.44,
+   "chars_per_min": 269,
+   "start_s": 99.64
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/008.wav",
+   "source_sha256": "699a2457ce1b5d5904843f0218b653307c8df9d37b7367954cafdab4e395a7f7",
+   "speech_seconds": 21.36,
+   "chars_per_min": 284,
+   "start_s": 120.18
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/009.wav",
+   "source_sha256": "696607f1bd0a64466f5079120a13bd7ffa7afadd8ebed8e7b4b32172fc9b0fbf",
+   "speech_seconds": 21.62,
+   "chars_per_min": 286,
+   "start_s": 142.54
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/010.wav",
+   "source_sha256": "77a9a221d5d03ad96b0bd8847e79680511b3589bc476b78dcdc6f0e97039f91c",
+   "speech_seconds": 21.42,
+   "chars_per_min": 272,
+   "start_s": 165.16
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/011.wav",
+   "source_sha256": "a9aad96a6ee97d8d39883995a710382e3d94e0cd47f3904a0366a0f3f4a899b3",
+   "speech_seconds": 21.52,
+   "chars_per_min": 290,
+   "start_s": 187.88
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/012.wav",
+   "source_sha256": "caeec699ef63b6949300c8691194d607fd62428b3736bec1dbb3e073d2ca3d65",
+   "speech_seconds": 18.58,
+   "chars_per_min": 297,
+   "start_s": 210.5
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/013.wav",
+   "source_sha256": "6af684b721908ca79aa4d3ee92cef324fc1a74f33e7ae7c80e242c306188a45b",
+   "speech_seconds": 19.38,
+   "chars_per_min": 316,
+   "start_s": 230.08
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/014.wav",
+   "source_sha256": "2b0c98c05243bf8b6df360b54ea2c92d6da489bab3a3ab25da00c45ea2c10e1f",
+   "speech_seconds": 20.0,
+   "chars_per_min": 282,
+   "start_s": 250.46
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/015.wav",
+   "source_sha256": "e5b576ee16c4c9f131c9969876ef326cb2c3ff7e6c1b9e7562611f056840ebeb",
+   "speech_seconds": 19.84,
+   "chars_per_min": 278,
+   "start_s": 271.46
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/016.wav",
+   "source_sha256": "734e52891558a093117ba1cad87c5eb79c378e3fcd8ea560b1338ae6fbec1150",
+   "speech_seconds": 21.76,
+   "chars_per_min": 270,
+   "start_s": 292.3
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/017.wav",
+   "source_sha256": "81ee09101d33467831e2fa80973b7b45b87655b7f12159e02546ec14acf94367",
+   "speech_seconds": 18.2,
+   "chars_per_min": 300,
+   "start_s": 315.16
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/018.wav",
+   "source_sha256": "d5a369e7265738c9e2ccc6fa09f7c1e614a98d0f4be46a9453a5bebcccb081e8",
+   "speech_seconds": 7.44,
+   "chars_per_min": 266,
+   "start_s": 334.06
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/019.wav",
+   "source_sha256": "21513e387672c086671a898afc92c7c88f4c89d64bed3ec7c23e15e0fd854c79",
+   "speech_seconds": 16.1,
+   "chars_per_min": 298,
+   "start_s": 342.5
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/020.wav",
+   "source_sha256": "f633d518ac2ba9e267e58c998d0640cda7f803fc816aec6de39f1abdc50541b9",
+   "speech_seconds": 9.1,
+   "chars_per_min": 277,
+   "start_s": 359.3
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/021.wav",
+   "source_sha256": "e232437ed83ba434c2e5ab925161856ae79f388444966b5e0125a4a8aef5a159",
+   "speech_seconds": 19.2,
+   "chars_per_min": 312,
+   "start_s": 369.4
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/022.wav",
+   "source_sha256": "3fef622117e5a4bdadb2ffc67f70f6cc254c40981c92f0a96f8ed30bf2fba228",
+   "speech_seconds": 19.5,
+   "chars_per_min": 289,
+   "start_s": 389.6
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/023.wav",
+   "source_sha256": "79f6ae10a60741a6e862869992f79c89e93e9ae75197dce5c6ea55a30ff133c6",
+   "speech_seconds": 21.44,
+   "chars_per_min": 271,
+   "start_s": 410.1
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/024.wav",
+   "source_sha256": "bf4538248886d90b6ba9de5fec8deb1ed8fc74e287a61d3291d188d17eed8648",
+   "speech_seconds": 4.06,
+   "chars_per_min": 251,
+   "start_s": 432.54
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/025.wav",
+   "source_sha256": "04e37786142cc8b4bc2ff760b521f96c71a5f4e3e24ac768d78a9308d817db24",
+   "speech_seconds": 20.92,
+   "chars_per_min": 261,
+   "start_s": 437.6
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/026.wav",
+   "source_sha256": "9c859bf174919555db53e2f8f23022ae80d8aae6f607cd88d6c4f1ff0fb8e352",
+   "speech_seconds": 20.66,
+   "chars_per_min": 290,
+   "start_s": 459.52
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/027.wav",
+   "source_sha256": "dbf1311150fb24fbe28a540fdd2bb00bf06836312e575d6363687073b539ee2b",
+   "speech_seconds": 21.12,
+   "chars_per_min": 270,
+   "start_s": 481.18
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/028.wav",
+   "source_sha256": "18a82829e0dfa598d4678c74e14651790d8c011d5367731345742194dae9bcde",
+   "speech_seconds": 22.02,
+   "chars_per_min": 267,
+   "start_s": 503.3
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/029.wav",
+   "source_sha256": "8f5901602f359e9524b27efe1751e30215cebc40147d13588bf071c71863e0e4",
+   "speech_seconds": 20.46,
+   "chars_per_min": 282,
+   "start_s": 526.32
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/030.wav",
+   "source_sha256": "9d07508c3983c20b7658341df4752b2031fbd2f5d087390ffb0ff794abc5b28f",
+   "speech_seconds": 18.5,
+   "chars_per_min": 285,
+   "start_s": 547.78
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/031.wav",
+   "source_sha256": "8ab34fe2ef9dba32234a7ddb444583de2531fc4244d07cc9fe25bb58e2419782",
+   "speech_seconds": 21.2,
+   "chars_per_min": 283,
+   "start_s": 567.28
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/032.wav",
+   "source_sha256": "1f745f1880adedeade01fbb5c56581c0d7edea5a12b173b19c7267b2b2514c23",
+   "speech_seconds": 19.2,
+   "chars_per_min": 281,
+   "start_s": 589.48
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/033.wav",
+   "source_sha256": "0b38ab51977d2db9585c1e08581e9b620de7313e8c83ba7d18faad0ab729266e",
+   "speech_seconds": 21.38,
+   "chars_per_min": 292,
+   "start_s": 609.68
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/034.wav",
+   "source_sha256": "fb2465684c736c69044b2a3aa05b36d0dd4e4cbd243e020a30bd17a619965d8c",
+   "speech_seconds": 20.64,
+   "chars_per_min": 282,
+   "start_s": 632.06
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/035.wav",
+   "source_sha256": "8c8cd2a2706f57f6f9e0ba16e08fdb7a22e883cd7bdf820a8b46d3a8847b0dd8",
+   "speech_seconds": 20.52,
+   "chars_per_min": 278,
+   "start_s": 653.7
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/036.wav",
+   "source_sha256": "959a770a0c8dd69745b2e55061f0ee97c00949806dfd7d091774ba49827f24cd",
+   "speech_seconds": 19.06,
+   "chars_per_min": 318,
+   "start_s": 675.22
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/037.wav",
+   "source_sha256": "6adde303027d6bc57ece7f739a4ebe096da6b027025415130746843dfb51b0bc",
+   "speech_seconds": 20.74,
+   "chars_per_min": 284,
+   "start_s": 695.28
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/038.wav",
+   "source_sha256": "e8a77ab0f269234687532a3cc6341a3d377d0274e84b41207a5b75020cba8064",
+   "speech_seconds": 20.0,
+   "chars_per_min": 270,
+   "start_s": 717.32
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/039.wav",
+   "source_sha256": "6781e9f7233bdf97898c53a6c08f76938335bc457169c25a34bf87380fa39ba4",
+   "speech_seconds": 20.9,
+   "chars_per_min": 284,
+   "start_s": 738.32
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/040.wav",
+   "source_sha256": "522dd6cc337a6f3108d689d98a9aed128c8a941efac99e91295c6e9206e0b284",
+   "speech_seconds": 4.5,
+   "chars_per_min": 280,
+   "start_s": 759.92
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/041.wav",
+   "source_sha256": "f2c58ebc0bcb5ad32b46a59af54243f6559bdd8d74b9bfab6d0062ed021212d0",
+   "speech_seconds": 21.16,
+   "chars_per_min": 289,
+   "start_s": 765.42
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/042.wav",
+   "source_sha256": "3417c027427592f67b72cc5d3f1b7b30237129723096bd665d273277e3efd06d",
+   "speech_seconds": 5.22,
+   "chars_per_min": 276,
+   "start_s": 787.28
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/043.wav",
+   "source_sha256": "a8c045381221cafc3f8b769684d1d3d04a14a2a55f2a49008fa2574dee905d5e",
+   "speech_seconds": 21.04,
+   "chars_per_min": 299,
+   "start_s": 793.5
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/044.wav",
+   "source_sha256": "1ae671972a1008a5bc97803c59c65a90653beb520a888e09c6227c89765faef1",
+   "speech_seconds": 16.62,
+   "chars_per_min": 289,
+   "start_s": 815.54
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/045.wav",
+   "source_sha256": "3f03bede7dcb77878d4d56702573224d5fbb13ce32e75483a7248593f18a5696",
+   "speech_seconds": 3.2,
+   "chars_per_min": 281,
+   "start_s": 833.46
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/046.wav",
+   "source_sha256": "363d5c10dc6dec1880de63679e2774ddc5a8ea9ac628f4ffe3408152af482779",
+   "speech_seconds": 18.42,
+   "chars_per_min": 290,
+   "start_s": 837.66
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/047.wav",
+   "source_sha256": "14c55d8768a3e56977cd95e2258bd62d3b6b2b1e240684bd23fa5c8d33beb465",
+   "speech_seconds": 20.82,
+   "chars_per_min": 282,
+   "start_s": 857.08
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/048.wav",
+   "source_sha256": "c311f54251a2dcba9ed9ee71a1525f6cfc2fa283c543ccf3b0ba99af78574654",
+   "speech_seconds": 20.56,
+   "chars_per_min": 283,
+   "start_s": 878.9
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/049.wav",
+   "source_sha256": "b085d0f0a7b53e7a40577fb5532d2580a6a815b5ee1a77f2b035f0ff450951e8",
+   "speech_seconds": 19.26,
+   "chars_per_min": 296,
+   "start_s": 900.46
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/050.wav",
+   "source_sha256": "7692cc12c3e255aebcbabad14299f828db2222a20cbfc40356b35b6640301334",
+   "speech_seconds": 20.94,
+   "chars_per_min": 275,
+   "start_s": 920.72
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/051.wav",
+   "source_sha256": "fce7a948aa6d65558cae4d9f993fb9a367f1e661921fb5ce7392e4b1f5fc1050",
+   "speech_seconds": 20.06,
+   "chars_per_min": 287,
+   "start_s": 942.66
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/052.wav",
+   "source_sha256": "e58baa814773c925d78024c3c1a5a83ffabe454ead502a852bc4b78e56f2c3eb",
+   "speech_seconds": 5.76,
+   "chars_per_min": 292,
+   "start_s": 963.42
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/053.wav",
+   "source_sha256": "1412546eee7b9dc9ae1e4a3efc0de5b54f4524b36a94278767b4904a4c79f8a5",
+   "speech_seconds": 20.96,
+   "chars_per_min": 263,
+   "start_s": 970.18
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/054.wav",
+   "source_sha256": "35a5f1a64392026724fc0cad72a071ff2a6be5640d6b82e3af0c6664e2c10cbd",
+   "speech_seconds": 5.16,
+   "chars_per_min": 279,
+   "start_s": 991.84
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/055.wav",
+   "source_sha256": "68c1c7f422a4f3445979fd9dac6887cfa370f4ff37c414b5501c71cb31582c2e",
+   "speech_seconds": 19.06,
+   "chars_per_min": 286,
+   "start_s": 998.0
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/056.wav",
+   "source_sha256": "6082889a4a26c045036d1655d4b6bd763d5f047a62fa2539f8b5e89a65bc4ff3",
+   "speech_seconds": 18.92,
+   "chars_per_min": 289,
+   "start_s": 1018.06
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/057.wav",
+   "source_sha256": "502684a6bb8049cc870e4d41af3b2d354bc7a4e551ba63b6ff6b300bddaa5746",
+   "speech_seconds": 22.02,
+   "chars_per_min": 283,
+   "start_s": 1037.98
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/058.wav",
+   "source_sha256": "a848bffa7152af98c49cdce8ae7f63d2ded15f42c0abda93a2e89c84c9b5ee00",
+   "speech_seconds": 19.78,
+   "chars_per_min": 264,
+   "start_s": 1061.0
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/059.wav",
+   "source_sha256": "eb5aaa22e4720e4f8bb8fe31014e1de0039cc89107b6b58db29688753eea9a11",
+   "speech_seconds": 20.58,
+   "chars_per_min": 274,
+   "start_s": 1081.88
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/060.wav",
+   "source_sha256": "48012301f0be1ab604f3e5d33f6d95612a1be943426ff8ce13efee086282894a",
+   "speech_seconds": 17.94,
+   "chars_per_min": 298,
+   "start_s": 1103.46
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/061.wav",
+   "source_sha256": "158df048e540bda97aea187ad5a30d4ff6ebd2c2342b78295db95da472315272",
+   "speech_seconds": 17.52,
+   "chars_per_min": 298,
+   "start_s": 1122.4
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/062.wav",
+   "source_sha256": "d85026487bd0b93bde149398d70f5875d83803acb749a276be3ac93508ea99e1",
+   "speech_seconds": 18.82,
+   "chars_per_min": 296,
+   "start_s": 1140.92
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/063.wav",
+   "source_sha256": "7deff23777109cf1fd303f7a0ab4136fea2038ef67f4fae729f568e300bc2fea",
+   "speech_seconds": 4.6,
+   "chars_per_min": 287,
+   "start_s": 1160.74
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/064.wav",
+   "source_sha256": "9588523aa9cd3b86f1d9af3759f067b94571f08a12c3233e939beaafb504be78",
+   "speech_seconds": 21.98,
+   "chars_per_min": 284,
+   "start_s": 1166.34
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/065.wav",
+   "source_sha256": "83082f95a4bcefbe7fa0a9118dd557b5a56ddcff35a92454be92f2b5904fae89",
+   "speech_seconds": 19.26,
+   "chars_per_min": 299,
+   "start_s": 1189.32
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/066.wav",
+   "source_sha256": "3e763f04c4642d27a6bab8aee7a294cf9fc7e7d078b3832319fe1a969dd642b9",
+   "speech_seconds": 18.84,
+   "chars_per_min": 287,
+   "start_s": 1209.58
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/067.wav",
+   "source_sha256": "54704fc6e833b89edc2bed2e5825f11a2f55bcf0fb7b8df96b458cae87e38e07",
+   "speech_seconds": 18.58,
+   "chars_per_min": 307,
+   "start_s": 1229.42
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/068.wav",
+   "source_sha256": "7b967f510ffbe50b3f51190e2a5def6b586a81cd97a98a6ffb68790d2efbe1b8",
+   "speech_seconds": 20.34,
+   "chars_per_min": 295,
+   "start_s": 1249.0
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/069.wav",
+   "source_sha256": "6a1af06a00e54ff6ee3470dc9fd9f51ad47a19f80c6b4f8ebcdd74312e0bef7b",
+   "speech_seconds": 16.14,
+   "chars_per_min": 275,
+   "start_s": 1270.34
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/070.wav",
+   "source_sha256": "df0ecaf5bd6579b573f665de191d21a9c6f402ddbdd60afaabf7250514818f26",
+   "speech_seconds": 8.74,
+   "chars_per_min": 281,
+   "start_s": 1287.18
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/071.wav",
+   "source_sha256": "5c0d153ef649399b6aa071707b630fb4ff03daf184b7e6a38a8eb64600fa6871",
+   "speech_seconds": 16.4,
+   "chars_per_min": 318,
+   "start_s": 1296.92
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/072.wav",
+   "source_sha256": "cc28f7b4b3600f245b5dcf789f041a8ea68daa20c9096e1e76cc9ae24244a45a",
+   "speech_seconds": 7.14,
+   "chars_per_min": 277,
+   "start_s": 1314.02
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/073.wav",
+   "source_sha256": "e210ccc6e474fb5135772d42c724063d00c1b05a65c85bd9f5565b7190e72001",
+   "speech_seconds": 20.62,
+   "chars_per_min": 279,
+   "start_s": 1322.16
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/074.wav",
+   "source_sha256": "b7cbc70978a7458fa7b60b4222adf031d66cdfcf4f4da384aa3b5534fe605d0e",
+   "speech_seconds": 20.26,
+   "chars_per_min": 284,
+   "start_s": 1343.78
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/075.wav",
+   "source_sha256": "1e2a79705259efb3e1c5896d88d7e78b25939a0e70971c55f5f4e85acca16c0f",
+   "speech_seconds": 21.08,
+   "chars_per_min": 276,
+   "start_s": 1365.04
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/076.wav",
+   "source_sha256": "6f181e9ff7d0f2edb351550aceb1667a011c370b3632f72e471eb356296832f3",
+   "speech_seconds": 23.38,
+   "chars_per_min": 269,
+   "start_s": 1387.12
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/077.wav",
+   "source_sha256": "d66e56ee6f642a102bc6d161e91e62ae4ea91501997c329ff68df5c494c6eb67",
+   "speech_seconds": 3.86,
+   "chars_per_min": 326,
+   "start_s": 1411.5
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/078.wav",
+   "source_sha256": "e1863a27129735d372251f873300608bdaa17ca7db52fb09a3ddf298e44bc7df",
+   "speech_seconds": 20.16,
+   "chars_per_min": 277,
+   "start_s": 1416.36
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/079.wav",
+   "source_sha256": "9ad58a844a734b5eaf70e7707f2bfd3c915f369b0bbb223f8a68f4bdaea08d3d",
+   "speech_seconds": 18.32,
+   "chars_per_min": 311,
+   "start_s": 1437.52
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/080.wav",
+   "source_sha256": "2d4f3b655e2f02f341d0e668c5c76a476adaa4f88c79ac95cb07344791c1011d",
+   "speech_seconds": 19.86,
+   "chars_per_min": 293,
+   "start_s": 1456.84
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/081.wav",
+   "source_sha256": "1651cb31d2006c0bf8b25f9061d63e1fbb05cdf3ec2daaf21ae9659bd6c696fb",
+   "speech_seconds": 22.48,
+   "chars_per_min": 254,
+   "start_s": 1477.7
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/082.wav",
+   "source_sha256": "78d834175c4ccb9d2e366171679d6ae60eecd5c7ac9a80070ac1cd2b679f2cf2",
+   "speech_seconds": 20.5,
+   "chars_per_min": 272,
+   "start_s": 1501.48
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/083.wav",
+   "source_sha256": "024548e164c9428dfbf38f8d6095b3ea44fe29e302cbcdb879765211ccd3e908",
+   "speech_seconds": 19.5,
+   "chars_per_min": 286,
+   "start_s": 1522.98
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/084.wav",
+   "source_sha256": "7545764a26fd7bc1c49319ae2c7b29ae5baee88d8ed9b9b5c31b24078a4b8738",
+   "speech_seconds": 16.68,
+   "chars_per_min": 288,
+   "start_s": 1543.48
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/085.wav",
+   "source_sha256": "c0e3b446f967546a3df75ad8e0405239b9b866ab90c4f611319e85db4740390e",
+   "speech_seconds": 8.56,
+   "chars_per_min": 280,
+   "start_s": 1560.86
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/086.wav",
+   "source_sha256": "f55ba8c18469aba14bfaa9fbee2fa4f1ee4532bef6427b0b68a0201dd24431c4",
+   "speech_seconds": 20.66,
+   "chars_per_min": 285,
+   "start_s": 1570.42
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/087.wav",
+   "source_sha256": "f16640475acd307948fc06af315c31f702c4573a99b912bf710a13a990c147d0",
+   "speech_seconds": 18.78,
+   "chars_per_min": 278,
+   "start_s": 1592.08
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/088.wav",
+   "source_sha256": "a128558b329568446f796bdf4fdd80c1657703d482af7ffe3ad33a3f040485f4",
+   "speech_seconds": 20.16,
+   "chars_per_min": 274,
+   "start_s": 1611.86
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/089.wav",
+   "source_sha256": "010ba6da4cc862e225b42f8e6d3d7652e5da06b2364a68fcea764b17265e0fcd",
+   "speech_seconds": 19.82,
+   "chars_per_min": 285,
+   "start_s": 1633.02
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/090.wav",
+   "source_sha256": "600e1e7ee64203188587be18490d8ce32d8fdd1828e7b7a271b20f6c2e443840",
+   "speech_seconds": 16.92,
+   "chars_per_min": 305,
+   "start_s": 1653.84
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/091.wav",
+   "source_sha256": "4da05c3f633ad73ee499c42e86df79e4c821d2bfa42d75eb261563fc2c25a826",
+   "speech_seconds": 18.36,
+   "chars_per_min": 271,
+   "start_s": 1671.76
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/092.wav",
+   "source_sha256": "95a499f62aa1ecb98b209bee25ac60fe5f097ebba04a6989fc445102a137338a",
+   "speech_seconds": 21.44,
+   "chars_per_min": 274,
+   "start_s": 1691.12
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/093.wav",
+   "source_sha256": "9e0d04b89110bee596fa90ed7c8587e057c8554c97488d0f572231668a02369a",
+   "speech_seconds": 17.96,
+   "chars_per_min": 311,
+   "start_s": 1713.86
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/094.wav",
+   "source_sha256": "33d9b02ef4efae4471a40634f993acaed1906bf0b0853c3d6fc6e36b32ee9b1c",
+   "speech_seconds": 20.2,
+   "chars_per_min": 270,
+   "start_s": 1732.82
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/095.wav",
+   "source_sha256": "de791f37e27e88f054edbe8ed2602da7b93254bb457f368f07abb98eb525746c",
+   "speech_seconds": 20.18,
+   "chars_per_min": 285,
+   "start_s": 1754.02
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/096.wav",
+   "source_sha256": "596b69e26e3755fd6bf28bbf9eb1b1f6e4bdb85aef32cdefa6c452556cd2bfc7",
+   "speech_seconds": 21.78,
+   "chars_per_min": 281,
+   "start_s": 1775.2
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/097.wav",
+   "source_sha256": "c310d6fe3131781e6148e14cae0737cde90f6e47d9fdd5910fedbde6a5ff53a5",
+   "speech_seconds": 22.38,
+   "chars_per_min": 271,
+   "start_s": 1797.98
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/098.wav",
+   "source_sha256": "8eb28ae2f300800b0bc80bae046792f25d959cd7b0c9af3faef513896dda2e04",
+   "speech_seconds": 19.18,
+   "chars_per_min": 285,
+   "start_s": 1821.36
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/099.wav",
+   "source_sha256": "afa22569981b77f9c52bdef57526cca6ddd6ee6b069c57bb62c44ea02706d451",
+   "speech_seconds": 20.64,
+   "chars_per_min": 262,
+   "start_s": 1841.54
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/100.wav",
+   "source_sha256": "05d433e88be4e139acac3b61debcc4d04b87280db6872151a1056f23a53643c9",
+   "speech_seconds": 19.36,
+   "chars_per_min": 267,
+   "start_s": 1864.98
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/101.wav",
+   "source_sha256": "92a08723aead37b024435a3ad43d54687e307c18cc6be7b94a765237fcb56c7c",
+   "speech_seconds": 18.06,
+   "chars_per_min": 272,
+   "start_s": 1886.54
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/102.wav",
+   "source_sha256": "d5329104acbcea290a0ff25195a25623329f9707c86ffc7fe34802a6f62bb708",
+   "speech_seconds": 18.04,
+   "chars_per_min": 273,
+   "start_s": 1906.8
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/103.wav",
+   "source_sha256": "79fa44e2f5b338b201aea6a6b8d921b939c1664c48dd16aa9c3e0b35167f74ea",
+   "speech_seconds": 19.52,
+   "chars_per_min": 261,
+   "start_s": 1928.59
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/104.wav",
+   "source_sha256": "eba067bb07bf0c4d9e57d399d6cf40f84e9d76ed9235c5dc1bc0d45ffd7f134e",
+   "speech_seconds": 18.06,
+   "chars_per_min": 256,
+   "start_s": 1951.86
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/105.wav",
+   "source_sha256": "ae0491651adbb3feee0567cfe4c9729b319044e01be9746fa1f05d4275fa23ca",
+   "speech_seconds": 19.34,
+   "chars_per_min": 257,
+   "start_s": 1973.67
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/106.wav",
+   "source_sha256": "c47df7a25172b69e7e2ddc881f05a33bd05e0a562a9d76edee732dd734a74c23",
+   "speech_seconds": 18.48,
+   "chars_per_min": 269,
+   "start_s": 1996.76
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/107.wav",
+   "source_sha256": "392a5cb2e350871c468d63cd489664701c9a978de1f937d82bf890c42686df7b",
+   "speech_seconds": 21.68,
+   "chars_per_min": 266,
+   "start_s": 2018.99
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/108.wav",
+   "source_sha256": "6ece6813981067110dece2771d8b0438db39f4f8de6da4011a8662976392966c",
+   "speech_seconds": 17.48,
+   "chars_per_min": 292,
+   "start_s": 2044.42
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/109.wav",
+   "source_sha256": "20eb5bf284b4151ca03eae4d6ee171c4f830be2dea80adb672d3dbad4deacb26",
+   "speech_seconds": 19.72,
+   "chars_per_min": 262,
+   "start_s": 2065.65
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/110.wav",
+   "source_sha256": "86734ce48dedf55984ea109cff99e66a223947dca97ed42e217d19428966326b",
+   "speech_seconds": 18.36,
+   "chars_per_min": 268,
+   "start_s": 2089.12
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/111.wav",
+   "source_sha256": "bd8f1e4ee95cb144ca05572ee22ea51949ed8d9d590df0a2ba167b6f30163189",
+   "speech_seconds": 21.22,
+   "chars_per_min": 243,
+   "start_s": 2111.23
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/112.wav",
+   "source_sha256": "76b78c1dba5b1daa7b42756e463d7a7a8588993182dbbba9983e6eaedc63a2af",
+   "speech_seconds": 18.08,
+   "chars_per_min": 249,
+   "start_s": 2136.2
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/113.wav",
+   "source_sha256": "6450c957eea750dd241f659d57002669bc944dab7d5312a81c87a32e11e133af",
+   "speech_seconds": 18.72,
+   "chars_per_min": 263,
+   "start_s": 2158.03
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/114.wav",
+   "source_sha256": "a5c8521b5d8f0a18a42ec8a58564dcbdc9bd660673194df1c1602ab7136da23b",
+   "speech_seconds": 19.2,
+   "chars_per_min": 266,
+   "start_s": 2180.5
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/115.wav",
+   "source_sha256": "799b9a19eec44ead6a9ce5647f868203d2afeb25ddb5e6c66b76531cb476f3db",
+   "speech_seconds": 17.98,
+   "chars_per_min": 277,
+   "start_s": 2203.45
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/116.wav",
+   "source_sha256": "c00aea6641059f270c3aeddc2b01960830ffe2f7507bb627d942e06800827f3d",
+   "speech_seconds": 20.6,
+   "chars_per_min": 265,
+   "start_s": 2225.18
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/117.wav",
+   "source_sha256": "40951656f62d7fa21fee39033ac2f2dcf3ef2cf37cfaeea37d8d2881a7be1286",
+   "speech_seconds": 18.38,
+   "chars_per_min": 261,
+   "start_s": 2249.53
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/118.wav",
+   "source_sha256": "4ba6b3c665653c5b64d068a1ab71e1b26747e6cc632adda274d2854a278577b2",
+   "speech_seconds": 19.7,
+   "chars_per_min": 268,
+   "start_s": 2271.66
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/119.wav",
+   "source_sha256": "8e55af1d84ff6a18d5a65e215733940c584bf956f6e7280e14613b8b1fde9cea",
+   "speech_seconds": 19.34,
+   "chars_per_min": 267,
+   "start_s": 2295.11
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/120.wav",
+   "source_sha256": "1040cfac8b030a23d3c3e5ef6a8d987408a2727c7ca1ab60ca5e45152b79c46c",
+   "speech_seconds": 18.92,
+   "chars_per_min": 260,
+   "start_s": 2318.2
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/121.wav",
+   "source_sha256": "b9e1da693474c282fe12c5ff19861e250cede8cab4bf1d4aa73cfc68cd6b3410",
+   "speech_seconds": 18.66,
+   "chars_per_min": 260,
+   "start_s": 2340.87
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/122.wav",
+   "source_sha256": "84c0685ce65db686ea3ff3a9a2f96d9b0d0aaf42e91a4611a5e9e346a00f422f",
+   "speech_seconds": 22.92,
+   "chars_per_min": 262,
+   "start_s": 2363.28
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/123.wav",
+   "source_sha256": "53ffbd90aee2cf775771da16496f87668d49c3048135e7b0a51969bb0b5460cc",
+   "speech_seconds": 20.38,
+   "chars_per_min": 265,
+   "start_s": 2389.95
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/124.wav",
+   "source_sha256": "8875d68b78189de8211143d3e8a5add457294c231ecaafda43a36d428f1f89b3",
+   "speech_seconds": 20.56,
+   "chars_per_min": 263,
+   "start_s": 2414.08
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/125.wav",
+   "source_sha256": "1e4c5dee32b22454226e6882f644a250c15706a19995521ed7b13f174ef19682",
+   "speech_seconds": 19.5,
+   "chars_per_min": 234,
+   "start_s": 2438.39
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/126.wav",
+   "source_sha256": "87b6d82f669f59cbbb0be353a4a05085c06cad6fc380c16c8a0030e77b8a6be0",
+   "speech_seconds": 18.52,
+   "chars_per_min": 269,
+   "start_s": 2461.64
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/127.wav",
+   "source_sha256": "e3e274f9f7ea9dabe2a609c68a8fcf18f1cf19bcaef59148d958428e4ec3fe6c",
+   "speech_seconds": 20.82,
+   "chars_per_min": 213,
+   "start_s": 2483.91
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/128.wav",
+   "source_sha256": "a6998600e6896cbbfa905247dbe66acbf4f008a6a5448fd33c234e7feeb3bf09",
+   "speech_seconds": 19.12,
+   "chars_per_min": 242,
+   "start_s": 2508.48
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/129.wav",
+   "source_sha256": "03f5654e76522f6c081425cce1db678ec04f80dcfffbf78b8ca675ae65edc7c5",
+   "speech_seconds": 21.26,
+   "chars_per_min": 268,
+   "start_s": 2531.35
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/130.wav",
+   "source_sha256": "9c4d546bb2ffe6093bd34f2052049eb5b67f036c6b3f5013325258d2354e03c2",
+   "speech_seconds": 18.26,
+   "chars_per_min": 256,
+   "start_s": 2556.36
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/131.wav",
+   "source_sha256": "ae44dccb12ca7300792d668567aacc97e20c63f5c54e89913ec9851df718d258",
+   "speech_seconds": 17.76,
+   "chars_per_min": 240,
+   "start_s": 2578.37
+  },
+  {
+   "id": "132",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/132.wav",
+   "source_sha256": "eba87e34dfa36f9caf653ecf4cf33cf853e94fad9162ef784663f15427b71a57",
+   "speech_seconds": 3.22,
+   "chars_per_min": 242,
+   "start_s": 2599.88
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/batch50-aerospace-60/青年音/segments/133.wav",
+   "source_sha256": "bb2ef84567511c2deac6bb760ba543e730526e10b77aeed37cbf96f492825cc4",
+   "speech_seconds": 0.6,
+   "chars_per_min": 200,
+   "start_s": 2606.85
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

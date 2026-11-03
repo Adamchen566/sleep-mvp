@@ -1,0 +1,1108 @@
+{
+ "content_id": "batch50-astronomy-60",
+ "voice": "甜妹音",
+ "script_sha256": "a0d7e9ac1de820c3641db3c23eda8e1d336e205ad40fe346668b647f0bbfe522",
+ "segments_total": 133,
+ "segments_missing": [],
+ "duration_seconds": 2806.8,
+ "duration_minutes": 46.78,
+ "speech_seconds": 2571.2,
+ "median_chars_per_min": 255,
+ "part_median_chars_per_min": {
+  "intro/hook": 251,
+  "body/curious": 281,
+  "body/narrate": 256,
+  "fade/tender": 244,
+  "fade/fade": 247,
+  "body/tender": 261,
+  "body/reveal": 256,
+  "intro/narrate": 254,
+  "intro/tender": 231,
+  "intro/plain": 281
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -6.8,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 4.3,
+  "true_peak_dbtp": -9.8
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-astronomy-60/甜妹音/master/batch50-astronomy-60-甜妹音.wav",
+  "sha256": "e63bc852c09686b87733f40c152bed5d2d3e831e520bce72af2e453d99923d32"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-astronomy-60/甜妹音/master/batch50-astronomy-60-甜妹音.mp3",
+  "sha256": "d3377acba73918aa1aa81cb63ee1cd783359ef24bea682c9a880b02e352bb56d",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/001.wav",
+   "source_sha256": "3a56d7d2b82681e08135cf9e886a28add9d58ebc8b4c86f2502574efc26a0b40",
+   "speech_seconds": 6.7,
+   "chars_per_min": 251,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/002.wav",
+   "source_sha256": "1bb7c378284862beef382fe97a128be9900ac0d669fdb635a7c786888ba9d6af",
+   "speech_seconds": 22.02,
+   "chars_per_min": 281,
+   "start_s": 9.6
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/003.wav",
+   "source_sha256": "23b5634115f560ef3015838ebdb1f1e61ba8f9e825d57e8fa540d15cb964be2b",
+   "speech_seconds": 20.28,
+   "chars_per_min": 254,
+   "start_s": 32.62
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/004.wav",
+   "source_sha256": "2f29da06424f5268efaa880607b2b5a3e6c278d515d50d5b6267bf7faca91da7",
+   "speech_seconds": 23.42,
+   "chars_per_min": 231,
+   "start_s": 53.9
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/005.wav",
+   "source_sha256": "f95ffae5f9a3232903f27dfa7189f012f1ec8c1e9155a409db9083e14f2db3a0",
+   "speech_seconds": 4.5,
+   "chars_per_min": 253,
+   "start_s": 79.12
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/006.wav",
+   "source_sha256": "cfeb1f062ed2917d21fcdaf8cb54655d4e1a698e311485086a7c2f60139f289d",
+   "speech_seconds": 23.04,
+   "chars_per_min": 260,
+   "start_s": 84.62
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/007.wav",
+   "source_sha256": "caf0245caf4ee8663ece83acd6dd8c35a0cc9e9ea6bd85f1061f54f782462388",
+   "speech_seconds": 18.92,
+   "chars_per_min": 304,
+   "start_s": 108.66
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/008.wav",
+   "source_sha256": "638088aeee2056624439fb69f5f5ef6b1c45d3a73321fb86ce688daabe689e47",
+   "speech_seconds": 22.96,
+   "chars_per_min": 253,
+   "start_s": 128.58
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/009.wav",
+   "source_sha256": "5e6eec042bb5412efe5a2570e9b0748590863ec6319578ed1c9df225b4395212",
+   "speech_seconds": 22.7,
+   "chars_per_min": 262,
+   "start_s": 152.54
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/010.wav",
+   "source_sha256": "0ce01e98c0f57059867c41446e3682e62445196bfcb0a2bd1839f5f66732b27f",
+   "speech_seconds": 21.58,
+   "chars_per_min": 261,
+   "start_s": 176.24
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/011.wav",
+   "source_sha256": "bf10f9750743b57c5c01da7f26839427a0841cc9210d4e6396709d894f640dbf",
+   "speech_seconds": 19.8,
+   "chars_per_min": 258,
+   "start_s": 198.82
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/012.wav",
+   "source_sha256": "f10f65bff3390db054d45c56b033166407b37cd020f64687a57e4c2e6837535c",
+   "speech_seconds": 18.44,
+   "chars_per_min": 251,
+   "start_s": 219.62
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/013.wav",
+   "source_sha256": "56ed995a85ca1678f5f150954aa217b6cc1bf6017b344a1cf6112e52a788f9b5",
+   "speech_seconds": 7.74,
+   "chars_per_min": 256,
+   "start_s": 238.76
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/014.wav",
+   "source_sha256": "8588003a359c021d6cf62e54d5d37a6a4e548b53d071a935dad4418fe69ba076",
+   "speech_seconds": 16.68,
+   "chars_per_min": 259,
+   "start_s": 247.5
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/015.wav",
+   "source_sha256": "48199aab506bd02bd699cb166031c2bf3f9b4ddb9119bac17c3f5e87d1c2e400",
+   "speech_seconds": 8.74,
+   "chars_per_min": 261,
+   "start_s": 264.88
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/016.wav",
+   "source_sha256": "df12f724c17f462c24052002a71618e7bbbb9c502056f64e5037c982da2cd2e1",
+   "speech_seconds": 20.76,
+   "chars_per_min": 289,
+   "start_s": 274.62
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/017.wav",
+   "source_sha256": "83faef288214972cbb73cecf71ed51461dbb80cdaea27577fcad851655b4260d",
+   "speech_seconds": 22.32,
+   "chars_per_min": 263,
+   "start_s": 296.68
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/018.wav",
+   "source_sha256": "acac74b34bfea6fc3f1a20690821845bec2d074b7852e0aa45758b75974a6771",
+   "speech_seconds": 23.34,
+   "chars_per_min": 249,
+   "start_s": 320.0
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/019.wav",
+   "source_sha256": "db37d5aef5e515348a53b2e16057ad7be5928182feb181e8958ff1262e6e1b5d",
+   "speech_seconds": 23.78,
+   "chars_per_min": 260,
+   "start_s": 344.34
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/020.wav",
+   "source_sha256": "64641c80df13aec6c2002c61036382d569e71db86926c7c40e12b452175aced9",
+   "speech_seconds": 25.42,
+   "chars_per_min": 255,
+   "start_s": 369.12
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/021.wav",
+   "source_sha256": "6d4cd83d9303559744e7dcd7ee25fc7d14f1f160fecdcdd32eabf89305a428a9",
+   "speech_seconds": 21.54,
+   "chars_per_min": 256,
+   "start_s": 395.54
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/022.wav",
+   "source_sha256": "c5b0b19c560afca71845e55130a61567a939ad6298716481b2a8c6700fe9a572",
+   "speech_seconds": 19.22,
+   "chars_per_min": 268,
+   "start_s": 418.08
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/023.wav",
+   "source_sha256": "5a46cabab344e608164b6d5a86379e3e35321bfde80f8ea594fcabdde9c286b8",
+   "speech_seconds": 22.4,
+   "chars_per_min": 257,
+   "start_s": 438.3
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/024.wav",
+   "source_sha256": "a209451017c12e441f30f8ad705c4f89aae35707efb9169df7369e1d7b4dbcd9",
+   "speech_seconds": 22.16,
+   "chars_per_min": 246,
+   "start_s": 461.7
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/025.wav",
+   "source_sha256": "c5d103415b6836a5706083c780f1dc43ed408ce1c6df852d2a563c5d734021c1",
+   "speech_seconds": 23.36,
+   "chars_per_min": 252,
+   "start_s": 484.86
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/026.wav",
+   "source_sha256": "6033f4329907ff1b5cf7e34ee83ad40efc9ebb6230e91c82802015275fb51082",
+   "speech_seconds": 22.52,
+   "chars_per_min": 261,
+   "start_s": 509.22
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/027.wav",
+   "source_sha256": "02b03d33d610c7cc33a6de26200a7dd73aac9ae11cc000c1c2bc61bb4ca6e23b",
+   "speech_seconds": 4.8,
+   "chars_per_min": 238,
+   "start_s": 533.04
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/028.wav",
+   "source_sha256": "a3df30b8b2d8e7dbc362272ecc84306cf455514783cc828da35c519105f209ae",
+   "speech_seconds": 21.48,
+   "chars_per_min": 254,
+   "start_s": 538.84
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/029.wav",
+   "source_sha256": "2419b8d1840c9457b9f5af3ca0895d6d20f9159047e67c40db615ae21e86f0ad",
+   "speech_seconds": 26.6,
+   "chars_per_min": 241,
+   "start_s": 561.32
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/030.wav",
+   "source_sha256": "729d6eefc2976d9abdde0c4d2ca02d096ff94846ba793302099ff1032679b2f1",
+   "speech_seconds": 22.16,
+   "chars_per_min": 260,
+   "start_s": 588.92
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/031.wav",
+   "source_sha256": "4b30f6bb2ad7dd7c3954660c977a4daa31b81224450eb6baf9fbc7cc92d8fc40",
+   "speech_seconds": 20.16,
+   "chars_per_min": 280,
+   "start_s": 612.38
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/032.wav",
+   "source_sha256": "f4985bf3072552a6dbd0ee8eed0e0f06948b51a07f9c326746585b311e53bfac",
+   "speech_seconds": 19.58,
+   "chars_per_min": 267,
+   "start_s": 633.54
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/033.wav",
+   "source_sha256": "a91982e54c9b234c6baf81c509e81155995b609609f2437fdfe44a252575435b",
+   "speech_seconds": 25.64,
+   "chars_per_min": 246,
+   "start_s": 654.42
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/034.wav",
+   "source_sha256": "cd89b6d1d385f8a7793b016de7131d1fe3be87cef3ef7bdb155dc1f60ab78be5",
+   "speech_seconds": 21.56,
+   "chars_per_min": 262,
+   "start_s": 681.36
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/035.wav",
+   "source_sha256": "1136ced458014c9f410dbb0a196bfdd96ec6f5747f244c35bd035c01a426ffe1",
+   "speech_seconds": 22.14,
+   "chars_per_min": 268,
+   "start_s": 703.92
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/036.wav",
+   "source_sha256": "5f250a8425eaaffe863ffa28acf126b739e9430a77ad808ac254e4b811995bc6",
+   "speech_seconds": 22.4,
+   "chars_per_min": 238,
+   "start_s": 727.06
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/037.wav",
+   "source_sha256": "653bf74bbcfa8e86253e0e4db6e70713ee255436196313e2b8a84723d8e3d0d7",
+   "speech_seconds": 21.36,
+   "chars_per_min": 267,
+   "start_s": 750.46
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/038.wav",
+   "source_sha256": "c135a7906b03e51e81a52b3261fbc06e4891503161938b725f0a413acabc48cb",
+   "speech_seconds": 21.0,
+   "chars_per_min": 269,
+   "start_s": 772.82
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/039.wav",
+   "source_sha256": "d24df9ecbb15bb31acbf82ae2efa3b8599e700a5f5683b276a801f53a9dd6474",
+   "speech_seconds": 23.12,
+   "chars_per_min": 260,
+   "start_s": 794.82
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/040.wav",
+   "source_sha256": "0acffcd97badf74db784b96e0cb9ab02a44116adb8db92c568e7628c89a52c29",
+   "speech_seconds": 24.48,
+   "chars_per_min": 265,
+   "start_s": 818.94
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/041.wav",
+   "source_sha256": "ae09eb5cb998ae2eacf7a76e087800e40e97172e0e5fe8dda97f8a5b239fdaaa",
+   "speech_seconds": 22.76,
+   "chars_per_min": 245,
+   "start_s": 844.42
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/042.wav",
+   "source_sha256": "998adf105dde616de89415ae42557de2e998ebf1acd7fbb91881789a77bc0a7e",
+   "speech_seconds": 22.48,
+   "chars_per_min": 262,
+   "start_s": 868.18
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/043.wav",
+   "source_sha256": "5ee645a14054d301a736ba0b3dffa0381d59f00ad24cb1d74791178e8c66b852",
+   "speech_seconds": 21.2,
+   "chars_per_min": 252,
+   "start_s": 891.66
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/044.wav",
+   "source_sha256": "34c1ad90f4912d3e68da63e281a5bc96caa6e4fc336bd350b33cace7b9968a69",
+   "speech_seconds": 7.86,
+   "chars_per_min": 252,
+   "start_s": 913.86
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/045.wav",
+   "source_sha256": "2c913dd6f35c2d4b58a60c385e504673277315e1a72a7a5877a24036155dc7eb",
+   "speech_seconds": 23.28,
+   "chars_per_min": 250,
+   "start_s": 922.72
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/046.wav",
+   "source_sha256": "3a1525c1cf4632253a8aa5e7c9bcaf02a96b1467253433056f996c6bf6656fdc",
+   "speech_seconds": 20.0,
+   "chars_per_min": 282,
+   "start_s": 947.0
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/047.wav",
+   "source_sha256": "80fc263e009c8e29f0e7a884ee9cca56011d7da95c8825b1350e09430e2f59d4",
+   "speech_seconds": 21.16,
+   "chars_per_min": 255,
+   "start_s": 968.0
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/048.wav",
+   "source_sha256": "dc5d6dbf07ac09feab20172dbea5cf5c10bec641651738d9ac9fc6f40384369d",
+   "speech_seconds": 22.68,
+   "chars_per_min": 262,
+   "start_s": 990.16
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/049.wav",
+   "source_sha256": "4af3ab307deb19ca3471d250f6b83b2816e9593b4e806e353136b3e1277bd46d",
+   "speech_seconds": 21.3,
+   "chars_per_min": 276,
+   "start_s": 1013.84
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/050.wav",
+   "source_sha256": "0aa50bf5667b741b91e598a868559f54f38fb1c9faac4b82f0a062a3b3b8761e",
+   "speech_seconds": 20.96,
+   "chars_per_min": 255,
+   "start_s": 1036.44
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/051.wav",
+   "source_sha256": "f0d95ac02a2590eeb1be631048b20793a01e830ea7274f16aec5e0047bacfeae",
+   "speech_seconds": 20.98,
+   "chars_per_min": 252,
+   "start_s": 1058.5
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/052.wav",
+   "source_sha256": "e944fff8226076c845964e439f018005a6543df9013045d73bae1e85db7b9832",
+   "speech_seconds": 6.44,
+   "chars_per_min": 242,
+   "start_s": 1080.18
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/053.wav",
+   "source_sha256": "5d7d55d4ad650d7dfc439132c6c1f863958a4ad7285b401d2386bb7447136e0d",
+   "speech_seconds": 22.06,
+   "chars_per_min": 258,
+   "start_s": 1087.62
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/054.wav",
+   "source_sha256": "90e3a4862cf67a0a11f3f0e545f817dee969ed26fdd7350c27f528464824e951",
+   "speech_seconds": 24.54,
+   "chars_per_min": 259,
+   "start_s": 1110.68
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/055.wav",
+   "source_sha256": "ff45fbf6eecc61b5600ac8ca6296ec469f45945ab8a112cd437f78534c7a1f05",
+   "speech_seconds": 21.62,
+   "chars_per_min": 258,
+   "start_s": 1136.22
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/056.wav",
+   "source_sha256": "55cf898dd329473f710d2364d82c76fb438c17b97e91c34eee3a998ea645870f",
+   "speech_seconds": 19.38,
+   "chars_per_min": 251,
+   "start_s": 1158.84
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/057.wav",
+   "source_sha256": "466a84310c89fb0baf8145714bfa4f38df16c6cd73d6d581d737bde041176d82",
+   "speech_seconds": 8.96,
+   "chars_per_min": 241,
+   "start_s": 1178.92
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/058.wav",
+   "source_sha256": "e69985b51241d72450901a3866a9d186f14895dd206e802cdf193a5f40dabca4",
+   "speech_seconds": 23.1,
+   "chars_per_min": 249,
+   "start_s": 1188.88
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/059.wav",
+   "source_sha256": "79868408aedca6bea65dfc984c9f785bc3df1692f8f860c7e0a8f79cf0ca2577",
+   "speech_seconds": 21.82,
+   "chars_per_min": 242,
+   "start_s": 1212.98
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/060.wav",
+   "source_sha256": "90e78d860d8446e992f5c1ba66b5665049845b3b00e61d20c0d83a2b6ba543c8",
+   "speech_seconds": 22.08,
+   "chars_per_min": 247,
+   "start_s": 1235.8
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/061.wav",
+   "source_sha256": "0081369cd582505e42710ff07ceed2bc29e87bcbee1a994d008619f9fe994a29",
+   "speech_seconds": 22.92,
+   "chars_per_min": 246,
+   "start_s": 1258.88
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/062.wav",
+   "source_sha256": "acc95655e85606898c1fe463ae9bfde19b0136dec7f939984be1536f6d71661b",
+   "speech_seconds": 3.58,
+   "chars_per_min": 268,
+   "start_s": 1282.5
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/063.wav",
+   "source_sha256": "4ca92126842478fd9a175788285de12cb72d31b9c2b253c37414e7b207b2b6d2",
+   "speech_seconds": 20.36,
+   "chars_per_min": 256,
+   "start_s": 1287.08
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/064.wav",
+   "source_sha256": "6780e06129dfc38718488ab55a23036059f745f794486a675c4127d909880aa5",
+   "speech_seconds": 7.08,
+   "chars_per_min": 220,
+   "start_s": 1308.14
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/065.wav",
+   "source_sha256": "2095486eac051c599349e90ac49bc35c992f9ca27d11467f3e611fc99405d6d0",
+   "speech_seconds": 23.7,
+   "chars_per_min": 256,
+   "start_s": 1316.22
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/066.wav",
+   "source_sha256": "271fb2932559b68abce3c4eef4ded3c664e790a9b818733f94ebae4c849b235e",
+   "speech_seconds": 22.5,
+   "chars_per_min": 261,
+   "start_s": 1341.22
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/067.wav",
+   "source_sha256": "739664bcec57dc0cfba0dabe3c72de22e598f374fa101af681fc93cf0f663a85",
+   "speech_seconds": 20.24,
+   "chars_per_min": 261,
+   "start_s": 1364.72
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/068.wav",
+   "source_sha256": "ac34362d57dc276ebcf6fe5400acde081796c46ee450a368165a52f18c96a766",
+   "speech_seconds": 22.56,
+   "chars_per_min": 263,
+   "start_s": 1385.96
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/069.wav",
+   "source_sha256": "bdeb9e0e2b8cd608c1a8f984d6c04cd64f846f0cbeace6c159b95b38de14d51f",
+   "speech_seconds": 6.1,
+   "chars_per_min": 246,
+   "start_s": 1409.82
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/070.wav",
+   "source_sha256": "fe8d03ed961882fd18b91f0dc905319c309bf0645a4862e0e674e2138c67da13",
+   "speech_seconds": 21.74,
+   "chars_per_min": 290,
+   "start_s": 1416.92
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/071.wav",
+   "source_sha256": "3e33136753cb5791660e70262e60e343dc127b70a3861f45fa964a5e3ab9b74c",
+   "speech_seconds": 22.12,
+   "chars_per_min": 269,
+   "start_s": 1439.66
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/072.wav",
+   "source_sha256": "3a4858b7c33b826cb06d6fb808e39d52ef8ae5b49fe021b79a7c6fc30fb58632",
+   "speech_seconds": 20.32,
+   "chars_per_min": 257,
+   "start_s": 1462.78
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/073.wav",
+   "source_sha256": "e68b5a7a078972ca4839357d7af7202db42d56ba635ed2f10552caed034dfe0c",
+   "speech_seconds": 20.52,
+   "chars_per_min": 287,
+   "start_s": 1484.1
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/074.wav",
+   "source_sha256": "ed0c9973b2a2818e96c9b0a7c5b1d4a5b1232978e950cf92ae4a6de8fe8d9da3",
+   "speech_seconds": 19.98,
+   "chars_per_min": 264,
+   "start_s": 1505.62
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/075.wav",
+   "source_sha256": "6778b3e6987accb429551bb504629a1552e76fd91f2314accd1a44f153a65122",
+   "speech_seconds": 20.28,
+   "chars_per_min": 263,
+   "start_s": 1526.6
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/076.wav",
+   "source_sha256": "c4ea6de83f64e09001061823030914b893afcbd2b4d6e555f9536bd57a664ac1",
+   "speech_seconds": 24.88,
+   "chars_per_min": 251,
+   "start_s": 1547.88
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/077.wav",
+   "source_sha256": "3fafa78e8fb97b9c72eb9d9f89aae3bd738407ea6bfd3e5aeb49565fa9002ee7",
+   "speech_seconds": 21.68,
+   "chars_per_min": 266,
+   "start_s": 1573.76
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/078.wav",
+   "source_sha256": "183cc0a864421a2742ccb9da71b78f26a238d7ebf6728756e91a3e4d9abc1b5e",
+   "speech_seconds": 20.14,
+   "chars_per_min": 277,
+   "start_s": 1596.74
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/079.wav",
+   "source_sha256": "7f804c25aa0deefea3ded6e6e21a9655826b587ffd1138a68b63d59311e73387",
+   "speech_seconds": 19.22,
+   "chars_per_min": 268,
+   "start_s": 1617.88
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/080.wav",
+   "source_sha256": "9cac2d2d89e2fa403511965622b82e2217f57ebc05416ca4ae20d11f78683295",
+   "speech_seconds": 24.26,
+   "chars_per_min": 252,
+   "start_s": 1638.1
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/081.wav",
+   "source_sha256": "92ab6f89f6184ec288d43f906c788938b7baea6236b3cf3e5b8d692efa728373",
+   "speech_seconds": 21.7,
+   "chars_per_min": 260,
+   "start_s": 1663.36
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/082.wav",
+   "source_sha256": "3074685f1ee9e28e432afac1cf9c613c201b29e8948903af447f0c8f2c011a19",
+   "speech_seconds": 20.92,
+   "chars_per_min": 290,
+   "start_s": 1686.06
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/083.wav",
+   "source_sha256": "80d86166863b3b8139b03010278e7f98dff73fadb858c4d8b0efdc310c2e759d",
+   "speech_seconds": 20.86,
+   "chars_per_min": 270,
+   "start_s": 1707.98
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/084.wav",
+   "source_sha256": "371650efe32d24c546c95f570ae5e36e3a3a3d08ac365a470a671df284070104",
+   "speech_seconds": 19.3,
+   "chars_per_min": 302,
+   "start_s": 1729.84
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/085.wav",
+   "source_sha256": "45a19d43738a7baf0be550531816205132c60955ae42ac9ad4aba5b34c1d4fb1",
+   "speech_seconds": 21.28,
+   "chars_per_min": 262,
+   "start_s": 1750.14
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/086.wav",
+   "source_sha256": "4b7595aed2f003ec0025eb661287b771c1f516f95746a1dbdddbc3a435fe29b6",
+   "speech_seconds": 22.1,
+   "chars_per_min": 258,
+   "start_s": 1772.42
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/087.wav",
+   "source_sha256": "6ffd6b0ca0dcd6b9645e632bb3aa28d11f8a78fc1664d721ce707f4a5803f44b",
+   "speech_seconds": 4.22,
+   "chars_per_min": 227,
+   "start_s": 1795.52
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/088.wav",
+   "source_sha256": "0fd891a7c8ee5f6634e625aa1a9966dd85d5878c9e59c8d7027a75cf57ba5abb",
+   "speech_seconds": 21.92,
+   "chars_per_min": 257,
+   "start_s": 1800.74
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/089.wav",
+   "source_sha256": "f17923410f355b783dd1e65ec1e6605872bd2e9863e89d212aa1e283988c8fd7",
+   "speech_seconds": 22.28,
+   "chars_per_min": 267,
+   "start_s": 1823.76
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/090.wav",
+   "source_sha256": "74c845d911a7188f410fd66b3027ebbb5084d3b1e21ee7121715f952ec3ea38a",
+   "speech_seconds": 19.4,
+   "chars_per_min": 254,
+   "start_s": 1847.34
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/091.wav",
+   "source_sha256": "23a429252cd15d6e4af488cd762a992cea7ee278de3c6488cd91d1413b7d028f",
+   "speech_seconds": 20.7,
+   "chars_per_min": 261,
+   "start_s": 1867.84
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/092.wav",
+   "source_sha256": "0050d43d91551b777c05ca449c9d3632c3af7962306b71718fb0b3ddd85f34ee",
+   "speech_seconds": 20.08,
+   "chars_per_min": 254,
+   "start_s": 1889.84
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/093.wav",
+   "source_sha256": "b4d1887fc0dbfd644a7a0e31ff4018fe1298e3117fb3861247ffa863bea2ea2a",
+   "speech_seconds": 19.92,
+   "chars_per_min": 253,
+   "start_s": 1910.92
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/094.wav",
+   "source_sha256": "7be6d5b8baacc113d7ce6e18bc85c35dffe88130a1c34904412417e9234bfea8",
+   "speech_seconds": 18.86,
+   "chars_per_min": 261,
+   "start_s": 1931.84
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/095.wav",
+   "source_sha256": "17f0b7a5d899343dd310ec0660f3079731cb682b9c8156ad65d529c4a5dedbc9",
+   "speech_seconds": 23.26,
+   "chars_per_min": 240,
+   "start_s": 1951.7
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/096.wav",
+   "source_sha256": "abf2c3864e9b96174ca4b446f26afa238b7d717993473fef56f5b382dc53ebf5",
+   "speech_seconds": 20.02,
+   "chars_per_min": 261,
+   "start_s": 1975.96
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/097.wav",
+   "source_sha256": "c11f80afa70324a4e697a46a08dd4a68a574f9b3f314996fcd924aac9fb8298d",
+   "speech_seconds": 19.42,
+   "chars_per_min": 250,
+   "start_s": 1997.08
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/098.wav",
+   "source_sha256": "826c89028b47af548260aa54d1faf9a0ae044598325957cae8c3e6ff7ea42df2",
+   "speech_seconds": 19.14,
+   "chars_per_min": 245,
+   "start_s": 2019.3
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/099.wav",
+   "source_sha256": "f1fb0b911ff4f932272fbf53470294ecd762077e573203476c2825c2283a099c",
+   "speech_seconds": 18.28,
+   "chars_per_min": 243,
+   "start_s": 2040.64
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/100.wav",
+   "source_sha256": "f93dbab8d8d86c4559247b7aca81d630932e2eab8f482748ba49468019193f61",
+   "speech_seconds": 19.06,
+   "chars_per_min": 242,
+   "start_s": 2061.12
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/101.wav",
+   "source_sha256": "03cb5fcc9c1e669c4bf1e23e5e2a92b311277d98e0eed47659dc8e415f245d41",
+   "speech_seconds": 19.56,
+   "chars_per_min": 255,
+   "start_s": 2083.93
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/102.wav",
+   "source_sha256": "d88f399069b561f2bd343a988172d3c79444b440379914190871025cd4df0bb5",
+   "speech_seconds": 18.64,
+   "chars_per_min": 245,
+   "start_s": 2107.24
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/103.wav",
+   "source_sha256": "e79287d83764e09394a76034ef920d702774229fe6d05813007e3fe122f94c24",
+   "speech_seconds": 17.28,
+   "chars_per_min": 253,
+   "start_s": 2129.63
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/104.wav",
+   "source_sha256": "7f79ccb315896da843ec95bc23b5f787dbbb9bfd7a494261a4ec93fbde2e3f3e",
+   "speech_seconds": 17.94,
+   "chars_per_min": 254,
+   "start_s": 2150.66
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/105.wav",
+   "source_sha256": "089c5b920d228d71c56754ba24654ef4cb1a13306ae53b9cc827ce541ea02978",
+   "speech_seconds": 19.32,
+   "chars_per_min": 255,
+   "start_s": 2172.35
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/106.wav",
+   "source_sha256": "68a7746740325ffa10d2481b9afb41ed996904f9d96861810e0b0b3ad1e84d63",
+   "speech_seconds": 18.78,
+   "chars_per_min": 236,
+   "start_s": 2195.42
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/107.wav",
+   "source_sha256": "12b9e612ee3f7a4e5d89c3fc3f47793e286ba4ceb90d63101f67f82965afd47e",
+   "speech_seconds": 18.26,
+   "chars_per_min": 250,
+   "start_s": 2217.95
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/108.wav",
+   "source_sha256": "c8068e61d87574a2a30063d819e5b8b14c70955a98119cea248de0c68ea3f81b",
+   "speech_seconds": 19.42,
+   "chars_per_min": 247,
+   "start_s": 2239.96
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/109.wav",
+   "source_sha256": "4b9d9a4c04129a1a8ba36d04bff5b7c784069e4d93721d8867082972300f009d",
+   "speech_seconds": 19.14,
+   "chars_per_min": 238,
+   "start_s": 2263.13
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/110.wav",
+   "source_sha256": "af942e143793d1ef7f2ea7e3006bc9334c0853a8ced3fd82f6781fef84a87caa",
+   "speech_seconds": 21.0,
+   "chars_per_min": 243,
+   "start_s": 2286.02
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/111.wav",
+   "source_sha256": "90ecaa76d12fce9c7faae36f99d5f257340a03251b7c4771dfecb7a9904e487e",
+   "speech_seconds": 17.28,
+   "chars_per_min": 247,
+   "start_s": 2310.77
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/112.wav",
+   "source_sha256": "bf600577aefd4dfcd61951cc51697cbb210ab34a7ef915b12fb83cdcf2f1824a",
+   "speech_seconds": 19.18,
+   "chars_per_min": 260,
+   "start_s": 2331.8
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/113.wav",
+   "source_sha256": "5be4009ee550262578f5b78627e215b55f2c6b24c0872938fcd75c37ed8484b2",
+   "speech_seconds": 19.1,
+   "chars_per_min": 251,
+   "start_s": 2354.73
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/114.wav",
+   "source_sha256": "ee8500cc48e182a574933f01a962c89112dfce412bf9a3bd317e63f562f00fd9",
+   "speech_seconds": 18.68,
+   "chars_per_min": 263,
+   "start_s": 2377.58
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/115.wav",
+   "source_sha256": "3634f984dad6e1208f95395072ce45d27b2405c35c7df8613f9479a6fdea55d8",
+   "speech_seconds": 17.72,
+   "chars_per_min": 264,
+   "start_s": 2400.01
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/116.wav",
+   "source_sha256": "39577016935d02a408c00b839f41cdfae884935e3e8448d31a7dc76d33829612",
+   "speech_seconds": 18.2,
+   "chars_per_min": 247,
+   "start_s": 2421.48
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/117.wav",
+   "source_sha256": "5c5f521aa1344d48b713e12888c1b7dfa25b49ac6971bef16da9c8523d7e14a4",
+   "speech_seconds": 19.64,
+   "chars_per_min": 241,
+   "start_s": 2443.43
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/118.wav",
+   "source_sha256": "5c34cb944643f02ae3f387bfdf3005c5074014c7482a0eea16ee8810d8cc8773",
+   "speech_seconds": 19.68,
+   "chars_per_min": 241,
+   "start_s": 2466.82
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/119.wav",
+   "source_sha256": "b4f7a412d6cff9c31d997d6d0d606bd6765ed7ef5349d849a33243bb160f9a6e",
+   "speech_seconds": 17.64,
+   "chars_per_min": 241,
+   "start_s": 2490.25
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/120.wav",
+   "source_sha256": "9831ba6b2718303d53368d7ec054e33e054e3c121d56c83358ae6791a14189b6",
+   "speech_seconds": 19.42,
+   "chars_per_min": 247,
+   "start_s": 2511.64
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/121.wav",
+   "source_sha256": "f2433fd011e35074e91417c5b0bc68d6c122af58d9266e2044c398ca65f08c58",
+   "speech_seconds": 18.28,
+   "chars_per_min": 249,
+   "start_s": 2534.81
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/122.wav",
+   "source_sha256": "9bec25c05a3df6355a21403923a7562229f5651c3a05177b63b84244a4078f22",
+   "speech_seconds": 21.24,
+   "chars_per_min": 229,
+   "start_s": 2556.84
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/123.wav",
+   "source_sha256": "85294d07b58d3618cacdafae1fbfd177800aa89550b081965d52b62832d420a4",
+   "speech_seconds": 19.04,
+   "chars_per_min": 233,
+   "start_s": 2581.83
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/124.wav",
+   "source_sha256": "3208773455b07a57ea14622fb66559f142fb845a447838a128561de3a64d6414",
+   "speech_seconds": 17.38,
+   "chars_per_min": 262,
+   "start_s": 2604.62
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/125.wav",
+   "source_sha256": "8460d7d1f29a282eb44f69af371dfe027755f4d998ccca3c73f56944b10e850d",
+   "speech_seconds": 18.82,
+   "chars_per_min": 249,
+   "start_s": 2625.75
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/126.wav",
+   "source_sha256": "3981aa44881ffac68104d9913c66986ab47de52a3a3221e173b18a42f0b4b5a1",
+   "speech_seconds": 18.36,
+   "chars_per_min": 239,
+   "start_s": 2648.32
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/127.wav",
+   "source_sha256": "9469b30662e0a9152c5eb2b7bfdbded6e720a36229c56c08946c50002ca12883",
+   "speech_seconds": 17.76,
+   "chars_per_min": 247,
+   "start_s": 2670.43
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/128.wav",
+   "source_sha256": "9d6b13e61157b843b31104cc0ca7134ca0ad1a15a439e8e9e3ee1b1b093fa82e",
+   "speech_seconds": 18.5,
+   "chars_per_min": 253,
+   "start_s": 2691.94
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/129.wav",
+   "source_sha256": "bc23b10c9886091664196650d1737882051c9403d60e6b6153a2fa9b372097ef",
+   "speech_seconds": 19.34,
+   "chars_per_min": 257,
+   "start_s": 2714.19
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/130.wav",
+   "source_sha256": "8a428e822f86c1c720bab087260034bd629a45af1985051404aa945d5c754206",
+   "speech_seconds": 19.22,
+   "chars_per_min": 234,
+   "start_s": 2737.28
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/131.wav",
+   "source_sha256": "9d302d048f4fe5210e6da8b8c4b2c3a705c3978bca756ceff36d5c947c43436c",
+   "speech_seconds": 18.8,
+   "chars_per_min": 262,
+   "start_s": 2760.25
+  },
+  {
+   "id": "132",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/132.wav",
+   "source_sha256": "c7321a35743092ede950b00dd220290ac61ecfbf16b1ab4030dd93cbc0c68f87",
+   "speech_seconds": 15.56,
+   "chars_per_min": 247,
+   "start_s": 2782.8
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/batch50-astronomy-60/甜妹音/segments/133.wav",
+   "source_sha256": "6766762b4dbad998586ad127ecf0aaebcf5de411843323c67a468b0ff58c94cf",
+   "speech_seconds": 0.68,
+   "chars_per_min": 176,
+   "start_s": 2802.11
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

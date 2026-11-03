@@ -1,0 +1,1124 @@
+{
+ "content_id": "batch50-science-60",
+ "voice": "青年音",
+ "script_sha256": "3d8cbcf8cefdd8f150fc59420b4c6c1b01b80b14b4bd78ba26206ce4bf863291",
+ "segments_total": 133,
+ "segments_missing": [],
+ "duration_seconds": 2573.3,
+ "duration_minutes": 42.89,
+ "speech_seconds": 2341.9,
+ "median_chars_per_min": 281,
+ "part_median_chars_per_min": {
+  "intro/hook": 262,
+  "body/curious": 304,
+  "body/narrate": 286,
+  "fade/tender": 252,
+  "fade/fade": 263,
+  "body/tender": 284,
+  "body/reveal": 298,
+  "intro/narrate": 270,
+  "intro/plain": 290
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -5.4,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 3.7,
+  "true_peak_dbtp": -7.5
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-science-60/青年音/master/batch50-science-60-青年音.wav",
+  "sha256": "c16da6cc4f032bcc88f0cb7aceb965c66743ba6101e290c06d076c8ea27470ac"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-science-60/青年音/master/batch50-science-60-青年音.mp3",
+  "sha256": "d2e65936dec50c24096d8896101661c3fcb359149a281d2197b33e677782c6da",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/084.wav",
+   "source_sha256": "7978a3450d5319aa8bc6987db78c86ede88042bf40a3f73d23c821f1a17539f1",
+   "speech_seconds": 4.46,
+   "chars_per_min": 363,
+   "start_s": 1569.42,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 286
+  }
+ ],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/001.wav",
+   "source_sha256": "a5b8a8a1e39c287d097c595ac8ce073a937efacd7fa234a93d555c3e7fac193c",
+   "speech_seconds": 7.56,
+   "chars_per_min": 262,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/002.wav",
+   "source_sha256": "e07ad879352e6ea4329cc0af400c03235cff639f7213d940652b9e07ff4ce0eb",
+   "speech_seconds": 21.28,
+   "chars_per_min": 290,
+   "start_s": 10.46
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/003.wav",
+   "source_sha256": "18da6c30f8b8a69c91d610a70a477a614dda42bccd17a34e296709377b82812e",
+   "speech_seconds": 22.42,
+   "chars_per_min": 262,
+   "start_s": 32.74
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/004.wav",
+   "source_sha256": "5d7915bbfa667de67d5d1e41a1c079856851ac37f1da05ab7b650137f3c7e731",
+   "speech_seconds": 21.94,
+   "chars_per_min": 279,
+   "start_s": 56.16
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/005.wav",
+   "source_sha256": "12643d446f598d3ca42a255396599f63860077d5ec95edde9ea3a1048518872d",
+   "speech_seconds": 4.38,
+   "chars_per_min": 274,
+   "start_s": 79.9
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/006.wav",
+   "source_sha256": "f9ed5a7be129731bb0837bdc0731db59323583628573e4aa36977207b2d7d76a",
+   "speech_seconds": 20.68,
+   "chars_per_min": 287,
+   "start_s": 85.28
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/007.wav",
+   "source_sha256": "4d7673a07f2a53ea768ac8926178d01836d9c9a9a0649ab59c9b37fb785f0f23",
+   "speech_seconds": 22.26,
+   "chars_per_min": 275,
+   "start_s": 106.96
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/008.wav",
+   "source_sha256": "0250e139b5f4d8baf85354cd64bbc755afef8d81338e317cdf1dfd7ff1616b81",
+   "speech_seconds": 18.5,
+   "chars_per_min": 305,
+   "start_s": 130.22
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/009.wav",
+   "source_sha256": "54ff16a0386b0ccacb5c81a57282c0008412ccc4ed093fda8c861aeea86d3259",
+   "speech_seconds": 18.98,
+   "chars_per_min": 288,
+   "start_s": 149.82
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/010.wav",
+   "source_sha256": "fdcceed580e05e39e5367f97ab60b1c4a986c70c8dcf7dc35733c9a765026efc",
+   "speech_seconds": 6.4,
+   "chars_per_min": 253,
+   "start_s": 169.5
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/011.wav",
+   "source_sha256": "2d91a0ee52ea80113a6ac81ef34d3e090b5c17f3cc3c9dc73d8e0654d081a035",
+   "speech_seconds": 22.3,
+   "chars_per_min": 293,
+   "start_s": 176.9
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/012.wav",
+   "source_sha256": "798de3798c25c1f59f7eaa65869b99e357b6897f19869b598c3ff12c4ce21bc2",
+   "speech_seconds": 20.36,
+   "chars_per_min": 304,
+   "start_s": 200.2
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/013.wav",
+   "source_sha256": "75468ea5fbad602e47850ab9a97fb28a4afef42144ba799dc0a4d041b20264af",
+   "speech_seconds": 19.74,
+   "chars_per_min": 319,
+   "start_s": 221.56
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/014.wav",
+   "source_sha256": "f0894c1fc0407475dbb7b6fe0a79e9f44a05f45a6a9c1cfbc5c8b124459ab754",
+   "speech_seconds": 18.98,
+   "chars_per_min": 307,
+   "start_s": 242.3
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/015.wav",
+   "source_sha256": "6e006396b3c9512218dd2ab69d69fa346d27989aa57356fe4ee1d2141cd7279e",
+   "speech_seconds": 19.34,
+   "chars_per_min": 292,
+   "start_s": 262.28
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/016.wav",
+   "source_sha256": "495e32f3227ed9ccbafbcaa9c0557a224eb1103bbcc5d9c6c5b13bd79393a14a",
+   "speech_seconds": 19.06,
+   "chars_per_min": 290,
+   "start_s": 282.62
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/017.wav",
+   "source_sha256": "50d9b98124154e1cca33d1ad6835632826724d525c082261428a84fa60b662a0",
+   "speech_seconds": 22.96,
+   "chars_per_min": 285,
+   "start_s": 302.98
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/018.wav",
+   "source_sha256": "8fc74e00962a93f802d941a705e8b4973a875ba10bd9a5a3690c72c6aad029c7",
+   "speech_seconds": 22.12,
+   "chars_per_min": 293,
+   "start_s": 327.24
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/019.wav",
+   "source_sha256": "8b5efb48a0284882d5e68f4d70fb5e4268579943dacecaad38186ac6c26badb4",
+   "speech_seconds": 18.78,
+   "chars_per_min": 288,
+   "start_s": 350.36
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/020.wav",
+   "source_sha256": "ac7148d57ce10157d02176b32f481edf1db8d08b99c5eb76b69da9224893d3d6",
+   "speech_seconds": 20.58,
+   "chars_per_min": 274,
+   "start_s": 370.14
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/021.wav",
+   "source_sha256": "ba642061c1afe0b519cb804bd9080908a9b534b840e5e7b4c2e5f83a1b76587d",
+   "speech_seconds": 21.14,
+   "chars_per_min": 281,
+   "start_s": 391.72
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/022.wav",
+   "source_sha256": "429ca268ec82dd9a98dc33cf0c80de90618ad5d345954b5cb13ce9b417a81a64",
+   "speech_seconds": 20.72,
+   "chars_per_min": 272,
+   "start_s": 413.86
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/023.wav",
+   "source_sha256": "a5cfcdc2f40f0956a5825016c330ebe29f41d3930d22a0aad143ba2b16743186",
+   "speech_seconds": 18.12,
+   "chars_per_min": 278,
+   "start_s": 435.58
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/024.wav",
+   "source_sha256": "397ba92179c5abce7e987412bf2be3cf50654d1e35ae89206c508f08bb6a790a",
+   "speech_seconds": 3.78,
+   "chars_per_min": 254,
+   "start_s": 454.7
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/025.wav",
+   "source_sha256": "41f9be19497ac3a7b90ffa162a3f7fb07bc607bf6313564eea8ccc6335299a7f",
+   "speech_seconds": 19.74,
+   "chars_per_min": 289,
+   "start_s": 459.48
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/026.wav",
+   "source_sha256": "eaff01126bc6db540809f28ab81aac20a466de113055a01ef4f5aaf34dba215a",
+   "speech_seconds": 21.8,
+   "chars_per_min": 261,
+   "start_s": 480.22
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/027.wav",
+   "source_sha256": "7981af98a754c7769f356e7922d057cfbcfda189600e91d9a1264f8a4436f1e3",
+   "speech_seconds": 17.78,
+   "chars_per_min": 314,
+   "start_s": 503.02
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/028.wav",
+   "source_sha256": "2bf5cd1c27ff7206762fcfd80864b9a10e55a8d7cb94b3b61997ba128a6119ef",
+   "speech_seconds": 20.88,
+   "chars_per_min": 273,
+   "start_s": 521.8
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/029.wav",
+   "source_sha256": "d9eacfc001a6251668779bc7a641ec4afc30c98d706b5262850037bdcfed8b49",
+   "speech_seconds": 18.28,
+   "chars_per_min": 279,
+   "start_s": 543.68
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/030.wav",
+   "source_sha256": "008dc5c88f76400ec9a916825cc048d4623b30d8d7f026bcae3af6a53d0cd8bc",
+   "speech_seconds": 18.68,
+   "chars_per_min": 270,
+   "start_s": 563.26
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/031.wav",
+   "source_sha256": "baa4822e5724f4c92428c522fa4b91d1f478d2cf03b154cc90db11dd7f80af06",
+   "speech_seconds": 5.32,
+   "chars_per_min": 305,
+   "start_s": 582.64
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/032.wav",
+   "source_sha256": "269a516e194cde269c44f6d37380438b0725dbf92d005384b9936951693a97a8",
+   "speech_seconds": 21.9,
+   "chars_per_min": 282,
+   "start_s": 588.96
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/033.wav",
+   "source_sha256": "c94009d9e2230bc9de35256077486f146e25e4fd899f82b266cfa05bf43e86ca",
+   "speech_seconds": 19.5,
+   "chars_per_min": 292,
+   "start_s": 611.86
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/034.wav",
+   "source_sha256": "26147e85a460870466894e3d7f65aa8df51604df44419497fcad3a9d21c4b9aa",
+   "speech_seconds": 19.76,
+   "chars_per_min": 301,
+   "start_s": 632.36
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/035.wav",
+   "source_sha256": "95fa046d4e087c05fe6c7557a63df539c1b93eb01a6e43736b5a7f56ce5d246f",
+   "speech_seconds": 19.52,
+   "chars_per_min": 289,
+   "start_s": 653.12
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/036.wav",
+   "source_sha256": "57a0b4fc8e26ee5891d67bcbf28bd14e7e4945616e13f0c350776a7a047dac0f",
+   "speech_seconds": 21.0,
+   "chars_per_min": 303,
+   "start_s": 673.64
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/037.wav",
+   "source_sha256": "dbd667845cffd205e1ab9e3761267f65c22809dbad6383c3b7848816db8507fd",
+   "speech_seconds": 22.24,
+   "chars_per_min": 291,
+   "start_s": 695.64
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/038.wav",
+   "source_sha256": "e9b99c87f8c8fafbec7df19c1a6f188d6dcf8e6d25a63877ef5ba17256679eea",
+   "speech_seconds": 18.58,
+   "chars_per_min": 291,
+   "start_s": 718.98
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/039.wav",
+   "source_sha256": "ade6b53482302aa2be6e4537900a2e2d4baa37191e4ecda2e9d5bdf527725d56",
+   "speech_seconds": 19.88,
+   "chars_per_min": 281,
+   "start_s": 738.56
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/040.wav",
+   "source_sha256": "7559f02d957aa70d53abfcdb4c22c68697ec0d2323ff20264b19b23be912e921",
+   "speech_seconds": 18.2,
+   "chars_per_min": 284,
+   "start_s": 759.44
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/041.wav",
+   "source_sha256": "c0a648a96ab738114988236be32a502f15f3623eb288a0cf329414636c498f13",
+   "speech_seconds": 18.34,
+   "chars_per_min": 285,
+   "start_s": 778.64
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/042.wav",
+   "source_sha256": "5617c7bfcab9bbc5c09ac3ee378eeb02dfb4db4b2a665f61c1b2f0536c18ffd9",
+   "speech_seconds": 18.88,
+   "chars_per_min": 289,
+   "start_s": 798.28
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/043.wav",
+   "source_sha256": "9803581d0503a4d4020986893a251664e07ac48d2038248d1c26cccebc2d9ee8",
+   "speech_seconds": 4.68,
+   "chars_per_min": 269,
+   "start_s": 818.16
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/044.wav",
+   "source_sha256": "334a5b3dbde16ff277d6e19327bc21290b258eaabfa2b42c36dd018d69c78b9e",
+   "speech_seconds": 17.88,
+   "chars_per_min": 302,
+   "start_s": 823.84
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/045.wav",
+   "source_sha256": "eb60aeecb526fdf95d74fdec11ba7b9641213411ee421fdce802bb9bb2317a1d",
+   "speech_seconds": 18.24,
+   "chars_per_min": 296,
+   "start_s": 842.72
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/046.wav",
+   "source_sha256": "b051cf8524f475b43c02b1c7e9572be1583924a7622b4dc32cd09c142d44176a",
+   "speech_seconds": 18.24,
+   "chars_per_min": 283,
+   "start_s": 861.96
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/047.wav",
+   "source_sha256": "3f44d2026033c623cb3b999367f8c48be22d3eef52e173ace67a7cd677ba32fd",
+   "speech_seconds": 18.8,
+   "chars_per_min": 278,
+   "start_s": 881.2
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/048.wav",
+   "source_sha256": "442fc6fd4c9f85ce992060631d9bb07c569362880ee033d469302e2df3cbc4b5",
+   "speech_seconds": 20.74,
+   "chars_per_min": 284,
+   "start_s": 901.0
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/049.wav",
+   "source_sha256": "7b07cc5e14e035cdc50ac0d93b38fc7363b10526ab4ec493fb57596eed66d349",
+   "speech_seconds": 18.24,
+   "chars_per_min": 332,
+   "start_s": 923.04
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/050.wav",
+   "source_sha256": "06854c311fac099f556e922c80c1140b4ae29710f5f1dcf86001548063531f90",
+   "speech_seconds": 4.02,
+   "chars_per_min": 254,
+   "start_s": 941.98
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/051.wav",
+   "source_sha256": "0e725df0ecd7616c72eea6edfa94af6dfd6db9dc02c32a13867af4d58aef7e42",
+   "speech_seconds": 20.92,
+   "chars_per_min": 307,
+   "start_s": 947.0
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/052.wav",
+   "source_sha256": "8f07f286765ba0abef1cda1e1a5bbf83e103529de06cdfbe63743c8bbc6fe3d5",
+   "speech_seconds": 20.92,
+   "chars_per_min": 272,
+   "start_s": 968.92
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/053.wav",
+   "source_sha256": "3a6c2635be8a46e27e9b31ccd9b304c1ca652d540d9e4eec4e1457ac2d2f5b9d",
+   "speech_seconds": 16.26,
+   "chars_per_min": 295,
+   "start_s": 990.84
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/054.wav",
+   "source_sha256": "f0f8a2b5e12c75ca5cb87ac88f098063ce377dfeeb950fab37a02a4523c9df23",
+   "speech_seconds": 7.46,
+   "chars_per_min": 298,
+   "start_s": 1007.8
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/055.wav",
+   "source_sha256": "53a76665876eac74a7feede5fd6bb7fa7dde00d1cb9dd8efe1f69066ac219933",
+   "speech_seconds": 22.38,
+   "chars_per_min": 287,
+   "start_s": 1016.26
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/056.wav",
+   "source_sha256": "2c3f35b543a55c69846f710abeac97235fb8bb3fdf84b52c09792755ca03ffd2",
+   "speech_seconds": 19.42,
+   "chars_per_min": 287,
+   "start_s": 1039.94
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/057.wav",
+   "source_sha256": "274e4c6ecff02ed727b8448baa5b58144887a2ffb075665fb7ef378fbd4f56c4",
+   "speech_seconds": 19.28,
+   "chars_per_min": 305,
+   "start_s": 1060.36
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/058.wav",
+   "source_sha256": "602abbc69c27724d820e4e3844bd9c92ed5041c4fd94a4cf7c72b0c9004799c3",
+   "speech_seconds": 20.26,
+   "chars_per_min": 275,
+   "start_s": 1080.64
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/059.wav",
+   "source_sha256": "d4cbf0759744346c76cdb69978082ce17539fbcf68c9b8872f5028b6e66b6b5b",
+   "speech_seconds": 17.54,
+   "chars_per_min": 298,
+   "start_s": 1102.2
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/060.wav",
+   "source_sha256": "66f1a6ebe8faeac1646b09fa399629e438b65084d67bf9766f6c7813fd5fe2e5",
+   "speech_seconds": 19.12,
+   "chars_per_min": 273,
+   "start_s": 1120.74
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/061.wav",
+   "source_sha256": "612f52ee71b394a9a0c9d3bb91a6f64f48e4a3c14e085efb7f75be74bf25c0de",
+   "speech_seconds": 5.54,
+   "chars_per_min": 292,
+   "start_s": 1140.86
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/062.wav",
+   "source_sha256": "94a7e7df01307eda687fb80af924437f5d83e5a9c64272cc81de9a67bef873e2",
+   "speech_seconds": 18.5,
+   "chars_per_min": 292,
+   "start_s": 1147.4
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/063.wav",
+   "source_sha256": "6455ce8c13551826bac090d34eed872538e864f9f6b5c6a8c3a9b0971ecea561",
+   "speech_seconds": 19.62,
+   "chars_per_min": 278,
+   "start_s": 1166.9
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/064.wav",
+   "source_sha256": "f4af3a1420ba4e2d0fa65f11e0a01621f57523a20022308bb41ca8c9f54dfe66",
+   "speech_seconds": 19.26,
+   "chars_per_min": 274,
+   "start_s": 1187.52
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/065.wav",
+   "source_sha256": "588e5878c8bf1ee901378c46726dd15d110e214d9350466d094b38e902e50055",
+   "speech_seconds": 22.0,
+   "chars_per_min": 295,
+   "start_s": 1208.08
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/066.wav",
+   "source_sha256": "5e77991cba17c6dfa5487a9f56fd121262dfe62bafc331a6252ba56353c7601c",
+   "speech_seconds": 23.94,
+   "chars_per_min": 278,
+   "start_s": 1231.08
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/067.wav",
+   "source_sha256": "63bb28785713c214a63cd468a9c26922fae34d0a03caa74cb6024fde4462cf2e",
+   "speech_seconds": 19.72,
+   "chars_per_min": 295,
+   "start_s": 1256.02
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/068.wav",
+   "source_sha256": "b0a0d6d4d735ccf6ddae308403b320ad918517cfe107e08e185d3840f80f3171",
+   "speech_seconds": 19.5,
+   "chars_per_min": 308,
+   "start_s": 1276.74
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/069.wav",
+   "source_sha256": "ed361cf894348380c08b0fbd78ffa5c7755ff551fcc5e7fc3a5602d68c00f87e",
+   "speech_seconds": 18.26,
+   "chars_per_min": 296,
+   "start_s": 1297.24
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/070.wav",
+   "source_sha256": "0c33119cc2378481cc270b3bddf03cf448b0d3237746df57649acb4b18b308cd",
+   "speech_seconds": 19.18,
+   "chars_per_min": 263,
+   "start_s": 1316.5
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/071.wav",
+   "source_sha256": "73ca0ccfaf1b699553a79b95e1b7ffea9bfcd53ac8f65e5e820a01385783103a",
+   "speech_seconds": 15.28,
+   "chars_per_min": 295,
+   "start_s": 1336.68
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/072.wav",
+   "source_sha256": "f314067b1e9ad423f74bb9ba1eb73be405ac4365940ef91a8e8a07f288742b1c",
+   "speech_seconds": 7.74,
+   "chars_per_min": 287,
+   "start_s": 1352.66
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/073.wav",
+   "source_sha256": "bc6108feab2f3426ea3b214a62a3c459bf52eaacf3dfd3e1d6fdcad2b1226721",
+   "speech_seconds": 19.36,
+   "chars_per_min": 335,
+   "start_s": 1361.4
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/074.wav",
+   "source_sha256": "139435931f393cc2258b63a22523f0bada17175ebbc6329d7b0ed345377ada01",
+   "speech_seconds": 18.92,
+   "chars_per_min": 304,
+   "start_s": 1381.76
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/075.wav",
+   "source_sha256": "6f3fc2100d27bd01e9afee4b14548a1b54ef474b56a3ae172c2aa8e7820506a9",
+   "speech_seconds": 19.64,
+   "chars_per_min": 281,
+   "start_s": 1401.68
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/076.wav",
+   "source_sha256": "7b60f698195e271707f1c740e834689651725ffd31be0117c614e5b4b6752d4b",
+   "speech_seconds": 19.3,
+   "chars_per_min": 283,
+   "start_s": 1422.62
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/077.wav",
+   "source_sha256": "ae1edd371ee93059e04d716eb57614afa1b6b382e3d19b7da78695afe3446bf1",
+   "speech_seconds": 19.3,
+   "chars_per_min": 292,
+   "start_s": 1442.92
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/078.wav",
+   "source_sha256": "c14022fe18fde66720d67324e9b0e685ef3b2bb998341682c070052e54234959",
+   "speech_seconds": 18.44,
+   "chars_per_min": 273,
+   "start_s": 1463.22
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/079.wav",
+   "source_sha256": "ae38dee5b9757a8634dddf81df042fbedd81679df384ccbb2677d1e3e0d26dca",
+   "speech_seconds": 3.68,
+   "chars_per_min": 261,
+   "start_s": 1482.66
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/080.wav",
+   "source_sha256": "08c7991bb450abe820d7bf5546264dd2f82f1dc84bc23f28165705fea439fd2f",
+   "speech_seconds": 20.64,
+   "chars_per_min": 270,
+   "start_s": 1487.34
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/081.wav",
+   "source_sha256": "5786f3e2b0c270060a9c2bd9185ef059cdffefd211bba73f02d6e52222a31791",
+   "speech_seconds": 19.74,
+   "chars_per_min": 271,
+   "start_s": 1508.98
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/082.wav",
+   "source_sha256": "4243014f566bd968b3dfab130734ed2708160e6489745158e2a5e39be001fe24",
+   "speech_seconds": 18.86,
+   "chars_per_min": 293,
+   "start_s": 1529.72
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/083.wav",
+   "source_sha256": "c0ffecf5e15f418b53b20f4c381d9e3273c1b7fd1f614082df747aafae9755d8",
+   "speech_seconds": 19.14,
+   "chars_per_min": 273,
+   "start_s": 1549.58
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/084.wav",
+   "source_sha256": "7978a3450d5319aa8bc6987db78c86ede88042bf40a3f73d23c821f1a17539f1",
+   "speech_seconds": 4.46,
+   "chars_per_min": 363,
+   "start_s": 1569.42,
+   "flags": [
+    "语速明显偏快：可能漏读"
+   ],
+   "part_median_chars_per_min": 286
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/085.wav",
+   "source_sha256": "e56a8bf507bc75b675f3433b2aa7bdcacac8d22d5ade01d71e9b90875df240b3",
+   "speech_seconds": 21.12,
+   "chars_per_min": 307,
+   "start_s": 1574.88
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/086.wav",
+   "source_sha256": "996405cb426bb468c193080f2211ddb0d03cf25f893b406e75388f57eb385fca",
+   "speech_seconds": 18.82,
+   "chars_per_min": 290,
+   "start_s": 1597.0
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/087.wav",
+   "source_sha256": "5f969e21bd436464dfb6026e4be0eaeee8d40257f41aa0c6b6a7fb851840e20a",
+   "speech_seconds": 20.3,
+   "chars_per_min": 275,
+   "start_s": 1616.82
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/088.wav",
+   "source_sha256": "e87cb6756475da75c60b1946ea7230bb92871174aa08e384430550222ea94a33",
+   "speech_seconds": 13.7,
+   "chars_per_min": 320,
+   "start_s": 1638.12
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/089.wav",
+   "source_sha256": "ebeba684b2f3bac2abeae68047fb51517b68c74497c795ce47f5efe9595cbe4b",
+   "speech_seconds": 8.66,
+   "chars_per_min": 298,
+   "start_s": 1652.52
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/090.wav",
+   "source_sha256": "fc45f3ec113dd952e78fea12e9954cd9322779f67bbc0cae0a0e92558f0a28e7",
+   "speech_seconds": 15.54,
+   "chars_per_min": 305,
+   "start_s": 1662.18
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/091.wav",
+   "source_sha256": "2ed5905ba261b7d9fd0b9e9b863b603c17b7d2cc3c774153918dd9e86cdc518b",
+   "speech_seconds": 7.7,
+   "chars_per_min": 288,
+   "start_s": 1678.42
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/092.wav",
+   "source_sha256": "3313810c451b4ccd0afefdf569acb69ed7572937c4e44753d0154576a48cf7f1",
+   "speech_seconds": 20.04,
+   "chars_per_min": 272,
+   "start_s": 1687.12
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/093.wav",
+   "source_sha256": "30e372eb5e644b65ab7db065d14f4bac576a77fa2a5eb71563cb861cd28a754a",
+   "speech_seconds": 18.98,
+   "chars_per_min": 281,
+   "start_s": 1708.16
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/094.wav",
+   "source_sha256": "bbe84133d39369af5cfd772526661db94802e6b9b9d92e89f61af14868e8e289",
+   "speech_seconds": 18.48,
+   "chars_per_min": 299,
+   "start_s": 1728.14
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/095.wav",
+   "source_sha256": "54c9ed89afc9e94efc6d0b94a84ae964754b45bd1c74e16b0fab6fa77146bcdc",
+   "speech_seconds": 16.34,
+   "chars_per_min": 301,
+   "start_s": 1747.62
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/096.wav",
+   "source_sha256": "49fcc825afa2ac5618a5d977b48c39a76733e92703c8558503d298304ab974c0",
+   "speech_seconds": 20.96,
+   "chars_per_min": 252,
+   "start_s": 1764.96
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/097.wav",
+   "source_sha256": "629ddfbcd8da360a57fe3eab9cba1df3c3addceac3b5bb1596d27d420d7efba4",
+   "speech_seconds": 19.92,
+   "chars_per_min": 292,
+   "start_s": 1786.92
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/098.wav",
+   "source_sha256": "a6207efe38e25187058cc723d79d75e9e181035e0f9b5b5fd83f91cf59d71df0",
+   "speech_seconds": 18.78,
+   "chars_per_min": 265,
+   "start_s": 1807.84
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/099.wav",
+   "source_sha256": "669dbf168dc41d41a817cf98c2836b925041ee828f773addeae832ca01965de5",
+   "speech_seconds": 18.24,
+   "chars_per_min": 247,
+   "start_s": 1829.42
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/100.wav",
+   "source_sha256": "356c2e5e69562395cc06300bce6922bc7c1710b109d73b80e5738103b3ed79cb",
+   "speech_seconds": 17.08,
+   "chars_per_min": 256,
+   "start_s": 1849.86
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/101.wav",
+   "source_sha256": "f02eda90d1619b010feb726eec1575dd00834623c7eb889c914d937b9ffe1a23",
+   "speech_seconds": 16.6,
+   "chars_per_min": 282,
+   "start_s": 1869.14
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/102.wav",
+   "source_sha256": "888be4ab847a7095daa6b93e1442135cf12182557819daaf8a2aa12781374d46",
+   "speech_seconds": 19.84,
+   "chars_per_min": 263,
+   "start_s": 1889.49
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/103.wav",
+   "source_sha256": "e8963a15648eaf903c87818d0d80112a9f3550cffdbc42f87a191280bab0eeef",
+   "speech_seconds": 17.08,
+   "chars_per_min": 270,
+   "start_s": 1913.08
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/104.wav",
+   "source_sha256": "54d37194d8c4de797277a862bf77292ed574f588458150f9a25ac0b1caecc32f",
+   "speech_seconds": 17.06,
+   "chars_per_min": 253,
+   "start_s": 1933.91
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/105.wav",
+   "source_sha256": "68b9f1003a9dff7dc7280f9e4df7a519900973ff1185db6fef0619fc760f7f22",
+   "speech_seconds": 19.74,
+   "chars_per_min": 267,
+   "start_s": 1954.72
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/106.wav",
+   "source_sha256": "c33dd8dde58b5884a55ffdee9b183b881ef303f44ab390de7f0da7c55c949441",
+   "speech_seconds": 17.48,
+   "chars_per_min": 264,
+   "start_s": 1978.21
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/107.wav",
+   "source_sha256": "bd30d214ecc545dd17ba1540763ff1c0be59788c1028e2d2ab71fad6c1bda651",
+   "speech_seconds": 17.12,
+   "chars_per_min": 259,
+   "start_s": 1999.44
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/108.wav",
+   "source_sha256": "093e7221ad828546a00224a4f507f339026fa02411bfaf6e26ad47fd9f2dd8ff",
+   "speech_seconds": 19.58,
+   "chars_per_min": 270,
+   "start_s": 2020.31
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/109.wav",
+   "source_sha256": "1fe4e49216135e1be79f2dec23c13bce2794febba23b8bc61de5e525af2e64ec",
+   "speech_seconds": 17.84,
+   "chars_per_min": 239,
+   "start_s": 2043.64
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/110.wav",
+   "source_sha256": "f73645657d719cb7de947a33c6d12428e092bce69aa27c2f98752b78e0330a53",
+   "speech_seconds": 17.02,
+   "chars_per_min": 271,
+   "start_s": 2065.23
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/111.wav",
+   "source_sha256": "199d965e9903444321d720686b9c790e1b6187e6151e19e44f5ec8e4429085c1",
+   "speech_seconds": 15.68,
+   "chars_per_min": 283,
+   "start_s": 2086.0
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/112.wav",
+   "source_sha256": "c13c8b63260ab6040cbbbba1cc8da5c8fa30f90f1c7f160a97ecca3838686309",
+   "speech_seconds": 20.0,
+   "chars_per_min": 252,
+   "start_s": 2105.43
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/113.wav",
+   "source_sha256": "8c144093ee377b16711d2606414d02fbc1795d6b122f25b0389ef07d51295b74",
+   "speech_seconds": 17.56,
+   "chars_per_min": 263,
+   "start_s": 2129.18
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/114.wav",
+   "source_sha256": "8c1546ef1fc9f497c5297451e08cad10282916cc69421dc828253659c669713b",
+   "speech_seconds": 18.3,
+   "chars_per_min": 252,
+   "start_s": 2150.49
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/115.wav",
+   "source_sha256": "0f45f3fd2ceb13f5aa85d3336e5fb9589e5d1be5ea8d186fc0e7086eced1dd1b",
+   "speech_seconds": 16.54,
+   "chars_per_min": 265,
+   "start_s": 2172.54
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/116.wav",
+   "source_sha256": "d610dd1945cd62473d24e58b96b11d87a055ff1b4d23896c109b8bdf2ed8f262",
+   "speech_seconds": 16.2,
+   "chars_per_min": 281,
+   "start_s": 2192.83
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/117.wav",
+   "source_sha256": "06ad2cb92991d4caa3a16b915ac20ac909e8eb8a290061f171c8b2cb30bb7d37",
+   "speech_seconds": 19.14,
+   "chars_per_min": 276,
+   "start_s": 2212.78
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/118.wav",
+   "source_sha256": "e49d6b43d4b9edcb57e60888e2d2e4f3c3530443378d70f755366f82582bf5ad",
+   "speech_seconds": 18.12,
+   "chars_per_min": 262,
+   "start_s": 2235.67
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/119.wav",
+   "source_sha256": "fa767085abd968e02de2a5ee592dbbfdb7bbfa5b12219be864c5fe62afcec006",
+   "speech_seconds": 18.42,
+   "chars_per_min": 254,
+   "start_s": 2257.54
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/120.wav",
+   "source_sha256": "8241d9c4354e026836013c72515cba95371173dea0707e25c2a9b549875deadc",
+   "speech_seconds": 18.84,
+   "chars_per_min": 242,
+   "start_s": 2279.71
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/121.wav",
+   "source_sha256": "db72bd9fa9b4b26b44e406f67ba13dd7a3b4b6fb4e42654755908cb927d90882",
+   "speech_seconds": 19.02,
+   "chars_per_min": 240,
+   "start_s": 2302.3
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/122.wav",
+   "source_sha256": "fe1b7269ca40bdf808ef4076cffbd6088627c358eaf8e7eeaec4c9e80207687a",
+   "speech_seconds": 19.4,
+   "chars_per_min": 269,
+   "start_s": 2325.07
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/123.wav",
+   "source_sha256": "139f32a3259c4807dad87545f34849d3ae18c1f5213610360e4b690094525de1",
+   "speech_seconds": 17.32,
+   "chars_per_min": 274,
+   "start_s": 2348.22
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/124.wav",
+   "source_sha256": "0ebd87cf38ba4293511990b82d443c3b32fef95966a79e14c0e466346fb4cadd",
+   "speech_seconds": 18.4,
+   "chars_per_min": 267,
+   "start_s": 2369.29
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/125.wav",
+   "source_sha256": "73a0b623b8a55a6b4f2be357c30fa1e3c316ac1dcfb58fd5f549ab6f108ba6a2",
+   "speech_seconds": 18.68,
+   "chars_per_min": 247,
+   "start_s": 2391.44
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/126.wav",
+   "source_sha256": "98da94f0481596f468880a073cad781eb7d1f58fa2069c8100b27619fd48d3bd",
+   "speech_seconds": 20.24,
+   "chars_per_min": 261,
+   "start_s": 2413.87
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/127.wav",
+   "source_sha256": "e6408b271a24f53c88d3b2d9d0ab6a1f2b45acd24819cc8afe699ecc2a7539c8",
+   "speech_seconds": 18.24,
+   "chars_per_min": 260,
+   "start_s": 2437.86
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/128.wav",
+   "source_sha256": "18ab7de7f263830a8f454d91c49ab3d860e40608db6c72473c44d025b26314ea",
+   "speech_seconds": 18.34,
+   "chars_per_min": 242,
+   "start_s": 2459.85
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/129.wav",
+   "source_sha256": "1ccc44f5c6b5d3c5153e31dc0f7aa9740ba03ab48e43968311de93c13dc77c75",
+   "speech_seconds": 17.56,
+   "chars_per_min": 273,
+   "start_s": 2481.94
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/130.wav",
+   "source_sha256": "d920fefc0ae04f13dc06c25479f7f6c44757bd6530b2f2ac6ad4e6ca7da6bb71",
+   "speech_seconds": 19.1,
+   "chars_per_min": 273,
+   "start_s": 2503.25
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/131.wav",
+   "source_sha256": "5a454f526598eb3e87197ddef505e52ea11abead717d3dd0ad143a2aeffd7f8d",
+   "speech_seconds": 18.24,
+   "chars_per_min": 230,
+   "start_s": 2526.1
+  },
+  {
+   "id": "132",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/132.wav",
+   "source_sha256": "f7f252efae4da9f2ab3d7804503a9579ec29688198e98fa462703cb465c7f921",
+   "speech_seconds": 16.86,
+   "chars_per_min": 235,
+   "start_s": 2548.09
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/batch50-science-60/青年音/segments/133.wav",
+   "source_sha256": "bb2ef84567511c2deac6bb760ba543e730526e10b77aeed37cbf96f492825cc4",
+   "speech_seconds": 0.6,
+   "chars_per_min": 200,
+   "start_s": 2568.7
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

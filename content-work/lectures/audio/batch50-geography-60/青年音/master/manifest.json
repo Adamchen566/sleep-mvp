@@ -1,0 +1,1091 @@
+{
+ "content_id": "batch50-geography-60",
+ "voice": "青年音",
+ "script_sha256": "63b61735d427032507704081010928b05e95e0669ef027811db64d31a917d607",
+ "segments_total": 131,
+ "segments_missing": [],
+ "duration_seconds": 2617.5,
+ "duration_minutes": 43.62,
+ "speech_seconds": 2387.1,
+ "median_chars_per_min": 280,
+ "part_median_chars_per_min": {
+  "intro/hook": 272,
+  "body/tender": 270,
+  "intro/tender": 279,
+  "intro/narrate": 295,
+  "fade/fade": 260,
+  "body/narrate": 284,
+  "intro/plain": 301,
+  "body/curious": 294,
+  "fade/tender": 242
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -5.4,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 3.6,
+  "true_peak_dbtp": -7.5
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-geography-60/青年音/master/batch50-geography-60-青年音.wav",
+  "sha256": "ace4747abb0fc882a29fd4b39750113d015376aeb7d7494ffde2e215d5368b25"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-geography-60/青年音/master/batch50-geography-60-青年音.mp3",
+  "sha256": "4babc21f00973325258f5cf08270c0b36096cf16b34fe30122326a1800d0fa00",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/001.wav",
+   "source_sha256": "b4faf9375f20f868d29f898e54d142a988985d4eeca0e0b4fb0ddee0e95f1273",
+   "speech_seconds": 4.86,
+   "chars_per_min": 272,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/002.wav",
+   "source_sha256": "c0fd690cd6f0d618fa4c50d0b28c070e2ff77914732da767150e4b8df63a4f06",
+   "speech_seconds": 19.16,
+   "chars_per_min": 301,
+   "start_s": 7.76
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/003.wav",
+   "source_sha256": "83ea59d90d5dcf15b0dac6ee09b3a613999597ae258e66630f553d6b655579d3",
+   "speech_seconds": 20.72,
+   "chars_per_min": 295,
+   "start_s": 27.92
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/004.wav",
+   "source_sha256": "725fe9f874eca6e015bc043c9746b378af73e6a4dacfd4ebf49ce54961611512",
+   "speech_seconds": 19.38,
+   "chars_per_min": 279,
+   "start_s": 49.64
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/005.wav",
+   "source_sha256": "27dd2dfe90d900e0ec330c7a2849da3708d1b5863761fdfc3944d286a94ec03f",
+   "speech_seconds": 2.72,
+   "chars_per_min": 287,
+   "start_s": 70.82
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/006.wav",
+   "source_sha256": "cb9ee420b53a8a7fa39cc537f129041e56540ed0adce7f56de5ff0bb58d0516f",
+   "speech_seconds": 20.9,
+   "chars_per_min": 290,
+   "start_s": 74.54
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/007.wav",
+   "source_sha256": "4713024a7d1f2c9e8897876ee8de1db5beb4b07c88dc39bdab6bd609cc130dad",
+   "speech_seconds": 20.7,
+   "chars_per_min": 296,
+   "start_s": 96.44
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/008.wav",
+   "source_sha256": "edf79e2830b540c54cc953c411146a8f4b00513f13381ced7d6afc9ba37b3ac1",
+   "speech_seconds": 19.4,
+   "chars_per_min": 285,
+   "start_s": 118.14
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/009.wav",
+   "source_sha256": "5f84a46ff7466b96b75b998bae08febfe2b4c4b624177263950c1f4310e6dc9b",
+   "speech_seconds": 17.78,
+   "chars_per_min": 304,
+   "start_s": 138.54
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/010.wav",
+   "source_sha256": "5e1d0892284418091f482d52423280d400bcc356772dd6de754d59b0fdad632c",
+   "speech_seconds": 21.16,
+   "chars_per_min": 298,
+   "start_s": 157.32
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/011.wav",
+   "source_sha256": "afc781244e8d4f96dcf77c4b1c4bad23a15c21f9f035d785c2a1515de18cf063",
+   "speech_seconds": 21.54,
+   "chars_per_min": 273,
+   "start_s": 179.48
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/012.wav",
+   "source_sha256": "ca10337236ddf17dff28c0511a29796a65c38c14ff7bf9c45598dfb3fcd8ded1",
+   "speech_seconds": 17.68,
+   "chars_per_min": 285,
+   "start_s": 202.02
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/013.wav",
+   "source_sha256": "de5043cf11f55a23bc6ba6561853c0cc1173f68240ca81f8e951a7759fe892b2",
+   "speech_seconds": 19.26,
+   "chars_per_min": 283,
+   "start_s": 220.7
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/014.wav",
+   "source_sha256": "627dc3bc611e16ec1e038f1e82bd2b9ce2179395c3a3c182dede45a15f97b21e",
+   "speech_seconds": 4.72,
+   "chars_per_min": 267,
+   "start_s": 240.66
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/015.wav",
+   "source_sha256": "23023ec64f40bff5e77ab7ec0440dc91e5cb2cb85246605bfc7df9bba996fc93",
+   "speech_seconds": 18.28,
+   "chars_per_min": 309,
+   "start_s": 246.38
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/016.wav",
+   "source_sha256": "5380590c944e86b8cc88b3f92d6919221a43319b3c3627d7f88513b3ec622237",
+   "speech_seconds": 19.84,
+   "chars_per_min": 272,
+   "start_s": 265.66
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/017.wav",
+   "source_sha256": "2ba0f84fc5d9c3787a291eb45381e1ea857e01023064d11d1b28722a87789525",
+   "speech_seconds": 18.42,
+   "chars_per_min": 287,
+   "start_s": 286.5
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/018.wav",
+   "source_sha256": "3f2152991033a10cebc96e4ce9905e4fa6b7d66bfc457c4dd9fee23f67846859",
+   "speech_seconds": 18.62,
+   "chars_per_min": 274,
+   "start_s": 305.92
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/019.wav",
+   "source_sha256": "96f932da683770cc12026d66d2a43f3674a0c55b88d9c58be5aa434ababe7f45",
+   "speech_seconds": 17.9,
+   "chars_per_min": 295,
+   "start_s": 325.54
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/020.wav",
+   "source_sha256": "5acdfe752b949c15d525e143c7e19e385fd76a143e08c8cc766847a8e05638e8",
+   "speech_seconds": 20.0,
+   "chars_per_min": 312,
+   "start_s": 344.44
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/021.wav",
+   "source_sha256": "fc8ee1f4b5c1cbfda290a4f16457bfdc3c7f107dd553c796a995647d8b6fe733",
+   "speech_seconds": 18.32,
+   "chars_per_min": 272,
+   "start_s": 365.44
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/022.wav",
+   "source_sha256": "d6e233f465f62bdffddfd541e64ca2d717e65e695c9db2a8d7ed097b3bec853e",
+   "speech_seconds": 20.52,
+   "chars_per_min": 269,
+   "start_s": 385.06
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/023.wav",
+   "source_sha256": "cf3efe327a0c471f18a9eca80efe6c4594be2ad994c6cf8d6606253e33bb1e23",
+   "speech_seconds": 19.1,
+   "chars_per_min": 289,
+   "start_s": 406.58
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/024.wav",
+   "source_sha256": "2bb3e495fe0ac1d85e9134a7fc5d892526280c463e58bbf109ecb5464c7f38dd",
+   "speech_seconds": 19.28,
+   "chars_per_min": 296,
+   "start_s": 426.68
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/025.wav",
+   "source_sha256": "dc91f964a04873ca5b65cb6c4eba96504f5d271adb9e93e515c871312cc63c5a",
+   "speech_seconds": 18.58,
+   "chars_per_min": 281,
+   "start_s": 446.96
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/026.wav",
+   "source_sha256": "7f22f0b3b0541eef8e1e91628235e8e04d1eca631cfc091dff1f94090bfce0a3",
+   "speech_seconds": 4.7,
+   "chars_per_min": 294,
+   "start_s": 466.54
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/027.wav",
+   "source_sha256": "ca41df8093c23cb53a9f457b496f230fe6e8352d318293dce83486c88383af85",
+   "speech_seconds": 19.94,
+   "chars_per_min": 274,
+   "start_s": 472.24
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/028.wav",
+   "source_sha256": "1861446313a98fb44af978d85e01eb6a8fd321cb5619ace51f435146561dfe08",
+   "speech_seconds": 18.68,
+   "chars_per_min": 308,
+   "start_s": 493.18
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/029.wav",
+   "source_sha256": "50a7b7f87995c7f2bfee21921feefe0799df08cade39caea57120c8f6ce2934f",
+   "speech_seconds": 19.34,
+   "chars_per_min": 289,
+   "start_s": 512.86
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/030.wav",
+   "source_sha256": "f34d145923f7566c3a5e5dd29e8a00102c168d51d6b2dcbaee58049ce317203d",
+   "speech_seconds": 20.56,
+   "chars_per_min": 280,
+   "start_s": 533.2
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/031.wav",
+   "source_sha256": "49687e31a3c14362adaeb4915b4b82b74d47fc717f4ee466494f4c96b6b78e68",
+   "speech_seconds": 18.66,
+   "chars_per_min": 296,
+   "start_s": 554.76
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/032.wav",
+   "source_sha256": "89b7f0501c98515044c9e4f4d7a461c72d890d153884c00ff6e27117a4dcd348",
+   "speech_seconds": 17.04,
+   "chars_per_min": 299,
+   "start_s": 574.42
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/033.wav",
+   "source_sha256": "851517cfb3ec305620a2b037fa53befd0324d2606acd1f8b3aa9494673e53473",
+   "speech_seconds": 18.74,
+   "chars_per_min": 304,
+   "start_s": 592.46
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/034.wav",
+   "source_sha256": "d791a33c68ff8d1591a4a562c856d709df91d6f3b04f9b48fec03a6e11d3e403",
+   "speech_seconds": 20.38,
+   "chars_per_min": 274,
+   "start_s": 612.2
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/035.wav",
+   "source_sha256": "d4d49d046e15ee764d0709916e221a5182b1af962defe940a50bfcc0868ece1a",
+   "speech_seconds": 18.76,
+   "chars_per_min": 301,
+   "start_s": 633.58
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/036.wav",
+   "source_sha256": "967b14bb33c48235155aa3694a321314ce987b3d074ab911ef6d072824a3f183",
+   "speech_seconds": 22.14,
+   "chars_per_min": 263,
+   "start_s": 653.34
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/037.wav",
+   "source_sha256": "293c9021ef9e6f6bd6c069415e6ea46e81726c3482a30ee21f24b76af6ec254a",
+   "speech_seconds": 19.1,
+   "chars_per_min": 298,
+   "start_s": 676.48
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/038.wav",
+   "source_sha256": "cc17576164b4fb26bff2c06696453cafbef9745e55785867a948ccd5b5c1a7a4",
+   "speech_seconds": 19.44,
+   "chars_per_min": 302,
+   "start_s": 696.58
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/039.wav",
+   "source_sha256": "eaccb5cb40f41e5420b9101e495132426088467ce9b97229efe7c799df05a219",
+   "speech_seconds": 19.7,
+   "chars_per_min": 280,
+   "start_s": 717.02
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/040.wav",
+   "source_sha256": "43698b9497123f35bce58e36bc46505f9f9138e7ca92c239e9941ca261d3ff8e",
+   "speech_seconds": 20.88,
+   "chars_per_min": 307,
+   "start_s": 737.72
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/041.wav",
+   "source_sha256": "0834c5eaa989d952a031a0d7351d0ce0b1c3ec2769900b3db4399031a320cb6a",
+   "speech_seconds": 20.8,
+   "chars_per_min": 277,
+   "start_s": 759.6
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/042.wav",
+   "source_sha256": "adbed210463f73a9bce9ee66e83fd5c5dc88b4beeb55da589f43a80d234f8a53",
+   "speech_seconds": 19.68,
+   "chars_per_min": 277,
+   "start_s": 781.7
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/043.wav",
+   "source_sha256": "b1bcdfa00aad00711ffaf158f9089559f2a3dbeb6dc76adb08a9b047dfe16575",
+   "speech_seconds": 20.06,
+   "chars_per_min": 296,
+   "start_s": 802.38
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/044.wav",
+   "source_sha256": "bb611436362624edcb9ca671ea54477b775e36cb2e1962485db42e8356918928",
+   "speech_seconds": 20.14,
+   "chars_per_min": 283,
+   "start_s": 823.74
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/045.wav",
+   "source_sha256": "9b569f5eb14621c8c82b5e79463ecc2b006ade5d165720312c0bf2d4e2faf236",
+   "speech_seconds": 18.98,
+   "chars_per_min": 266,
+   "start_s": 844.88
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/046.wav",
+   "source_sha256": "eeaf3e35e505ef99b24f963b662ba14de067bfa87f66f821c7103b2038f81d5a",
+   "speech_seconds": 6.2,
+   "chars_per_min": 271,
+   "start_s": 865.16
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/047.wav",
+   "source_sha256": "8a2069b4eaffc7f0ccca8229bde781d8322ac7d12de9c628d0eef099573a0e98",
+   "speech_seconds": 21.78,
+   "chars_per_min": 284,
+   "start_s": 872.36
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/048.wav",
+   "source_sha256": "0860e6b35f375b512c7b66eee460e0a9f81a76d425da9c3339a469dcd3009e72",
+   "speech_seconds": 17.04,
+   "chars_per_min": 289,
+   "start_s": 895.14
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/049.wav",
+   "source_sha256": "e026c073ccfb9b5d4d1e3ef0b1c4e640393f5c9ef9f0a7ac487bcbf9f8100838",
+   "speech_seconds": 20.8,
+   "chars_per_min": 294,
+   "start_s": 913.18
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/050.wav",
+   "source_sha256": "63121a2eb40d146a42c080f6e297eff6b9eabd640e2ac913509e18e65808ae43",
+   "speech_seconds": 19.04,
+   "chars_per_min": 296,
+   "start_s": 934.98
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/051.wav",
+   "source_sha256": "7cf6a2a2b1f60350754747d905974e88d4939ce60cd2d5789aa192f93e266e63",
+   "speech_seconds": 20.9,
+   "chars_per_min": 284,
+   "start_s": 955.02
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/052.wav",
+   "source_sha256": "78fdeefd366226b9c990d06b6e9d203c885a8fd35f0864993bbf2eaee61c5015",
+   "speech_seconds": 20.04,
+   "chars_per_min": 269,
+   "start_s": 976.92
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/053.wav",
+   "source_sha256": "35fbbe01ce0bb839d4dd5264319454e41f8cbcbad622cdd370bfd3c52d51c72c",
+   "speech_seconds": 18.82,
+   "chars_per_min": 293,
+   "start_s": 997.96
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/054.wav",
+   "source_sha256": "cac380d91f08456b17ba951b0e1858338f66ba4513e6c16f7cc445479e12223a",
+   "speech_seconds": 21.4,
+   "chars_per_min": 283,
+   "start_s": 1017.78
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/055.wav",
+   "source_sha256": "68150d51b0530027c6b122c652b6fff34d87c96dfc5f77bbd990f3eb838aa76f",
+   "speech_seconds": 22.36,
+   "chars_per_min": 292,
+   "start_s": 1040.18
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/056.wav",
+   "source_sha256": "1a8cac02333f37d4ed5875ea4ecee303b67066b42b4d861fc3d2825207836c69",
+   "speech_seconds": 20.56,
+   "chars_per_min": 286,
+   "start_s": 1063.54
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/057.wav",
+   "source_sha256": "cea41a58aa9a46f8c880676ae30e7d6e5577b4621045534ff3760818978f22dd",
+   "speech_seconds": 18.56,
+   "chars_per_min": 288,
+   "start_s": 1085.1
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/058.wav",
+   "source_sha256": "3d5f7ee393ec9484e21ca3ea797b736f1ad76bcaa5ea93c879467f2131c49238",
+   "speech_seconds": 20.92,
+   "chars_per_min": 281,
+   "start_s": 1104.66
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/059.wav",
+   "source_sha256": "3744099d9509c31cba7a7eef08552abeb5bfccdc49ed74ffe4929dac66bad0bb",
+   "speech_seconds": 19.86,
+   "chars_per_min": 269,
+   "start_s": 1126.58
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/060.wav",
+   "source_sha256": "d9be05a08a2b709079f56856af6b0f312b7aa0c02d9b8f484e6b0e8459938bad",
+   "speech_seconds": 5.24,
+   "chars_per_min": 298,
+   "start_s": 1147.14
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/061.wav",
+   "source_sha256": "25bdc87a0aa62ea6b26d4ae8bbdd24663f68ef0de829aab35a00c0c59f82ca3e",
+   "speech_seconds": 20.66,
+   "chars_per_min": 299,
+   "start_s": 1153.38
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/062.wav",
+   "source_sha256": "68a8a1333d1b4bcf30727bcf36c44b3af12c73ead0ec605dfd10a7444d9d9a28",
+   "speech_seconds": 22.16,
+   "chars_per_min": 268,
+   "start_s": 1175.04
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/063.wav",
+   "source_sha256": "0f2d192e92bee1849d3caa100e4a1ece6614a6e31a745fa098a0d7a9e778a6d0",
+   "speech_seconds": 18.5,
+   "chars_per_min": 285,
+   "start_s": 1198.5
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/064.wav",
+   "source_sha256": "0d2fc7a38f0917fc38e223bfe4295cd329db044d2054e0dff0ad3f73f1907f54",
+   "speech_seconds": 19.58,
+   "chars_per_min": 273,
+   "start_s": 1218.0
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/065.wav",
+   "source_sha256": "586fd1d28a00d4c54021f025b02373900ddd772a4e4c6f0fbbd5f74f0f43d93d",
+   "speech_seconds": 4.98,
+   "chars_per_min": 253,
+   "start_s": 1238.58
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/066.wav",
+   "source_sha256": "24f9dc44fa6ef02f6f495946ed06607d9cae5bec8401f4190eee0363a277b544",
+   "speech_seconds": 19.46,
+   "chars_per_min": 287,
+   "start_s": 1244.56
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/067.wav",
+   "source_sha256": "21abb9d634836cad4a7ed21ff23036a429e850551f42d1c7513cae421c3bee04",
+   "speech_seconds": 19.74,
+   "chars_per_min": 295,
+   "start_s": 1265.02
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/068.wav",
+   "source_sha256": "6da81a0f43146faec903ad0d71ecb3836aa63823ad6ef13f2f4a951c81539872",
+   "speech_seconds": 20.74,
+   "chars_per_min": 257,
+   "start_s": 1285.76
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/069.wav",
+   "source_sha256": "7d860c4a8299f9d4c62b870d6cf1d3d94dfd76fbed45abb2663010fc2303bde5",
+   "speech_seconds": 21.62,
+   "chars_per_min": 266,
+   "start_s": 1307.5
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/070.wav",
+   "source_sha256": "69fa6cc89075aa4d09422711c1a6f6fcb104683cea035e248c210296aab943a5",
+   "speech_seconds": 21.74,
+   "chars_per_min": 276,
+   "start_s": 1330.12
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/071.wav",
+   "source_sha256": "003b2d324d471222b3892962d198af9b7c211c6de361f3dd22c65917c34d85a5",
+   "speech_seconds": 20.68,
+   "chars_per_min": 261,
+   "start_s": 1352.86
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/072.wav",
+   "source_sha256": "a95e9c31f38ea1f088c9fb9df1c8e11bbc1cb26df6d62d790112a1936822381e",
+   "speech_seconds": 18.14,
+   "chars_per_min": 284,
+   "start_s": 1374.84
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/073.wav",
+   "source_sha256": "76588123019b8cce1e54274c79a976406fbd06a8a70d9b7f2c4575b15d2e5917",
+   "speech_seconds": 21.94,
+   "chars_per_min": 273,
+   "start_s": 1393.98
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/074.wav",
+   "source_sha256": "69bf18ae62535fd724fc60738f712dca54e81faafdc0bd23af44d848c0810371",
+   "speech_seconds": 19.98,
+   "chars_per_min": 285,
+   "start_s": 1416.92
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/075.wav",
+   "source_sha256": "e1d199eb9239ce68b923c6cf1a213de6b0a859308fa451c1449dbbdf44b4ddd2",
+   "speech_seconds": 19.74,
+   "chars_per_min": 280,
+   "start_s": 1437.9
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/076.wav",
+   "source_sha256": "22687b355956a6245583babe05f1284984c3a6d41824cfd98ee4d219237428f5",
+   "speech_seconds": 20.84,
+   "chars_per_min": 294,
+   "start_s": 1458.64
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/077.wav",
+   "source_sha256": "c7d67c019f65ef6860fe55ebd02a0b59f4439b07e0e673e856bdbd4a8b9beffb",
+   "speech_seconds": 20.48,
+   "chars_per_min": 278,
+   "start_s": 1480.48
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/078.wav",
+   "source_sha256": "7a92e33b608e848a27c6fa0645c695d9ab214ee385ccce364a8e7143ab513e66",
+   "speech_seconds": 21.6,
+   "chars_per_min": 278,
+   "start_s": 1501.96
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/079.wav",
+   "source_sha256": "f4360daea34bf9f34423403abda01d666327a016c28a452c25eccb8ca5221bff",
+   "speech_seconds": 18.18,
+   "chars_per_min": 290,
+   "start_s": 1524.56
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/080.wav",
+   "source_sha256": "60862c1b636ef6c8afd34adbdf54cad8cb8d305d84424f63519293b87669df60",
+   "speech_seconds": 14.84,
+   "chars_per_min": 287,
+   "start_s": 1543.74
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/081.wav",
+   "source_sha256": "ce15189fbd6f89a0f847f2e011fa7366bb3b9bf68b9b42c0cad944043bcdd1e4",
+   "speech_seconds": 8.86,
+   "chars_per_min": 298,
+   "start_s": 1559.28
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/082.wav",
+   "source_sha256": "3e861a4230a5b47664f1f5e9aa59b7676dec641530b1dce3a6c74193e758dbe9",
+   "speech_seconds": 21.28,
+   "chars_per_min": 288,
+   "start_s": 1569.14
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/083.wav",
+   "source_sha256": "edbe888a5da5c529673b6b2ad267956dc658fd77fe8d8bfbb4500da8a135c511",
+   "speech_seconds": 20.96,
+   "chars_per_min": 292,
+   "start_s": 1591.42
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/084.wav",
+   "source_sha256": "04326f210e7d48814478f01ca3fb7216a98197e8b38df983485faecebe8bb65f",
+   "speech_seconds": 19.32,
+   "chars_per_min": 273,
+   "start_s": 1613.38
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/085.wav",
+   "source_sha256": "52701919b5f21e9542ce4cdf5307bcaf906e62fb9400228711c1d50e7990b7ab",
+   "speech_seconds": 18.6,
+   "chars_per_min": 261,
+   "start_s": 1633.7
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/086.wav",
+   "source_sha256": "74c2cfd1eb562cf72a1cb7237f5fdc25e8cf5451862a5a3a81e554b731afc35c",
+   "speech_seconds": 3.7,
+   "chars_per_min": 292,
+   "start_s": 1653.3
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/087.wav",
+   "source_sha256": "e565b6aa594d54ae45d40b14687d355d875509cf7832631a06caae0cf9c960be",
+   "speech_seconds": 17.88,
+   "chars_per_min": 285,
+   "start_s": 1658.0
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/088.wav",
+   "source_sha256": "7e828441c734c48f40f348e0b3d2ced52f2e1b2644d4699c53d1619c7b9c8198",
+   "speech_seconds": 19.56,
+   "chars_per_min": 276,
+   "start_s": 1676.88
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/089.wav",
+   "source_sha256": "65085741fbb2c5c5c1e7f3c8e78a66e39f7fac6fe0131ab795cc70025775cd0e",
+   "speech_seconds": 19.36,
+   "chars_per_min": 263,
+   "start_s": 1697.74
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/090.wav",
+   "source_sha256": "e41aa6efa1f2d60a59c02b27ba95123806e3c199868c82839d83738bd4a000dc",
+   "speech_seconds": 19.24,
+   "chars_per_min": 281,
+   "start_s": 1718.1
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/091.wav",
+   "source_sha256": "256626c2b237d586f59f0e9b9e5dfe708323d5f3e4e37b624fdbb4aeb18c0f85",
+   "speech_seconds": 18.42,
+   "chars_per_min": 290,
+   "start_s": 1738.34
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/092.wav",
+   "source_sha256": "1a45308191a425319402d3b146e138bf4cf395098ab20afb62de4353b8d4e3f1",
+   "speech_seconds": 20.18,
+   "chars_per_min": 268,
+   "start_s": 1757.76
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/093.wav",
+   "source_sha256": "96c09fab7b3ce1e38c265cebfab9e53b501cfec08d10d84d2dc50bb29194fab4",
+   "speech_seconds": 19.48,
+   "chars_per_min": 268,
+   "start_s": 1778.94
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/094.wav",
+   "source_sha256": "330a09ac05d833be4af2adcd42600ced6dcdf48c65121af78df8f9400296b269",
+   "speech_seconds": 17.3,
+   "chars_per_min": 302,
+   "start_s": 1799.72
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/095.wav",
+   "source_sha256": "937b630fbf7aa10a529c30ee80dd715e1321f87f1094e976e77a7063cd00bb33",
+   "speech_seconds": 20.58,
+   "chars_per_min": 300,
+   "start_s": 1818.02
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/096.wav",
+   "source_sha256": "766a5f3e4b586f9f1bbfd7f839eacb7c2e31a85b9e484049cdf09fe431234fcc",
+   "speech_seconds": 16.7,
+   "chars_per_min": 287,
+   "start_s": 1839.6
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/097.wav",
+   "source_sha256": "2cdabf1eae3cc1c8e1029a899929fb6c49776f0e22e159350162faf155066c89",
+   "speech_seconds": 19.26,
+   "chars_per_min": 246,
+   "start_s": 1859.1
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/098.wav",
+   "source_sha256": "49003f4e9496c918fa55e477de6d5646771f2f4696442a3348a9ee511ae7d3ce",
+   "speech_seconds": 20.3,
+   "chars_per_min": 239,
+   "start_s": 1880.56
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/099.wav",
+   "source_sha256": "1dbc8d0c616f30d3746fb5d4f041285b69c59ca99f21b1ee81a8564b649ea7f3",
+   "speech_seconds": 17.48,
+   "chars_per_min": 264,
+   "start_s": 1903.06
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/100.wav",
+   "source_sha256": "9efefe14185301921ac360f55bf73bca86728dab3c2b804c27544386694324fc",
+   "speech_seconds": 19.06,
+   "chars_per_min": 258,
+   "start_s": 1924.29
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/101.wav",
+   "source_sha256": "8339a3a126d80db01cb708c9bb47d7e926681dbf4678d0649c901cf20e96bed9",
+   "speech_seconds": 18.12,
+   "chars_per_min": 265,
+   "start_s": 1947.1
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/102.wav",
+   "source_sha256": "31ac9436724233ddda39e397e5593ada55b2e523c9162d131de8e3e5f1f286a1",
+   "speech_seconds": 16.2,
+   "chars_per_min": 274,
+   "start_s": 1968.97
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/103.wav",
+   "source_sha256": "aa6e23f80699a12d05e47326a51ce2f8a7ae904c7cba047cdddf22cf43630d79",
+   "speech_seconds": 20.36,
+   "chars_per_min": 259,
+   "start_s": 1988.92
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/104.wav",
+   "source_sha256": "275840cb0a856ace2d9a47d4588078e30fb2a876bedd7c9a8c5ca348945e4bca",
+   "speech_seconds": 18.18,
+   "chars_per_min": 248,
+   "start_s": 2013.03
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/105.wav",
+   "source_sha256": "7ce441b1014a90f3e5cd8020f15287067589a2a1c19d6c04a857cffd243b082e",
+   "speech_seconds": 15.36,
+   "chars_per_min": 289,
+   "start_s": 2034.96
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/106.wav",
+   "source_sha256": "486b2fc32977ef9f648a1864b79db1c397233915c1e32a112fd1b4246c005e35",
+   "speech_seconds": 17.78,
+   "chars_per_min": 263,
+   "start_s": 2054.07
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/107.wav",
+   "source_sha256": "a5521a3d3f8995b1cdb86968a4a5cb3001abbad66d3532d0edcc7e9fdbd1858f",
+   "speech_seconds": 21.1,
+   "chars_per_min": 256,
+   "start_s": 2075.6
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/108.wav",
+   "source_sha256": "4e598b1d5028bc8ba05c0069238ebfa91519fd22f8ae329fca9adff4a61df758",
+   "speech_seconds": 17.84,
+   "chars_per_min": 272,
+   "start_s": 2100.45
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/109.wav",
+   "source_sha256": "577c5b5e31294a01172f45c5d261a225ac088cf920a463a580228ca44035fe41",
+   "speech_seconds": 18.56,
+   "chars_per_min": 252,
+   "start_s": 2122.04
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/110.wav",
+   "source_sha256": "286f55cbdad0d393a81acd15360a598aef270823d688c84e0434ebaf51b46edf",
+   "speech_seconds": 21.16,
+   "chars_per_min": 267,
+   "start_s": 2144.35
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/111.wav",
+   "source_sha256": "71f9625def480830b391c8229de1efc9135bc398b7de179561795ac1104b1f75",
+   "speech_seconds": 18.88,
+   "chars_per_min": 267,
+   "start_s": 2169.26
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/112.wav",
+   "source_sha256": "a15378eb83e4c5b32f84ec93d0052834d03b829b76fe9e91ee1154830dc4f5f6",
+   "speech_seconds": 20.04,
+   "chars_per_min": 246,
+   "start_s": 2191.89
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/113.wav",
+   "source_sha256": "09ced1acbc1671924bdf4ea4779c59e526035d2621df829b7722b351b623cc35",
+   "speech_seconds": 17.82,
+   "chars_per_min": 263,
+   "start_s": 2215.68
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/114.wav",
+   "source_sha256": "1d3abc8539df8b87d24e668b1db856be9a45d260db222b7f75d802f3a148fe9c",
+   "speech_seconds": 19.0,
+   "chars_per_min": 249,
+   "start_s": 2237.25
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/115.wav",
+   "source_sha256": "204d2a0790a782f370458112313a4aedd7d41a8d6eb8aa6b470104b4621fd2be",
+   "speech_seconds": 18.06,
+   "chars_per_min": 252,
+   "start_s": 2260.0
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/116.wav",
+   "source_sha256": "681169fd0458ac6096261cec5634c7ece763d95c3fea81bbf73670d76248858c",
+   "speech_seconds": 17.92,
+   "chars_per_min": 258,
+   "start_s": 2281.81
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/117.wav",
+   "source_sha256": "ba8a2696dd566b1e1d1a68b362a29493db075189bc103dcd7345f55a560ae730",
+   "speech_seconds": 18.32,
+   "chars_per_min": 291,
+   "start_s": 2303.48
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/118.wav",
+   "source_sha256": "0490b40d6bce9d2d6c8aeb1998d77872496632ce648834f7ba3dbbaa5441124e",
+   "speech_seconds": 19.0,
+   "chars_per_min": 278,
+   "start_s": 2325.55
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/119.wav",
+   "source_sha256": "7c8fcdacd4625073671ceccaa7ad5430231173a6ebcdd3a04f1e1f66441f3ff7",
+   "speech_seconds": 18.78,
+   "chars_per_min": 252,
+   "start_s": 2348.3
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/120.wav",
+   "source_sha256": "4712660138a5f14291b387742d04bf61b6471968f2fb21c63f852ecc8ea80ada",
+   "speech_seconds": 17.54,
+   "chars_per_min": 284,
+   "start_s": 2370.83
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/121.wav",
+   "source_sha256": "f2b02f476f037dca9dda9bb16c58cc3dd7864f1c31e9f381665c01a88352a6a8",
+   "speech_seconds": 18.12,
+   "chars_per_min": 245,
+   "start_s": 2392.12
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/122.wav",
+   "source_sha256": "d49fd9dfe75cce036c2be72f42d3c097e9455e76cfd66b5154273dec3ce7112b",
+   "speech_seconds": 20.1,
+   "chars_per_min": 260,
+   "start_s": 2413.99
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/123.wav",
+   "source_sha256": "737ce62f3da33dd95e4b2e79fc0db671099653804af9589673815c37acdc7132",
+   "speech_seconds": 16.74,
+   "chars_per_min": 265,
+   "start_s": 2437.84
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/124.wav",
+   "source_sha256": "2081335783e2cf4d1c8869cde1c4e4254ab4832a132d62787fbc5b737ee44ca4",
+   "speech_seconds": 18.0,
+   "chars_per_min": 250,
+   "start_s": 2458.33
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/125.wav",
+   "source_sha256": "8e59fa28aa3bce4db476735d62ff6cbb77c1ca5571ae3865bd819e84f06807d3",
+   "speech_seconds": 19.96,
+   "chars_per_min": 249,
+   "start_s": 2480.08
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/126.wav",
+   "source_sha256": "47ccde007d32b8f1f684aa3dcdab06c2bf5c519c298c5291c6554f83afc9782d",
+   "speech_seconds": 20.86,
+   "chars_per_min": 256,
+   "start_s": 2503.79
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/127.wav",
+   "source_sha256": "cbae98100ae6cf6aa2bb4d3eb74bb2ef474df4f14e6ae3c7ebf55c91177af9df",
+   "speech_seconds": 17.52,
+   "chars_per_min": 271,
+   "start_s": 2528.4
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/128.wav",
+   "source_sha256": "712ed666ec7357a03844011a3380540a76af8b0265af236cec53e8bc6f89ff86",
+   "speech_seconds": 17.06,
+   "chars_per_min": 257,
+   "start_s": 2549.67
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/129.wav",
+   "source_sha256": "c87ee2a564ba20bce40518a7ff6064fa380a3c999c62a0a20f75f618db31541e",
+   "speech_seconds": 19.98,
+   "chars_per_min": 261,
+   "start_s": 2570.48
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/130.wav",
+   "source_sha256": "91f7b8c2058b1f0adfa0624c0ac01be7dc5c2b0d6a07c6c511853ff6782f43ae",
+   "speech_seconds": 14.88,
+   "chars_per_min": 238,
+   "start_s": 2594.21
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/batch50-geography-60/青年音/segments/131.wav",
+   "source_sha256": "b4e829c2577fac012255ffe381f6044db7f180d48ebc3e160aa0c8dd4d1a1016",
+   "speech_seconds": 0.64,
+   "chars_per_min": 188,
+   "start_s": 2612.84
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

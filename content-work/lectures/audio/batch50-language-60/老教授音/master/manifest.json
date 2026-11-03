@@ -1,0 +1,1204 @@
+{
+ "content_id": "batch50-language-60",
+ "voice": "老教授音",
+ "script_sha256": "62cf0d8531ba411d7f23f9a8acb87d7ca5bfc477072ae0cd238294ac880f3ca9",
+ "segments_total": 145,
+ "segments_missing": [],
+ "duration_seconds": 2805.1,
+ "duration_minutes": 46.75,
+ "speech_seconds": 2544.1,
+ "median_chars_per_min": 258,
+ "part_median_chars_per_min": {
+  "intro/hook": 220,
+  "body/curious": 287,
+  "body/narrate": 261,
+  "fade/tender": 235,
+  "fade/fade": 248,
+  "body/tender": 248,
+  "body/reveal": 248,
+  "intro/narrate": 262,
+  "body/letter": 272,
+  "intro/plain": 272
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -0.6,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 9.2,
+  "true_peak_dbtp": -4.3
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-language-60/老教授音/master/batch50-language-60-老教授音.wav",
+  "sha256": "d95226b20c46bf75a059cb5e843abe84aaa0ab7203df95d044165a28f1245bd8"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-language-60/老教授音/master/batch50-language-60-老教授音.mp3",
+  "sha256": "c2b1dc5a91823fa85f9f5e88008765b48e173347dfb79aa64bb2b6f95554613a",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/001.wav",
+   "source_sha256": "51a5c976191d076d7c0177d74a51bae29eab684437762371925a0b47a58c1d81",
+   "speech_seconds": 5.18,
+   "chars_per_min": 220,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/002.wav",
+   "source_sha256": "e711b9d06d7558abe7e26eda2f6e66b887026f094aa3d8a0b17c604eb84fd938",
+   "speech_seconds": 14.56,
+   "chars_per_min": 272,
+   "start_s": 8.08
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/003.wav",
+   "source_sha256": "355ee84e5f0e1f51556324dd0fafa9856ae65a19074505a596aa52608963d841",
+   "speech_seconds": 19.62,
+   "chars_per_min": 275,
+   "start_s": 23.64
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/004.wav",
+   "source_sha256": "7ea24359a1b27e046bb714c48da4105f7eaf1204ff99284c01a63d44861899a0",
+   "speech_seconds": 22.74,
+   "chars_per_min": 248,
+   "start_s": 44.26
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/005.wav",
+   "source_sha256": "f2f0b6a7be86d7192133c15c83d972f2105fb8197b3ffa12f5a874678e640b3d",
+   "speech_seconds": 6.0,
+   "chars_per_min": 220,
+   "start_s": 68.8
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/006.wav",
+   "source_sha256": "a80eb6e2167f2a2c8bb7995dacebba144e20d1b920ba33249118b86c1eb2e91d",
+   "speech_seconds": 22.88,
+   "chars_per_min": 257,
+   "start_s": 75.8
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/007.wav",
+   "source_sha256": "fb763fed20f28e8bacb1c24cf406c973bbf5c5e4d9ec9da370d394314d5d3b25",
+   "speech_seconds": 21.2,
+   "chars_per_min": 286,
+   "start_s": 99.68
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/008.wav",
+   "source_sha256": "40aadd9aba067b28ab57cf28f598066ba807d3211d37c4a1128d9af26d81b865",
+   "speech_seconds": 21.42,
+   "chars_per_min": 269,
+   "start_s": 121.88
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/009.wav",
+   "source_sha256": "f30bdb7a5d53cfd71be43c3bf9e0879b50721bf5e48aac83633eb81bbbaccf6f",
+   "speech_seconds": 21.7,
+   "chars_per_min": 263,
+   "start_s": 144.3
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/010.wav",
+   "source_sha256": "189213cf0cc3f0c12d2bb04b9e665fcb9d7a8bb9f299f413421b2b2f96b48c5d",
+   "speech_seconds": 22.52,
+   "chars_per_min": 256,
+   "start_s": 167.0
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/011.wav",
+   "source_sha256": "2c114741c5571f5fb15599400710892d1475776e22cabfd9b0caed8412b4d614",
+   "speech_seconds": 20.72,
+   "chars_per_min": 272,
+   "start_s": 190.52
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/012.wav",
+   "source_sha256": "ca998669d70f645cce2dcca638fe0addc253f29a1449e8e17a20e9a8b6e9f2d7",
+   "speech_seconds": 21.58,
+   "chars_per_min": 256,
+   "start_s": 212.24
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/013.wav",
+   "source_sha256": "4eee327d8cbd7252712dd975c37bd93585fb86068a76fd698a3458f53f348992",
+   "speech_seconds": 23.22,
+   "chars_per_min": 261,
+   "start_s": 234.82
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/014.wav",
+   "source_sha256": "4fb9a76154ef5af0a7d4312d9274feb0c0a98566a64a0df25fcfaca4900140df",
+   "speech_seconds": 23.0,
+   "chars_per_min": 256,
+   "start_s": 259.04
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/015.wav",
+   "source_sha256": "d4c4faad41540dc1aba0fc0b9355122ba2a22792e53517a705caf81db2e00b58",
+   "speech_seconds": 15.64,
+   "chars_per_min": 269,
+   "start_s": 283.04
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/016.wav",
+   "source_sha256": "0a231808516efbfbbdfa1de1a687b93bb24ce7847f36986344ca466597c27d81",
+   "speech_seconds": 9.86,
+   "chars_per_min": 262,
+   "start_s": 299.38
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/017.wav",
+   "source_sha256": "7be1f749a12a67db1d1eb766ab40c9883c0c0a3b51825bba19170cdd2148435e",
+   "speech_seconds": 20.16,
+   "chars_per_min": 304,
+   "start_s": 310.24
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/018.wav",
+   "source_sha256": "16024daec4766f52e1f3deb5e4ca0b2d5b5c6d43834a6d1e9fd3ad9b3f3fd434",
+   "speech_seconds": 24.18,
+   "chars_per_min": 256,
+   "start_s": 331.4
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/019.wav",
+   "source_sha256": "c8548e78aec67dc9bfb44610215d973c0ad983aba4c843035e2659940ef54680",
+   "speech_seconds": 21.18,
+   "chars_per_min": 278,
+   "start_s": 356.58
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/020.wav",
+   "source_sha256": "c4ee95ff45c8a95c6272b4ec6e2151510f1fc81da919ef02f379ef5585b735aa",
+   "speech_seconds": 21.9,
+   "chars_per_min": 263,
+   "start_s": 378.76
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/021.wav",
+   "source_sha256": "2ec2dc4bab0d1dc9e25293a8fa83ba9a973d50181589121c12bc1657d0aae801",
+   "speech_seconds": 21.48,
+   "chars_per_min": 268,
+   "start_s": 401.66
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/022.wav",
+   "source_sha256": "66151b979989bf18e3128ec8a795d075be79aa400f9560d8c19cc94abf0c1139",
+   "speech_seconds": 22.32,
+   "chars_per_min": 285,
+   "start_s": 424.14
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/023.wav",
+   "source_sha256": "5d222a0de41efaeffe0ddbc5e5b93a58e8307fcabf2b4950693feaa5465994e0",
+   "speech_seconds": 20.76,
+   "chars_per_min": 266,
+   "start_s": 447.46
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/024.wav",
+   "source_sha256": "47f40a0ebb2a7909e4bcb4a8b2d07a4e0351cad938e629c92c7334d905d8d94d",
+   "speech_seconds": 22.32,
+   "chars_per_min": 247,
+   "start_s": 469.22
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/025.wav",
+   "source_sha256": "dcf2ca36f6f2d3ec84096ee0a5e8246b76943309b4da1905b6051c6cf4538bcd",
+   "speech_seconds": 18.24,
+   "chars_per_min": 270,
+   "start_s": 492.64
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/026.wav",
+   "source_sha256": "2064acb065aa0bbedc13ec75c89dd2deac541f6eed78345be1bea58fa5d68288",
+   "speech_seconds": 18.44,
+   "chars_per_min": 260,
+   "start_s": 511.88
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/027.wav",
+   "source_sha256": "96ac0ad54b020453520c7aa750ea922d6749f2c9e21c6339784a8474dfb9e995",
+   "speech_seconds": 18.74,
+   "chars_per_min": 250,
+   "start_s": 531.32
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/028.wav",
+   "source_sha256": "eb94291fd3914f92febd324bad900a08b637db5ffa82713886274dc9c611c350",
+   "speech_seconds": 5.08,
+   "chars_per_min": 248,
+   "start_s": 551.06
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/029.wav",
+   "source_sha256": "8b425502f613e271a535554fa6390899a6f8b99a81f5b201a093c5f9d84e8ec9",
+   "speech_seconds": 23.12,
+   "chars_per_min": 270,
+   "start_s": 557.14
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/030.wav",
+   "source_sha256": "371d7849202aabc5e23bbf6718203ca98d843d7355c09185d78362b52387b655",
+   "speech_seconds": 23.02,
+   "chars_per_min": 292,
+   "start_s": 581.26
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/031.wav",
+   "source_sha256": "639caab85527da60bf44816668cbf036d231c7ac3dca91a59b96713f8bf98b87",
+   "speech_seconds": 22.42,
+   "chars_per_min": 260,
+   "start_s": 605.28
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/032.wav",
+   "source_sha256": "b46442afaf8e4a614118c0fe0cd092d40d9a996d02bc9a900f16d6661789036b",
+   "speech_seconds": 22.54,
+   "chars_per_min": 250,
+   "start_s": 628.7
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/033.wav",
+   "source_sha256": "4081b75cb9a8c63d8dcff27d546218da1e4d2aa71e399ef461fefd168cffead0",
+   "speech_seconds": 22.18,
+   "chars_per_min": 257,
+   "start_s": 652.34
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/034.wav",
+   "source_sha256": "c2b1bca0b4ac55f9446b7dffe517ce8132afc8b2b77da8d31228ae1a6745e0fa",
+   "speech_seconds": 21.34,
+   "chars_per_min": 281,
+   "start_s": 675.52
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/035.wav",
+   "source_sha256": "97ea6fcedee265d22abd58b86b1bd8d076e098cc0ce65a83600cb33d09acc373",
+   "speech_seconds": 22.86,
+   "chars_per_min": 262,
+   "start_s": 697.86
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/036.wav",
+   "source_sha256": "54a16be6e8003eef7339356b3525b1f79f1c7404ba2e4eb730742d7f88ace669",
+   "speech_seconds": 21.9,
+   "chars_per_min": 263,
+   "start_s": 721.72
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/037.wav",
+   "source_sha256": "c9314019305587031dd97a8a44bb133a87333cdeaddfb7303eb3d70a2bee73c1",
+   "speech_seconds": 21.2,
+   "chars_per_min": 260,
+   "start_s": 744.62
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/038.wav",
+   "source_sha256": "8b0444d6dcd30d27afe70891a62949f6b0673dee590b0b3cdff79621e84aef1d",
+   "speech_seconds": 22.7,
+   "chars_per_min": 264,
+   "start_s": 766.82
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/039.wav",
+   "source_sha256": "95e5d1534a9d9d3c176438833c1f8429cfc5a0510a5f7ea59279f4e089b4ce9c",
+   "speech_seconds": 24.74,
+   "chars_per_min": 245,
+   "start_s": 790.52
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/040.wav",
+   "source_sha256": "497d2237fb779da5acc32685d738be7d97aceec9594c5f9e71e9ed2ee739d751",
+   "speech_seconds": 22.08,
+   "chars_per_min": 272,
+   "start_s": 816.26
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/041.wav",
+   "source_sha256": "ea8934c6a87ad69955e372eac609fdeee3d40905718fe3acd12fe27582068310",
+   "speech_seconds": 21.3,
+   "chars_per_min": 279,
+   "start_s": 839.34
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/042.wav",
+   "source_sha256": "ad0ce3f74a6e677b5b599255ef21f03d082bf01b030b2567c93f996765cc7357",
+   "speech_seconds": 20.34,
+   "chars_per_min": 260,
+   "start_s": 861.64
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/043.wav",
+   "source_sha256": "6285c7e22d9ff9d5b430631b4bd1477dd5b35928fe35f8d5855d493dd9c902a0",
+   "speech_seconds": 21.98,
+   "chars_per_min": 259,
+   "start_s": 883.08
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/044.wav",
+   "source_sha256": "8c02e0e4dc7e623138bd3cd4ebdddcc6041272966204a870ae36fe3e7969d66f",
+   "speech_seconds": 22.32,
+   "chars_per_min": 258,
+   "start_s": 906.06
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/045.wav",
+   "source_sha256": "77ca2744937517383285bc333ed856f5ff4087a501ee887eec0a052f676bcfc6",
+   "speech_seconds": 22.8,
+   "chars_per_min": 261,
+   "start_s": 929.38
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/046.wav",
+   "source_sha256": "353d72167c52b2163472cf8811d781e6efa25ac540b7cafbab9709c87bf7e645",
+   "speech_seconds": 21.2,
+   "chars_per_min": 241,
+   "start_s": 953.18
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/047.wav",
+   "source_sha256": "be9b447a33018f7d4dd12e1f57d1c71584121716282b76fbcfb2bde76d65b49c",
+   "speech_seconds": 19.62,
+   "chars_per_min": 242,
+   "start_s": 975.48
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/048.wav",
+   "source_sha256": "c9ac2f6bf9b5ba1b882db79e95eba1c6b2480e6618b65cf4846900d879643df4",
+   "speech_seconds": 6.22,
+   "chars_per_min": 241,
+   "start_s": 996.1
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/049.wav",
+   "source_sha256": "7c43f50aa85a1f3992692eb7c590671219ee9920d34669b03aa332ffd9500865",
+   "speech_seconds": 20.46,
+   "chars_per_min": 261,
+   "start_s": 1003.32
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/050.wav",
+   "source_sha256": "5493c6a30f24c4b362a5d5a4e7299d581fd5a33d99430940238d7847d7510b42",
+   "speech_seconds": 7.0,
+   "chars_per_min": 266,
+   "start_s": 1024.48
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/051.wav",
+   "source_sha256": "63b68ad7dba594681615eb8a83527877feb6375ef1c264536fcb1cc7395dc1f2",
+   "speech_seconds": 17.98,
+   "chars_per_min": 254,
+   "start_s": 1032.48
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/052.wav",
+   "source_sha256": "f26a2c1863c1277cf2967bb240c9cd399ac153f3cacd1bf9a153d8f302bd8c3f",
+   "speech_seconds": 7.96,
+   "chars_per_min": 271,
+   "start_s": 1051.16
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/053.wav",
+   "source_sha256": "79b1e13b9219c59364d92605ce69d8313d050afdb2ba4a1b78751b183219124a",
+   "speech_seconds": 25.7,
+   "chars_per_min": 247,
+   "start_s": 1060.12
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/054.wav",
+   "source_sha256": "5c9df0176fe0927031866775c54879bdf7b8836c88773aa764424c6fa0c43ffc",
+   "speech_seconds": 23.38,
+   "chars_per_min": 264,
+   "start_s": 1086.82
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/055.wav",
+   "source_sha256": "5966cb8081dd0caf0db458278ca41fb30a6dbcc2a27554acd407839034cc278d",
+   "speech_seconds": 15.5,
+   "chars_per_min": 252,
+   "start_s": 1111.2
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/056.wav",
+   "source_sha256": "5ac9f296b2435d0d3d2a0897d507a83d7cbb9a25d6c9494ccb5d1ed96c1d731c",
+   "speech_seconds": 10.84,
+   "chars_per_min": 249,
+   "start_s": 1127.4
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/057.wav",
+   "source_sha256": "672fa7b71c9761ed76f4b363969e50f4317e99dfc2a58c187b2d159e9e3d17ad",
+   "speech_seconds": 18.78,
+   "chars_per_min": 259,
+   "start_s": 1139.24
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/058.wav",
+   "source_sha256": "8dfbd581b2cb3fe918557a95e48d08ccf792695aaa1a38d8f310d0456e50a39d",
+   "speech_seconds": 6.28,
+   "chars_per_min": 287,
+   "start_s": 1158.72
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/059.wav",
+   "source_sha256": "f6f0fece789a7f7a9e6db28bea13c0ff8cfbd1cb99da99be29193b114ba7c1b8",
+   "speech_seconds": 14.64,
+   "chars_per_min": 242,
+   "start_s": 1166.0
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/060.wav",
+   "source_sha256": "43e67ce2c16e321412ce5407ce2ed4938607d1a49eeb00c8da4c858b2cb04e71",
+   "speech_seconds": 13.72,
+   "chars_per_min": 267,
+   "start_s": 1181.34
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/061.wav",
+   "source_sha256": "097d7f85881ff3683d56ff00136d3f874c9e4c41eeee07621726279cd357d244",
+   "speech_seconds": 25.3,
+   "chars_per_min": 251,
+   "start_s": 1196.06
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/062.wav",
+   "source_sha256": "2392884bd8e7b3071ee6a8455ee2136a61a27a2a21721431916a2fc5b9456cc3",
+   "speech_seconds": 24.96,
+   "chars_per_min": 248,
+   "start_s": 1222.36
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/063.wav",
+   "source_sha256": "c8965c8df736e4066f671623c6de8d65c197090327d4e74592e41c9c1e7f5345",
+   "speech_seconds": 22.62,
+   "chars_per_min": 260,
+   "start_s": 1248.42
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/064.wav",
+   "source_sha256": "bd45d42fecf602dd7a9433caeb5b4a04533f9265fc349e790c57443c45ecc32e",
+   "speech_seconds": 24.44,
+   "chars_per_min": 260,
+   "start_s": 1272.04
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/065.wav",
+   "source_sha256": "b4dd82f4330e8338970925a069f055f33d323c016e40fa9500546e537b953217",
+   "speech_seconds": 18.5,
+   "chars_per_min": 256,
+   "start_s": 1297.48
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/066.wav",
+   "source_sha256": "535860d13b75cc4e18282cd8e6a006dabb03851abd2cc295634f5805690dfb8f",
+   "speech_seconds": 7.78,
+   "chars_per_min": 270,
+   "start_s": 1316.68
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/067.wav",
+   "source_sha256": "8ce8385fb40d094cb73dac0753097552e7d3fd10f6f1ed9e79814c2497c01472",
+   "speech_seconds": 22.62,
+   "chars_per_min": 268,
+   "start_s": 1325.46
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/068.wav",
+   "source_sha256": "aa46c95870476f6c6f7289f9bd065544455156bfd9e8ee9100d5c2d80e5993f4",
+   "speech_seconds": 20.08,
+   "chars_per_min": 302,
+   "start_s": 1349.08
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/069.wav",
+   "source_sha256": "fd3a4fd80f67c599d1acdeee6ec5f60810af2a4b86abc40d6407052b2c6c7867",
+   "speech_seconds": 25.0,
+   "chars_per_min": 262,
+   "start_s": 1370.16
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/070.wav",
+   "source_sha256": "1210f27cbbe6bb0096acddb756ac03a4ff83bbd1cc9321d125e2bd44302cca13",
+   "speech_seconds": 22.32,
+   "chars_per_min": 261,
+   "start_s": 1396.16
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/071.wav",
+   "source_sha256": "086f7ef1b5a5d94b0208310d870ad22d5386dd7792191b9bc318dfe9254d668d",
+   "speech_seconds": 5.42,
+   "chars_per_min": 255,
+   "start_s": 1419.48
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/072.wav",
+   "source_sha256": "5045081934df56e801d331e0f4dcc77a67c9d476e9e9cee640654b797f56ebc3",
+   "speech_seconds": 23.22,
+   "chars_per_min": 271,
+   "start_s": 1425.9
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/073.wav",
+   "source_sha256": "bada805f32e282351393ded87849bb529ab36e10f98d1d853316277c994b9184",
+   "speech_seconds": 20.6,
+   "chars_per_min": 265,
+   "start_s": 1450.12
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/074.wav",
+   "source_sha256": "d697544860072e15a433dba2b2e75d3e321f796748327cb687b430ee4fea2e94",
+   "speech_seconds": 5.22,
+   "chars_per_min": 241,
+   "start_s": 1471.42
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/075.wav",
+   "source_sha256": "4f742c071f47e345e9ee83f028768c0b187f7a7e222e8df7cf8e2f81dc64f22a",
+   "speech_seconds": 23.74,
+   "chars_per_min": 253,
+   "start_s": 1477.64
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/076.wav",
+   "source_sha256": "0c8654be784e3d489ae9be1a72346f33685d6f68b325a77adeefc5fe730b4de4",
+   "speech_seconds": 14.02,
+   "chars_per_min": 270,
+   "start_s": 1502.38
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/077.wav",
+   "source_sha256": "4a1b281b1461a7fc3344d54d93faa7d35df8f28909c0dd5f3d1770a7f8339e27",
+   "speech_seconds": 11.36,
+   "chars_per_min": 264,
+   "start_s": 1517.1
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/078.wav",
+   "source_sha256": "a2fa155b9493123be8f0d3709ff840aa8f186f30c7c18c2d6d2ed609b4e9ae85",
+   "speech_seconds": 25.04,
+   "chars_per_min": 247,
+   "start_s": 1529.46
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/079.wav",
+   "source_sha256": "9ec96d83c6f037b0b2cb1c899d9ee357e99261e97ad594e0d31adffecfba2a60",
+   "speech_seconds": 14.02,
+   "chars_per_min": 295,
+   "start_s": 1555.6
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/080.wav",
+   "source_sha256": "e8505dca47ad9aaf83dbc1b9333f4ea0994cc3aeeac788c1bb350fd8aad5d0dd",
+   "speech_seconds": 11.46,
+   "chars_per_min": 272,
+   "start_s": 1570.32
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/081.wav",
+   "source_sha256": "b529fbad85430f035cc18360738d33b08b4972f4556611a8421f5667f5ae30ea",
+   "speech_seconds": 24.08,
+   "chars_per_min": 267,
+   "start_s": 1582.78
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/082.wav",
+   "source_sha256": "cec349ea412e4c1760d5212c94055e6b5af3bbc9a5aa4f04782c56784496b092",
+   "speech_seconds": 21.3,
+   "chars_per_min": 287,
+   "start_s": 1607.86
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/083.wav",
+   "source_sha256": "f216ef9cd975ab26fcd47045ba59461613d05fdf09d621768df0bee41d9c02cd",
+   "speech_seconds": 24.64,
+   "chars_per_min": 261,
+   "start_s": 1630.16
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/084.wav",
+   "source_sha256": "7ff653a48efc3be465c87da3ede9990828a8e00da82807483514be8fda6beb48",
+   "speech_seconds": 23.3,
+   "chars_per_min": 278,
+   "start_s": 1655.8
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/085.wav",
+   "source_sha256": "79d23edac3c887bc02c3c79882889c8c04f9da629237de03038a1e7a36f3c237",
+   "speech_seconds": 20.66,
+   "chars_per_min": 261,
+   "start_s": 1680.1
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/086.wav",
+   "source_sha256": "d33311e6edb79ba0238e3a455d11a58a5d705cc964626e2ee6afe744ba705011",
+   "speech_seconds": 7.9,
+   "chars_per_min": 235,
+   "start_s": 1701.46
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/087.wav",
+   "source_sha256": "45762df1b574bc9df657719aa5e662a214a41b3b987f9d7384d1efb3a7d6a4e4",
+   "speech_seconds": 13.92,
+   "chars_per_min": 272,
+   "start_s": 1710.66
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/088.wav",
+   "source_sha256": "f55c30584cbe1146021a2e3aaa6cc2b3b736ae3a74f4fccc834678bce7297ccc",
+   "speech_seconds": 11.18,
+   "chars_per_min": 263,
+   "start_s": 1725.28
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/089.wav",
+   "source_sha256": "b6c1816add6f1e4cf9252261620ec34c0f79b32a1221484a718f5844d4046141",
+   "speech_seconds": 23.84,
+   "chars_per_min": 252,
+   "start_s": 1737.46
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/090.wav",
+   "source_sha256": "5d1ddf2f4ae1e291630fa05822fab69cce62673122ca47110131ca57fcbcd4b5",
+   "speech_seconds": 6.58,
+   "chars_per_min": 228,
+   "start_s": 1762.3
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/091.wav",
+   "source_sha256": "75982d9f90616b81b4f76e179937794575977e80dd65455309db8ea095e68428",
+   "speech_seconds": 14.38,
+   "chars_per_min": 255,
+   "start_s": 1769.88
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/092.wav",
+   "source_sha256": "7176f1ddb4806cfadd181a9fba1d6114bf9791af7dda18bbf44d7f3e516ffdf1",
+   "speech_seconds": 11.94,
+   "chars_per_min": 266,
+   "start_s": 1784.96
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/093.wav",
+   "source_sha256": "ebd2b092b57f75f920da9df1d65a79abf8550a6f94719fddd5cd7a80670eb20f",
+   "speech_seconds": 22.72,
+   "chars_per_min": 267,
+   "start_s": 1797.9
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/094.wav",
+   "source_sha256": "95eaa172a6bc836dc5b8301867569c86caf812c188fba71bb60b4c6bc8572b90",
+   "speech_seconds": 17.08,
+   "chars_per_min": 239,
+   "start_s": 1821.62
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/095.wav",
+   "source_sha256": "59ac1ef6f78d5f2311fbfaa86a4b8dbfe66c5e526afac83468968ef3b75034c9",
+   "speech_seconds": 10.44,
+   "chars_per_min": 264,
+   "start_s": 1839.4
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/096.wav",
+   "source_sha256": "af39332fe8d173efb39e43e04f703b5456d2a0d2eec8fe0b7827a9554c6b6ca2",
+   "speech_seconds": 18.7,
+   "chars_per_min": 270,
+   "start_s": 1851.14
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/097.wav",
+   "source_sha256": "7fc4f827925c9b0d389ddd85da0a32a175a213159ad55158171df871841952a8",
+   "speech_seconds": 8.76,
+   "chars_per_min": 247,
+   "start_s": 1870.54
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/098.wav",
+   "source_sha256": "821b76e90034489fe5d9d99f82a576409162144bbc3218ea15ec5f8bd6f1a647",
+   "speech_seconds": 17.22,
+   "chars_per_min": 237,
+   "start_s": 1880.3
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/099.wav",
+   "source_sha256": "f3b901e0849e853f30cdb89a78f16bc0ca744e11ffc05e016d7a602fcbfb4d87",
+   "speech_seconds": 10.5,
+   "chars_per_min": 246,
+   "start_s": 1898.22
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/100.wav",
+   "source_sha256": "0cdff89d61ed2faf5a53ed0a838d1f5ec161e7b97e14358703e6b657056d0ca9",
+   "speech_seconds": 23.82,
+   "chars_per_min": 267,
+   "start_s": 1909.72
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/101.wav",
+   "source_sha256": "5048336f0fa4cea12af914aaca8aca017b3fc9dba75e10c5e0df231b562baf71",
+   "speech_seconds": 21.06,
+   "chars_per_min": 248,
+   "start_s": 1934.54
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/102.wav",
+   "source_sha256": "a8dcc36ce54ea47f9cf9d66d3af9bcfc646e85018a2401b81104036bd7740dba",
+   "speech_seconds": 7.82,
+   "chars_per_min": 246,
+   "start_s": 1956.3
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/103.wav",
+   "source_sha256": "86baefadc21d0046f3d3075317b4b1959d89b1bb66814b9161daa74f1a0057b1",
+   "speech_seconds": 16.1,
+   "chars_per_min": 235,
+   "start_s": 1966.92
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/104.wav",
+   "source_sha256": "d1f95ab2fdd5021f0d44a26ba8e4732ecce073751de403484a8e4cd7255ebc07",
+   "speech_seconds": 14.58,
+   "chars_per_min": 235,
+   "start_s": 1985.22
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/105.wav",
+   "source_sha256": "4de8f4ebbaebbf9fb0c8b9312371d389ff4f9a55e92ce24842f49c2e94ac9e1b",
+   "speech_seconds": 13.7,
+   "chars_per_min": 258,
+   "start_s": 2002.0
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/106.wav",
+   "source_sha256": "425fc0dd962605f3cbaeb996e7594db91c63d05d527158fd6c5c21c4bd91e9eb",
+   "speech_seconds": 16.06,
+   "chars_per_min": 247,
+   "start_s": 2019.45
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/107.wav",
+   "source_sha256": "ebfe7ae07114528ad29edf9f21492190df83a05836bb963df849e39b7894da69",
+   "speech_seconds": 16.4,
+   "chars_per_min": 256,
+   "start_s": 2039.26
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/108.wav",
+   "source_sha256": "fceeec22a08bd0ba260443b392c6b6982909158ab7c1626431eaeeff7c6aaede",
+   "speech_seconds": 16.68,
+   "chars_per_min": 241,
+   "start_s": 2059.41
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/109.wav",
+   "source_sha256": "05f15986fe0f937ce5bc52a1c2d99808d9284a33c1d87db1a4dbd503e94520e7",
+   "speech_seconds": 16.36,
+   "chars_per_min": 238,
+   "start_s": 2079.84
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/110.wav",
+   "source_sha256": "6c02332fc04d368877495ad07bd04f4610fe53c4930500308908153d776c688a",
+   "speech_seconds": 19.82,
+   "chars_per_min": 251,
+   "start_s": 2099.95
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/111.wav",
+   "source_sha256": "9d7a9308c1f9d401b38cf93936d0666aafdc002639f380f94be597948a31ceba",
+   "speech_seconds": 15.82,
+   "chars_per_min": 250,
+   "start_s": 2123.52
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/112.wav",
+   "source_sha256": "32688dd3a4fe65b3b493294e3c9276c5d88798bbcaea7c891b7a2ac205d647d3",
+   "speech_seconds": 16.4,
+   "chars_per_min": 252,
+   "start_s": 2143.09
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/113.wav",
+   "source_sha256": "a9e10e153664a12de4aef1f8742fcd2d05f971b671a101ea6292af4cd703c5c8",
+   "speech_seconds": 15.7,
+   "chars_per_min": 241,
+   "start_s": 2163.24
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/114.wav",
+   "source_sha256": "b7b37f9d3fe05b78bf092448be5a093bcb4f02b704310a3f5b71863d34a4169b",
+   "speech_seconds": 16.04,
+   "chars_per_min": 258,
+   "start_s": 2182.69
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/115.wav",
+   "source_sha256": "a46e5876c9151640d22a99baa2e3b99f38e107e89cd09b435a75755929041a82",
+   "speech_seconds": 15.64,
+   "chars_per_min": 238,
+   "start_s": 2202.48
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/116.wav",
+   "source_sha256": "1052135b65a167dea1f4e395c685d17cd436443d1c7c7d7855d57144660c2a1c",
+   "speech_seconds": 16.14,
+   "chars_per_min": 271,
+   "start_s": 2221.87
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/117.wav",
+   "source_sha256": "8fe1566e050e3074c8ba4487a304e708c6cd6d630e94169f765eb813f2409a55",
+   "speech_seconds": 15.4,
+   "chars_per_min": 242,
+   "start_s": 2241.76
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/118.wav",
+   "source_sha256": "6a1d2116c788e28793e76d93bf9d6af58cf1153ff5ded7ce939e6a4e1ce2d648",
+   "speech_seconds": 15.84,
+   "chars_per_min": 261,
+   "start_s": 2260.91
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/119.wav",
+   "source_sha256": "d4e793b70962e4875aa3917c76f352525f7cfe76b0a2a89dfd785d47dd79ee58",
+   "speech_seconds": 16.16,
+   "chars_per_min": 249,
+   "start_s": 2280.5
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/120.wav",
+   "source_sha256": "70a93e8793166f65194f67b20d8163f167895e940c9135ae8f63d7a61beada92",
+   "speech_seconds": 16.84,
+   "chars_per_min": 242,
+   "start_s": 2300.41
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/121.wav",
+   "source_sha256": "97f9169db49fbf9b5cf49021f0a5978edde63d1755e0578ff4548fe76976244f",
+   "speech_seconds": 14.86,
+   "chars_per_min": 258,
+   "start_s": 2321.0
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/122.wav",
+   "source_sha256": "84eed455bc95b806f46c7269c33067f1af5760b7bd1f8092ab6dc1b9d585611e",
+   "speech_seconds": 19.46,
+   "chars_per_min": 250,
+   "start_s": 2339.61
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/123.wav",
+   "source_sha256": "16ed459d723400ea6aef82cece312af21d3e2d6946944281be74a45f11520732",
+   "speech_seconds": 16.02,
+   "chars_per_min": 247,
+   "start_s": 2362.82
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/124.wav",
+   "source_sha256": "de23bad680a57b23f2c8439de889e58be76cfc2c4d088e4c51af9a628b3250b6",
+   "speech_seconds": 16.54,
+   "chars_per_min": 243,
+   "start_s": 2382.59
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/125.wav",
+   "source_sha256": "100a04b1234d9be9ee28f56c0b33ce71dc76eb07eb044d1bacb24089f49beb08",
+   "speech_seconds": 16.0,
+   "chars_per_min": 278,
+   "start_s": 2402.88
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/126.wav",
+   "source_sha256": "5e46c5126e40ecbd9e8666abef3ed40b57c82509cf4a1467e322873b188d4e09",
+   "speech_seconds": 16.2,
+   "chars_per_min": 244,
+   "start_s": 2422.63
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/127.wav",
+   "source_sha256": "59f9ebf968b2d2a9be9aa8c597cffa649ea3ca2d019cdc719fdf0b7228388810",
+   "speech_seconds": 16.22,
+   "chars_per_min": 259,
+   "start_s": 2442.58
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/128.wav",
+   "source_sha256": "6d5d6555f7a3f5868ece75cea89260148a96ebe3c8b1748ff91790e09eb154de",
+   "speech_seconds": 17.54,
+   "chars_per_min": 243,
+   "start_s": 2462.55
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/129.wav",
+   "source_sha256": "f098f26d9f9e3701d1d2582c427e60ac958ff40870690a5f51637f3ad8053bd0",
+   "speech_seconds": 16.56,
+   "chars_per_min": 246,
+   "start_s": 2483.84
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/130.wav",
+   "source_sha256": "273529ee7f69f4e87510c66d664886918ad1638af6fb66bca36165312ff07b41",
+   "speech_seconds": 17.8,
+   "chars_per_min": 239,
+   "start_s": 2504.15
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/131.wav",
+   "source_sha256": "7c2c9326a49d059b55d8d48ccb6464d1120317117763daf04dc35dc3cacd090f",
+   "speech_seconds": 17.32,
+   "chars_per_min": 253,
+   "start_s": 2525.7
+  },
+  {
+   "id": "132",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/132.wav",
+   "source_sha256": "c71f6f3303715bfb8dfa55376ddb2a9d01e2c94584c7219d677edab3bb9813b8",
+   "speech_seconds": 14.94,
+   "chars_per_min": 265,
+   "start_s": 2546.77
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/133.wav",
+   "source_sha256": "e1ed76c80adfbe2c570dfc8901c041f29bfb7e66dd776efc93a10722a5851ba2",
+   "speech_seconds": 16.34,
+   "chars_per_min": 272,
+   "start_s": 2565.46
+  },
+  {
+   "id": "134",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/134.wav",
+   "source_sha256": "da1401a0d6654eb82721486cea13d4279e1575e406a4fb0e5dc0aad525571995",
+   "speech_seconds": 16.82,
+   "chars_per_min": 275,
+   "start_s": 2585.55
+  },
+  {
+   "id": "135",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/135.wav",
+   "source_sha256": "0d6681353c2cfa0c4eddbd96c13d0e2e0fb30e482f7dc5ccf6930d4904e01e08",
+   "speech_seconds": 16.08,
+   "chars_per_min": 243,
+   "start_s": 2606.12
+  },
+  {
+   "id": "136",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/136.wav",
+   "source_sha256": "b59efeb9b5bd6cf61842c21891d52e86a1c8f1adffef256aafb173635c78a54f",
+   "speech_seconds": 21.36,
+   "chars_per_min": 242,
+   "start_s": 2625.95
+  },
+  {
+   "id": "137",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/137.wav",
+   "source_sha256": "fbe8203e02b6086f66e97c38bf753d1569146ebda750a647d84567bbf69e495a",
+   "speech_seconds": 17.02,
+   "chars_per_min": 278,
+   "start_s": 2651.06
+  },
+  {
+   "id": "138",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/138.wav",
+   "source_sha256": "bb47a6fd463d01a3ae3f285b6880a4ac48f3c45157267482ad3e5b1909a02fe6",
+   "speech_seconds": 16.02,
+   "chars_per_min": 240,
+   "start_s": 2671.83
+  },
+  {
+   "id": "139",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/139.wav",
+   "source_sha256": "05e2cea2c49d2b183502567ad27664f97516650a1297a41a2df8a9fa799c6db2",
+   "speech_seconds": 17.26,
+   "chars_per_min": 243,
+   "start_s": 2691.6
+  },
+  {
+   "id": "140",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/140.wav",
+   "source_sha256": "94a2bbc71633e988fc3252a57deff0454c14402f27c05600e2030906f3b8bc27",
+   "speech_seconds": 16.0,
+   "chars_per_min": 248,
+   "start_s": 2712.61
+  },
+  {
+   "id": "141",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/141.wav",
+   "source_sha256": "c0cb0b3d9432bd4206129fc1ff1fb8edadd68753844f20ee46a7a486998c4b45",
+   "speech_seconds": 18.02,
+   "chars_per_min": 246,
+   "start_s": 2732.36
+  },
+  {
+   "id": "142",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/142.wav",
+   "source_sha256": "185634c47a39301644b510d9c6a7d7874016603b53a3bfbe88d3f4cfd8b6c467",
+   "speech_seconds": 13.8,
+   "chars_per_min": 222,
+   "start_s": 2754.13
+  },
+  {
+   "id": "143",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/143.wav",
+   "source_sha256": "9d9c526356d222b52a0286fefc4238ac30216d04e498d98b5fe7696b3d2f4943",
+   "speech_seconds": 17.04,
+   "chars_per_min": 264,
+   "start_s": 2771.68
+  },
+  {
+   "id": "144",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/144.wav",
+   "source_sha256": "8a2871c340c902ba8fabc90000328f2e89704078a17bafd4dbb0c0f3f9bd8ec8",
+   "speech_seconds": 4.16,
+   "chars_per_min": 216,
+   "start_s": 2792.47
+  },
+  {
+   "id": "145",
+   "file": "lectures/audio/batch50-language-60/老教授音/segments/145.wav",
+   "source_sha256": "6710b80001f8ee5a6b60f1378343ae2765939a9bab9de8596b28cd1dffb53504",
+   "speech_seconds": 0.7,
+   "chars_per_min": 171,
+   "start_s": 2800.38
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

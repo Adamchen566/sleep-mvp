@@ -1,0 +1,1251 @@
+{
+ "content_id": "batch50-technology-60",
+ "voice": "青年音",
+ "script_sha256": "378be98578fff260f4df604136cfd0743d0f62e0af1a418ee01fbc807e2cfd46",
+ "segments_total": 151,
+ "segments_missing": [],
+ "duration_seconds": 2683.5,
+ "duration_minutes": 44.73,
+ "speech_seconds": 2412.2,
+ "median_chars_per_min": 274,
+ "part_median_chars_per_min": {
+  "intro/hook": 288,
+  "body/curious": 293,
+  "body/narrate": 282,
+  "fade/tender": 239,
+  "fade/fade": 254,
+  "body/tender": 272,
+  "body/reveal": 268,
+  "intro/narrate": 268,
+  "intro/plain": 294
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -5.4,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 3.8,
+  "true_peak_dbtp": -7.6
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-technology-60/青年音/master/batch50-technology-60-青年音.wav",
+  "sha256": "4a24edb05467d44af9cc3f56e69c60a4dc2829c1f660e4bd5f99aab92a064c79"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-technology-60/青年音/master/batch50-technology-60-青年音.mp3",
+  "sha256": "b6f80ec1a3d46c8361cb185cfeea9d2ec1eaf9631706da02d68c038c9864ff66",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/001.wav",
+   "source_sha256": "b49c86c7300ee67ac6c7f9a12f52ea35f40c3923a2b57ad962d9287b1a24bd71",
+   "speech_seconds": 6.26,
+   "chars_per_min": 288,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/002.wav",
+   "source_sha256": "4ca7f44cc1ef59ec4b859922b8e51583485d0824efd6a702f330992f18f372ee",
+   "speech_seconds": 22.64,
+   "chars_per_min": 294,
+   "start_s": 9.16
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/003.wav",
+   "source_sha256": "97b49c93965959751e829e7662d9d1495cf59e4ac68ffeee60a092a36895a0e5",
+   "speech_seconds": 20.6,
+   "chars_per_min": 268,
+   "start_s": 32.8
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/004.wav",
+   "source_sha256": "7b738c8a2bf7821e0530c0d0847fe466a2ba6d44453a07d91dd8b8eec237ed0e",
+   "speech_seconds": 23.38,
+   "chars_per_min": 262,
+   "start_s": 54.4
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/005.wav",
+   "source_sha256": "6a0c15cc2a96da5230fc86f9ddb360cede0fd7a544f3f4d6f11bff748875f041",
+   "speech_seconds": 14.02,
+   "chars_per_min": 282,
+   "start_s": 78.78
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/006.wav",
+   "source_sha256": "b404a771bd7dfd76b94cd5c646fdd8cf214aa2ebdb4669834b3bb6365cb9d307",
+   "speech_seconds": 4.58,
+   "chars_per_min": 275,
+   "start_s": 94.6
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/007.wav",
+   "source_sha256": "f0a3e66dc2c5596e55871e70ba3ded00ee93b50d69474ad617eda0d439804e9d",
+   "speech_seconds": 23.14,
+   "chars_per_min": 280,
+   "start_s": 100.18
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/008.wav",
+   "source_sha256": "382c4fbc65a44d72e3002038894dfd2832ba3a66e40defdb3987684e39e794b3",
+   "speech_seconds": 19.56,
+   "chars_per_min": 264,
+   "start_s": 124.32
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/009.wav",
+   "source_sha256": "fd1672c4cba00857442f06edcb906a5f2901303167bbb7a16d0034193e10cf88",
+   "speech_seconds": 5.32,
+   "chars_per_min": 316,
+   "start_s": 144.58
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/010.wav",
+   "source_sha256": "ae8b610e3ee8d4e2380e1a24047ddd8e55fe293ebf654465f0060085e2958b46",
+   "speech_seconds": 13.84,
+   "chars_per_min": 264,
+   "start_s": 150.9
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/011.wav",
+   "source_sha256": "281f2d4667341915252f9b39639785b3949f6a240a9d2f52a190731fe37e62dc",
+   "speech_seconds": 10.74,
+   "chars_per_min": 296,
+   "start_s": 165.44
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/012.wav",
+   "source_sha256": "cb317e3e305b1a2e2937a7f30d48b61dcf5d61c253f2d0a4f272b4210379ff86",
+   "speech_seconds": 23.42,
+   "chars_per_min": 279,
+   "start_s": 177.18
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/013.wav",
+   "source_sha256": "aabe573e5ee37a983d6a7114b66f31146cd4fbdb5d4ccb6b1b2bbee37d987a04",
+   "speech_seconds": 22.88,
+   "chars_per_min": 270,
+   "start_s": 201.6
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/014.wav",
+   "source_sha256": "ba8e8210b514bf7cfeace2d945db2e9ac3a21c3d728fa9d38303eba61a1e953e",
+   "speech_seconds": 16.44,
+   "chars_per_min": 296,
+   "start_s": 225.48
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/015.wav",
+   "source_sha256": "d861ec3c1a3c654752b0024c140eab5e14655a6a8f5d143231dcafac3665c167",
+   "speech_seconds": 7.16,
+   "chars_per_min": 310,
+   "start_s": 242.62
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/016.wav",
+   "source_sha256": "d716d2d81d49602047779b9edb21d096a02b27d8a54d661aa8d902eeb5cfb163",
+   "speech_seconds": 19.78,
+   "chars_per_min": 285,
+   "start_s": 250.78
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/017.wav",
+   "source_sha256": "ea7ba3016b3d603a895c4e54190aec89e189abfc3713432224671005436c5f7a",
+   "speech_seconds": 22.62,
+   "chars_per_min": 276,
+   "start_s": 271.56
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/018.wav",
+   "source_sha256": "d782d72528ac3d15fb17157281c498a2bf2408e4ec4819147cae8e6ad350a504",
+   "speech_seconds": 22.08,
+   "chars_per_min": 299,
+   "start_s": 295.18
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/019.wav",
+   "source_sha256": "e96e940f5cf6bfe0b4385764dbef1f68ce10ced70971847be392bdedc5733352",
+   "speech_seconds": 22.66,
+   "chars_per_min": 281,
+   "start_s": 318.26
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/020.wav",
+   "source_sha256": "9a30665779d238c76f231a9ca15c7bfb72925abc42047ddaf30112e5b8043e2a",
+   "speech_seconds": 15.62,
+   "chars_per_min": 296,
+   "start_s": 341.92
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/021.wav",
+   "source_sha256": "68887b340699f052b5d6aade11a1d014ff26eb5e7a88733b529593957ce2e8e5",
+   "speech_seconds": 7.46,
+   "chars_per_min": 273,
+   "start_s": 358.24
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/022.wav",
+   "source_sha256": "033770f5b686d17ba7f5c2fe605c1ca920cca6e2c0af1e3f29a24c8f9efda099",
+   "speech_seconds": 21.76,
+   "chars_per_min": 290,
+   "start_s": 367.0
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/023.wav",
+   "source_sha256": "e7aca0670df566090b1d17761aaecfe76a8d23401d526feb6f325505aed8380e",
+   "speech_seconds": 21.04,
+   "chars_per_min": 277,
+   "start_s": 389.76
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/024.wav",
+   "source_sha256": "ee722ff0bfe2b25a4326c7cae38e5ab46b55e2c6289f666dc22b3d33fcab4339",
+   "speech_seconds": 6.42,
+   "chars_per_min": 280,
+   "start_s": 411.8
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/025.wav",
+   "source_sha256": "058b8f4274152765e9abc69ac72627c8b0c4ca2ed1207fe9cc25993e4a3a1177",
+   "speech_seconds": 18.84,
+   "chars_per_min": 258,
+   "start_s": 419.22
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/026.wav",
+   "source_sha256": "fd3b19db6739f020b6ec27948ad63ef0cfbbd0eaa54489c58f6acfc7a953b548",
+   "speech_seconds": 6.54,
+   "chars_per_min": 294,
+   "start_s": 438.76
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/027.wav",
+   "source_sha256": "0700a89838fff576fa5b6c5f7d6ca8136c6a2d5cd0f5f63684117ac1f3d111dc",
+   "speech_seconds": 22.22,
+   "chars_per_min": 275,
+   "start_s": 446.3
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/028.wav",
+   "source_sha256": "471121b19e3fb454ef106d6165ef0b841388386bde58e7ae32b07b3d3921cf85",
+   "speech_seconds": 22.78,
+   "chars_per_min": 266,
+   "start_s": 469.52
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/029.wav",
+   "source_sha256": "be6773cec1083da927c7dc76ea771fbd05f7c80ac8a7002dae332ee3d5472e91",
+   "speech_seconds": 16.6,
+   "chars_per_min": 289,
+   "start_s": 493.3
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/030.wav",
+   "source_sha256": "b0b34260e6b5f92e60ab1f7ba20324655fd1e09a47173deb5af58b00ae3d25ec",
+   "speech_seconds": 5.84,
+   "chars_per_min": 318,
+   "start_s": 510.6
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/031.wav",
+   "source_sha256": "dba10c194df7b367fa7735e0f83cf5350fb0d1bfbe96bba0afbf7839cf2f4555",
+   "speech_seconds": 20.06,
+   "chars_per_min": 266,
+   "start_s": 517.44
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/032.wav",
+   "source_sha256": "9a86c5ae386c39e59ebc66e359dd102f7cf979297449b76694a9d6214df974ca",
+   "speech_seconds": 6.72,
+   "chars_per_min": 286,
+   "start_s": 538.2
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/033.wav",
+   "source_sha256": "0bced756c2547f2950b6b642f4b4759bb532112c74ae8a329d74dee02caddd3e",
+   "speech_seconds": 20.66,
+   "chars_per_min": 285,
+   "start_s": 545.92
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/034.wav",
+   "source_sha256": "785c95a33241c508a2838fe3fe90bbf527c5ad6f25f003c594099171290023b4",
+   "speech_seconds": 16.18,
+   "chars_per_min": 282,
+   "start_s": 567.58
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/035.wav",
+   "source_sha256": "4bcff0c67b2204bf2a37d0486ead05c1e3c2532a1ba8ea7c99f5c810c79fac42",
+   "speech_seconds": 7.44,
+   "chars_per_min": 282,
+   "start_s": 584.46
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/036.wav",
+   "source_sha256": "daec1a99f3426f580d249ac3749f35af10a1ea00f04c972e518ae5ade7911ac8",
+   "speech_seconds": 21.78,
+   "chars_per_min": 298,
+   "start_s": 592.9
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/037.wav",
+   "source_sha256": "6598e98909502349e9c7c0ce2311a7bc97f4b042415ab32e2f146d78e6c824c6",
+   "speech_seconds": 12.78,
+   "chars_per_min": 277,
+   "start_s": 615.68
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/038.wav",
+   "source_sha256": "c786e574affbfcc8fd6878cdd3bfd2b38f475f2dd2c1ea164c0bd7b5ed568491",
+   "speech_seconds": 12.88,
+   "chars_per_min": 256,
+   "start_s": 629.16
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/039.wav",
+   "source_sha256": "810ec08983bf5c2b51a099632494597ddcda4afea346b2115af5e2b4f5819da0",
+   "speech_seconds": 22.34,
+   "chars_per_min": 293,
+   "start_s": 643.04
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/040.wav",
+   "source_sha256": "c1bd5b06cafeeb14db41b9cb17a7a95542f0b1553ccca92b80994147439eec32",
+   "speech_seconds": 16.9,
+   "chars_per_min": 295,
+   "start_s": 666.38
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/041.wav",
+   "source_sha256": "fa9775f6ea57b56027ed09c8a0c891370cc8c28f578ed22f056743654827b5e7",
+   "speech_seconds": 6.16,
+   "chars_per_min": 253,
+   "start_s": 683.98
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/042.wav",
+   "source_sha256": "b76ac49068b463036b56f50d5202464f8e98ec2b9469e6ff473e808bdb44a913",
+   "speech_seconds": 23.8,
+   "chars_per_min": 270,
+   "start_s": 691.14
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/043.wav",
+   "source_sha256": "c2d781602e849cb2cd0ab2ef0028b5fc2507cd58ac72b77dd8d3b207150e839a",
+   "speech_seconds": 21.56,
+   "chars_per_min": 287,
+   "start_s": 715.94
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/044.wav",
+   "source_sha256": "2bed14fa30d703a098401a01eaf1c9f6db31bb8e01f2a9341a75e09b37c8880e",
+   "speech_seconds": 23.72,
+   "chars_per_min": 271,
+   "start_s": 738.5
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/045.wav",
+   "source_sha256": "3bb941bf56d0b257f69e706247a11e383c0f7490225c1641d2d8e1b9ca1fd523",
+   "speech_seconds": 3.86,
+   "chars_per_min": 295,
+   "start_s": 763.22
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/046.wav",
+   "source_sha256": "dd293e925ee51867985d439ee1e7884d7294f30e8d6a2094b2385f4a1d7305fd",
+   "speech_seconds": 21.66,
+   "chars_per_min": 296,
+   "start_s": 768.08
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/047.wav",
+   "source_sha256": "875e15152c6725bd37feb04cac446125b891410f4740735ec92123a721844c56",
+   "speech_seconds": 17.92,
+   "chars_per_min": 261,
+   "start_s": 790.74
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/048.wav",
+   "source_sha256": "9aea336e11149f69ca5170a198be92960dc03cb2afc939be497985e8d7f5b290",
+   "speech_seconds": 6.64,
+   "chars_per_min": 289,
+   "start_s": 809.36
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/049.wav",
+   "source_sha256": "91ac558d7c24675a215c7ee650e3cb169182d0711af3c05a353c4b8bddcf1571",
+   "speech_seconds": 22.14,
+   "chars_per_min": 279,
+   "start_s": 817.0
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/050.wav",
+   "source_sha256": "e1c2700a8f60a5c598ce4fb9ebe56aa8f6c0bb0fa20625623889e4ccfb841dd8",
+   "speech_seconds": 18.78,
+   "chars_per_min": 272,
+   "start_s": 840.14
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/051.wav",
+   "source_sha256": "f82bd30c1936ee7d17bee2ca1848de44be83c3e7cd3a31e1be99bd638241992d",
+   "speech_seconds": 6.06,
+   "chars_per_min": 277,
+   "start_s": 859.62
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/052.wav",
+   "source_sha256": "c29fabf19dd5d7136900495f6445227c81330bdb1412aa8cf77bbe3597209ba3",
+   "speech_seconds": 19.94,
+   "chars_per_min": 295,
+   "start_s": 866.68
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/053.wav",
+   "source_sha256": "c2c66d98000fb8ffc1a90cb6d682b692ebca72c5f206d8b58d51a02de4417078",
+   "speech_seconds": 17.76,
+   "chars_per_min": 280,
+   "start_s": 887.62
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/054.wav",
+   "source_sha256": "78a1b1603f2b4d410f4a61b3fbffd5b01328386e7f3329c4cc1482470e655d31",
+   "speech_seconds": 7.02,
+   "chars_per_min": 265,
+   "start_s": 906.08
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/055.wav",
+   "source_sha256": "299c2e7962fb58283e1f61991fd8779d5c6c0f5acf1c69d1f98e53cc5209194e",
+   "speech_seconds": 21.9,
+   "chars_per_min": 293,
+   "start_s": 914.1
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/056.wav",
+   "source_sha256": "04de5bfe45a06eba16a707348a12e028b6c2b9e1c66052861ba6bb6d8c129216",
+   "speech_seconds": 22.02,
+   "chars_per_min": 286,
+   "start_s": 937.0
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/057.wav",
+   "source_sha256": "547cc96f1fff9cca6e1fa3c740c482f0262a6bdcc3da83a630eef08b6420358a",
+   "speech_seconds": 17.6,
+   "chars_per_min": 273,
+   "start_s": 960.02
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/058.wav",
+   "source_sha256": "b35f250a882039bc6395a3a440ffcce64a08fb552da7e78e8f28b21f9656d904",
+   "speech_seconds": 6.44,
+   "chars_per_min": 289,
+   "start_s": 978.32
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/059.wav",
+   "source_sha256": "f59a63aa47c01bf4d5763414113aa8f3008adaa26c4fafa8b86948bcc7224ddc",
+   "speech_seconds": 14.66,
+   "chars_per_min": 307,
+   "start_s": 985.76
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/060.wav",
+   "source_sha256": "d40821c66faf9f036ff7e645369158d1f3e7ec7c59aba7c66e84f084b2b477b9",
+   "speech_seconds": 8.2,
+   "chars_per_min": 278,
+   "start_s": 1001.12
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/061.wav",
+   "source_sha256": "ad121aa75f06e8e2f58886120cb1c90bdc906aaaec94fe1a4783427cb7e70af5",
+   "speech_seconds": 22.8,
+   "chars_per_min": 289,
+   "start_s": 1010.32
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/062.wav",
+   "source_sha256": "8f1b383f5d8b7548e8bcb54da73ced5dc2d0e6fcf91b35cc693276471e33fd70",
+   "speech_seconds": 22.26,
+   "chars_per_min": 278,
+   "start_s": 1034.12
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/063.wav",
+   "source_sha256": "3bf154a2fbc2cd6a25b7daed99d42b348c97a38dbceda87a8fcb587c35c9585c",
+   "speech_seconds": 22.1,
+   "chars_per_min": 296,
+   "start_s": 1057.68
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/064.wav",
+   "source_sha256": "336fcae76155473f409b8bedd456d1c0cbab6525cd33148c60f26d734e73aded",
+   "speech_seconds": 18.96,
+   "chars_per_min": 272,
+   "start_s": 1080.78
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/065.wav",
+   "source_sha256": "5469cdb7f69d4708182ce3b196565610e3aa989c9cd89585fce75d5eef4dd5ef",
+   "speech_seconds": 4.64,
+   "chars_per_min": 310,
+   "start_s": 1100.44
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/066.wav",
+   "source_sha256": "06b22e29049b7285d5a9667da97ff776ffdb534e64172424e637d1576028eaf2",
+   "speech_seconds": 20.74,
+   "chars_per_min": 301,
+   "start_s": 1106.18
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/067.wav",
+   "source_sha256": "064c6ecccc729a9b88651f91675f9e97b1965ef1d715116e969c27c72292afff",
+   "speech_seconds": 19.38,
+   "chars_per_min": 279,
+   "start_s": 1127.92
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/068.wav",
+   "source_sha256": "550faa6ff55a378c8221490cce336d059be71fbb01f731a361a0c5ef34871fd4",
+   "speech_seconds": 4.08,
+   "chars_per_min": 294,
+   "start_s": 1148.0
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/069.wav",
+   "source_sha256": "c38886b525d1e09f9d199f8c57e002c2db55762462a6a50ddeef066ef0f8d288",
+   "speech_seconds": 10.58,
+   "chars_per_min": 267,
+   "start_s": 1153.08
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/070.wav",
+   "source_sha256": "18ee4565fbeacf341c8fbd93705e6c8fcf03060d53171dd062bd0016f5ea4f30",
+   "speech_seconds": 22.06,
+   "chars_per_min": 267,
+   "start_s": 1164.66
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/071.wav",
+   "source_sha256": "d19a217930ab2d3a653d6768977f756cfca73070ea26c3311e27255ab4878e88",
+   "speech_seconds": 20.76,
+   "chars_per_min": 269,
+   "start_s": 1187.72
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/072.wav",
+   "source_sha256": "11830e7ccb94a0bf17fcb1fce223becb812d003d018fee7393835cdb561bc63e",
+   "speech_seconds": 4.48,
+   "chars_per_min": 295,
+   "start_s": 1209.18
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/073.wav",
+   "source_sha256": "c2337e184fa5d37b8532c132676f4d967d54035cc1296a4bdf9ec0f3a3bfed57",
+   "speech_seconds": 21.2,
+   "chars_per_min": 272,
+   "start_s": 1214.66
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/074.wav",
+   "source_sha256": "48964c94128ae68dbf60f72ffbc41ea6e4ef56ac9d14fcd5d79612139750f1e8",
+   "speech_seconds": 21.66,
+   "chars_per_min": 294,
+   "start_s": 1237.16
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/075.wav",
+   "source_sha256": "ddba02c9ba442bb9e8732bae21006c636542cd55c52c29c3c3ecab53e1b8b8d4",
+   "speech_seconds": 19.7,
+   "chars_per_min": 283,
+   "start_s": 1259.82
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/076.wav",
+   "source_sha256": "7a6cf225aec865bd0f149b96b09fbc0592beb2fe473e9910666cc4ddba93caea",
+   "speech_seconds": 4.06,
+   "chars_per_min": 266,
+   "start_s": 1280.22
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/077.wav",
+   "source_sha256": "17d6d5850550cbf711689945e65150b58afa5942a2285b518fd40dc0eea89c5f",
+   "speech_seconds": 14.72,
+   "chars_per_min": 281,
+   "start_s": 1285.38
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/078.wav",
+   "source_sha256": "e8a019f6ff48399e6a0fc7a7eb5b6e2750d0d43bdf2e14db13b54362e13cb857",
+   "speech_seconds": 9.12,
+   "chars_per_min": 283,
+   "start_s": 1300.8
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/079.wav",
+   "source_sha256": "1e8cfadde2dd5c50a6b52253a1d54ff03ffc8c7373cf8069a57f7119e987136a",
+   "speech_seconds": 22.22,
+   "chars_per_min": 281,
+   "start_s": 1310.92
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/080.wav",
+   "source_sha256": "11a1b5318bdab58a62e5b092f1fd700c08eb91a58af0fdf919af3469aef21664",
+   "speech_seconds": 21.66,
+   "chars_per_min": 299,
+   "start_s": 1334.14
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/081.wav",
+   "source_sha256": "e0b20d621d29d96467c870a75f38677bcdd19c62f3a7a424859be10d90edc164",
+   "speech_seconds": 19.5,
+   "chars_per_min": 292,
+   "start_s": 1356.8
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/082.wav",
+   "source_sha256": "64aedc85f3d3d8c5862c838d4fd7d48eec2ba1be21091c33b27d1a2ffcab4739",
+   "speech_seconds": 4.3,
+   "chars_per_min": 265,
+   "start_s": 1377.0
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/083.wav",
+   "source_sha256": "3eee46c96213ae3de4f2919a7e096235f97da9727f9887f3ba67aba3722a211a",
+   "speech_seconds": 19.9,
+   "chars_per_min": 289,
+   "start_s": 1382.3
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/084.wav",
+   "source_sha256": "c591b7f7bb858b16c5be4fc6f281b7aec0fdf840f1dd1cf25d1a561afd3bde1d",
+   "speech_seconds": 22.82,
+   "chars_per_min": 287,
+   "start_s": 1403.2
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/085.wav",
+   "source_sha256": "0784346eeb3d7824959cae72631ea88e10d330b3949d03f68f144b7fd4312857",
+   "speech_seconds": 15.54,
+   "chars_per_min": 282,
+   "start_s": 1427.02
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/086.wav",
+   "source_sha256": "92ec41f603698e5e8d2b8a3b6a9382089025845bf22be5196ab2757b00f0691d",
+   "speech_seconds": 7.4,
+   "chars_per_min": 308,
+   "start_s": 1443.26
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/087.wav",
+   "source_sha256": "b1b3b82a2ddab72c983b3318fcd22f494e0c236944f9713dc960c0a5dbd8cf0a",
+   "speech_seconds": 18.52,
+   "chars_per_min": 295,
+   "start_s": 1451.66
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/088.wav",
+   "source_sha256": "997af5ebf2f95e5c4e68b24d4df8baf8cff4e69ca84cf883c94af177a4f6e864",
+   "speech_seconds": 22.76,
+   "chars_per_min": 274,
+   "start_s": 1471.18
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/089.wav",
+   "source_sha256": "7cf02ecbdbfbf1b59c94c3063ef677549bcfcbbdbe4e165c1d34e264d8480121",
+   "speech_seconds": 6.14,
+   "chars_per_min": 293,
+   "start_s": 1494.94
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/090.wav",
+   "source_sha256": "3d777086dd7008db94b6f3ea749552b24da8da068bb2324c06eb0ac00515268f",
+   "speech_seconds": 22.68,
+   "chars_per_min": 270,
+   "start_s": 1502.08
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/091.wav",
+   "source_sha256": "51ea53f96e5a2500faff952ab2537d4304e3e42e6f736a0665a43185152774a3",
+   "speech_seconds": 23.66,
+   "chars_per_min": 266,
+   "start_s": 1525.76
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/092.wav",
+   "source_sha256": "bbfcb8dea0c3017d088ab7190c0ffec591805a98f98ca87986d15d1707937f22",
+   "speech_seconds": 21.9,
+   "chars_per_min": 274,
+   "start_s": 1550.72
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/093.wav",
+   "source_sha256": "2721a4acd1f0e69f09a2d6f2c689c1be8a5e1b6294f0262f575864f72c63bed1",
+   "speech_seconds": 15.74,
+   "chars_per_min": 309,
+   "start_s": 1573.62
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/094.wav",
+   "source_sha256": "937230226d4ae8c6c6f00ac7c19f9b44ba31dbf50ded4f721069a2dcad1e3111",
+   "speech_seconds": 7.44,
+   "chars_per_min": 274,
+   "start_s": 1590.06
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/095.wav",
+   "source_sha256": "48ac731236a3d11b168e42c58f0aad5d02b9077e0554669c9c534a9abc34b9b0",
+   "speech_seconds": 22.24,
+   "chars_per_min": 281,
+   "start_s": 1598.5
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/096.wav",
+   "source_sha256": "d98fb1f96c607c83ca439f5d400f64c7c156a9b524552afa01cb09c86bfa936c",
+   "speech_seconds": 22.94,
+   "chars_per_min": 277,
+   "start_s": 1621.74
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/097.wav",
+   "source_sha256": "160270384fb1feb044f5b7d6488b5abaec41b346bb4d2bbe223ef3d613280596",
+   "speech_seconds": 21.74,
+   "chars_per_min": 293,
+   "start_s": 1645.68
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/098.wav",
+   "source_sha256": "3d34c2751bef23914399f0fe72ab2c313ed13c23cf7159dacea69eb58713205b",
+   "speech_seconds": 21.44,
+   "chars_per_min": 269,
+   "start_s": 1668.42
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/099.wav",
+   "source_sha256": "c0e106d1bf1046e2495f5be1341130173808a5c5681d51b92a725c268f203e6a",
+   "speech_seconds": 20.8,
+   "chars_per_min": 274,
+   "start_s": 1691.16
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/100.wav",
+   "source_sha256": "28c95c6bfa4a1a70e9a83c7fbf6a23de805c5a378cad1ce5428e03aa49c55a88",
+   "speech_seconds": 22.04,
+   "chars_per_min": 280,
+   "start_s": 1712.96
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/101.wav",
+   "source_sha256": "99ef16f974f0e2f4aa812208197324327a7efafcdddc61eb6dacf8c3d4a509d0",
+   "speech_seconds": 14.1,
+   "chars_per_min": 323,
+   "start_s": 1736.3
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/102.wav",
+   "source_sha256": "de1a4fe693687af30c86dd2fd168425e8aed9a85b5e503785de407f9c1e1bc19",
+   "speech_seconds": 7.28,
+   "chars_per_min": 280,
+   "start_s": 1751.1
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/103.wav",
+   "source_sha256": "93515bb9c68f7e6af50beab5af38cc3490fbd4d3d21cf6b8fa56a98795904771",
+   "speech_seconds": 20.54,
+   "chars_per_min": 304,
+   "start_s": 1759.38
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/104.wav",
+   "source_sha256": "c59bfc294025d8ff1bb95c23d582dec84099f37ea9fcca6e0732dd66335455d9",
+   "speech_seconds": 20.14,
+   "chars_per_min": 274,
+   "start_s": 1780.92
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/105.wav",
+   "source_sha256": "8fda5368e55024dd584db4e96720af28046fd9b12fe360741f57c5cae3676f5f",
+   "speech_seconds": 19.2,
+   "chars_per_min": 288,
+   "start_s": 1802.06
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/106.wav",
+   "source_sha256": "44f10273447ebc18a6f00a35f265c3fcce27e69cc5ef47324521e361294d9f10",
+   "speech_seconds": 20.66,
+   "chars_per_min": 288,
+   "start_s": 1822.36
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/107.wav",
+   "source_sha256": "6e6eebde6dcb7d096c99cde92ced51566fd6b22d5c5473784449628c356b5610",
+   "speech_seconds": 14.72,
+   "chars_per_min": 232,
+   "start_s": 1845.82
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/108.wav",
+   "source_sha256": "2b27fcc09e385845ac572d3c56550ee552ea077d8ee9fb5b5f6aaef52d87b10b",
+   "speech_seconds": 15.34,
+   "chars_per_min": 246,
+   "start_s": 1862.74
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/109.wav",
+   "source_sha256": "88fc72d69599fdc2e14e0bbc63c3f3831adfb6c8ae058f59da9e92ceffd7da9d",
+   "speech_seconds": 14.4,
+   "chars_per_min": 258,
+   "start_s": 1880.28
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/110.wav",
+   "source_sha256": "40a0fe8001d5e60fdaa3f95c94d56a5fb5f4b01bd16218a244d4b01199099308",
+   "speech_seconds": 17.48,
+   "chars_per_min": 254,
+   "start_s": 1898.43
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/111.wav",
+   "source_sha256": "bc64aacbf8dac9d7b9c2929bdf8ed06971a2c49ed22aa68822f6164e3762c37c",
+   "speech_seconds": 15.34,
+   "chars_per_min": 250,
+   "start_s": 1919.66
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/112.wav",
+   "source_sha256": "ac6a66eb3e42c4081dabc3e54c09b380dc256581a695e64e880a73666bc2a05d",
+   "speech_seconds": 14.56,
+   "chars_per_min": 264,
+   "start_s": 1938.75
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/113.wav",
+   "source_sha256": "a3f21ce8f11f6cb9515d3130db1274e239ee9cc57fdf7b742ab8ce48ace495eb",
+   "speech_seconds": 15.92,
+   "chars_per_min": 249,
+   "start_s": 1957.06
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/114.wav",
+   "source_sha256": "9ed7acfa390fa008c42412fd8aeb77be87458fa8eababd6d5c01e621d24af3e3",
+   "speech_seconds": 15.26,
+   "chars_per_min": 252,
+   "start_s": 1976.73
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/115.wav",
+   "source_sha256": "7dc1741954501c6b358dd72ef0331d7bbac122e796d4e6a93dd0709d321e9b14",
+   "speech_seconds": 14.86,
+   "chars_per_min": 250,
+   "start_s": 1995.74
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/116.wav",
+   "source_sha256": "cabcec1f648bb4a19de30be55283e50fa65398e7fbe96505f44ab843e1d25669",
+   "speech_seconds": 16.34,
+   "chars_per_min": 250,
+   "start_s": 2014.35
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/117.wav",
+   "source_sha256": "ddb06c146abd5ef74359cb020cbef8543870bc30f72137d6c7a9a69ae1e76e39",
+   "speech_seconds": 14.64,
+   "chars_per_min": 262,
+   "start_s": 2034.44
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/118.wav",
+   "source_sha256": "cc38894b6b03f9a81bc56a5bc8f9fa7cee67bfe5c9dd98c097c374c4e33fdd17",
+   "speech_seconds": 14.82,
+   "chars_per_min": 267,
+   "start_s": 2052.83
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/119.wav",
+   "source_sha256": "d41bfce4cdd47f99e273ffc8447909a299126de3c3bb8aae6ff2670903098deb",
+   "speech_seconds": 18.14,
+   "chars_per_min": 258,
+   "start_s": 2071.4
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/120.wav",
+   "source_sha256": "f56173f0c2dd9b9678d44a53aea3446961288f51ba9e2e6facdf32d1935ef80c",
+   "speech_seconds": 16.08,
+   "chars_per_min": 231,
+   "start_s": 2093.29
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/121.wav",
+   "source_sha256": "4ea29cc1f12fbc59aae47a187a4bf9a576e7e1e804fd7e254fcc6e20ef3656fb",
+   "speech_seconds": 13.76,
+   "chars_per_min": 262,
+   "start_s": 2113.12
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/122.wav",
+   "source_sha256": "b5d2b575fafe97d3342afe23c934d456523c3161a01fe3b9ae89268d3f672ae7",
+   "speech_seconds": 14.5,
+   "chars_per_min": 257,
+   "start_s": 2130.63
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/123.wav",
+   "source_sha256": "20cdf332853ea7c66c7b380fa0478f540f784426042726d040316984cfadf5f3",
+   "speech_seconds": 14.78,
+   "chars_per_min": 244,
+   "start_s": 2148.88
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/124.wav",
+   "source_sha256": "87d04d796c9940dec522a67d1d439e60c96511eb44dc2f346559e2408841b412",
+   "speech_seconds": 18.64,
+   "chars_per_min": 264,
+   "start_s": 2167.41
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/125.wav",
+   "source_sha256": "c4948b71065a4d01394f4de0991b19c9d7972dbec797e34fc9498d185c348831",
+   "speech_seconds": 15.06,
+   "chars_per_min": 251,
+   "start_s": 2189.8
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/126.wav",
+   "source_sha256": "791b532a807b12620b51bbe042729aff259a1e4353d7208a8e07dc8e2595f64f",
+   "speech_seconds": 14.06,
+   "chars_per_min": 277,
+   "start_s": 2208.61
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/127.wav",
+   "source_sha256": "8289ef489167c26dd2689bb19fbe9f41d6ab8c389c658354a257ac9596d548cd",
+   "speech_seconds": 15.56,
+   "chars_per_min": 243,
+   "start_s": 2226.42
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/128.wav",
+   "source_sha256": "b0769bc7b707c01d3e75f2f1c3726dfc28d0633ec5a9fe1cb501e43343bd5f68",
+   "speech_seconds": 14.42,
+   "chars_per_min": 266,
+   "start_s": 2245.73
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/129.wav",
+   "source_sha256": "813e7d245900e684d1ae5da566cc80a8cd2082f7a25beac234113827be1d2ce2",
+   "speech_seconds": 16.64,
+   "chars_per_min": 256,
+   "start_s": 2263.9
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/130.wav",
+   "source_sha256": "e7fa6fd9d5636702dd9251e82e04efa52edf2292fbfdfad00986339f4eeecf7c",
+   "speech_seconds": 15.92,
+   "chars_per_min": 249,
+   "start_s": 2284.29
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/131.wav",
+   "source_sha256": "41bbb4fce08f7723fd743a84f2165de5586946c0e1340b816ec38dd1ecf72c0c",
+   "speech_seconds": 14.94,
+   "chars_per_min": 265,
+   "start_s": 2303.96
+  },
+  {
+   "id": "132",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/132.wav",
+   "source_sha256": "caac95a5e30cbfe1a8ea64c7bba0d476f10cfef34f8719fad761ca370bdc2a05",
+   "speech_seconds": 15.18,
+   "chars_per_min": 249,
+   "start_s": 2322.65
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/133.wav",
+   "source_sha256": "a966688856ebda37697094a6c567b2a6c020217a9b997f0c9c07cf5094cb70f6",
+   "speech_seconds": 16.58,
+   "chars_per_min": 257,
+   "start_s": 2341.58
+  },
+  {
+   "id": "134",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/134.wav",
+   "source_sha256": "12f1cba8d3577e662b6060ef6232adb5afe99fba4e6f8552dc070d49f46ce0c2",
+   "speech_seconds": 14.68,
+   "chars_per_min": 266,
+   "start_s": 2361.91
+  },
+  {
+   "id": "135",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/135.wav",
+   "source_sha256": "f0f966f6ed7e0439b696d0a46c42226c4d700f9918923f8494a7116de4c6a305",
+   "speech_seconds": 14.08,
+   "chars_per_min": 268,
+   "start_s": 2380.34
+  },
+  {
+   "id": "136",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/136.wav",
+   "source_sha256": "d0e82bafcecdaf72fda4a6ca2470fe26a44e14b76b19db2ac2363f0768cfacde",
+   "speech_seconds": 19.28,
+   "chars_per_min": 246,
+   "start_s": 2398.17
+  },
+  {
+   "id": "137",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/137.wav",
+   "source_sha256": "efe8ee80cdcffd2945f1686e2a2a644cbde030cc3fbd5d12a928c20f156f2643",
+   "speech_seconds": 14.66,
+   "chars_per_min": 254,
+   "start_s": 2421.2
+  },
+  {
+   "id": "138",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/138.wav",
+   "source_sha256": "3901135d344d2aaff9644f588b0912e350cd7ca89f4232e46d390ba5bb18ef97",
+   "speech_seconds": 15.74,
+   "chars_per_min": 255,
+   "start_s": 2439.61
+  },
+  {
+   "id": "139",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/139.wav",
+   "source_sha256": "b1a2fae31d02adf8dbf96e4396ab49a7bd096eb2059a4090b322cbee3cb98c39",
+   "speech_seconds": 16.34,
+   "chars_per_min": 235,
+   "start_s": 2459.1
+  },
+  {
+   "id": "140",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/140.wav",
+   "source_sha256": "302405ed08f1de3206b1991e2e891c9435a816c8c2513d429310c5a38f45b907",
+   "speech_seconds": 14.16,
+   "chars_per_min": 258,
+   "start_s": 2479.19
+  },
+  {
+   "id": "141",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/141.wav",
+   "source_sha256": "77587bdcf26faf6dd7035a9fe7940cc29df1bc8016f12fc9ce15ab9b03b886c4",
+   "speech_seconds": 14.84,
+   "chars_per_min": 247,
+   "start_s": 2497.1
+  },
+  {
+   "id": "142",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/142.wav",
+   "source_sha256": "f4a146cfaf9703a7cffaee32a2d092228e74d6a52ab8c947906ea07471e6a343",
+   "speech_seconds": 18.52,
+   "chars_per_min": 259,
+   "start_s": 2515.69
+  },
+  {
+   "id": "143",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/143.wav",
+   "source_sha256": "71a347bf1bcc23f682909516fa682290fcbee5d5deeb04db2e4b65a370f59b5d",
+   "speech_seconds": 13.72,
+   "chars_per_min": 227,
+   "start_s": 2537.96
+  },
+  {
+   "id": "144",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/144.wav",
+   "source_sha256": "111306f646415a38adf81c80bf693ad228be311df1ac35d401b7a803614eb50c",
+   "speech_seconds": 14.94,
+   "chars_per_min": 269,
+   "start_s": 2555.43
+  },
+  {
+   "id": "145",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/145.wav",
+   "source_sha256": "bf59d01e8248386d6866bb25fba6c7b3674b44563d00f8ad8f4f853fff85ad8f",
+   "speech_seconds": 20.46,
+   "chars_per_min": 252,
+   "start_s": 2574.12
+  },
+  {
+   "id": "146",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/146.wav",
+   "source_sha256": "a3d3bf13f8ad9a517d5113dad67404aa53e5faf46121a3d64365cf95a43ad60d",
+   "speech_seconds": 19.52,
+   "chars_per_min": 274,
+   "start_s": 2598.33
+  },
+  {
+   "id": "147",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/147.wav",
+   "source_sha256": "49c18bfb09d9b544571923d05e7614d878bf89a20078f4a3aab3c58fcbef8723",
+   "speech_seconds": 16.58,
+   "chars_per_min": 264,
+   "start_s": 2621.6
+  },
+  {
+   "id": "148",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/148.wav",
+   "source_sha256": "83976d44850d9ff92211f404cd3a36a4a28e081aeb112ce27d8becfc16a0312a",
+   "speech_seconds": 14.18,
+   "chars_per_min": 233,
+   "start_s": 2641.93
+  },
+  {
+   "id": "149",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/149.wav",
+   "source_sha256": "c5d9f72283abd2b545dbedaaac674d1ca1a39a111126849df94f7db93e9faf61",
+   "speech_seconds": 8.26,
+   "chars_per_min": 196,
+   "start_s": 2659.86
+  },
+  {
+   "id": "150",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/150.wav",
+   "source_sha256": "d63c5c6cb2bc32edca9e1e240e6accc976e8b4360214910e3f75b5c071f0b701",
+   "speech_seconds": 3.28,
+   "chars_per_min": 220,
+   "start_s": 2671.87
+  },
+  {
+   "id": "151",
+   "file": "lectures/audio/batch50-technology-60/青年音/segments/151.wav",
+   "source_sha256": "7e2732deeb60517e2196b5cdeb137fc26f138761055503dc5b982b063c0ec2e3",
+   "speech_seconds": 0.6,
+   "chars_per_min": 200,
+   "start_s": 2678.9
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

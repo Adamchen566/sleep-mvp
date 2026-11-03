@@ -1,0 +1,1076 @@
+{
+ "content_id": "batch50-sports-60",
+ "voice": "青年音",
+ "script_sha256": "bd7164b3546acbf9faec6dcc500e5344c2befa2c88692572674d4805b971fbee",
+ "segments_total": 129,
+ "segments_missing": [],
+ "duration_seconds": 2664.3,
+ "duration_minutes": 44.41,
+ "speech_seconds": 2433.8,
+ "median_chars_per_min": 270,
+ "part_median_chars_per_min": {
+  "intro/hook": 329,
+  "body/curious": 288,
+  "body/narrate": 278,
+  "fade/tender": 252,
+  "fade/fade": 254,
+  "body/tender": 259,
+  "intro/curious": 285,
+  "body/reveal": 266,
+  "intro/tender": 262,
+  "intro/plain": 282
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -5.3,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 3.6,
+  "true_peak_dbtp": -7.3
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-sports-60/青年音/master/batch50-sports-60-青年音.wav",
+  "sha256": "c8e174b15dc30405b02e1a79b438e4b83a6ce2e9a69cdb15a2774a7deab88f60"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-sports-60/青年音/master/batch50-sports-60-青年音.mp3",
+  "sha256": "4edb967ecfc5eee3d71d771ec28d530b3041ca113b70f6292b6609729a97b14f",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/001.wav",
+   "source_sha256": "fcf524115405c541a18b9d0166f00d8364e9e396c4e37f33508fe945a7dcd955",
+   "speech_seconds": 4.38,
+   "chars_per_min": 329,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/002.wav",
+   "source_sha256": "0256ae979edef8a15c7d593ce09ca2355902e9a80fa42bf447bdf833ad7265f5",
+   "speech_seconds": 18.96,
+   "chars_per_min": 282,
+   "start_s": 7.28
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/003.wav",
+   "source_sha256": "694043637b5729a7e26647d48ce1b3f47ace2f78c3a15264d15ce57fbb94432f",
+   "speech_seconds": 19.36,
+   "chars_per_min": 285,
+   "start_s": 27.24
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/004.wav",
+   "source_sha256": "fc86b9b5352a77e79ae587773ec39beabcf929e3d54dc228c947c291548837ef",
+   "speech_seconds": 21.04,
+   "chars_per_min": 262,
+   "start_s": 47.6
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/005.wav",
+   "source_sha256": "91a4ad6b04dc1985c7fc1dc4d2e2264314abe009ba0aa99422fd7bb8e0fd42fe",
+   "speech_seconds": 2.32,
+   "chars_per_min": 284,
+   "start_s": 70.44
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/006.wav",
+   "source_sha256": "e3955e6a2bfbe05ffd588d62de788c274def6f2e80dd5e2e15f0160ae50ad43a",
+   "speech_seconds": 19.66,
+   "chars_per_min": 284,
+   "start_s": 73.56
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/007.wav",
+   "source_sha256": "0ab2518d7f74ab67aece08830f0f65f93acac68ec5fb6b4bae9e91bd5c7dd674",
+   "speech_seconds": 4.3,
+   "chars_per_min": 279,
+   "start_s": 93.92
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/008.wav",
+   "source_sha256": "2432dd5deb72073f9e626048345a459dc2401622943d4eadc470a901dff3e05c",
+   "speech_seconds": 20.58,
+   "chars_per_min": 306,
+   "start_s": 99.22
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/009.wav",
+   "source_sha256": "159d7b15dca99e1aa65caf8f045521e55a369a6e7fecf4aba3f0a0b475268090",
+   "speech_seconds": 20.5,
+   "chars_per_min": 287,
+   "start_s": 120.8
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/010.wav",
+   "source_sha256": "cd2b1e34ca6424e7dd9531059adf874574d6f9e95d447f854ea2406b6e5f54bd",
+   "speech_seconds": 23.94,
+   "chars_per_min": 266,
+   "start_s": 142.3
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/011.wav",
+   "source_sha256": "1a5c2c25a28f2f4c956c45b3d10fc93f9e27edaa90a3114f03bf02875e1d11d6",
+   "speech_seconds": 22.04,
+   "chars_per_min": 283,
+   "start_s": 167.34
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/012.wav",
+   "source_sha256": "34df7600dff5a4c72ae791f90b86b4f6a473c99450ee18c497e7f8ec1add4745",
+   "speech_seconds": 13.66,
+   "chars_per_min": 272,
+   "start_s": 190.38
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/013.wav",
+   "source_sha256": "ff142c14afebbb4f6b39764dde3b8376c4697d1ddfeb6d5f198a6747c0174097",
+   "speech_seconds": 10.52,
+   "chars_per_min": 268,
+   "start_s": 204.74
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/014.wav",
+   "source_sha256": "25ee75bf3477a1ddb751bcf67ba38090cd2eb6fed92ac46cd058ec61b725f6bd",
+   "speech_seconds": 22.26,
+   "chars_per_min": 261,
+   "start_s": 216.26
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/015.wav",
+   "source_sha256": "4978a0a184c24f9ffeb3de635a2f5443f0044c9e85616a21cc24f2c4c539fc0a",
+   "speech_seconds": 22.68,
+   "chars_per_min": 280,
+   "start_s": 239.52
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/016.wav",
+   "source_sha256": "7e4f68b3a0bb527ce90cc145bd52cb0513af3a4baf6dd2d1d5f31835f351f82a",
+   "speech_seconds": 19.56,
+   "chars_per_min": 285,
+   "start_s": 263.2
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/017.wav",
+   "source_sha256": "8d501038e83c41e5d78ca7ff8e76b517716d0507d396df28e2f50cd908ee68e9",
+   "speech_seconds": 22.44,
+   "chars_per_min": 278,
+   "start_s": 283.76
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/018.wav",
+   "source_sha256": "fc21df7303e9bb47e320bd5425d9ac309939926d3228d94758be8a0963f7778a",
+   "speech_seconds": 21.98,
+   "chars_per_min": 278,
+   "start_s": 307.2
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/019.wav",
+   "source_sha256": "546c105eb2a8e2415263a8a70a53ff90a472b63292b03bcdd2bca82bf8139724",
+   "speech_seconds": 21.06,
+   "chars_per_min": 279,
+   "start_s": 330.28
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/020.wav",
+   "source_sha256": "3e0d886b89242509c0a32cf3b4efcf7f610d0ea55ef0daac94b84d989e4c291b",
+   "speech_seconds": 19.78,
+   "chars_per_min": 279,
+   "start_s": 352.34
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/021.wav",
+   "source_sha256": "d8dbd928949efe76b4e5dceacdefd0dc2cf3136450c6c61802aae55a43852f66",
+   "speech_seconds": 20.72,
+   "chars_per_min": 269,
+   "start_s": 373.12
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/022.wav",
+   "source_sha256": "e7d4acfed1b5932a48acab4c6ddfd7238fb4f88fde433b60bab0e3ae87be30c6",
+   "speech_seconds": 3.44,
+   "chars_per_min": 297,
+   "start_s": 394.54
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/023.wav",
+   "source_sha256": "dbef4c71f3d2e43da207ef591e9f40c624bfbc6d91683a31dc8433bb4326ed19",
+   "speech_seconds": 19.56,
+   "chars_per_min": 285,
+   "start_s": 398.98
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/024.wav",
+   "source_sha256": "cb268d517501b697109b1bc823237cc28c69ee4515ca63191eca910417c8c263",
+   "speech_seconds": 20.46,
+   "chars_per_min": 279,
+   "start_s": 419.54
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/025.wav",
+   "source_sha256": "9ff578b8fbab9ca0b2c75e0d464d9d32c2327cfbf87951d1c9aabcc27c67c26a",
+   "speech_seconds": 22.48,
+   "chars_per_min": 264,
+   "start_s": 441.0
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/026.wav",
+   "source_sha256": "2d1c87f8c959598e25f9330a96120e3bc991eecd0dad0e7d3b52b7968919ba13",
+   "speech_seconds": 19.5,
+   "chars_per_min": 280,
+   "start_s": 464.48
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/027.wav",
+   "source_sha256": "39d80c15031fb1de0ba26b813923ce03d1ab12097ae0ce6e1d3cb46b7dbf8552",
+   "speech_seconds": 20.7,
+   "chars_per_min": 264,
+   "start_s": 484.98
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/028.wav",
+   "source_sha256": "9c5e1f60071e352b324c96fd240054f065f9c076bcf88fe40770e9f0986d8a87",
+   "speech_seconds": 20.4,
+   "chars_per_min": 268,
+   "start_s": 506.78
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/029.wav",
+   "source_sha256": "329e452876a25dd2b5f000f6c3766aa156643d7eb28d9b0d4690123a56c17937",
+   "speech_seconds": 19.98,
+   "chars_per_min": 264,
+   "start_s": 528.18
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/030.wav",
+   "source_sha256": "a09dd6858494cbb1be0c7909dccf389e0a247533495b001ce0b322f327e63054",
+   "speech_seconds": 4.02,
+   "chars_per_min": 254,
+   "start_s": 549.16
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/031.wav",
+   "source_sha256": "a112d9d09d9393d79ab8a936fb686fb7c192ce91c7f4f7321232c21bbbc3c18b",
+   "speech_seconds": 22.8,
+   "chars_per_min": 276,
+   "start_s": 554.18
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/032.wav",
+   "source_sha256": "b5a2ac8c4a82936b842b24dd8a90c6a2a597799780a82a7c969db2c98803d88c",
+   "speech_seconds": 20.74,
+   "chars_per_min": 298,
+   "start_s": 577.98
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/033.wav",
+   "source_sha256": "35eeb1e98e669521029bc69707373e2e7b583c6eee28f8099a722f2cb6c11635",
+   "speech_seconds": 19.24,
+   "chars_per_min": 265,
+   "start_s": 599.72
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/034.wav",
+   "source_sha256": "f0000e004b980aaf86b01543288805c011582782f216e53977ca9a5de154e087",
+   "speech_seconds": 17.42,
+   "chars_per_min": 282,
+   "start_s": 620.26
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/035.wav",
+   "source_sha256": "27ac3b3aeb973a22dc3bbc8149a0649b8baf066eabc80e166445ba115bcbdebd",
+   "speech_seconds": 19.7,
+   "chars_per_min": 271,
+   "start_s": 638.68
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/036.wav",
+   "source_sha256": "6226c0aa3f330f355c5ee376354f99caa53fd30b5da5ae903667ec0b96ad66e9",
+   "speech_seconds": 20.82,
+   "chars_per_min": 297,
+   "start_s": 659.38
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/037.wav",
+   "source_sha256": "d2654dd723524a7dbddcc6f1f0ed44dfa5ac3a573c1fd6478223d75480bbef61",
+   "speech_seconds": 21.28,
+   "chars_per_min": 282,
+   "start_s": 681.2
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/038.wav",
+   "source_sha256": "ca92eccf2429768c214ed9439bb2c1e6b73f0c209abb0db289f6b5b5714b53d9",
+   "speech_seconds": 19.78,
+   "chars_per_min": 294,
+   "start_s": 703.48
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/039.wav",
+   "source_sha256": "38b68f992eec0e6d80c31af92f61011b2552454c966b906b67831e6c5821bc24",
+   "speech_seconds": 21.54,
+   "chars_per_min": 292,
+   "start_s": 724.26
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/040.wav",
+   "source_sha256": "9e0714e171c94538421e3a56432d61ec11af75b0bad2936e67bc9cf5e22a2595",
+   "speech_seconds": 20.44,
+   "chars_per_min": 270,
+   "start_s": 746.8
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/041.wav",
+   "source_sha256": "8b100f0f7df7a0544337af913f3c81857d42041f2906a8e46b71308c8bce2bc3",
+   "speech_seconds": 20.58,
+   "chars_per_min": 271,
+   "start_s": 768.24
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/042.wav",
+   "source_sha256": "faed3bb26d0dbd762a2ae71dca56000c02fe3a1cbadad5a617ca4591a1cfa525",
+   "speech_seconds": 20.5,
+   "chars_per_min": 269,
+   "start_s": 789.82
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/043.wav",
+   "source_sha256": "5edb6e8cf3ff418c0e138548ec782a74fe7eee0111e95c61f68e07830f29939b",
+   "speech_seconds": 19.86,
+   "chars_per_min": 260,
+   "start_s": 811.32
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/044.wav",
+   "source_sha256": "1ee189c3006e8f9ae5340f8bb9178bba91c72d210bedf2c8abe5b59cfe5759fe",
+   "speech_seconds": 20.84,
+   "chars_per_min": 268,
+   "start_s": 832.28
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/045.wav",
+   "source_sha256": "f3870cc005cf67ce6e08382f3b78279ad29f0d7bba34521e29a32ba7d07b6ce1",
+   "speech_seconds": 20.02,
+   "chars_per_min": 276,
+   "start_s": 854.12
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/046.wav",
+   "source_sha256": "e52a31c74f2776f059ae9f2a3e292ed7742bfd72f1ee42dd238fefb3c303f8ce",
+   "speech_seconds": 18.4,
+   "chars_per_min": 287,
+   "start_s": 875.14
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/047.wav",
+   "source_sha256": "fd6c206ebf107749b0eba5d11c5e368ec4c9aaec552c3843fc9e7f692f9ca37a",
+   "speech_seconds": 19.5,
+   "chars_per_min": 258,
+   "start_s": 894.54
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/048.wav",
+   "source_sha256": "254bb953f436b4a6601c7745e425130cc7c627a45d36b8a0ce3bd88f2b8678c4",
+   "speech_seconds": 19.8,
+   "chars_per_min": 282,
+   "start_s": 915.04
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/049.wav",
+   "source_sha256": "402b9732f2063b7e5a78415b09336c3046479213538718f8c68241ce72deb73c",
+   "speech_seconds": 17.4,
+   "chars_per_min": 279,
+   "start_s": 935.84
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/050.wav",
+   "source_sha256": "7a496f6db29c031922f28ec9c85c53e4f65f1f42df6869f4bd33d792f6f307cb",
+   "speech_seconds": 19.76,
+   "chars_per_min": 267,
+   "start_s": 954.24
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/051.wav",
+   "source_sha256": "676929a99e8f95cb98b2bbcf7e79b7c7bb153116344a2c49f81ae6b38bb6b267",
+   "speech_seconds": 22.74,
+   "chars_per_min": 280,
+   "start_s": 975.0
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/052.wav",
+   "source_sha256": "2874c81333707b1dc7b935a234803c845d73a4d50bd11459daec2de311f4fe19",
+   "speech_seconds": 19.94,
+   "chars_per_min": 286,
+   "start_s": 998.74
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/053.wav",
+   "source_sha256": "7d5222c4568dd75facd6719e01fe599c47add37d6ff7e5606641770b67ad790a",
+   "speech_seconds": 3.96,
+   "chars_per_min": 273,
+   "start_s": 1019.68
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/054.wav",
+   "source_sha256": "867803347401add6bc74e649e6cf4603dab0a6dec4f9ddbd1cc8ae6624ebedad",
+   "speech_seconds": 20.16,
+   "chars_per_min": 268,
+   "start_s": 1024.64
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/055.wav",
+   "source_sha256": "26ef1036649b3dbc928900f67460ef1bed46a472a50dba9b6183bfbf75ce32cc",
+   "speech_seconds": 22.48,
+   "chars_per_min": 294,
+   "start_s": 1045.8
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/056.wav",
+   "source_sha256": "6c31695c4b022f6c4d2975c28fbb0961472c88124201d481948c8a07e5bb3fb0",
+   "speech_seconds": 21.42,
+   "chars_per_min": 263,
+   "start_s": 1069.28
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/057.wav",
+   "source_sha256": "e91ba26acecf23f8e9590f1c39703a4c148b68da70686ba852882bbaf218b512",
+   "speech_seconds": 16.78,
+   "chars_per_min": 293,
+   "start_s": 1091.7
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/058.wav",
+   "source_sha256": "96cffbbba39fb40d584ad77354815a77bc02fa6a2a3c8447e0d35163e2b92041",
+   "speech_seconds": 21.18,
+   "chars_per_min": 275,
+   "start_s": 1109.48
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/059.wav",
+   "source_sha256": "da3d721938566f7172202901f56bce856f08080c54500d09956a8e7aaedd738e",
+   "speech_seconds": 23.92,
+   "chars_per_min": 266,
+   "start_s": 1131.66
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/060.wav",
+   "source_sha256": "5d0a44e42ac3a9bc5a5b74f85dcb3758087fb5a266456b82e49cfca14c85785a",
+   "speech_seconds": 19.22,
+   "chars_per_min": 293,
+   "start_s": 1156.68
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/061.wav",
+   "source_sha256": "ab94da233cc73d363549e22adcdaeb7e67db565f0ee3a80be13566c943a7beff",
+   "speech_seconds": 18.26,
+   "chars_per_min": 299,
+   "start_s": 1176.9
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/062.wav",
+   "source_sha256": "93154aa2b166abb1ed716898a6c38f204f4318426d7a3e126895912f867c02b9",
+   "speech_seconds": 20.3,
+   "chars_per_min": 263,
+   "start_s": 1196.16
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/063.wav",
+   "source_sha256": "150e50fac81484a941fee84664aa38b7bca899674ef1982b939d825bb7a78119",
+   "speech_seconds": 22.66,
+   "chars_per_min": 259,
+   "start_s": 1217.46
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/064.wav",
+   "source_sha256": "a490cbd9cfcd3b842d37caa9c9642d42da38563e8efa677ca0c5bddf2e6de083",
+   "speech_seconds": 21.4,
+   "chars_per_min": 264,
+   "start_s": 1241.42
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/065.wav",
+   "source_sha256": "0355ef1f2b8bb94084fd75ff35eacc4348f1060fcf312e8f799bb1f4897bc290",
+   "speech_seconds": 20.94,
+   "chars_per_min": 284,
+   "start_s": 1263.82
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/066.wav",
+   "source_sha256": "686891c2fd3d3e8dd3e83c61593787f6279c1ab1f71bed2ec6574046c70d1050",
+   "speech_seconds": 23.14,
+   "chars_per_min": 259,
+   "start_s": 1285.76
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/067.wav",
+   "source_sha256": "d0e4800a9fb73c9618315594c1afd7a16269a3531c161fec887879978d2def67",
+   "speech_seconds": 22.0,
+   "chars_per_min": 248,
+   "start_s": 1310.0
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/068.wav",
+   "source_sha256": "e4e98ed7b8c70d05373a7f1b9b0d94c52a726fba918e19885678a3d7608a1f64",
+   "speech_seconds": 21.28,
+   "chars_per_min": 282,
+   "start_s": 1333.3
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/069.wav",
+   "source_sha256": "e37d4d6ff4fea78ea1941a995711b13bc5c52b547feeee5067960dfef56f336f",
+   "speech_seconds": 22.0,
+   "chars_per_min": 262,
+   "start_s": 1355.58
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/070.wav",
+   "source_sha256": "f3c393fe42f9551ffaa9a866d4147584f7546b2b582a499e1cfc4325829d4958",
+   "speech_seconds": 21.6,
+   "chars_per_min": 272,
+   "start_s": 1378.58
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/071.wav",
+   "source_sha256": "61c738da5660b1fc6f6df2344bc9ec1cfa11449fe7d064cb75e08855ad98b3f2",
+   "speech_seconds": 20.08,
+   "chars_per_min": 287,
+   "start_s": 1401.18
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/072.wav",
+   "source_sha256": "d14f6627287371e63d59c871fd931ace48415deecd03806acc70b61e3a7aa832",
+   "speech_seconds": 16.92,
+   "chars_per_min": 291,
+   "start_s": 1422.26
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/073.wav",
+   "source_sha256": "34403b24c7f4d398af578792ad98c6f0607b03c102e6a1d5101df11dd459e832",
+   "speech_seconds": 18.58,
+   "chars_per_min": 284,
+   "start_s": 1440.18
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/074.wav",
+   "source_sha256": "87736ddd7a66f8a40e13294821364da01ab1acfe8a5e815a3464e76b40c4cf69",
+   "speech_seconds": 3.34,
+   "chars_per_min": 269,
+   "start_s": 1459.76
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/075.wav",
+   "source_sha256": "c5a0abcd3698ca23a1b1e38a0bcafe61ffeca676d7e5b41f2304346a06b5244a",
+   "speech_seconds": 20.62,
+   "chars_per_min": 288,
+   "start_s": 1464.1
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/076.wav",
+   "source_sha256": "b2b9cdbf027cf2a95693f6f5a332fefb031f6beea86f04491a7195204dec1ae0",
+   "speech_seconds": 20.56,
+   "chars_per_min": 295,
+   "start_s": 1485.72
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/077.wav",
+   "source_sha256": "af88594e6c6bd113f375b3072b2364cc1651186d6a6c658039fe9690b93ac58a",
+   "speech_seconds": 20.94,
+   "chars_per_min": 284,
+   "start_s": 1507.28
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/078.wav",
+   "source_sha256": "94feadf413d7d91d186276bba06657f9a873a3d331dedf2004a24b2541615104",
+   "speech_seconds": 21.16,
+   "chars_per_min": 298,
+   "start_s": 1529.22
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/079.wav",
+   "source_sha256": "7a835db7e202ad89dca191cf46821e2a9ddc8e75138d43e8fa86d793fbf07930",
+   "speech_seconds": 22.44,
+   "chars_per_min": 259,
+   "start_s": 1551.48
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/080.wav",
+   "source_sha256": "f3339c6e5711d3d8defc773e1a09ad214061274c025fa398f7292e06338ff8cc",
+   "speech_seconds": 20.38,
+   "chars_per_min": 289,
+   "start_s": 1575.22
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/081.wav",
+   "source_sha256": "a4aac9a0bcd0c172cc596cb3a016b50e23c29168e66463817306681193e8701c",
+   "speech_seconds": 21.52,
+   "chars_per_min": 304,
+   "start_s": 1596.6
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/082.wav",
+   "source_sha256": "6f084bbafb35423254b484dda30c6764119df4ba0925e3ea636f0cf307def6b0",
+   "speech_seconds": 22.64,
+   "chars_per_min": 276,
+   "start_s": 1619.12
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/083.wav",
+   "source_sha256": "5cacc5791ce8bc713e8fd21e1df83ee3b808b3f0a3c8b34b9cbce6cc216ab78a",
+   "speech_seconds": 19.44,
+   "chars_per_min": 269,
+   "start_s": 1642.76
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/084.wav",
+   "source_sha256": "b774ac9a0093685e4579004e6e05b42bb8a7b6ef4825fe16ea47d207b1b9e4f5",
+   "speech_seconds": 19.28,
+   "chars_per_min": 293,
+   "start_s": 1663.2
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/085.wav",
+   "source_sha256": "23821aac0314f21a51c0cdc21032b589685ce583eb3c9830e4c929c1ac4f99ee",
+   "speech_seconds": 21.8,
+   "chars_per_min": 286,
+   "start_s": 1683.48
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/086.wav",
+   "source_sha256": "3dada6d5933484cab91e38df17ecf6a215a24825620e1ee6f90f0d7fc537c040",
+   "speech_seconds": 21.88,
+   "chars_per_min": 263,
+   "start_s": 1706.28
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/087.wav",
+   "source_sha256": "1cb2e2732a2d02439ddffb412df80a4c4c35357ea18024e3ee8ab6f1450f893a",
+   "speech_seconds": 20.46,
+   "chars_per_min": 287,
+   "start_s": 1729.16
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/088.wav",
+   "source_sha256": "2fd2c8fbb9d945ae54dd12da142ca2b67792931cc022f776a58e77546433589e",
+   "speech_seconds": 20.7,
+   "chars_per_min": 278,
+   "start_s": 1750.62
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/089.wav",
+   "source_sha256": "633b8580e3d44185c0935bd8e7004a6819a01fc66cbc63179927a071b7303c98",
+   "speech_seconds": 21.32,
+   "chars_per_min": 259,
+   "start_s": 1772.32
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/090.wav",
+   "source_sha256": "b2b9b816273d8129e7e133c3a16d6261620d18836cb872b128beceb01e5564bd",
+   "speech_seconds": 21.2,
+   "chars_per_min": 269,
+   "start_s": 1794.64
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/091.wav",
+   "source_sha256": "896056a0113ee73022f8b1e5757dee0bf34cb5bd9f304ed67ce8b1bf20c942f7",
+   "speech_seconds": 19.48,
+   "chars_per_min": 277,
+   "start_s": 1816.84
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/092.wav",
+   "source_sha256": "54ca26b9601a48ee33ed9555d3bab3ed4b4f3f1f84ad6f66a5556c9aabfca1b2",
+   "speech_seconds": 21.3,
+   "chars_per_min": 282,
+   "start_s": 1837.32
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/093.wav",
+   "source_sha256": "ae3d39566cb48206ff88fb1b4b7acef3c4e2b78c5cd55dcde7433e4e2808d2d7",
+   "speech_seconds": 20.84,
+   "chars_per_min": 276,
+   "start_s": 1859.72
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/094.wav",
+   "source_sha256": "e451576448acc235d0272d7473de5c7f968e626ad057ab7bf52cd763e016f726",
+   "speech_seconds": 19.08,
+   "chars_per_min": 252,
+   "start_s": 1883.36
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/095.wav",
+   "source_sha256": "cc23db27d984138006c0e7904f991c23ff723e6421ab8295f6240481f9815421",
+   "speech_seconds": 16.46,
+   "chars_per_min": 252,
+   "start_s": 1904.64
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/096.wav",
+   "source_sha256": "2ea1d417669987c1c956c420a4881271ece3b87ffcb4aebc01dd7a121ddefcf7",
+   "speech_seconds": 20.58,
+   "chars_per_min": 254,
+   "start_s": 1923.3
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/097.wav",
+   "source_sha256": "75693fa30e549888ae79615946140133a7a0f009e33456e699c39615fb3573ad",
+   "speech_seconds": 17.46,
+   "chars_per_min": 254,
+   "start_s": 1947.63
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/098.wav",
+   "source_sha256": "42eb9299ca5c88fd19b6a4542953fff54acca239f643ad5e11b81c2fe7f6e2a2",
+   "speech_seconds": 16.42,
+   "chars_per_min": 248,
+   "start_s": 1968.84
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/099.wav",
+   "source_sha256": "58ef1fb64df69d7feec862375e8e4c327fd42f4d43439b7dc456bc5c103430b1",
+   "speech_seconds": 18.94,
+   "chars_per_min": 272,
+   "start_s": 1989.01
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/100.wav",
+   "source_sha256": "2f9113f644a65041810858e3030422b261373ca7a53f8e668c6506ad1c86dbdb",
+   "speech_seconds": 19.18,
+   "chars_per_min": 263,
+   "start_s": 2011.7
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/101.wav",
+   "source_sha256": "2e0260e6c45069b8889ed76a35466668a0e6260f5383cbda0bdf6df0034351ab",
+   "speech_seconds": 16.04,
+   "chars_per_min": 266,
+   "start_s": 2034.63
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/102.wav",
+   "source_sha256": "bd702058586926054b9f07f56be3d1c83745006d2685979ef6d1d7757f18db0c",
+   "speech_seconds": 15.52,
+   "chars_per_min": 267,
+   "start_s": 2054.42
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/103.wav",
+   "source_sha256": "aee51085d90abdbbc708ee6ab784e174170d444b0aa67be62603ce4649bfa12d",
+   "speech_seconds": 20.38,
+   "chars_per_min": 274,
+   "start_s": 2073.69
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/104.wav",
+   "source_sha256": "a7bb72fbaa2f14bf30d71aa6cd9b5a8994dd61d42e14ab2454ae3a23f48b19db",
+   "speech_seconds": 16.4,
+   "chars_per_min": 260,
+   "start_s": 2097.82
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/105.wav",
+   "source_sha256": "09d83cb540248a92f7a27caa85809f5d72f341ae787ef9d7a40ad031ea27c904",
+   "speech_seconds": 17.96,
+   "chars_per_min": 254,
+   "start_s": 2117.97
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/106.wav",
+   "source_sha256": "35c17b6728e150dfda29c2d863986e98416b55029da779462fe357cf9f984feb",
+   "speech_seconds": 19.36,
+   "chars_per_min": 254,
+   "start_s": 2139.68
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/107.wav",
+   "source_sha256": "ac83d201230be794381c6fcfebfd98d1a52d8323a4f944494fb59ac10f097497",
+   "speech_seconds": 16.74,
+   "chars_per_min": 240,
+   "start_s": 2162.79
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/108.wav",
+   "source_sha256": "85606494fdadbec5a697387a579af309f2c21f202d1bffc1589ddc37fc75aab2",
+   "speech_seconds": 17.12,
+   "chars_per_min": 252,
+   "start_s": 2183.28
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/109.wav",
+   "source_sha256": "695ed288bbb57aa0f13b4ad2e695c464952f23c60826f1b134486dfc5afd4c49",
+   "speech_seconds": 20.0,
+   "chars_per_min": 252,
+   "start_s": 2204.15
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/110.wav",
+   "source_sha256": "2ac3b85764fe04d338d0bd7cccf70b8dc0f89d182eb4b3491e854f075f456a5b",
+   "speech_seconds": 17.74,
+   "chars_per_min": 254,
+   "start_s": 2227.9
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/111.wav",
+   "source_sha256": "e9ff7a70776304a8d23d4c72626e9921ea1bc3475aad6b3eca9cd1ef90972664",
+   "speech_seconds": 16.68,
+   "chars_per_min": 259,
+   "start_s": 2249.39
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/112.wav",
+   "source_sha256": "22b02d8924e245ad17e26fef54ecc8a12ffcf05fcca565bd5894433947a8ab01",
+   "speech_seconds": 21.62,
+   "chars_per_min": 258,
+   "start_s": 2269.82
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/113.wav",
+   "source_sha256": "4e90d0babc99bda5d9e3773305c2cf162c0257e5add2052129e02d30a4c27074",
+   "speech_seconds": 16.1,
+   "chars_per_min": 268,
+   "start_s": 2295.19
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/114.wav",
+   "source_sha256": "6fbb4683139a51f55efdd9fad1862aa081257abad278907442ba2870e1cb0638",
+   "speech_seconds": 16.36,
+   "chars_per_min": 253,
+   "start_s": 2315.04
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/115.wav",
+   "source_sha256": "e8ded2174dd252d9a2acef6a0193d14b5178559d517d6bbfdb21248a1547da8e",
+   "speech_seconds": 18.52,
+   "chars_per_min": 262,
+   "start_s": 2335.15
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/116.wav",
+   "source_sha256": "0b84eca58ccf368e4d925e8cea10a7904c5a075e71d5050597c5897613ea03c0",
+   "speech_seconds": 16.0,
+   "chars_per_min": 251,
+   "start_s": 2357.42
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/117.wav",
+   "source_sha256": "89d49466e5d72ccc06bdbf3d93509acd01391764049af65deb9becfbb10eba98",
+   "speech_seconds": 17.66,
+   "chars_per_min": 262,
+   "start_s": 2377.17
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/118.wav",
+   "source_sha256": "ffa67108f8f288e2b5195dda086147dbf66490945b1edb3b3a4846bf3e75ddc8",
+   "speech_seconds": 15.42,
+   "chars_per_min": 261,
+   "start_s": 2398.58
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/119.wav",
+   "source_sha256": "7b20b4f0bd7670eae7d033d31b752cafddcdf26a6239b8f60125094af5b635e8",
+   "speech_seconds": 21.26,
+   "chars_per_min": 262,
+   "start_s": 2417.75
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/120.wav",
+   "source_sha256": "d87d756d5ef5fdf2a09ea218f08615e9379ab8633d5146c6d580ba5524af692f",
+   "speech_seconds": 16.42,
+   "chars_per_min": 256,
+   "start_s": 2442.76
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/121.wav",
+   "source_sha256": "10a20fd988ba3f837a6d313127995c0b03807975567b3e9c23c257a38b37eba9",
+   "speech_seconds": 17.26,
+   "chars_per_min": 219,
+   "start_s": 2462.93
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/122.wav",
+   "source_sha256": "712770589c558e4fb9e9a6ab30a6dc70d4b9214a904afcc29ec1806f17070bb6",
+   "speech_seconds": 17.58,
+   "chars_per_min": 246,
+   "start_s": 2483.94
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/123.wav",
+   "source_sha256": "bd5c8a393754689ddadd1ab5d612aea61fe1d77f28312a1b126d07056efd1ba4",
+   "speech_seconds": 19.98,
+   "chars_per_min": 255,
+   "start_s": 2505.27
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/124.wav",
+   "source_sha256": "b99b3b848c98b29b0c27a1adc50b9b4ab90e23b4b0dfa79d08f311b4ac6a3971",
+   "speech_seconds": 19.62,
+   "chars_per_min": 251,
+   "start_s": 2529.0
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/125.wav",
+   "source_sha256": "a802c137952ee4f388781ef4e2832981e0a9eede1fe7bb24bf3d0c0fcf07c0c4",
+   "speech_seconds": 15.62,
+   "chars_per_min": 261,
+   "start_s": 2552.37
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/126.wav",
+   "source_sha256": "f8560cedc6961c336093b4f5172b255c8aced039fe3c854f0b0dd64c503bf46a",
+   "speech_seconds": 17.0,
+   "chars_per_min": 233,
+   "start_s": 2571.74
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/127.wav",
+   "source_sha256": "94af10612a3a52f123b22dc68cb026c7a0b3dace4f6956fdf1f5e0a2099c0483",
+   "speech_seconds": 23.02,
+   "chars_per_min": 248,
+   "start_s": 2592.49
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/128.wav",
+   "source_sha256": "b7cb98f67ab212307807296ed3692ed42c6adeec89969669891b78ad6241c498",
+   "speech_seconds": 21.48,
+   "chars_per_min": 277,
+   "start_s": 2619.26
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-sports-60/青年音/segments/129.wav",
+   "source_sha256": "32837d152067e1b93e8e0d2688f3efce28d481edebd1faafb076c4aac6c6fe00",
+   "speech_seconds": 15.82,
+   "chars_per_min": 231,
+   "start_s": 2644.49
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}

@@ -1,0 +1,1188 @@
+{
+ "content_id": "batch50-agriculture-60",
+ "voice": "老教授音",
+ "script_sha256": "bfc1cbb8774dea1cd3e3277d998d8f2dc15429490bd81fe61b5da47792c8849e",
+ "segments_total": 143,
+ "segments_missing": [],
+ "duration_seconds": 2820.2,
+ "duration_minutes": 47.0,
+ "speech_seconds": 2563.0,
+ "median_chars_per_min": 256,
+ "part_median_chars_per_min": {
+  "intro/hook": 250,
+  "body/curious": 280,
+  "body/narrate": 259,
+  "fade/tender": 225,
+  "fade/fade": 245,
+  "body/tender": 257,
+  "intro/curious": 272,
+  "body/reveal": 252,
+  "intro/narrate": 256,
+  "intro/plain": 261
+ },
+ "target_lufs": -27.0,
+ "applied_gain_db": -1.5,
+ "loudness": {
+  "integrated_lufs": -27.0,
+  "lra_lu": 9.4,
+  "true_peak_dbtp": -4.0
+ },
+ "warnings": [],
+ "master": {
+  "path": "lectures/audio/batch50-agriculture-60/老教授音/master/batch50-agriculture-60-老教授音.wav",
+  "sha256": "29b950232ee83a5e76d0f1510cfd3cd263964673c1a7d2a20063dd3befb879d1"
+ },
+ "distribution": {
+  "path": "lectures/audio/batch50-agriculture-60/老教授音/master/batch50-agriculture-60-老教授音.mp3",
+  "sha256": "f60891bc2ce199d09c3ee37cd3195eb2026128ccdb7eb8e2ef79dba9c0f3929f",
+  "codec": "mp3 128k mono"
+ },
+ "flagged_segments": [],
+ "segments": [
+  {
+   "id": "001",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/001.wav",
+   "source_sha256": "b555fb1baae211a76ab09f8b6815a4ab9646975822c5ea4de5bd4c8db1b26368",
+   "speech_seconds": 6.24,
+   "chars_per_min": 250,
+   "start_s": 1.5
+  },
+  {
+   "id": "002",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/002.wav",
+   "source_sha256": "966d5643745017dd78a9953e7d5a404b39f2baabfe8626044d76004dc6cbcae7",
+   "speech_seconds": 13.08,
+   "chars_per_min": 261,
+   "start_s": 9.14
+  },
+  {
+   "id": "003",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/003.wav",
+   "source_sha256": "a3d26bfe9258934b411f5625a0d3dbd7ac4078f735cdcca9c557437c07c4f6aa",
+   "speech_seconds": 14.56,
+   "chars_per_min": 264,
+   "start_s": 22.92
+  },
+  {
+   "id": "004",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/004.wav",
+   "source_sha256": "8ae92745ec883acfe69f327d11478270aad1e20e6b0e7db4029547a2b259ebdb",
+   "speech_seconds": 20.98,
+   "chars_per_min": 272,
+   "start_s": 38.48
+  },
+  {
+   "id": "005",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/005.wav",
+   "source_sha256": "924039c399e801c0758876669c0412eaf69b72e644753bbb09cd045e2f56ae6e",
+   "speech_seconds": 21.72,
+   "chars_per_min": 249,
+   "start_s": 60.46
+  },
+  {
+   "id": "006",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/006.wav",
+   "source_sha256": "fad3a33813dbd124759acc6b1104986ddcec528c5d936071d27ecd41bf0beda8",
+   "speech_seconds": 3.68,
+   "chars_per_min": 196,
+   "start_s": 83.98
+  },
+  {
+   "id": "007",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/007.wav",
+   "source_sha256": "cab4134b4e8e814d8e2015dc169166a8c9e3c0cbf9dd26c6e7c9ce51cd5b0460",
+   "speech_seconds": 23.52,
+   "chars_per_min": 260,
+   "start_s": 88.66
+  },
+  {
+   "id": "008",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/008.wav",
+   "source_sha256": "438c66799f00a7907067c4c8ed7264c178b2923904ac974bb14f51f9257633c5",
+   "speech_seconds": 23.42,
+   "chars_per_min": 256,
+   "start_s": 113.18
+  },
+  {
+   "id": "009",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/009.wav",
+   "source_sha256": "580c514441b372773363c1d7211f840f8847b5ad8d8507e6bc56e7c0cb37cadd",
+   "speech_seconds": 25.08,
+   "chars_per_min": 244,
+   "start_s": 137.6
+  },
+  {
+   "id": "010",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/010.wav",
+   "source_sha256": "b0e232e0bd891eef30b7672a84afdd03860cc3789001d1bf5d63429b1ad097d3",
+   "speech_seconds": 20.08,
+   "chars_per_min": 248,
+   "start_s": 163.78
+  },
+  {
+   "id": "011",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/011.wav",
+   "source_sha256": "71f496bf232cd23a88a19c6d3989ad392998a0b19459bc274d4ea346eb55cd0a",
+   "speech_seconds": 6.86,
+   "chars_per_min": 236,
+   "start_s": 184.56
+  },
+  {
+   "id": "012",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/012.wav",
+   "source_sha256": "7b4296a3164257e833e11833dd06f055db3b77edc2fc7752508ed3471c349968",
+   "speech_seconds": 22.5,
+   "chars_per_min": 261,
+   "start_s": 192.42
+  },
+  {
+   "id": "013",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/013.wav",
+   "source_sha256": "a826613f7fed4162607bd122747d5bdc16e9bae769ef44c3d29a72b2dbe36240",
+   "speech_seconds": 23.76,
+   "chars_per_min": 270,
+   "start_s": 215.92
+  },
+  {
+   "id": "014",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/014.wav",
+   "source_sha256": "8a608dec0b3825047a67fe6c8047d5e60802423f0e4d193210559e27169adf6b",
+   "speech_seconds": 22.74,
+   "chars_per_min": 261,
+   "start_s": 240.68
+  },
+  {
+   "id": "015",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/015.wav",
+   "source_sha256": "13a58c1aab5f4ed68a0c94d18fc1109a166a87925743c73edcca08de2c7cf39c",
+   "speech_seconds": 23.52,
+   "chars_per_min": 242,
+   "start_s": 264.42
+  },
+  {
+   "id": "016",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/016.wav",
+   "source_sha256": "21ee45d1b9005fc709e7f212f4004d869dd0bc6cdb40e7053b3056b5536c8f45",
+   "speech_seconds": 24.08,
+   "chars_per_min": 252,
+   "start_s": 288.94
+  },
+  {
+   "id": "017",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/017.wav",
+   "source_sha256": "48f4bb0a123189b037d2326690dac8613b785c8b546c87d9623f8375de0b75c2",
+   "speech_seconds": 20.44,
+   "chars_per_min": 264,
+   "start_s": 314.02
+  },
+  {
+   "id": "018",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/018.wav",
+   "source_sha256": "4a39f82d6bf107d6344942e8de77ad7a0f8648daa0b74d5069035a40d521f858",
+   "speech_seconds": 22.66,
+   "chars_per_min": 273,
+   "start_s": 335.46
+  },
+  {
+   "id": "019",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/019.wav",
+   "source_sha256": "1dcc900073b1ff763361873afffc29d0e147265a552b50cc573f5c27297cad41",
+   "speech_seconds": 23.62,
+   "chars_per_min": 277,
+   "start_s": 359.12
+  },
+  {
+   "id": "020",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/020.wav",
+   "source_sha256": "9fec67682ce1f666562c54916b97f03c6729bc0f6febcab449e796313f4cb0e2",
+   "speech_seconds": 23.86,
+   "chars_per_min": 256,
+   "start_s": 383.74
+  },
+  {
+   "id": "021",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/021.wav",
+   "source_sha256": "b64311b08882f3d916589fdd0287da6cd5a35752e7e3a7f8e094d5420732751c",
+   "speech_seconds": 22.2,
+   "chars_per_min": 249,
+   "start_s": 408.7
+  },
+  {
+   "id": "022",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/022.wav",
+   "source_sha256": "d12f3a496f5649e99cd4364060fbbbfc5813a8a9abeec5f95e0e0d915e0be84c",
+   "speech_seconds": 5.08,
+   "chars_per_min": 236,
+   "start_s": 431.9
+  },
+  {
+   "id": "023",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/023.wav",
+   "source_sha256": "245fd9b27ba71864a8dee168ffa9a4a1572d5380b075a91786582a3664796bcc",
+   "speech_seconds": 24.92,
+   "chars_per_min": 262,
+   "start_s": 437.98
+  },
+  {
+   "id": "024",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/024.wav",
+   "source_sha256": "370acba33942b777eb5a550c3817f57186bfdd614ec1b584a91d0faa3fbff1c2",
+   "speech_seconds": 21.02,
+   "chars_per_min": 263,
+   "start_s": 463.9
+  },
+  {
+   "id": "025",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/025.wav",
+   "source_sha256": "682f5920124f45290095463aa08e92feab856021f48528c6aeca5b5d6dccf2ad",
+   "speech_seconds": 24.4,
+   "chars_per_min": 256,
+   "start_s": 485.92
+  },
+  {
+   "id": "026",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/026.wav",
+   "source_sha256": "174c4b94d760933d59bdc6c98ea91d07a4d8bfbd5b7e1aac4b17bd664552ac51",
+   "speech_seconds": 23.56,
+   "chars_per_min": 265,
+   "start_s": 511.32
+  },
+  {
+   "id": "027",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/027.wav",
+   "source_sha256": "13e27e105bb147ea0201b28df76294efbdcb0b218eb348ed60e22aec64280e6f",
+   "speech_seconds": 23.1,
+   "chars_per_min": 265,
+   "start_s": 535.88
+  },
+  {
+   "id": "028",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/028.wav",
+   "source_sha256": "cfe47fdc3cb26012e433240a1c8de19f19031df013edd86de88015ea0366a9cd",
+   "speech_seconds": 22.82,
+   "chars_per_min": 263,
+   "start_s": 559.98
+  },
+  {
+   "id": "029",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/029.wav",
+   "source_sha256": "7cf4e47a1d18f0a079f76335c2c9158d79516f9c38d3dc820c626a0d9f7c95c2",
+   "speech_seconds": 23.84,
+   "chars_per_min": 237,
+   "start_s": 583.8
+  },
+  {
+   "id": "030",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/030.wav",
+   "source_sha256": "8679585c8ba1d76c6d8ed73b581aad45440c7394a4bef4e5d29284c8bcf8165d",
+   "speech_seconds": 21.82,
+   "chars_per_min": 275,
+   "start_s": 608.64
+  },
+  {
+   "id": "031",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/031.wav",
+   "source_sha256": "9275c0601cfe06c8c0bea8411eb01e1a2613c9b6a9f57e3af9ea51e42241bd03",
+   "speech_seconds": 24.56,
+   "chars_per_min": 266,
+   "start_s": 631.46
+  },
+  {
+   "id": "032",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/032.wav",
+   "source_sha256": "e98e906ed305e176d7930579a657faa7b0afc327637d4298310b1b34978b111b",
+   "speech_seconds": 23.54,
+   "chars_per_min": 263,
+   "start_s": 657.02
+  },
+  {
+   "id": "033",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/033.wav",
+   "source_sha256": "7ef3a83a43b4918658358b93ee50cd07e818ede25d7f7bd154678249146e48d8",
+   "speech_seconds": 25.42,
+   "chars_per_min": 245,
+   "start_s": 681.56
+  },
+  {
+   "id": "034",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/034.wav",
+   "source_sha256": "8a3ff531872a8e015a25bd9cfb9d77be2340264efcfb828f31c74684f1f8b436",
+   "speech_seconds": 20.56,
+   "chars_per_min": 298,
+   "start_s": 708.08
+  },
+  {
+   "id": "035",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/035.wav",
+   "source_sha256": "faeacca1e494de06c97ba94c783a9b5f50752acc0f5493a38def7f68c52df2dd",
+   "speech_seconds": 22.64,
+   "chars_per_min": 286,
+   "start_s": 729.64
+  },
+  {
+   "id": "036",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/036.wav",
+   "source_sha256": "2adb6d30f0ce71fa1305d8f20ab2edce32904d3f298a24d6d648960a333dee97",
+   "speech_seconds": 24.0,
+   "chars_per_min": 248,
+   "start_s": 753.28
+  },
+  {
+   "id": "037",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/037.wav",
+   "source_sha256": "d122331669c531bc9eb508a329dcc6c455165f0042a9438687da221f4dce6566",
+   "speech_seconds": 6.6,
+   "chars_per_min": 200,
+   "start_s": 778.28
+  },
+  {
+   "id": "038",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/038.wav",
+   "source_sha256": "403ab78c601c633f67fff4f241c4cfd344691ef7f8b328981802b81b9c75ae90",
+   "speech_seconds": 25.52,
+   "chars_per_min": 247,
+   "start_s": 785.98
+  },
+  {
+   "id": "039",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/039.wav",
+   "source_sha256": "61301355dc5f41d699da3216f88b6999e0e15ad25683378f5ea49a5646142253",
+   "speech_seconds": 19.48,
+   "chars_per_min": 268,
+   "start_s": 812.5
+  },
+  {
+   "id": "040",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/040.wav",
+   "source_sha256": "3409b4df0d0a53236503b2c86b601e12b7de8ca8255814cfc288927b020f5fc2",
+   "speech_seconds": 6.4,
+   "chars_per_min": 281,
+   "start_s": 832.68
+  },
+  {
+   "id": "041",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/041.wav",
+   "source_sha256": "bc24827584f44e15834bcf0a82d1687eb25d78ba18f99ab2c512603255e91e95",
+   "speech_seconds": 26.66,
+   "chars_per_min": 241,
+   "start_s": 840.08
+  },
+  {
+   "id": "042",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/042.wav",
+   "source_sha256": "d007156db4b7caca2be9eeb9c1db89302974fa8c8dd3a4e528b974fcc50f0924",
+   "speech_seconds": 21.04,
+   "chars_per_min": 245,
+   "start_s": 868.04
+  },
+  {
+   "id": "043",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/043.wav",
+   "source_sha256": "b1b3674501a110823890ea9004f0444c3b35e9d98c42682dfb751a59f339cef6",
+   "speech_seconds": 6.04,
+   "chars_per_min": 228,
+   "start_s": 889.78
+  },
+  {
+   "id": "044",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/044.wav",
+   "source_sha256": "240fd62d03d60bae46eea67be680fd4183e7cbf28d435d1468f39804a618129b",
+   "speech_seconds": 23.64,
+   "chars_per_min": 259,
+   "start_s": 896.82
+  },
+  {
+   "id": "045",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/045.wav",
+   "source_sha256": "1e70318ff88152c65dd178205561911ba254b7e42111f1b8c85d77415a69244c",
+   "speech_seconds": 20.74,
+   "chars_per_min": 269,
+   "start_s": 921.46
+  },
+  {
+   "id": "046",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/046.wav",
+   "source_sha256": "a7bafeaf62a0c23bcb4c6286d0b69bea1f034e11c7d1f99206106be1c031b472",
+   "speech_seconds": 3.74,
+   "chars_per_min": 289,
+   "start_s": 942.9
+  },
+  {
+   "id": "047",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/047.wav",
+   "source_sha256": "20452ce4c46cdfc1d74278ce283a7461578fad77be6b4cf0c37136dd89d9c819",
+   "speech_seconds": 16.74,
+   "chars_per_min": 247,
+   "start_s": 947.64
+  },
+  {
+   "id": "048",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/048.wav",
+   "source_sha256": "eecd6adbd79b9e37e25716b3e320d3fc860d95b70758af2cf3d03944ef6e52fc",
+   "speech_seconds": 10.68,
+   "chars_per_min": 253,
+   "start_s": 965.08
+  },
+  {
+   "id": "049",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/049.wav",
+   "source_sha256": "041d482bf6bcd8057fbcadac42c78aca631991330cc234ea323e155096b428de",
+   "speech_seconds": 20.44,
+   "chars_per_min": 279,
+   "start_s": 976.76
+  },
+  {
+   "id": "050",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/050.wav",
+   "source_sha256": "954e80caf4396795e895d44e7b7138fde5e3078bed190c328bb05791a0ef9022",
+   "speech_seconds": 25.68,
+   "chars_per_min": 257,
+   "start_s": 998.2
+  },
+  {
+   "id": "051",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/051.wav",
+   "source_sha256": "d6bf9ec22935d2c6def912a976a2350cba77c7be496e613123d0a9c7acc28570",
+   "speech_seconds": 21.96,
+   "chars_per_min": 276,
+   "start_s": 1024.98
+  },
+  {
+   "id": "052",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/052.wav",
+   "source_sha256": "c53cb4c48a9a0ff0bc3ce07dc4a81039d19bb547c099d97176d8a340f81718b7",
+   "speech_seconds": 18.2,
+   "chars_per_min": 251,
+   "start_s": 1047.94
+  },
+  {
+   "id": "053",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/053.wav",
+   "source_sha256": "de1c01c4198709edcc721be57419d4c2f8c417c33a466682cc1a521dab12386f",
+   "speech_seconds": 7.9,
+   "chars_per_min": 266,
+   "start_s": 1066.84
+  },
+  {
+   "id": "054",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/054.wav",
+   "source_sha256": "bd21a9c0e23139f5a1e6e5d8b34a269537e7017776c4e012c00ebea42f96f262",
+   "speech_seconds": 23.2,
+   "chars_per_min": 269,
+   "start_s": 1075.74
+  },
+  {
+   "id": "055",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/055.wav",
+   "source_sha256": "df3f8f378d199c96c2e5fc68688fe89a42cc0e5f4c878a14d866845b1b390a89",
+   "speech_seconds": 22.58,
+   "chars_per_min": 250,
+   "start_s": 1099.94
+  },
+  {
+   "id": "056",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/056.wav",
+   "source_sha256": "487c64abd5457f2ea045446c1260b4818875253becfd52b5359423df3acf2573",
+   "speech_seconds": 19.92,
+   "chars_per_min": 301,
+   "start_s": 1123.62
+  },
+  {
+   "id": "057",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/057.wav",
+   "source_sha256": "3d7e44593b949660f68e7739c379f3b548cf145faa0121c787591fc91bc86514",
+   "speech_seconds": 23.44,
+   "chars_per_min": 251,
+   "start_s": 1144.54
+  },
+  {
+   "id": "058",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/058.wav",
+   "source_sha256": "adfb1bd6588b696605e5d1e9eeca2c8f289e30c3839063cdf835dfe631d30b1c",
+   "speech_seconds": 4.28,
+   "chars_per_min": 238,
+   "start_s": 1168.98
+  },
+  {
+   "id": "059",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/059.wav",
+   "source_sha256": "ffed9f4fc49030347eb974c8290835877350aa4113f2788f6ac2f8f14aa5bed2",
+   "speech_seconds": 20.26,
+   "chars_per_min": 278,
+   "start_s": 1174.26
+  },
+  {
+   "id": "060",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/060.wav",
+   "source_sha256": "1e2b0400f32d60479de277b7e0656e656b88627a07500a58c00b1037c9424eac",
+   "speech_seconds": 4.34,
+   "chars_per_min": 263,
+   "start_s": 1195.22
+  },
+  {
+   "id": "061",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/061.wav",
+   "source_sha256": "2a4b3785f85e64e80c255d46c2b32aa23ea6814f929c5b429c23f7467a2349e1",
+   "speech_seconds": 22.36,
+   "chars_per_min": 247,
+   "start_s": 1200.56
+  },
+  {
+   "id": "062",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/062.wav",
+   "source_sha256": "f9ec017c394f747ec52dd7e51af80abb8337cd29a842a7bbd7d2974cbda432b8",
+   "speech_seconds": 21.5,
+   "chars_per_min": 271,
+   "start_s": 1223.92
+  },
+  {
+   "id": "063",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/063.wav",
+   "source_sha256": "b213998791cc2d3ac033e55b48410d51fd8aad702fc94fa94284b4f99600db0f",
+   "speech_seconds": 5.28,
+   "chars_per_min": 261,
+   "start_s": 1246.12
+  },
+  {
+   "id": "064",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/064.wav",
+   "source_sha256": "4d6e82329a384e550ec37d5640452d0d51a652bf50df53d244f0eb72fa61fc36",
+   "speech_seconds": 25.34,
+   "chars_per_min": 246,
+   "start_s": 1252.4
+  },
+  {
+   "id": "065",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/065.wav",
+   "source_sha256": "1a6fdb03c0829a91be25dc5927393277a305ab192b14e6c59e3d79433f6ef29f",
+   "speech_seconds": 24.26,
+   "chars_per_min": 252,
+   "start_s": 1278.84
+  },
+  {
+   "id": "066",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/066.wav",
+   "source_sha256": "97d74e93d56125a702ffbe801c25f00c46e1d75914290d214684e930cdac53d9",
+   "speech_seconds": 14.66,
+   "chars_per_min": 250,
+   "start_s": 1304.2
+  },
+  {
+   "id": "067",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/067.wav",
+   "source_sha256": "0eeab0b5984fcf4f0bb8cc8f58b6fe4d0e5c1fa6ff9a8038fb314df59b241f55",
+   "speech_seconds": 11.2,
+   "chars_per_min": 279,
+   "start_s": 1319.56
+  },
+  {
+   "id": "068",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/068.wav",
+   "source_sha256": "4522241ffd59db8ef631b38b840e98589c8bd061be4552d6732706e5b027c87b",
+   "speech_seconds": 24.24,
+   "chars_per_min": 260,
+   "start_s": 1331.76
+  },
+  {
+   "id": "069",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/069.wav",
+   "source_sha256": "426bdda83c60f844b08515dc1771d2243928e5f1ee1e904bc47e9f5a923e753e",
+   "speech_seconds": 21.0,
+   "chars_per_min": 294,
+   "start_s": 1357.1
+  },
+  {
+   "id": "070",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/070.wav",
+   "source_sha256": "52e921c62d2b7256faa87bc4d8cbb70863ab957e492b78862b51d995ab6037c9",
+   "speech_seconds": 25.48,
+   "chars_per_min": 259,
+   "start_s": 1379.1
+  },
+  {
+   "id": "071",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/071.wav",
+   "source_sha256": "a6b7257858cdbd5eed93004ebbdf376384f26bf2e003137aa15ef82051bd314a",
+   "speech_seconds": 22.14,
+   "chars_per_min": 276,
+   "start_s": 1405.68
+  },
+  {
+   "id": "072",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/072.wav",
+   "source_sha256": "61a18615ea1520a652907ce7e4b46d3a637f7c2d2fb635a6a5d3d32d42d82eed",
+   "speech_seconds": 22.72,
+   "chars_per_min": 259,
+   "start_s": 1428.82
+  },
+  {
+   "id": "073",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/073.wav",
+   "source_sha256": "9668289494e0f0aa2257c735c941f28fe52baed59fb602c1279b4c9e33a5c621",
+   "speech_seconds": 3.68,
+   "chars_per_min": 261,
+   "start_s": 1452.24
+  },
+  {
+   "id": "074",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/074.wav",
+   "source_sha256": "ced1bc73f1a0261a0aac6f4a3d6e9d41a03c6ed946d919017387386f6a2124a6",
+   "speech_seconds": 23.38,
+   "chars_per_min": 267,
+   "start_s": 1456.92
+  },
+  {
+   "id": "075",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/075.wav",
+   "source_sha256": "8210794c3b0a5eb9e2aa1be3f221749e17aaa216cc0d17022a41c009ceb6ed2c",
+   "speech_seconds": 25.06,
+   "chars_per_min": 256,
+   "start_s": 1481.6
+  },
+  {
+   "id": "076",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/076.wav",
+   "source_sha256": "976dd9dfead57cc7b312b44c067f8f4283cbd168680abe5fe6ff01d767aa78c6",
+   "speech_seconds": 22.0,
+   "chars_per_min": 289,
+   "start_s": 1507.76
+  },
+  {
+   "id": "077",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/077.wav",
+   "source_sha256": "c0be093958645e0fa5f4e640ac0dc3959e32a0db383d6f7e602ec0c2fd1c91fe",
+   "speech_seconds": 19.44,
+   "chars_per_min": 259,
+   "start_s": 1530.76
+  },
+  {
+   "id": "078",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/078.wav",
+   "source_sha256": "21d793a1096422cc24f8d9c9c60819702ddbfb0f53532ac7ae0b3806ad57bfb3",
+   "speech_seconds": 7.12,
+   "chars_per_min": 261,
+   "start_s": 1550.9
+  },
+  {
+   "id": "079",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/079.wav",
+   "source_sha256": "f4686c44ca17576d57a1c386a7b9fdfa80de306c5910ae2d991a3da750a69b56",
+   "speech_seconds": 6.26,
+   "chars_per_min": 230,
+   "start_s": 1559.02
+  },
+  {
+   "id": "080",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/080.wav",
+   "source_sha256": "9d2b20e1834142e6dce2228675123b9e71c8185fb6ef8918e0e904820e4b0d74",
+   "speech_seconds": 22.6,
+   "chars_per_min": 268,
+   "start_s": 1566.28
+  },
+  {
+   "id": "081",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/081.wav",
+   "source_sha256": "ae292563159958b6233c4142798958fe2422712f0b93fc0e13be01a003b240ff",
+   "speech_seconds": 22.14,
+   "chars_per_min": 266,
+   "start_s": 1589.88
+  },
+  {
+   "id": "082",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/082.wav",
+   "source_sha256": "8754021f497de6d5b5461329bc997c97e6eee4f588cdd66dfde1961297dd74e0",
+   "speech_seconds": 17.42,
+   "chars_per_min": 272,
+   "start_s": 1613.02
+  },
+  {
+   "id": "083",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/083.wav",
+   "source_sha256": "a4e7f51c56e37ead2f219fc4a2d8166da136ceb9942947318b05afcf4bce16df",
+   "speech_seconds": 7.44,
+   "chars_per_min": 250,
+   "start_s": 1631.14
+  },
+  {
+   "id": "084",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/084.wav",
+   "source_sha256": "558f04e2c92ee39e125d95a0112ca0fb3f52d1f6277609d5e52a063290b50360",
+   "speech_seconds": 14.38,
+   "chars_per_min": 259,
+   "start_s": 1639.58
+  },
+  {
+   "id": "085",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/085.wav",
+   "source_sha256": "508710b366f7b4553aa4ab0a936d607eaaff0628814bb93c32ac3358d5ed241f",
+   "speech_seconds": 11.0,
+   "chars_per_min": 273,
+   "start_s": 1654.66
+  },
+  {
+   "id": "086",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/086.wav",
+   "source_sha256": "147448b98156dff12847cd42a0229497c82b5b225cef1873a6f2dd41a6b88073",
+   "speech_seconds": 17.62,
+   "chars_per_min": 286,
+   "start_s": 1666.66
+  },
+  {
+   "id": "087",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/087.wav",
+   "source_sha256": "ce3269282450d14960debe22c33e92c9aab3d73f6ede82ac79b9473ca31b895f",
+   "speech_seconds": 7.42,
+   "chars_per_min": 235,
+   "start_s": 1684.98
+  },
+  {
+   "id": "088",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/088.wav",
+   "source_sha256": "876c919852e7d9ef2c58dd631de32c8045d04431ec60a546af2382e26d24a448",
+   "speech_seconds": 22.0,
+   "chars_per_min": 295,
+   "start_s": 1693.4
+  },
+  {
+   "id": "089",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/089.wav",
+   "source_sha256": "337c415ad2d0c81845052cf63ee19c0fa5b77571d2e5bca89c3ad648510fb98f",
+   "speech_seconds": 22.1,
+   "chars_per_min": 290,
+   "start_s": 1716.4
+  },
+  {
+   "id": "090",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/090.wav",
+   "source_sha256": "840797e19b3554a35c88d19a3522c7123ceecec627b461750855077e29492dc0",
+   "speech_seconds": 23.72,
+   "chars_per_min": 263,
+   "start_s": 1739.8
+  },
+  {
+   "id": "091",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/091.wav",
+   "source_sha256": "5e0f7c5a3908b3423e459ff2fc81d8c39213c9e6dcc2595cf63273d49446ae56",
+   "speech_seconds": 19.0,
+   "chars_per_min": 243,
+   "start_s": 1764.52
+  },
+  {
+   "id": "092",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/092.wav",
+   "source_sha256": "948daa89402b0539c5de49324af137e84a250b917333eeee20c479ae83239d29",
+   "speech_seconds": 8.6,
+   "chars_per_min": 258,
+   "start_s": 1784.22
+  },
+  {
+   "id": "093",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/093.wav",
+   "source_sha256": "0ab7eeb612499b0c17b607d46c71adcde4f7fb1dc9a0e55f91b33a2300805ddb",
+   "speech_seconds": 23.32,
+   "chars_per_min": 270,
+   "start_s": 1793.82
+  },
+  {
+   "id": "094",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/094.wav",
+   "source_sha256": "abb0ccf9f4f734abcd88f707c39b7637cb7ab1d3fe76fcac8352a89e8948a992",
+   "speech_seconds": 23.4,
+   "chars_per_min": 259,
+   "start_s": 1818.14
+  },
+  {
+   "id": "095",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/095.wav",
+   "source_sha256": "12f3f2f5435d8ce3481b3ead8def472016fcc0b64f5ac77d33461fa003407977",
+   "speech_seconds": 16.82,
+   "chars_per_min": 257,
+   "start_s": 1842.54
+  },
+  {
+   "id": "096",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/096.wav",
+   "source_sha256": "a52c9dcb6833d537321a4d35de20785fea020609025a06a2179fec5e2d2b0c53",
+   "speech_seconds": 9.9,
+   "chars_per_min": 261,
+   "start_s": 1860.06
+  },
+  {
+   "id": "097",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/097.wav",
+   "source_sha256": "50fe6c0c0879c244ac32eb67db997a427972451dbc57a6222e2e177613d92bb7",
+   "speech_seconds": 23.3,
+   "chars_per_min": 255,
+   "start_s": 1870.96
+  },
+  {
+   "id": "098",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/098.wav",
+   "source_sha256": "20343627b83cf37e661eeaf885c5cabde41b55fa13deb187629a8ed423613a95",
+   "speech_seconds": 23.38,
+   "chars_per_min": 251,
+   "start_s": 1895.36
+  },
+  {
+   "id": "099",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/099.wav",
+   "source_sha256": "b4ca09ed25b57d61c8f9ac36122197bf18bb0c8b2ca6a1ef12e43df87b2e9dd9",
+   "speech_seconds": 23.24,
+   "chars_per_min": 263,
+   "start_s": 1919.74
+  },
+  {
+   "id": "100",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/100.wav",
+   "source_sha256": "a237617a9ede72a74ac2c4d634a50a74e1002e1a365d5501a00e6f896a8215f0",
+   "speech_seconds": 24.02,
+   "chars_per_min": 247,
+   "start_s": 1943.98
+  },
+  {
+   "id": "101",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/101.wav",
+   "source_sha256": "37b0fdf705bb8b0544957db7206db3835d1ecc0fa0fc30b72910d306ffc5d493",
+   "speech_seconds": 20.92,
+   "chars_per_min": 241,
+   "start_s": 1969.0
+  },
+  {
+   "id": "102",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/102.wav",
+   "source_sha256": "daa689e2b275dd87d850185182c1033379c2e947d594a8f69bc707b5e7d0c3d6",
+   "speech_seconds": 13.9,
+   "chars_per_min": 237,
+   "start_s": 1992.72
+  },
+  {
+   "id": "103",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/103.wav",
+   "source_sha256": "e5d9117c9c93884d0067265112987e8c0fb9e1da681d38900bb5a0a9c59673b4",
+   "speech_seconds": 19.16,
+   "chars_per_min": 213,
+   "start_s": 2008.82
+  },
+  {
+   "id": "104",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/104.wav",
+   "source_sha256": "cc8327529178f64a82ffe2d23468aa704132983c31062b414ca63a872ab4ff2e",
+   "speech_seconds": 16.5,
+   "chars_per_min": 251,
+   "start_s": 2030.18
+  },
+  {
+   "id": "105",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/105.wav",
+   "source_sha256": "eb843248d8e9e1b4dcda4843d267c832533542befa65bcd8f27fb870dc4a8b51",
+   "speech_seconds": 15.64,
+   "chars_per_min": 249,
+   "start_s": 2050.43
+  },
+  {
+   "id": "106",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/106.wav",
+   "source_sha256": "cb78f77bf9649803eefe1590610a424f936cefffb63a5188d2c2b9f1eb17f6a8",
+   "speech_seconds": 16.44,
+   "chars_per_min": 252,
+   "start_s": 2069.82
+  },
+  {
+   "id": "107",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/107.wav",
+   "source_sha256": "5d6529bd7d44bce82d9b8835468cfe6bb53302e805b207f96053bd6423d06cc3",
+   "speech_seconds": 17.08,
+   "chars_per_min": 235,
+   "start_s": 2090.01
+  },
+  {
+   "id": "108",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/108.wav",
+   "source_sha256": "930dd46c3fd7093144f973a183ea2d4c6c4eb2897752cb488118f60468a8039c",
+   "speech_seconds": 16.16,
+   "chars_per_min": 238,
+   "start_s": 2110.84
+  },
+  {
+   "id": "109",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/109.wav",
+   "source_sha256": "f78caa0ce9fa6f6ce257a467a4cfe4cdc2bf7f4373e68f973936b92b4083b9fd",
+   "speech_seconds": 15.86,
+   "chars_per_min": 257,
+   "start_s": 2130.75
+  },
+  {
+   "id": "110",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/110.wav",
+   "source_sha256": "9cd2aeff2d769bde3de9c2b336a85a9c428690c15069b11042cef1ddd22a7fc8",
+   "speech_seconds": 21.3,
+   "chars_per_min": 245,
+   "start_s": 2150.36
+  },
+  {
+   "id": "111",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/111.wav",
+   "source_sha256": "6461b2ddace74a6e6ca19306b4266b33afd35dc9e442e8f7862762d8f6c0afc7",
+   "speech_seconds": 15.98,
+   "chars_per_min": 240,
+   "start_s": 2175.41
+  },
+  {
+   "id": "112",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/112.wav",
+   "source_sha256": "258de385552e67e270204629ea89709513b67c0551597ef0d70158c354ac3e73",
+   "speech_seconds": 16.18,
+   "chars_per_min": 263,
+   "start_s": 2195.14
+  },
+  {
+   "id": "113",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/113.wav",
+   "source_sha256": "9978b053c216311cb5c01183b0e6e19c980ab041ca47ced1d33ff0b54ce03c23",
+   "speech_seconds": 16.72,
+   "chars_per_min": 233,
+   "start_s": 2215.07
+  },
+  {
+   "id": "114",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/114.wav",
+   "source_sha256": "b78c1d2b1e2e74f5cee72d5dd701d4df0163a47ce04b164dabcda0023cef7e2a",
+   "speech_seconds": 19.68,
+   "chars_per_min": 277,
+   "start_s": 2235.54
+  },
+  {
+   "id": "115",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/115.wav",
+   "source_sha256": "73a05576ad2c70ac80a8177a45b94dae9c691226ec3edc9e5710037ec68083aa",
+   "speech_seconds": 15.38,
+   "chars_per_min": 250,
+   "start_s": 2258.97
+  },
+  {
+   "id": "116",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/116.wav",
+   "source_sha256": "6ae9d2d03944d7ceee6683049255ec36ae9c868b47dbce1d9d330460ee552304",
+   "speech_seconds": 15.8,
+   "chars_per_min": 258,
+   "start_s": 2278.1
+  },
+  {
+   "id": "117",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/117.wav",
+   "source_sha256": "9063d0bcc4a378bc491c00e860d4f45c968481ef80da8d9c945136b447e13a03",
+   "speech_seconds": 16.28,
+   "chars_per_min": 243,
+   "start_s": 2297.65
+  },
+  {
+   "id": "118",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/118.wav",
+   "source_sha256": "07fe07617b03d4aaa6545794987eecf2b81cf6b54b4514b8464760afbfcb89ba",
+   "speech_seconds": 16.18,
+   "chars_per_min": 237,
+   "start_s": 2317.68
+  },
+  {
+   "id": "119",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/119.wav",
+   "source_sha256": "eabfe32ebd632c990a0f241388b13bc9f41ac70e3ea12caad19089ed94c9a331",
+   "speech_seconds": 15.64,
+   "chars_per_min": 253,
+   "start_s": 2337.61
+  },
+  {
+   "id": "120",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/120.wav",
+   "source_sha256": "9737cddcf57c3e6929888638d1df01830e750f7bed356703a7f09867954b836b",
+   "speech_seconds": 16.1,
+   "chars_per_min": 250,
+   "start_s": 2357.0
+  },
+  {
+   "id": "121",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/121.wav",
+   "source_sha256": "c368e07ad6be706ea1339846128d500e755a915e52be6b6e6e545baa7ac406f7",
+   "speech_seconds": 16.26,
+   "chars_per_min": 236,
+   "start_s": 2376.85
+  },
+  {
+   "id": "122",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/122.wav",
+   "source_sha256": "b676c97592e90e5534286248328e192fd8155352edefa6410d6d8d06c96b1784",
+   "speech_seconds": 16.5,
+   "chars_per_min": 233,
+   "start_s": 2396.86
+  },
+  {
+   "id": "123",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/123.wav",
+   "source_sha256": "fdc407da6fb894523732ea27942fa158aa501a48d4f75a280989e88029ae19c4",
+   "speech_seconds": 16.18,
+   "chars_per_min": 245,
+   "start_s": 2417.11
+  },
+  {
+   "id": "124",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/124.wav",
+   "source_sha256": "79d8d0b93df81acb4191c40279d22dc0746780a09de6178b31225641459cdf24",
+   "speech_seconds": 14.26,
+   "chars_per_min": 290,
+   "start_s": 2437.04
+  },
+  {
+   "id": "125",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/125.wav",
+   "source_sha256": "6f6ab2b2f23e8b14dfbfd5267d42a41db128b817fac67d3d815eed34bdf675da",
+   "speech_seconds": 17.42,
+   "chars_per_min": 224,
+   "start_s": 2455.05
+  },
+  {
+   "id": "126",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/126.wav",
+   "source_sha256": "a218d7d94639196c5c06823f30eb8fe5dbc09d2d12f9cd1e960b921f14f46e0d",
+   "speech_seconds": 16.28,
+   "chars_per_min": 240,
+   "start_s": 2476.22
+  },
+  {
+   "id": "127",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/127.wav",
+   "source_sha256": "b757a044800a635f6c42ab5bc31f03457333d9c033f9e025d55c538b0ff7cd7e",
+   "speech_seconds": 15.16,
+   "chars_per_min": 237,
+   "start_s": 2496.25
+  },
+  {
+   "id": "128",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/128.wav",
+   "source_sha256": "77b9c39db7df6fd66025792f12eee4cb45ad58d2711dad7c92836b320c0fd3f2",
+   "speech_seconds": 18.96,
+   "chars_per_min": 266,
+   "start_s": 2515.16
+  },
+  {
+   "id": "129",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/129.wav",
+   "source_sha256": "7028464a2cecab553adc8ccdfcaa837669e1d260b0e0015835cad0f3ece03ba7",
+   "speech_seconds": 17.26,
+   "chars_per_min": 257,
+   "start_s": 2537.87
+  },
+  {
+   "id": "130",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/130.wav",
+   "source_sha256": "e1ec6ae7e952d7adc2e41267723a1b919bf59c90927cdf87123c8d8c50dbdcec",
+   "speech_seconds": 15.58,
+   "chars_per_min": 254,
+   "start_s": 2558.88
+  },
+  {
+   "id": "131",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/131.wav",
+   "source_sha256": "0cee4c02ea2052530f0aad64dba79dcc2a5680f889ec7b3257fc1fbbf0b5eafd",
+   "speech_seconds": 16.42,
+   "chars_per_min": 241,
+   "start_s": 2578.21
+  },
+  {
+   "id": "132",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/132.wav",
+   "source_sha256": "3c0e479dd217e50bdca63855325838724c238d4eb2f9cde212a2179ae12df9b8",
+   "speech_seconds": 20.22,
+   "chars_per_min": 258,
+   "start_s": 2598.38
+  },
+  {
+   "id": "133",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/133.wav",
+   "source_sha256": "6cfe5b4e7856433c9023d3c50ad529c535db5874c9090d0f8ebb4f707c16e6d7",
+   "speech_seconds": 15.74,
+   "chars_per_min": 229,
+   "start_s": 2622.35
+  },
+  {
+   "id": "134",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/134.wav",
+   "source_sha256": "5f2a17b30880c0e2c1f81d9d9bfa53025fad5971995146cbc8ac80a31a853ee1",
+   "speech_seconds": 15.06,
+   "chars_per_min": 239,
+   "start_s": 2641.84
+  },
+  {
+   "id": "135",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/135.wav",
+   "source_sha256": "19024f7686b388abab51bbed7d690f01533c1df8fa37338e6fe44bbe16595640",
+   "speech_seconds": 19.76,
+   "chars_per_min": 252,
+   "start_s": 2660.65
+  },
+  {
+   "id": "136",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/136.wav",
+   "source_sha256": "96380543e91e521f31be5a096c789b957e27a653fd8752a8350e96b03568a935",
+   "speech_seconds": 16.28,
+   "chars_per_min": 269,
+   "start_s": 2684.16
+  },
+  {
+   "id": "137",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/137.wav",
+   "source_sha256": "ef820dceb5eb2c418676cdb87403b8bf7e8db180fc9683159596b02f6c551b74",
+   "speech_seconds": 15.48,
+   "chars_per_min": 229,
+   "start_s": 2704.19
+  },
+  {
+   "id": "138",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/138.wav",
+   "source_sha256": "6f34b599615e8afe329796e38f8ecd8252344422a9dcbf8e268f860d53988b37",
+   "speech_seconds": 18.32,
+   "chars_per_min": 265,
+   "start_s": 2723.42
+  },
+  {
+   "id": "139",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/139.wav",
+   "source_sha256": "b06c39b3b61c2e1f159b8bd948d193df23ff4d8ab8c497a10b0ecaaaa20f5af4",
+   "speech_seconds": 9.3,
+   "chars_per_min": 219,
+   "start_s": 2745.49
+  },
+  {
+   "id": "140",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/140.wav",
+   "source_sha256": "b751e83dcf8d656b810bb11fe5563500e9fdb2caccb709688e4265de6be67953",
+   "speech_seconds": 20.4,
+   "chars_per_min": 241,
+   "start_s": 2758.54
+  },
+  {
+   "id": "141",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/141.wav",
+   "source_sha256": "4cb72bf14be01f29ebc49d7cdec58305cc458cc28d31952c6a0bedc02a8c4784",
+   "speech_seconds": 21.5,
+   "chars_per_min": 254,
+   "start_s": 2782.69
+  },
+  {
+   "id": "142",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/142.wav",
+   "source_sha256": "3eda5acca8e5a46dee71a12503ef7d0b34f0c1cee59590063ebf24765e95622f",
+   "speech_seconds": 3.8,
+   "chars_per_min": 221,
+   "start_s": 2807.94
+  },
+  {
+   "id": "143",
+   "file": "lectures/audio/batch50-agriculture-60/老教授音/segments/143.wav",
+   "source_sha256": "6fbb4b40af44fa38d39a66cd5b63b199297ad437f0fd7a55b089f8904e3f0191",
+   "speech_seconds": 0.68,
+   "chars_per_min": 176,
+   "start_s": 2815.49
+  }
+ ],
+ "note": "工具测量，不代表人工试听通过"
+}
