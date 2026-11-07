@@ -20,6 +20,8 @@
 
 把讲稿 txt 拖到 `sleep-mvp/content-work/生成讲堂配音.bat` 上即可。也可以在 content-work 目录里运行命令，说明见 `sleep-mvp/content-work/tools/tts_qwen.py` 开头。
 
+批量配音按 `content-work/lectures/配音分配.json` 进行，命令、断点续跑、每遍时长上限和当前进度见[配音交接](../../content-work/lectures/配音交接.md)。2026-11-04 已用这套环境配完 81 篇。显卡只有 8GB，一次只跑一个配音任务。
+
 ## 重建环境
 
 ```bash

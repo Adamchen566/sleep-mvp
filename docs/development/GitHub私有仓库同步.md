@@ -2,7 +2,7 @@
 
 仓库：https://github.com/Adamchen566/sleep-mvp 。归属已由用户确认为个人账号 Adamchen566；JiashaoC566 是学校账号，不作为本项目上传目标。仓库创建时已核对 PRIVATE 与管理员权限。
 
-这是代码与资料的私有同步，不是运行中的网页/API部署。当前主工程仍为 D:\sleep，OPC仍为06，部署继续跳过。
+这是代码与资料的私有同步，不是运行中的网页/API部署。当前主工程是 `D:\sleep\sleep-mvp`，OPC仍为06，部署继续跳过。
 
 ## 同步范围
 
@@ -33,6 +33,6 @@ git -c safe.directory=D:/sleep push
 
 安装Git、Git LFS及Node，登录个人GitHub后克隆私有仓库并执行git lfs pull，然后npm.cmd ci。网页可从项目根npm.cmd run dev启动。网页直接下载ZIP可能只获得LFS指针；恢复完整音频/APK应安装Git LFS并执行git lfs pull。安卓构建工具需按本机路径重新准备；.env与真实运行数据库不会随克隆恢复。
 
-Git LFS有账号级用量限制；本次不购买额外配额、不修改账单设置。音频下载使用LFS流量，不把仓库当作面向用户的流媒体服务器。
+Git LFS有账号级用量限制。2026-11-07 仓库里不重复的LFS文件约10.63 GiB，用户已在2026-11-04扩容，用量记录见[版本控制说明](版本控制说明.md)第5节。音频下载使用LFS流量，不把仓库当作面向用户的流媒体服务器。
 
-正式签名APK用npm.cmd run android:release生成到releases/android/眠屿-release.apk（不进Git），未通过真机锁屏验证；DeepSeek此前密钥返回401，TTS暂缓，仍以当前实际证据为准。
+正式签名APK用npm.cmd run android:release生成到releases/android/眠屿-release.apk（不进Git），未通过真机锁屏验证；DeepSeek此前密钥返回401；人声由本地TTS离线配音，见[本地TTS环境](本地TTS环境.md)。仍以当前实际证据为准。
