@@ -2101,8 +2101,7 @@
    "https://zh.wikisource.org/wiki/莊子/秋水"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）原创撰写，2026-10-31；本轮检索并实际打开所列来源，按humanizer-zh规范通读；待人工事实核查与试听。",
   "sha256": "1bc169f74b29321a0325bc899ea40edef499383a8f3934ed8857bfbe9fb451ee",
@@ -2117,7 +2116,29 @@
   "language": "zh-CN",
   "series": "睡前讲堂",
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "老教授音": {
+    "workdir": "lectures/audio/batch50-philosophy-15/老教授音",
+    "master": {
+     "path": "lectures/audio/batch50-philosophy-15/老教授音/master/batch50-philosophy-15-老教授音.wav",
+     "sha256": "d249d5e125ae6e6e542ce9cbffdd9331f53e10d05b4c5c7d5c4b15d975878c6f"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-philosophy-15/老教授音/master/batch50-philosophy-15-老教授音.mp3",
+     "sha256": "f17dcc04cdbf0fec6702f1ac487b2f8ecf0f2b706148d2bdcdb8e7937a8951ca",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-philosophy-15/老教授音/master/manifest.json",
+    "script_sha256": "1bc169f74b29321a0325bc899ea40edef499383a8f3934ed8857bfbe9fb451ee",
+    "duration_minutes": 12.28,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-11-07T20:25:07+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-philosophy-60",
@@ -2217,8 +2238,7 @@
    "https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33255.shtml"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex AI 原创撰写，2026-10-31；已实际检索并打开来源，按 Humanizer-zh 规则审稿；待人工事实核查与试听。",
   "sha256": "06f7ce96dc1b95a3f20893836c86a3380f9b146e0222b5bdfcffd498c27d5504",
@@ -2227,7 +2247,29 @@
   "human_reviewer": null,
   "human_review_date": null,
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "御姐音": {
+    "workdir": "lectures/audio/batch50-economy-15/御姐音",
+    "master": {
+     "path": "lectures/audio/batch50-economy-15/御姐音/master/batch50-economy-15-御姐音.wav",
+     "sha256": "0a513074fc2e20550c5570daf263433805aa0203001c7153f4e120625e8eaf3b"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-economy-15/御姐音/master/batch50-economy-15-御姐音.mp3",
+     "sha256": "12a353eabe02a8a4487bf5c924cbe1256e4e45efaf4ccbb1bbdae104387b05c5",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-economy-15/御姐音/master/manifest.json",
+    "script_sha256": "06f7ce96dc1b95a3f20893836c86a3380f9b146e0222b5bdfcffd498c27d5504",
+    "duration_minutes": 12.01,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-11-07T20:25:07+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-economy-60",
@@ -2321,8 +2363,7 @@
    "https://zh.wikisource.org/wiki/東京夢華錄/卷三"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）原创撰写，2026-10-31；本轮检索并实际打开所列来源，依humanizer-zh规范通读；人工事实核查及试听待进行。",
   "sha256": "52100e6053399afe90e13178c727af6ca28d088fbe10a133ab3189528ce3967c",
@@ -2337,7 +2378,29 @@
   "language": "zh-CN",
   "series": "睡前讲堂",
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "御姐音": {
+    "workdir": "lectures/audio/batch50-business-15/御姐音",
+    "master": {
+     "path": "lectures/audio/batch50-business-15/御姐音/master/batch50-business-15-御姐音.wav",
+     "sha256": "301edcbdce88b1e609dec28493e2ace1f55ad1e371b95980786b2929c42b6b02"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-business-15/御姐音/master/batch50-business-15-御姐音.mp3",
+     "sha256": "e3864f8c58ba8d2391b4bcce7b6dfc45952f28ece19f0074702bab1f9c70eb68",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-business-15/御姐音/master/manifest.json",
+    "script_sha256": "52100e6053399afe90e13178c727af6ca28d088fbe10a133ab3189528ce3967c",
+    "duration_minutes": 12.39,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-11-07T20:25:07+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-business-60",
@@ -2438,8 +2501,7 @@
    "https://badminton.dk/wp-content/uploads/2025/11/Section-4.1-Laws-of-Badminton-26-April-2025-V5.0-1-.pdf"
   ],
   "status": "draft_awaiting_fact_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex AI 原创撰写，2026-10-31；使用已检索并打开的机构资料，按 Humanizer-zh 规则审稿，待人工事实核查与试听。",
   "sha256": "e561fd5f12b3b1a4f89658594aa19fb9c52ac50a829310687c1601c8dd267099",
@@ -2448,7 +2510,29 @@
   "human_reviewer": null,
   "human_review_date": null,
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "青年音": {
+    "workdir": "lectures/audio/batch50-sports-15/青年音",
+    "master": {
+     "path": "lectures/audio/batch50-sports-15/青年音/master/batch50-sports-15-青年音.wav",
+     "sha256": "ea9f88c232e3aeb635a4c652442e0685d1675ce25ef2b43b4b71a39a4dd82f73"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-sports-15/青年音/master/batch50-sports-15-青年音.mp3",
+     "sha256": "4f1f09639cb5abb1c792c36f1df1ef9fc282d36b854d8c50389271939d7de362",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-sports-15/青年音/master/manifest.json",
+    "script_sha256": "e561fd5f12b3b1a4f89658594aa19fb9c52ac50a829310687c1601c8dd267099",
+    "duration_minutes": 11.66,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-11-07T20:25:07+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-sports-60",
@@ -2818,8 +2902,7 @@
   "stimulation": 2,
   "source_urls": [],
   "status": "draft_awaiting_editorial_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex（AI）撰写，2026-10-31；原创虚构；按 Humanizer-zh 自检，待人工编辑审阅",
   "sha256": "1ed81acc19f4a783e2e85fc7695e943d17794f0ecdbd8b5310fc65ef05df342f",
@@ -2828,7 +2911,29 @@
   "human_reviewer": null,
   "human_review_date": null,
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "御姐音": {
+    "workdir": "lectures/audio/batch50-mystery-15/御姐音",
+    "master": {
+     "path": "lectures/audio/batch50-mystery-15/御姐音/master/batch50-mystery-15-御姐音.wav",
+     "sha256": "464695dd8cc54d3e6be321d5653eeb677aa23fe50011773f87e06e9c3ff113c9"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-mystery-15/御姐音/master/batch50-mystery-15-御姐音.mp3",
+     "sha256": "916e48c69a8cfab6df2a51fb8257a14016b20105bab79b382957818d12a9cf7b",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-mystery-15/御姐音/master/manifest.json",
+    "script_sha256": "1ed81acc19f4a783e2e85fc7695e943d17794f0ecdbd8b5310fc65ef05df342f",
+    "duration_minutes": 12.7,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 0,
+    "generated_at": "2026-11-07T20:25:07+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-mystery-60",
@@ -4006,8 +4111,7 @@
   "stimulation": 1,
   "source_urls": [],
   "status": "draft_awaiting_editorial_review",
-  "tts_status": "not_generated",
-  "audio_path": null,
+  "tts_status": "generated",
   "ai_disclosure_in_text": true,
   "generation": "Codex原创中文画面，2026-10-31；按Humanizer-zh校订；未调用TTS",
   "sha256": "65fd2c70a7f43830195ac07905a3b7aef942c8647a914cfa153a8fa3eb59e238",
@@ -4016,7 +4120,29 @@
   "human_reviewer": null,
   "human_review_date": null,
   "opening_policy": "hook_first_disclosure_next_v1",
-  "batch": "batch-20261030-50"
+  "batch": "batch-20261030-50",
+  "audio": {
+   "甜妹音": {
+    "workdir": "lectures/audio/batch50-shuffle-15/甜妹音",
+    "master": {
+     "path": "lectures/audio/batch50-shuffle-15/甜妹音/master/batch50-shuffle-15-甜妹音.wav",
+     "sha256": "ea6ecba1e6caf69118eb8f81ef591652399a860f8900c6864c572b87cf7a15f3"
+    },
+    "distribution": {
+     "path": "lectures/audio/batch50-shuffle-15/甜妹音/master/batch50-shuffle-15-甜妹音.mp3",
+     "sha256": "dad764f3f378d12fa98ae9e4e56194d11992fd9ab13ca20916e08ac84c97b726",
+     "codec": "mp3 128k mono"
+    },
+    "manifest": "lectures/audio/batch50-shuffle-15/甜妹音/master/manifest.json",
+    "script_sha256": "65fd2c70a7f43830195ac07905a3b7aef942c8647a914cfa153a8fa3eb59e238",
+    "duration_minutes": 15.67,
+    "integrated_lufs": -27.0,
+    "flagged_segments": 1,
+    "generated_at": "2026-11-07T20:25:07+11:00",
+    "status": "awaiting_human_review",
+    "human_reviewer": null
+   }
+  }
  },
  {
   "content_id": "batch50-shuffle-60",
