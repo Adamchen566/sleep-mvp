@@ -1,6 +1,4 @@
 import {createHash,randomUUID} from 'node:crypto';
-import {existsSync} from 'node:fs';
-import {isAbsolute,relative,resolve} from 'node:path';
 import {atomic,type SleepDatabase} from './db.ts';
 import {ApiError,record,requireValue,text} from './errors.ts';
 import {beijingDay} from './quota.ts';
@@ -25,13 +23,14 @@ const soundNames:Record<string,string>={rain:'雨声',ocean:'海浪',stream:'溪
 const soundName=(c:RecommendationContent)=>soundNames[c.category??'']??c.title;
 function diverse<T extends {kind:string;category?:string;id:string}>(ranked:T[],limit=3):T[]{const key=(c:T)=>c.kind+'/'+(c.category??c.id),picked:T[]=[];for(const strict of [true,false])for(const c of ranked)if(picked.length<limit&&!picked.some(p=>key(p)===key(c)||(strict&&p.kind===c.kind)))picked.push(c);return picked;}
 const integer=(value:unknown,fallback:number,min:number,max:number)=>typeof value==='number'&&Number.isInteger(value)?Math.min(max,Math.max(min,value)):fallback;
-export function recommendationService(db:SleepDatabase,now:()=>number,contents:RecommendationContent[],publicRoot:string,options:RecommendationOptions={}){
+export function recommendationService(db:SleepDatabase,now:()=>number,contents:RecommendationContent[],options:RecommendationOptions={}){
   const apiKey=options.apiKey??process.env.DEEPSEEK_API_KEY??'',enabled=options.enabled??process.env.DEEPSEEK_RECOMMENDATIONS_ENABLED!=='0';
   const model=options.model??process.env.DEEPSEEK_MODEL??'deepseek-flash';
   if(!['deepseek-flash','deepseek-v4-pro'].includes(model))throw new Error('Unsupported recommendation model');
   const fetcher=options.fetcher??fetch,timeoutMs=integer(options.timeoutMs,6500,20,10000),dailyLimit=integer(options.dailyLimit??Number(process.env.DEEPSEEK_RECOMMENDATION_DAILY_LIMIT),200,0,10000),monthlyLimit=integer(options.monthlyLimit??Number(process.env.DEEPSEEK_RECOMMENDATION_MONTHLY_LIMIT),3000,0,100000),userDailyLimit=integer(options.userDailyLimit??Number(process.env.DEEPSEEK_RECOMMENDATION_USER_DAILY_LIMIT),20,0,1000);
   const serverCredential:UserCredential|null=apiKey?{apiKey,dailyLimit:userDailyLimit}:null;
-  const candidates=contents.filter(c=>{if(!['nature','noise','asmr'].includes(c.kind)||c.manualOnly||c.approval?.status!=='user_approved_for_app_test')return false;const path=resolve(publicRoot,'.'+c.assetUrl),part=relative(publicRoot,path);return c.assetUrl.startsWith('/content-test/audio/')&&!part.startsWith('..')&&!isAbsolute(part)&&existsSync(path);});
+  // Every looping sound is packaged in the app, so candidates come from the catalog alone and the server needs none of the audio on its disk.
+  const candidates=contents.filter(c=>['nature','noise','asmr'].includes(c.kind)&&c.loop&&!c.manualOnly&&c.approval?.status==='user_approved_for_app_test'&&/^\/content-test\/audio\/[a-z0-9-]+\.(wav|mp3)$/.test(c.assetUrl));
   const allowed=new Set(candidates.map(c=>c.id)),categories=new Set(candidates.map(category)),candidateVersion=hash(candidates.map(c=>[c.id,c.assetUrl,c.sha256,c.kind,c.category,c.title,c.subtitle,c.tags,c.loop]));
   const cache=new Map<string,{expires:number;result:RecommendationResult}>(),flights=new Map<string,Promise<RecommendationResult>>();let concurrent=0;
   const validate=(raw:Record<string,unknown>):Input=>{const requestId=text(raw.requestId,8,80,'推荐请求标识');requireValue(/^[a-zA-Z0-9_-]+$/.test(requestId),'推荐请求标识无效');const inputWeights=record(raw.weights??{});requireValue(Object.keys(inputWeights).length<=40,'偏好过多');const weights:Record<string,number>={};for(const [key,value] of Object.entries(inputWeights)){requireValue(typeof value==='number'&&Number.isFinite(value)&&value>=0&&value<=100,'偏好范围无效');if(categories.has(key))weights[key]=value;}

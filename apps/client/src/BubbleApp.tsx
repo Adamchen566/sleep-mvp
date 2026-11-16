@@ -11,11 +11,11 @@ import {ReadingPane} from './components/ReadingPane';
 import {UpdatePane} from './components/UpdatePane';
 import {Icon,Sparks,TimerWave} from './components/Visuals';
 import {MAX_LAYERS} from '@sleep/playback';
-import {requestRecommendation,moods,type Mood} from './services/recommendations';
+import {recommend as pickTonight,moods,type Heard,type Mood} from './services/recommendations';
 import {INTEREST_WEIGHT,SESSION_GAP,interests,loadMood,loadOnboarded,loadSession,ratingShift,ratings,saveMood,saveOnboarded,saveSession,shouldAsk,submitRating,type ListeningSession,type Rating} from './services/night';
 import {canUpdate,findUpdate,type FoundUpdate} from './services/update';
 
-const account=new AccountController(),sceneKey='bubble-scene:v12';
+const account=new AccountController(),sceneKey='bubble-scene:v12',heardKey='heard:v1';
 const idle:PlaybackSnapshot={status:'idle',revision:0,layers:[],remainingMs:0,durationMs:1800000,previewing:false,error:null};
 const moodTint:Record<Mood,string>={racing:'167 229 211',tired:'168 200 232',story:'200 184 224',quiet:'125 190 172'};
 type Panel='interests'|'rating'|'menu'|'library'|'detail'|'preferences'|'account'|'feedback'|'admin'|'timer'|'saved'|'reading'|'rename'|'delete'|'vip'|'update'|'notice'|null;
@@ -37,25 +37,33 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
   const [accountState,setAccountState]=useState<AccountState>({user:null,quota:null,syncing:false,error:null}),[feedbackKind,setFeedbackKind]=useState<string|undefined>();
   const [toast,setToast]=useState(''),[filter,setFilter]=useState('all'),[savedTab,setSavedTab]=useState('combos');
   const [editId,setEditId]=useState(''),[editName,setEditName]=useState('');
-  const [recommending,setRecommending]=useState(false),recommendEpoch=useRef(0),editRevision=useRef(0),recentRecommendations=useRef<string[]>([]);
+  const [recommending,setRecommending]=useState(false),recentRecommendations=useRef<string[]>([]);
   const [mood,setMood]=useState<Mood|null>(null),moodRef=useRef<Mood|null>(null),[picked,setPicked]=useState<string[]>([]);
   // The night being listened to now, and a finished one waiting for its morning rating.
   const session=useRef<ListeningSession|null>(null),lastTick=useRef(0),lastSave=useRef(0),[ratingFor,setRatingFor]=useState<ListeningSession|null>(null);
+  // Which recordings this listener has already heard, so the next recommendation brings something new.
+  const heard=useRef<Heard>({});
   const weights=decodeWeights(tokens),weight=(c:Content)=>weights[categoryKey(c)]??50;
   const notify=(error:unknown)=>setToast(error instanceof Error?error.message:String(error));
   const run=async(fn:()=>Promise<unknown>)=>{try{await fn();}catch(error){notify(error);}};
-  const commitScene=(next:BubbleScene)=>{editRevision.current++;sceneRef.current=next;setScene(next);};
+  const commitScene=(next:BubbleScene)=>{sceneRef.current=next;setScene(next);};
   const close=()=>setPanel(null);
   const open=(next:Exclude<Panel,null>)=>setPanel(next);
   // Changing the mix while paused only changes the mix (AC-03b); `play` is for an explicit request to hear it.
-  const apply=async(requested:BubbleItem[],play=false)=>{const active=fitMix(requested),version=++sequence.current,before=sceneRef.current,stayPaused=!play&&audioRef.current.status==='paused'&&!needsUnlock.current;const next={version:1 as const,active};commitScene(next);try{await engine.switchTo(active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop})),'manual');if(version!==sequence.current)return false;if(active.length&&!stayPaused)await engine.resume();needsUnlock.current=false;return true;}catch(error){if(version===sequence.current){commitScene(before);notify(error);}return false;}};
+  const apply=async(requested:BubbleItem[],play=false,failed:(error:unknown)=>void=notify)=>{const active=fitMix(requested),version=++sequence.current,before=sceneRef.current,stayPaused=!play&&audioRef.current.status==='paused'&&!needsUnlock.current;const next={version:1 as const,active};commitScene(next);try{await engine.switchTo(active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop})),'manual');if(version!==sequence.current)return false;if(active.length&&!stayPaused)await engine.resume();needsUnlock.current=false;return true;}catch(error){if(version===sequence.current){commitScene(before);failed(error);}return false;}};
   const setVolume=(id:string,value:number)=>{const volume=Math.round(clamp(value,0,100));commitScene({...sceneRef.current,active:sceneRef.current.active.map(item=>item.id===id?{...item,volume}:item)});void run(()=>engine.setGain(id,volume/100));};
   const setPosition=(id:string,position:Point)=>commitScene({...sceneRef.current,active:sceneRef.current.active.map(item=>item.id===id?{...item,position}:item)});
-  const setPreference=(c:Content,value:number)=>{editRevision.current++;const next=encodeWeight(tokensRef.current,categoryKey(c),value);preferenceDirty.current=true;tokensRef.current=next;setTokens(next);};
+  const setPreference=(key:string,value:number)=>{const next=encodeWeight(tokensRef.current,key,value);preferenceDirty.current=true;tokensRef.current=next;setTokens(next);};
   // Only one voice can be followed at a time, so picking another spoken item takes the place of the current one.
   const toggle=(id:string)=>{const active=sceneRef.current.active,spoken=isSpoken(id);if(active.some(item=>item.id===id)){void apply(active.filter(item=>item.id!==id));return;}const replaced=spoken?active.find(item=>isSpoken(item.id)):undefined;if(!replaced&&active.length>=MAX_LAYERS){notify('最多同时播放'+MAX_LAYERS+'种声音，先移出一种');return;}void apply([...active.filter(item=>item!==replaced),{id,volume:spoken?85:45,position:null}]).then(applied=>{if(applied&&replaced)setToast('人声一次一条，已换成《'+catalog.find(c=>c.id===id)?.title+'》');});};
-  const recommend=async()=>{const epoch=++recommendEpoch.current,mixRevision=sequence.current,userRevision=editRevision.current,prefVersion=JSON.stringify(tokensRef.current),current=sceneRef.current.active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop}));setRecommending(true);try{const result=await requestRecommendation(catalog,{weights:decodeWeights(tokensRef.current),favorites,current,recentIds:recentRecommendations.current,mood:moodRef.current});if(epoch!==recommendEpoch.current||mixRevision!==sequence.current||userRevision!==editRevision.current||prefVersion!==JSON.stringify(tokensRef.current)){setToast('已保留刚刚的调整');return;}recentRecommendations.current=[...new Set([...result.layers.map(l=>l.contentId),...recentRecommendations.current])].slice(0,12);const applied=await apply(result.layers.map(layer=>({id:layer.contentId,volume:Math.round(layer.gain*100),position:null})));if(applied){setToast(result.source==='deepseek'?'已用DeepSeek按偏好组合':'AI暂不可用，已按本地偏好组合');}}finally{if(epoch===recommendEpoch.current)setRecommending(false);}};
-  const favorite=(id:string)=>{editRevision.current++;const next=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];setFavorites(next);void run(()=>account.persist('favorites',next));};
+  // Chosen on this device from preferences, tonight's state and listening history; nothing is sent to a server or an AI service.
+  // A recording that cannot be downloaded right now must not cost the listener the whole suggestion, so its bed plays without it.
+  const recommend=async()=>{const active=sceneRef.current.active,result=pickTonight(catalog,{weights:decodeWeights(tokensRef.current),favorites,current:active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop})),recentIds:recentRecommendations.current,mood:moodRef.current,heard:heard.current,timerMinutes:Math.round(audioRef.current.durationMs/60000)});
+    if(!result.layers.length){setToast('暂时没有可推荐的声音');return;}
+    recentRecommendations.current=[...new Set([...result.layers.map(l=>l.contentId),...recentRecommendations.current])].slice(0,12);
+    const items=result.layers.map(layer=>({id:layer.contentId,volume:Math.round(layer.gain*100),position:null}));let unavailable=false;setRecommending(true);
+    try{if(await apply(items,false,result.voiceId?()=>{unavailable=true;}:notify))setToast(result.why);else if(unavailable&&await apply(items.filter(item=>item.id!==result.voiceId)))setToast('《'+catalog.find(c=>c.id===result.voiceId)?.title+'》暂时下载不了，先放环境声');}finally{setRecommending(false);}};
+  const favorite=(id:string)=>{const next=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];setFavorites(next);void run(()=>account.persist('favorites',next));};
   const saveCombo=()=>{if(!scene.active.length)return;const name=scene.active.map(item=>visual(catalog.find(c=>c.id===item.id)!).label).join(' · ');const next=[...combos,{id:crypto.randomUUID(),name,layers:scene.active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop}))}];setCombos(next);void run(()=>account.persist('combos',next));setToast('组合已保存');};
   const useLayers=(layers:Layer[])=>{void apply(layers.map(l=>({id:l.contentId,volume:Math.round(l.gain*100),position:null})),true);close();};
   const playing=audio.status==='playing'||audio.status==='loading';
@@ -63,32 +71,36 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
   const togglePlay=()=>void run(async()=>{if(playing){sequence.current++;needsUnlock.current=false;await engine.pause();return;}const active=sceneRef.current.active;if(!active.length){open('library');return;}if(audioRef.current.layers.map(l=>l.contentId).join()!==active.map(item=>item.id).join()){await apply(active,true);return;}await engine.resume();needsUnlock.current=false;});
   // Picking tonight's state asks for a fresh mix right away; tapping it again just clears it.
   const chooseMood=(next:Mood)=>{const value=moodRef.current===next?null:next;moodRef.current=value;setMood(value);void saveMood(value).catch(()=>{});if(value)void recommend();};
-  const shiftWeights=(changes:[string,number][])=>{let next=tokensRef.current;const current=decodeWeights(next);for(const [key,delta] of changes)next=encodeWeight(next,key,clamp((current[key]??50)+delta,0,100));editRevision.current++;preferenceDirty.current=true;tokensRef.current=next;setTokens(next);};
+  const shiftWeights=(changes:[string,number][])=>{let next=tokensRef.current;const current=decodeWeights(next);for(const [key,delta] of changes)next=encodeWeight(next,key,clamp((current[key]??50)+delta,0,100));preferenceDirty.current=true;tokensRef.current=next;setTokens(next);};
   const answer=(rating:Rating|null)=>{const night=ratingFor;setRatingFor(null);close();if(!night)return;const done:ListeningSession={...night,state:rating?'rated':'skipped'};if(!session.current||session.current.key===night.key)void saveSession(done).catch(()=>{});if(!rating)return;
     shiftWeights([...new Set(night.contentIds.flatMap(id=>catalog.filter(c=>c.id===id).map(categoryKey)))].map(key=>[key,ratingShift[rating]]));void submitRating(night,rating).catch(()=>{});setToast('谢谢，之后的推荐会参考它');};
-  const finishInterests=(apply:boolean)=>{void saveOnboarded().catch(()=>{});close();if(!apply||!picked.length)return;let next=tokensRef.current;for(const key of picked)next=encodeWeight(next,key,INTEREST_WEIGHT);editRevision.current++;preferenceDirty.current=true;tokensRef.current=next;setTokens(next);void recommend();};
+  const finishInterests=(apply:boolean)=>{void saveOnboarded().catch(()=>{});close();if(!apply||!picked.length)return;let next=tokensRef.current;for(const key of picked)next=encodeWeight(next,key,INTEREST_WEIGHT);preferenceDirty.current=true;tokensRef.current=next;setTokens(next);void recommend();};
   const dismiss=()=>{if(panel==='rating')answer(null);else if(panel==='interests')finishInterests(false);else close();};
   // Accumulates listening time for the current night from engine updates (about once a second while playing).
-  const track=(value:PlaybackSnapshot)=>{const now=Date.now();if(value.status!=='playing'||!value.layers.length){if(lastTick.current){lastTick.current=0;void saveSession(session.current).catch(()=>{});}return;}
+  const track=(value:PlaybackSnapshot)=>{const now=Date.now();if(value.status!=='playing'||!value.layers.length){if(lastTick.current){lastTick.current=0;void saveSession(session.current).catch(()=>{});void setLocal(heardKey,heard.current).catch(()=>{});}return;}
     let night=session.current;if(!night||night.state!=='open'||now-night.startedAt>SESSION_GAP){night=session.current={key:crypto.randomUUID(),startedAt:now,contentIds:[],mood:moodRef.current,playedMs:0,state:'open'};lastTick.current=0;}
-    if(lastTick.current)night.playedMs+=Math.min(5000,now-lastTick.current);lastTick.current=now;night.contentIds=[...new Set([...night.contentIds,...value.layers.map(l=>l.contentId)])].slice(-12);if(moodRef.current)night.mood=moodRef.current;
-    if(now-lastSave.current>15000){lastSave.current=now;void saveSession(night).catch(()=>{});}};
+    const elapsed=lastTick.current?Math.min(5000,now-lastTick.current):0;night.playedMs+=elapsed;lastTick.current=now;
+    for(const layer of value.layers)if(!layer.loop&&elapsed){const item=catalog.find(c=>c.id===layer.contentId);if(item)heard.current[item.id]={at:now,ms:Math.min(item.durationMs,(heard.current[item.id]?.ms??0)+elapsed)};}
+    night.contentIds=[...new Set([...night.contentIds,...value.layers.map(l=>l.contentId)])].slice(-12);if(moodRef.current)night.mood=moodRef.current;
+    if(now-lastSave.current>15000){lastSave.current=now;void saveSession(night).catch(()=>{});void setLocal(heardKey,heard.current).catch(()=>{});}};
   // On launch: restore tonight's mood, then either welcome a first-time listener or ask about last night.
   const startNight=async(hasWeights:boolean)=>{const [stored,storedMood,onboarded]=await Promise.all([loadSession(),loadMood(),loadOnboarded()]).catch(()=>[null,null,true] as const);moodRef.current=storedMood;setMood(storedMood);
     if(shouldAsk(stored))setRatingFor(stored);else if(stored&&stored.state==='open'&&Date.now()-stored.startedAt<SESSION_GAP)session.current=stored;
     if(!onboarded&&!hasWeights){setPicked([]);open('interests');}else if(shouldAsk(stored))open('rating');};
   useLayoutEffect(()=>{const element=stage.current;if(!element)return;const resize=()=>setSize({width:element.clientWidth,height:element.clientHeight});resize();const observer=new ResizeObserver(resize);observer.observe(element);return()=>observer.disconnect();},[]);
   useEffect(()=>{document.body.classList.add('deep-sea');const unsubscribe=engine.subscribe(value=>{audioRef.current=value;setAudio(value);track(value);if(value.status==='playing'||value.status==='ended')needsUnlock.current=false;});const accountOff=account.subscribe(setAccountState),dataOff=account.onData(data=>{setFavorites(data.favorites.filter(id=>catalog.some(c=>c.id===id)));setCombos(data.combos);if(!preferenceDirty.current){tokensRef.current=data.preferences;setTokens(data.preferences);}});let mounted=true;
-    void Promise.all([getLocal<unknown>(sceneKey,null),getLocal<string[]>('anonymous/favorites',[]),getLocal<SavedCombo[]>('anonymous/combos',[]),getLocal<string[]>('anonymous/preferences',[])]).catch(()=>{notify('此设备暂时无法保存，当前仍可收听');return [null,[],[],[]] as [unknown,string[],SavedCombo[],string[]];}).then(async([saved,f,c,p])=>{if(!mounted)return;const restored=validateScene(saved);commitScene(restored);setFavorites(f.filter(id=>catalog.some(c=>c.id===id)));setCombos(c);tokensRef.current=p;setTokens(p);ready.current=true;void startNight(p.some(t=>t.startsWith('w:')));void account.restore().catch(()=>{});void findUpdate().then(found=>{if(!mounted)return;setUpdate(found);if(found?.level==='required')open('update');}).catch(()=>{});const current=++sequence.current;await engine.switchTo(restored.active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop})),'manual');if(current===sequence.current&&restored.active.length)void engine.resume().catch(()=>{});}).catch(error=>{ready.current=true;notify(error);});
-    const hidden=()=>{if(document.visibilityState==='hidden')void saveSession(session.current).catch(()=>{});};document.addEventListener('visibilitychange',hidden);
+    void Promise.all([getLocal<unknown>(sceneKey,null),getLocal<string[]>('anonymous/favorites',[]),getLocal<SavedCombo[]>('anonymous/combos',[]),getLocal<string[]>('anonymous/preferences',[]),getLocal<Heard>(heardKey,{})]).catch(()=>{notify('此设备暂时无法保存，当前仍可收听');return [null,[],[],[],{}] as [unknown,string[],SavedCombo[],string[],Heard];}).then(async([saved,f,c,p,h])=>{if(!mounted)return;heard.current=h;const restored=validateScene(saved);commitScene(restored);setFavorites(f.filter(id=>catalog.some(c=>c.id===id)));setCombos(c);tokensRef.current=p;setTokens(p);ready.current=true;void startNight(p.some(t=>t.startsWith('w:')));void account.restore().catch(()=>{});void findUpdate().then(found=>{if(!mounted)return;setUpdate(found);if(found?.level==='required')open('update');}).catch(()=>{});const current=++sequence.current;await engine.switchTo(restored.active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop})),'manual');if(current===sequence.current&&restored.active.length)void engine.resume().catch(()=>{});}).catch(error=>{ready.current=true;notify(error);});
+    const hidden=()=>{if(document.visibilityState==='hidden'){void saveSession(session.current).catch(()=>{});void setLocal(heardKey,heard.current).catch(()=>{});}};document.addEventListener('visibilitychange',hidden);
     const unlock=()=>{if(ready.current&&needsUnlock.current&&sceneRef.current.active.length&&(engine.unlock||audioRef.current.status==='paused'))void (engine.unlock?engine.unlock():engine.resume()).catch(()=>{});};document.addEventListener('pointerdown',unlock,{passive:true});document.addEventListener('keydown',unlock);
     return()=>{mounted=false;unsubscribe();accountOff();dataOff();document.body.classList.remove('deep-sea');document.removeEventListener('pointerdown',unlock);document.removeEventListener('keydown',unlock);document.removeEventListener('visibilitychange',hidden);};
   },[engine]);
   useEffect(()=>{if(!ready.current)return;const timer=setTimeout(()=>{void setLocal(sceneKey,scene).catch(()=>setToast('当前组合未能保存'));},180);return()=>clearTimeout(timer);},[scene]);
   useEffect(()=>{if(!ready.current||!preferenceDirty.current)return;const timer=setTimeout(()=>{preferenceDirty.current=false;void run(()=>account.persist('preferences',tokens));},300);return()=>clearTimeout(timer);},[tokens]);
-  useEffect(()=>{if(!toast)return;const timer=setTimeout(()=>setToast(''),2200);return()=>clearTimeout(timer);},[toast]);
+  useEffect(()=>{if(!toast)return;const timer=setTimeout(()=>setToast(''),Math.min(6000,1400+toast.length*110));return()=>clearTimeout(timer);},[toast]);
   const selected=scene.active.find(item=>item.id===detailId),detailContent=catalog.find(c=>c.id===detailId);
   const categories=catalog.filter((c,index)=>!!c.approval&&c.loop&&catalog.findIndex(other=>!!other.approval&&categoryKey(other)===categoryKey(c))===index);
+  // The spoken topics a listener can ask for, each with one recording of that topic to take its colour from.
+  const topics=interests.flatMap(([key,label])=>catalog.filter(c=>!c.loop&&!!c.approval&&categoryKey(c)===key).slice(0,1).map(c=>[key,label,c] as const));
   const activeContent=scene.active.flatMap(item=>catalog.filter(c=>c.id===item.id));
   const timed=audio.remainingMs>0&&audio.status!=='ended'&&audio.status!=='idle';
   const status=audio.error??(!scene.active.length?'从声音库挑几种喜欢的，或让眠屿按偏好推荐一组':audio.status==='playing'?(scene.active.some(x=>x.volume>0)?'声音正在轻轻流动':'此刻，留一片安静'):audio.status==='paused'?'已暂停':audio.status==='ended'?'定时已结束':audio.status==='loading'?'正在准备声音…'+(audio.progress?` ${audio.progress}%`:''):'轻触画面，让声音流动');
@@ -144,7 +156,7 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
       {panel==='detail'&&selected&&detailContent&&<div className="detail-sheet">
         <div className="detail-head"><span className="orb md" style={tint(detailContent)} aria-hidden="true"/><p className="sheet-sub">{kindName[detailContent.kind]??''} · {detailContent.subtitle}</p></div>
         <label className="slider-field"><span className="slider-label"><span>今晚音量</span><em>{selected.volume}</em></span><input aria-label={detailContent.title+'音量'} type="range" min="0" max="100" value={selected.volume} style={fill(selected.volume)} onChange={event=>setVolume(selected.id,Number(event.target.value))}/></label>
-        <label className="slider-field"><span className="slider-label"><span>以后更常听到它</span><em className="mint">{prefLabel(weight(detailContent))}</em></span><input aria-label={detailContent.title+'推荐偏好'} aria-valuetext={prefLabel(weight(detailContent))} type="range" min="0" max="100" value={weight(detailContent)} style={fill(weight(detailContent))} onChange={event=>setPreference(detailContent,Number(event.target.value))}/></label>
+        <label className="slider-field"><span className="slider-label"><span>以后更常听到它</span><em className="mint">{prefLabel(weight(detailContent))}</em></span><input aria-label={detailContent.title+'推荐偏好'} aria-valuetext={prefLabel(weight(detailContent))} type="range" min="0" max="100" value={weight(detailContent)} style={fill(weight(detailContent))} onChange={event=>setPreference(categoryKey(detailContent),Number(event.target.value))}/></label>
         <div className="sheet-footer"><button className={'btn ghost sm'+(favorites.includes(detailContent.id)?' on':'')} aria-label={(favorites.includes(detailContent.id)?'取消收藏':'收藏')+detailContent.title} aria-pressed={favorites.includes(detailContent.id)} onClick={()=>favorite(detailContent.id)}><Icon name="heart" size={16}/><span aria-hidden="true">{favorites.includes(detailContent.id)?'已收藏':'收藏'}</span></button><button className="btn ghost sm" aria-label={'移出'+detailContent.title} onClick={()=>{toggle(detailContent.id);close();}}>移出</button><button className="btn mint sm grow" onClick={close}>完成</button></div>
         {/BY/.test(detailContent.licenseName??'')&&<p className="credit-line">{detailContent.source?.split(/ Modified for| Source:/)[0]} · {detailContent.licenseName}（音量已调整）</p>}
       </div>}
@@ -158,7 +170,9 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
       </div>}
       {panel==='preferences'&&<div className="pref-sheet">
         <div className="between-row"><p className="sheet-sub">告诉眠屿以后想多听什么。不会改变今晚的音量。</p><button className="text-link" onClick={()=>{setPicked(interests.map(([key])=>key).filter(key=>(weights[key]??0)>=70));open('interests');}}>重选兴趣</button></div>
-        <div className="list pad">{categories.map(c=><label className="pref-row" key={categoryKey(c)}><span className="slider-label"><span className="pref-name"><i className="dot" style={tint(c)} aria-hidden="true"/>{visual(c).label}</span><em className="mint">{prefLabel(weight(c))}</em></span><input type="range" min="0" max="100" value={weight(c)} style={fill(weight(c))} aria-label={c.title+'推荐偏好'} aria-valuetext={prefLabel(weight(c))} onChange={event=>setPreference(c,Number(event.target.value))}/></label>)}</div>
+        <div className="list pad">{categories.map(c=><label className="pref-row" key={categoryKey(c)}><span className="slider-label"><span className="pref-name"><i className="dot" style={tint(c)} aria-hidden="true"/>{visual(c).label}</span><em className="mint">{prefLabel(weight(c))}</em></span><input type="range" min="0" max="100" value={weight(c)} style={fill(weight(c))} aria-label={c.title+'推荐偏好'} aria-valuetext={prefLabel(weight(c))} onChange={event=>setPreference(categoryKey(c),Number(event.target.value))}/></label>)}</div>
+        <p className="sheet-sub">故事、知识和访谈：调到“很喜欢”或更高，才会出现在推荐里。</p>
+        <div className="list pad">{topics.map(([key,label,c])=><label className="pref-row" key={key}><span className="slider-label"><span className="pref-name"><i className="dot" style={tint(c)} aria-hidden="true"/>{label}</span><em className="mint">{prefLabel(weights[key]??50)}</em></span><input type="range" min="0" max="100" value={weights[key]??50} style={fill(weights[key]??50)} aria-label={label+'推荐偏好'} aria-valuetext={prefLabel(weights[key]??50)} onChange={event=>setPreference(key,Number(event.target.value))}/></label>)}</div>
         <div className="sheet-footer sticky"><button className="btn mint sm grow" disabled={recommending} onClick={()=>{void recommend();close();}}><Icon name="sparkle" size={16}/>按我的偏好组合</button></div>
       </div>}
       {panel==='account'&&<AccountPane account={account} state={accountState} feedback={()=>{setFeedbackKind('quota');open('feedback');}} admin={()=>open('admin')}/>}
@@ -167,17 +181,17 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
       {panel==='vip'&&<div className="vip-sheet"><span className="orb lg" aria-hidden="true"/><p className="vip-price"><strong>¥19</strong> / 月</p><div className="vip-table" role="table" aria-label="会员与免费用户的区别"><div className="vip-row vip-head" role="row"><span role="columnheader">功能</span><span role="columnheader">免费</span><span role="columnheader">会员</span></div>{vipRows.map(([feature,free,member])=><div className="vip-row" role="row" key={feature}><span role="cell">{feature}</span><span role="cell">{free}</span><span role="cell" className="vip-member">{member}</span></div>)}</div><button className="btn mint full" onClick={()=>setToast('支付暂未开通，正式上线后在这里开通')}>开通会员 · ¥19/月</button><p className="vip-note">内测期间权益以正式上线为准，可随时取消续费。</p></div>}
       {panel==='update'&&<UpdatePane found={update} onFound={setUpdate}/>}
       {panel==='notice'&&<div className="notice-sheet">
-        <p>这是邀请制内测。账号、同步、推荐和反馈由开发者的家用电脑提供，停电或断网时会暂停；已经下载过的声音仍能播放。</p>
-        <p>声音第一次播放时会边下载边播放，用一些流量；下载完后不再用流量，断网也能听。</p>
+        <p>这是邀请制内测。账号、同步、反馈和人声内容由眠屿的服务器提供，服务器维护时这些功能会暂停；自然声、噪音、ASMR 和已经下载过的人声仍能播放。</p>
+        <p>自然声、噪音和 ASMR 已经装在 App 里，不用流量。故事、知识和访谈第一次播放时会边下载边播放，用一些流量；下载完后不再用流量，断网也能听。</p>
         <p>登录后会保存用户名和加密后的密码，以及收藏、组合和声音偏好。提交反馈或早晨评价时，还会保存反馈内容，以及当晚听过的声音、时长和今晚状态。</p>
-        <p>账号开通 AI 推荐后，点推荐时会把声音偏好、收藏、今晚状态和当前组合发给 DeepSeek，不包含用户名和密码。</p>
+        <p>推荐在你的手机上完成，依据是你选的兴趣、偏好、今晚状态和听过的内容。这一版不使用 AI 服务，也不会为了推荐把这些信息发出去。</p>
         <p>想注销账号、删除数据，在“使用反馈”里告诉我们，会人工处理。</p>
       </div>}
       {panel==='timer'&&<div className="timer-sheet">
         <p className="timer-big">{audio.status==='ended'?'0:00':clock(audio.remainingMs||audio.durationMs)}</p>
         <p className="timer-sub">{audio.status==='ended'?'定时已结束，点播放重新开始':timed?'之后渐弱，归于平静':'播放时开始计时'}</p>
         <TimerWave progress={audio.durationMs?1-(audio.status==='ended'?0:audio.remainingMs||audio.durationMs)/audio.durationMs:0}/>
-        <div className="timer-options">{([15,30,60] as const).map(value=><button className={audio.durationMs===value*60000?'on':''} key={value} aria-label={value+'分钟'} aria-pressed={audio.durationMs===value*60000} onClick={()=>void run(async()=>{editRevision.current++;await engine.setTimer(value);close();})}><b>{value}</b><small>分钟</small></button>)}</div>
+        <div className="timer-options">{([15,30,60] as const).map(value=><button className={audio.durationMs===value*60000?'on':''} key={value} aria-label={value+'分钟'} aria-pressed={audio.durationMs===value*60000} onClick={()=>void run(async()=>{await engine.setTimer(value);close();})}><b>{value}</b><small>分钟</small></button>)}</div>
       </div>}
       {panel==='saved'&&<div className="saved-sheet">
         <div className="segmented" role="group"><button className={savedTab==='combos'?'on':''} aria-label="已存组合" aria-pressed={savedTab==='combos'} onClick={()=>setSavedTab('combos')}>我的组合</button><button className={savedTab==='sounds'?'on':''} aria-label="收藏声音" aria-pressed={savedTab==='sounds'} onClick={()=>setSavedTab('sounds')}>收藏声音</button></div>

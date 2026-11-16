@@ -20,8 +20,8 @@ export const shouldAsk=(session:ListeningSession|null,now=Date.now())=>!!session
 export const submitRating=(session:ListeningSession,rating:Rating)=>api('/ratings','POST',{sessionKey:session.key,rating,contentIds:session.contentIds,mood:session.mood,playedMs:Math.round(session.playedMs)});
 export const loadOnboarded=()=>getLocal<boolean>('onboarding:v1',false);
 export const saveOnboarded=()=>setLocal('onboarding:v1',true);
-// First-run interests become starting preference weights; the reading topics also steer which manuscript is suggested.
-export const interests:[string,string][]=[['nature/rain','雨声'],['nature/ocean','海浪'],['nature/stream','溪流'],['nature/forest','林间'],['nature/fire','篝火'],['noise/white','白噪音'],['noise/pink','粉红噪音'],['noise/brown','棕色噪音'],['asmr/pages','翻书'],['knowledge/economy','经济'],['knowledge/technology','科技'],['knowledge/history','历史'],['knowledge/science','科普'],['knowledge/business','商业'],['fiction/daily','温和故事'],['fiction/suspense','悬疑故事']];
+// First-run interests become starting preference weights. The spoken topics are the categories spoken content is filed under, so they also decide which recordings are recommended.
+export const interests:[string,string][]=[['nature/rain','雨声'],['nature/ocean','海浪'],['nature/stream','溪流'],['nature/forest','林间'],['nature/fire','篝火'],['noise/white','白噪音'],['noise/pink','粉红噪音'],['noise/brown','棕色噪音'],['asmr/pages','翻书'],['knowledge/economy','经济'],['knowledge/technology','科技'],['knowledge/history','历史'],['knowledge/science','科普'],['knowledge/business','商业'],['fiction/daily','温和故事'],['fiction/suspense','悬疑故事'],['interview/talk','访谈']];
 export const INTEREST_WEIGHT=80;
 // A manuscript worth reading tonight: a loved topic (weight 70+), or a gentle story when the mood is "想听故事". Horror only for those who asked for it.
 export function suggestReading<T extends {id:string;kind:string;category?:string}>(items:T[],weights:Record<string,number>,mood:Mood|null,night:string):T|null{
