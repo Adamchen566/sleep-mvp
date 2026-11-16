@@ -1,6 +1,6 @@
 # 眠屿 · MVP 工作入口
 
-唯一主工程：`D:\sleep\sleep-mvp`。更新：2026-11-07。00—05 已批准，当前 06 构建中；部署已跳过，07—10 未开始。App 版本 1.5（versionCode 6），版本和分支规则见[版本控制说明](docs/development/版本控制说明.md)。
+唯一主工程：`D:\sleep\sleep-mvp`。更新：2026-11-16。00—05 已批准，当前 06 构建中，07—10 未开始。首次内测的最新要求（含 iOS、云服务器、环境声随包、首版不用 AI 推荐）见[范围变更记录](.opc/changes/20261116-first-beta-ios-cloud/change-request.md)，进度见[首次内测准备状态](docs/product/首次内测准备状态-20261116.md)。App 版本 1.6（versionCode 7），版本和分支规则见[版本控制说明](docs/development/版本控制说明.md)。
 
 个人私有仓库：https://github.com/Adamchen566/sleep-mvp 。[同步与恢复说明](docs/development/GitHub私有仓库同步.md)。这是源码/素材备份，网页与API仍在本地运行。
 
@@ -46,9 +46,9 @@
 
 已接入真实声音、3 轨混音、定时、收藏/组合、网页账号同步、反馈/管理员加额和推荐失败回退。注册会发放一次恢复码。管理员先注册，再运行 `node tools/admin.mjs grant-admin 用户名`，刷新后在账号入口处理反馈。
 
-人声内容：`content-work/lectures` 里有 81 篇文稿，2026-11-04 已用本地 Qwen3-TTS 全部配完，共约 1894 分钟，成品 MP3 都在 Git LFS 里。其中 62 篇已导入 1.5 APK，其余 19 篇 60 分钟稿还没导入。全部没有人工试听，事实也没有人工复核。进度和用法见[配音交接](content-work/lectures/配音交接.md)。content-work 是制作区，文件存在不等于已加入 App。
+人声内容：`content-work/lectures` 里有 81 篇文稿，2026-11-04 已用本地 Qwen3-TTS 全部配完，共约 1894 分钟，成品 MP3 都在 Git LFS 里。81 篇已全部导入 App（1.6）。全部没有人工试听，事实也没有人工复核。进度和用法见[配音交接](content-work/lectures/配音交接.md)。content-work 是制作区，文件存在不等于已加入 App。
 
-DeepSeek 推荐改为每个用户使用管理员分配的独立 Key（`node tools/admin.mjs set-ai-key`），未登录只给规则推荐；此前密钥返回 401，真实 AI 成功效果尚未验证。内测部署路线见 [内网穿透内测部署](docs/deployment/内网穿透内测部署.md)。人声由本地 TTS 离线配好再导入，App 内的故事生成接口仍返回不可用且不扣额度。安卓现有 APK 尚未通过真机锁屏和联网验证。部署暂跳过，不能直接把 localhost 链接发给外部测试者。
+首版推荐在手机上完成，不调用 AI，见[首版内容推荐算法](docs/product/首版内容推荐算法.md)；服务端的 DeepSeek 通道保留但关闭，留给以后的“按账号接入个人 API”。自然声、噪音和 ASMR 共 57 条随安装包提供，82 条人声从服务器下载。服务器准备从墨尔本家用电脑迁到国内云，步骤见[国内云服务器部署](docs/deployment/国内云服务器部署.md)。App 内的故事生成接口仍返回不可用且不扣额度。1.6 只在模拟器上验证过，真机锁屏和从真实服务器下载人声还没验证。不能把 localhost 链接发给外部测试者。
 
 ## 其他副本的用途
 

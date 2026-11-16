@@ -11,6 +11,8 @@
 
 Codemagic 是自动构建服务，不是长期开着桌面的远程 Mac，也不会自动把 APK 转成 iOS App。需要打开 Xcode 交互排查时，可以另外短租带桌面访问的 Mac。本文以 Codemagic 为主线，远程租机为补充。
 
+**2026-11-16：用户要求首次内测包含 iOS。** 顺序是先跑通安卓内测，再发 iOS 第一版。
+
 **重要前提：眠屿还没有可发布的 iOS 包。** Windows 上能完成的准备已于 2026 年 10 月 30 日做完（尚未提交），但 Swift 代码没有在 Mac 上编译过，也没有经过 iPhone 验收。
 
 | 部分 | 当前情况 | 下一步 |
@@ -18,7 +20,8 @@ Codemagic 是自动构建服务，不是长期开着桌面的远程 Mac，也不
 | 网页前端 | `apps/client`，已支持 `--mode ios` | 复用 |
 | Capacitor | core、android、ios、cli 均为 8.5.3 | 随代码提交 |
 | iOS 工程 | 已于 2026 年 10 月 31 日云端生成并取回到 `apps/client/ios`；根目录 `codemagic.yaml` 已换成不签名的 `ios-compile` | 用 `ios-compile` 验证 Swift 修改 |
-| 原生声音插件 | Swift 版已写在 `apps/client/ios-native/SleepAudio`，规则与 Android 版一致 | 云端编译，再上 iPhone 验收 |
+| 原生声音插件 | Swift 版只会播放包内声音。1.6 起环境声随包、人声从服务器下载，所以 iOS 上环境声可播，**人声还不能播**（推荐到人声时会退回环境声） | 把安卓的下载、校验、边下边播移植到 Swift，再云端编译和真机验收 |
+| 声音打包 | `--mode ios` 和安卓一样：只打包 57 条循环声音，需要 `VITE_AUDIO_BASE` | 在变量组里加 `VITE_AUDIO_BASE` |
 | 工程接线 | `tools/ios-apply-native.mjs` 自动加入 Swift 文件、后台音频、共享 scheme、版本设置和图标 | 生成工程时自动执行 |
 | API 连接 | 后端接受精确来源 `capacitor://localhost` | 服务器 `APP_ORIGIN` 加上该来源，并提供稳定 HTTPS |
 | 前端版本显示 | 优先读 CI 传入的 `VITE_APP_VERSION`，Android Gradle 为后备 | 无 |
@@ -106,7 +109,7 @@ npm.cmd run build
 
 - 不提交 `.env`、`.env.production`、数据库、恢复码、服务端 AI Key、Apple 私钥。
 - 音频、图标等构建所需资源必须能在全新云端 checkout 中取得，不能只存在于本机。
-- 音频在 Git LFS 中，云端只拉 `apps/client/public/**`（约 215 MB）。仓库 LFS 总量约 5.5 GB，而 GitHub 免费计划每月只含 10 GiB 下载流量，全量拉取两次就会用完。两份模板都已加上这一步，发现指针文本会直接失败。
+- 音频在 Git LFS 中，云端只拉安装包要带的 57 条循环声音（约 140 MB，清单由 `node tools/audio-index.mjs --lfs-include` 给出）。仓库 LFS 总量已超过 10 GB，不要全量拉取。构建时会逐个核对 SHA-256，两份模板都已加上这一步，发现指针文本会直接失败。
 - 保留 `apps/client/android/app/build.gradle` 等当前构建仍读取的文件。删除 Android 目录会让现有 Vite 配置报错。
 - 后台依赖若包含原生模块，`npm ci` 也可能需要在 macOS 上编译；Windows 已安装成功不能证明云端成功。
 
@@ -172,7 +175,7 @@ Codemagic 环境变量中的 VITE_ 前缀值会被打包进网页资源。API �
 2. 授权目标私有仓库，选择实际的构建分支。
 3. 采用 codemagic.yaml 配置方式，不使用 Flutter 专用流程。
 4. 在应用环境变量设置中新建变量组 `sleep_ios_public`。
-5. 在组内设置 `VITE_API_BASE` 为实际 HTTPS API 根域名，不带末尾斜杠和 `/v1`。如果只是先验证编译，可以暂填 `https://api.example.com`，但这样打出的包连不上后台。
+5. 在组内设置 `VITE_API_BASE` 为实际 HTTPS API 根域名，不带末尾斜杠和 `/v1`；再设置 `VITE_AUDIO_BASE` 为人声音频地址，通常是 `<API 根域名>/v1/audio`。服务器见[国内云服务器部署](../国内云服务器部署.md)。如果只是先验证编译，可以暂填 `https://api.example.com`，但这样打出的包连不上后台。
 6. 仓库根目录的 `codemagic.yaml` 已是首次生成配置，提交并推送选定分支。
 
 本文两份 YAML 是替换使用的独立根配置。要同时保留多个工作流，可以合并同一 `workflows` 映射下的不同键，不能简单拼接两个顶层 `workflows`。
@@ -294,21 +297,20 @@ workflows:
           set -euo pipefail
           cd "$CM_BUILD_DIR"
           : "${VITE_API_BASE:?Set VITE_API_BASE in sleep_ios_public}"
+          : "${VITE_AUDIO_BASE:?Set VITE_AUDIO_BASE in sleep_ios_public}"
           node -e 'const u = new URL(process.env.VITE_API_BASE); if (u.protocol !== "https:" || u.pathname !== "/" || u.search || u.hash || u.username || u.password) throw new Error("Use an HTTPS API origin");'
           test -f apps/client/ios/App/App.xcodeproj/project.pbxproj
           test -f apps/client/ios/App/Podfile
           grep -q SleepAudioPlugin.swift apps/client/ios/App/App.xcodeproj/project.pbxproj
           grep -q UIBackgroundModes apps/client/ios/App/App/Info.plist
-      - name: Fetch app audio from Git LFS
+      - name: Fetch packaged sounds from Git LFS
         script: |
           set -euo pipefail
           cd "$CM_BUILD_DIR"
-          # Only what the app packages (about 215 MB). The repository holds about 5.5 GB of LFS and GitHub's free plan allows 10 GiB of download a month.
+          # Only the looping sounds the app packages (about 140 MB). Spoken audio is downloaded by the app from the server and is not needed here;
+          # the repository holds over 10 GB of LFS. The build itself fails if any packaged sound is still a pointer or does not match its SHA-256.
           git lfs install --skip-smudge
-          git lfs pull --include="apps/client/public/**"
-          if git lfs ls-files --include="apps/client/public/**" | grep -Eq '^[0-9a-f]+ - '; then
-            echo "App audio is still a Git LFS pointer"; exit 1
-          fi
+          git lfs pull --include="$(node tools/audio-index.mjs --lfs-include)"
       - name: Install dependencies
         script: |
           set -euo pipefail

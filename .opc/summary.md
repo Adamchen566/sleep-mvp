@@ -33,3 +33,7 @@
 ## 2026-10-29 推荐内容就绪复核
 
 实际App35条登记（新27/旧8），DS池26条13类，每类2条，6配方，16可读稿但0中文人声音频。新增工作区20音频（音乐10/environment8/ASMR2）未导入，另14选题无音频；当前推荐过滤拒绝environment/music，不能按复制文件就可推荐。独立47文件大小/SHA/ffprobe检查通过，13类实际服务离线偏好检查通过、一次重复对照0重合，供应商明确关闭、内存DB、0外部AI调用。不据此认定DeepSeek真实成功或助眠有效。结论：可继续声音组合内测，音乐/中文讲解完整推荐仍不足；优先接入已有资源及补有依据的特征标签。报告docs/product/推荐内容检查-20261029.md，工具tools/audit-recommendation-pool.mjs与audit-recommendation-content.py，证据stages/06/evidence/recommendation-content-*-20261029.json。TTS暂缓、部署跳过、06未批准。
+
+## 2026-11-16 首次内测新要求（Claude Code 会话，D:\sleep）
+
+用户最新要求及原话见 policy.md 和 changes/20261116-first-beta-ios-cloud。已在工作区完成、尚未提交：App 1.6（versionCode 7）；57 条循环声音随包，82 条人声按 SHA-256 从服务器下载；导入剩余 19 篇 60 分钟配音；本地内容推荐（docs/product/首版内容推荐算法.md），App 不再调用 /v1/recommendations；服务器打包工具 tools/make-server-bundle.mjs 和 docs/deployment/国内云服务器部署.md。验证：npm test 106 项、安卓单元测试 14 项通过；模拟器上覆盖升级、飞行模式首次打开出声、熄屏播放、人声与环境声混播、下载不了时退回环境声均通过；服务器包在本机演练通过。未验证：真实服务器、从服务器下载人声、安卓真机、任何 iOS 构建。当前 release APK 写的是旧隧道地址，不能分发。下一步等用户开通云服务器和 Apple 开发者账号：用新地址重打安卓包并真机验收，然后把人声下载移植到 Swift 并做 iOS 签名构建。06 仍 running，未提交审批。
