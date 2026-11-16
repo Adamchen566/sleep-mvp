@@ -14,6 +14,7 @@
     "audio:generate":"node tools/generate-audio.mjs",
     "audio:publish":"node tools/publish-audio.mjs",
     "app:publish":"node tools/publish-app.mjs",
+    "server:bundle":"node tools/make-server-bundle.mjs",
     "db:backup":"node tools/backup-db.mjs"
   },
   "devDependencies":{"vitest":"5.0.5","typescript":"7.0.2"}

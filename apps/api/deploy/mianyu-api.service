@@ -1,0 +1,22 @@
+# /etc/systemd/system/mianyu-api.service
+[Unit]
+Description=Mianyu API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=mianyu
+Group=mianyu
+WorkingDirectory=/opt/mianyu
+ExecStart=/usr/local/bin/node --env-file=.env.production apps/api/src/server.ts
+Restart=always
+RestartSec=3
+# The service writes only its database, released APKs and private audio, all under data/.
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/opt/mianyu/data
+
+[Install]
+WantedBy=multi-user.target

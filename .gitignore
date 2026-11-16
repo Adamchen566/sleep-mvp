@@ -37,3 +37,5 @@ keystore.properties
 /releases/promo-*/frames/
 /releases/promo-*/assets/cache/
 /releases/audio-publish/
+/releases/app-publish/
+/releases/server/

@@ -1,0 +1,3 @@
+# /etc/cron.d/mianyu-backup
+# Daily online backup of the database at 04:17, as the service user. BACKUP_DIR and BACKUP_KEEP come from .env.production.
+17 4 * * * mianyu cd /opt/mianyu && /usr/local/bin/node tools/backup-db.mjs >> /opt/mianyu/backups/backup.log 2>&1

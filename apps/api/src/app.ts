@@ -32,9 +32,10 @@ export function createApplication(options:AppOptions={}){
   const imported=existsSync(importedPath)?JSON.parse(readFileSync(importedPath,'utf8')) as {assets:(RecommendationContent&{durationMs:number;sha256:string;source:string})[];recipes:unknown[];drafts:unknown[]}: {assets:[],recipes:[],drafts:[]};
   const sync=syncService(db,new Set([...fixture.assets,...imported.assets].map(asset=>asset.id)));
   const ratings=ratingService(db,now,new Set([...fixture.assets,...imported.assets].map(asset=>asset.id)));
-  const recommendation=recommendationService(db,now,imported.assets,resolve(project,'apps/client/public'),options.recommendation);
+  const recommendation=recommendationService(db,now,imported.assets,options.recommendation);
   const audioRoot=options.audioRoot??resolve(project,process.env.AUDIO_ROOT??'data/audio');
-  // Behind a tunnel client on this PC every request arrives from 127.0.0.1; TRUST_PROXY=loopback reads the forwarded client address instead.
+  // Behind a reverse proxy on the same machine every request arrives from 127.0.0.1; TRUST_PROXY=loopback reads the forwarded client address instead.
+  // Only set it when that proxy overwrites X-Forwarded-For itself (Caddy does; a raw TCP tunnel does not).
   const app=Fastify({logger:false,bodyLimit:64*1024,trustProxy:options.trustProxy??(process.env.TRUST_PROXY||false)});
   const contexts=new WeakMap<FastifyRequest,Session|null>();
   const requireSession=(request:FastifyRequest)=>{const session=contexts.get(request);if(!session)throw new ApiError(401,'AUTH_REQUIRED','请先登录');return session;};
@@ -103,8 +104,10 @@ export function createApplication(options:AppOptions={}){
   // The beta's update check. tools/publish-app.mjs writes latest.json and the APK here, so a release needs no server restart.
   const releaseRoot=options.releaseRoot??resolve(project,process.env.APP_RELEASE_DIR??'data/app-releases');
   app.get('/v1/app/latest',()=>{const path=resolve(releaseRoot,'latest.json');if(!existsSync(path))return {versionCode:0,versionName:'',minSupportedCode:0,url:'',sha256:'',bytes:0,notes:''};const release=JSON.parse(readFileSync(path,'utf8')) as {versionCode:number};return {...release,url:`/v1/app/apk/${release.versionCode}`};});
-  app.get('/v1/app/apk/:code',async(request,reply)=>{const code=(request.params as {code:string}).code,file=resolve(releaseRoot,`mianyu-${code}.apk`);if(!/^\d{1,9}$/.test(code)||!existsSync(file))throw new ApiError(404,'NOT_FOUND','安装包不存在');return sendFile(request,reply,file,'application/vnd.android.package-archive');});
-  // Optional: serve the published sounds through this server when no object storage is set up (real-device tests, or as a stopgap).
+  app.get('/v1/app/apk/:code',async(request,reply)=>{const code=(request.params as {code:string}).code,file=resolve(releaseRoot,`mianyu-${code}.apk`);if(!/^\d{1,9}$/.test(code)||!existsSync(file))throw new ApiError(404,'NOT_FOUND','安装包不存在');
+    // A tester opening this link in a browser would otherwise get a file named after the bare version number.
+    reply.header('Content-Disposition',`attachment; filename="mianyu-${code}.apk"`);return sendFile(request,reply,file,'application/vnd.android.package-archive');});
+  // Spoken recordings staged by tools/publish-audio.mjs. The app downloads each one on first use; looping sounds are packaged in the app instead.
   const audioPublishRoot=options.audioPublishRoot??(process.env.AUDIO_PUBLISH_DIR?resolve(project,process.env.AUDIO_PUBLISH_DIR):null);
   app.get('/v1/audio/:name',async(request,reply)=>{const name=(request.params as {name:string}).name,file=audioPublishRoot&&resolve(audioPublishRoot,name);if(!file||!/^[0-9a-f]{64}\.(wav|mp3)$/.test(name)||!existsSync(file))throw new ApiError(404,'NOT_FOUND','音频不存在');return sendFile(request,reply,file,name.endsWith('.wav')?'audio/wav':'audio/mpeg');});
   app.addHook('onClose',async()=>{db.close();});

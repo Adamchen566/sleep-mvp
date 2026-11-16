@@ -1,0 +1,4 @@
+#!/bin/sh
+# Runs the admin tool as the service user, so files it creates next to the database stay writable by the API.
+# Install with: install -m 755 deploy/mianyu-admin /usr/local/bin/mianyu-admin
+cd /opt/mianyu && exec sudo -u mianyu /usr/local/bin/node tools/admin.mjs "$@"

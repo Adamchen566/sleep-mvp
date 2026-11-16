@@ -1,0 +1,6 @@
+# /etc/caddy/Caddyfile
+# Replace api.example.com with your domain. Its DNS A record must already point at this server,
+# and ports 80 and 443 must be reachable: Caddy then obtains and renews the HTTPS certificate by itself.
+api.example.com {
+	reverse_proxy 127.0.0.1:4175
+}
