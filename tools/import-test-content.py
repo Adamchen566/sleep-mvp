@@ -49,6 +49,13 @@ for c in library:
 SPOKEN_APPROVAL={'status':'user_approved_for_app','date':'2026-11-01','quote':'先用现有的素材发布一版','basis':'finished_narration','humanListeningClaimed':False,'humanFactReviewClaimed':False}
 SPOKEN_KIND={'lecture':'knowledge','story':'fiction','journey':'fiction','poetry':'fiction','shuffle':'fiction','bulletin':'fiction','dialogue':'interview'}
 SPOKEN_COLOR={'knowledge':'#b2c6ec','fiction':'#e8b8c4','interview':'#bed6de'}
+# Preferences are kept per kind/category, so spoken content is filed under the few topics a listener can choose; the fine subject stays in `subject`.
+SPOKEN_TOPIC={'economy':'economy','economic-history':'economy','business':'business','technology':'technology','transport':'technology','aerospace':'technology','history':'history','culture':'history','culture-history':'history','language':'history','philosophy':'history','art':'history','science':'science','astronomy':'science','biology':'science','geography':'science','health':'science','agriculture':'science'}
+CLC_TOPIC={'F':'economy','T':'technology','K':'history','P':'science'}
+def spoken_topic(c,kind,stimulation):
+    if kind=='interview':return 'talk'
+    if kind=='fiction':return 'horror' if stimulation>=3 else 'suspense' if stimulation==2 else 'daily'
+    return SPOKEN_TOPIC.get(c.get('field') or c.get('category')) or SPOKEN_TOPIC.get(c['content_id'].split('-')[1]) or CLC_TOPIC[c['clc']]
 spoken_index={c['content_id']:c for c in load(WORK/'lectures/index.json')}
 for job in load(WORK/'lectures/配音分配.json')['items']:
     script=WORK/job['script'];id=script.stem;voices=job['voices'];label=voices if isinstance(voices,str) else '+'.join(voices.values())
@@ -57,7 +64,9 @@ for job in load(WORK/'lectures/配音分配.json')['items']:
     m=load(path);c=spoken_index[id]
     if m['segments_missing'] or m['script_sha256']!=hashlib.sha256(script.read_bytes()).hexdigest():print('Skipped, not current: '+id);continue
     url,sha,size=copy_asset(m['distribution'],id);kind=SPOKEN_KIND[c['kind']]
-    assets.append({'id':id,'title':c['title'],'subtitle':c.get('intro') or c.get('hook_first_sentence') or '','kind':kind,'category':c.get('category') or c.get('field') or c['kind'],'tags':c.get('tags',[]),'assetUrl':url,'durationMs':round(m['duration_seconds']*1000),'loop':False,'color':SPOKEN_COLOR[kind],'symbol':'user' if kind=='interview' else 'pages','source':'AI 撰写，AI 合成语音（'+label+'，Qwen3-TTS）','sourceUrl':next(iter(c.get('source_urls') or []),None),'licenseName':'AI 生成内容','licenseUrl':None,'sha256':sha,'bytes':size,'approval':SPOKEN_APPROVAL,'qualityNotes':'未经人工试听；稿件状态 '+c['status']+'；工具标记 '+str(len(m['flagged_segments']))+' 段。','manualOnly':True})
+    # Stimulation 3 (怪谈) and anything the script notes mark as explicit-only are played when chosen by hand, never recommended.
+    stimulation=c.get('stimulation') or 1;manual=stimulation>=3 or c.get('recommendation_policy')=='explicit_selection_only' or c.get('default_recommendation') is False
+    assets.append({'id':id,'title':c['title'],'subtitle':c.get('intro') or c.get('hook_first_sentence') or '','kind':kind,'category':spoken_topic(c,kind,stimulation),'subject':c.get('field') or c.get('category') or c['kind'],'stimulation':stimulation,'tags':c.get('tags',[]),'assetUrl':url,'durationMs':round(m['duration_seconds']*1000),'loop':False,'color':SPOKEN_COLOR[kind],'symbol':'user' if kind=='interview' else 'pages','source':'AI 撰写，AI 合成语音（'+label+'，Qwen3-TTS）','sourceUrl':next(iter(c.get('source_urls') or []),None),'licenseName':'AI 生成内容','licenseUrl':None,'sha256':sha,'bytes':size,'approval':SPOKEN_APPROVAL,'qualityNotes':'未经人工试听；稿件状态 '+c['status']+'；工具标记 '+str(len(m['flagged_segments']))+' 段。',**({'manualOnly':True} if manual else {})})
 drafts=[]
 for c in scripts:
     path=source_path(c['body_path']);raw=path.read_bytes()
