@@ -31,11 +31,11 @@ class SleepAudioPlugin : Plugin() {
     @PluginMethod fun configure(call: PluginCall) = call(call) { control ->
         val list = call.getArray("catalog") ?: throw IllegalArgumentException("缺少声音目录。")
         for (i in 0 until list.length()) {
-            val item = list.getJSONObject(i); val id = item.getString("id"); val url = item.getString("url")
-            // Only published files, named by their SHA-256 over HTTPS. An entry that does not match is skipped
-            // rather than failing the whole call, which previously left every sound unplayable.
-            if (!id.matches(Regex("[a-z0-9-]+")) || !url.matches(Regex("https://[^\\s?#]+/[0-9a-f]{64}\\.(wav|mp3)"))) continue
-            control.catalog[id] = MixController.Sound(id, item.getString("title"), url, item.optBoolean("loop", true), item.optLong("durationMs", 0))
+            val item = list.getJSONObject(i); val id = item.getString("id"); val uri = soundUri(item.getString("url"))
+            // An entry that is neither a packaged sound nor a published one is skipped rather than failing the whole call,
+            // which previously left every sound unplayable.
+            if (!id.matches(Regex("[a-z0-9-]+")) || uri == null) continue
+            control.catalog[id] = MixController.Sound(id, item.getString("title"), uri, item.optBoolean("loop", true), item.optLong("durationMs", 0))
         }; call.resolve()
     }
     @PluginMethod fun switchTo(call: PluginCall) = call(call) { control ->

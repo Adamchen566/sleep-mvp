@@ -10,6 +10,18 @@ import java.util.concurrent.Executors
 
 private const val MIN_START_BYTES = 128L * 1024
 private const val SPEED_MARGIN = 1.25
+private const val PACKAGED = "asset:///public"
+
+/**
+ * Where a sound lives. Looping sounds are packaged in the APK and play straight from its assets. Spoken content is published
+ * under its SHA-256 over HTTPS and goes through [AudioStore]. Anything else is not a sound this app plays, so it has no URI.
+ */
+internal fun soundUri(url: String): String? = when {
+    Regex("/(audio|content-test/audio)/[a-z0-9-]+\\.(wav|mp3)").matches(url) -> PACKAGED + url
+    Regex("https://[^\\s?#]+/[0-9a-f]{64}\\.(wav|mp3)").matches(url) -> url
+    else -> null
+}
+internal fun isPackaged(uri: String) = uri.startsWith(PACKAGED)
 
 /**
  * Bytes that must be on disk before a sound can start and stay ahead of its own download. On a fast connection that is a few
@@ -22,7 +34,7 @@ internal fun startBytes(total: Long, durationMs: Long, bytesPerSecond: Double): 
 }
 
 /**
- * Sounds are not in the APK. Each is downloaded whole on first use, checked against the SHA-256 in its file name and kept on disk.
+ * Spoken content is not in the APK. Each recording is downloaded whole on first use, checked against the SHA-256 in its file name and kept on disk.
  * It can start playing during the download, as soon as [startBytes] says the rest will arrive in time. A dropped connection then only
  * matters if it outlasts what is already on disk, and the download keeps retrying for [retryForMs] in case it comes back.
  */

@@ -10,16 +10,14 @@ workflows:
       groups:
         - sleep_ios_public
     scripts:
-      - name: Fetch app audio from Git LFS
+      - name: Fetch packaged sounds from Git LFS
         script: |
           set -euo pipefail
           cd "$CM_BUILD_DIR"
-          # Only what the app packages (about 215 MB). The repository holds about 5.5 GB of LFS and GitHub's free plan allows 10 GiB of download a month.
+          # Only the looping sounds the app packages (about 140 MB). Spoken audio is downloaded by the app from the server and is not needed here;
+          # the repository holds over 10 GB of LFS. The build itself fails if any packaged sound is still a pointer or does not match its SHA-256.
           git lfs install --skip-smudge
-          git lfs pull --include="apps/client/public/**"
-          if git lfs ls-files --include="apps/client/public/**" | grep -Eq '^[0-9a-f]+ - '; then
-            echo "App audio is still a Git LFS pointer"; exit 1
-          fi
+          git lfs pull --include="$(node tools/audio-index.mjs --lfs-include)"
       - name: Install locked dependencies
         script: |
           set -euo pipefail
@@ -31,6 +29,7 @@ workflows:
           set -euo pipefail
           cd "$CM_BUILD_DIR"
           : "${VITE_API_BASE:?Set VITE_API_BASE in sleep_ios_public}"
+          : "${VITE_AUDIO_BASE:?Set VITE_AUDIO_BASE in sleep_ios_public}"
           test ! -d apps/client/ios
           npm run build --workspace @sleep/client -- --mode ios
           cd apps/client

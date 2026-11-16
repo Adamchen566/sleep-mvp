@@ -25,7 +25,7 @@ import kotlin.math.pow
 
 @UnstableApi
 class MixController(private val context: Context, private val changed: (JSObject) -> Unit) {
-    data class Sound(val id: String, val title: String, val uri: String, val loop: Boolean, val durationMs: Long)
+    data class Sound(val id: String, val title: String, val uri: String, val loop: Boolean, val durationMs: Long) { val packaged get() = isPackaged(uri) }
     data class Layer(val contentId: String, var gain: Float, val loop: Boolean)
     private val handler = Handler(Looper.getMainLooper())
     private val audioManager = context.getSystemService(Context.AUDIO_SERVICE) as AudioManager
@@ -129,7 +129,7 @@ class MixController(private val context: Context, private val changed: (JSObject
             players.values.filter { old -> mix.none { it.second === old } }.forEach { it.pause(); it.release() }
             players.clear(); players.putAll(mix)
             layers = next.map { it.copy() }
-            store.hold(next.map { catalog.getValue(it.contentId).uri })
+            store.hold(next.map { catalog.getValue(it.contentId) }.filter { !it.packaged }.map { it.uri })
             onSessionPlayer?.invoke(MixPlayer(players.values.first(), this))
             if (wasPlaying) {
                 if (trigger == "manual") timer.start()
@@ -139,14 +139,13 @@ class MixController(private val context: Context, private val changed: (JSObject
             } else { resetOnResume = trigger == "manual" || resetOnResume; status = "paused" }
             emit(); success(snapshot())
         }
-        fun startPlayers(files: List<File>) {
+        // A packaged sound has no entry in [files] and plays from the APK. A downloaded one has, and may still be arriving.
+        fun startPlayers(files: Map<String, File>) {
             if (completed || id != revision) return
-            added.forEachIndexed { index, layer ->
-                val sound = catalog.getValue(layer.contentId)
+            for (layer in added) {
+                val sound = catalog.getValue(layer.contentId); val file = files[sound.id]
                 val p = player(); prepared[layer.contentId] = p; p.volume = 0f
                 p.repeatMode = if (layer.loop) Player.REPEAT_MODE_ONE else Player.REPEAT_MODE_OFF
-                // Still downloading during the night, so the Wi-Fi has to stay awake with the screen off.
-                if (!files[index].exists()) p.setWakeMode(C.WAKE_MODE_NETWORK)
                 players[layer.contentId]?.let { p.seekTo(it.currentPosition) }
                 p.addListener(object : Player.Listener {
                     override fun onPlaybackStateChanged(playbackState: Int) {
@@ -157,14 +156,20 @@ class MixController(private val context: Context, private val changed: (JSObject
                     }
                     override fun onPlayerError(error: PlaybackException) { if (!completed) fail("声音加载失败，$keep") else if (players[layer.contentId] === p) { this@MixController.error = "声音播放中断，请重试。"; pause() } }
                 })
-                p.setMediaSource(sources.createMediaSource(MediaItem.Builder().setUri(Uri.fromFile(files[index])).setMediaMetadata(MediaMetadata.Builder().setTitle(sound.title).setArtist("眠屿").build()).build()))
+                val item = MediaItem.Builder().setUri(if (file == null) Uri.parse(sound.uri) else Uri.fromFile(file)).setMediaMetadata(MediaMetadata.Builder().setTitle(sound.title).setArtist("眠屿").build()).build()
+                if (file == null) p.setMediaItem(item) else {
+                    // Still downloading during the night, so the Wi-Fi has to stay awake with the screen off.
+                    if (!file.exists()) p.setWakeMode(C.WAKE_MODE_NETWORK)
+                    p.setMediaSource(sources.createMediaSource(item))
+                }
                 p.prepare()
             }
             handler.postDelayed({ if (!completed && id == revision) fail("声音加载超时，$keep") }, 15_000)
         }
         if (added.isEmpty()) { commit(); return }
-        val sounds = added.map { catalog.getValue(it.contentId) }
-        cancelFetch = store.fetch(sounds.map { it.uri }, sounds.map { it.durationMs }, { if (!completed && id == revision && it != loadingPercent) { loadingPercent = it; emit() } }, { if (id == revision) fail("声音下载失败，请检查网络。$keep") }, { startPlayers(it) })
+        val remote = added.map { catalog.getValue(it.contentId) }.filter { !it.packaged }
+        if (remote.isEmpty()) { startPlayers(emptyMap()); return }
+        cancelFetch = store.fetch(remote.map { it.uri }, remote.map { it.durationMs }, { if (!completed && id == revision && it != loadingPercent) { loadingPercent = it; emit() } }, { if (id == revision) fail("声音下载失败，请检查网络。$keep") }, { files -> startPlayers(remote.map { it.id }.zip(files).toMap()) })
     }
     private fun applyVolumes() { val fade = timer.gain(); for (layer in layers) players[layer.contentId]?.volume = (layer.gain * headroom * 3f / maxOf(3, layers.size) * fade).coerceIn(0f, 1f) }
     fun resume() {
@@ -194,13 +199,15 @@ class MixController(private val context: Context, private val changed: (JSObject
         val sound = catalog[id] ?: throw IllegalArgumentException("样音不可用。")
         val restore = status == "playing"; pause(); previewing = true; emit()
         val token = previewToken
-        store.fetch(listOf(sound.uri), emptyList(), {}, { if (token == previewToken) { previewing = false; error = "试听加载失败，请重试。"; emit() } }) { files ->
-            if (token != previewToken) return@fetch
-            if (!requestFocus()) { previewing = false; error = "暂时无法试听，请稍后重试。"; emit(); return@fetch }
+        fun start(uri: Uri) {
+            if (token != previewToken) return
+            if (!requestFocus()) { previewing = false; error = "暂时无法试听，请稍后重试。"; emit(); return }
             val p = player(); previewPlayer = p
-            p.volume = headroom * 0.7f; p.setMediaItem(MediaItem.fromUri(Uri.fromFile(files[0]))); p.prepare(); p.play(); emit()
+            p.volume = headroom * 0.7f; p.setMediaItem(MediaItem.fromUri(uri)); p.prepare(); p.play(); emit()
             handler.postDelayed({ if (previewPlayer === p) { cancelPreview(); if (restore && timer.remaining() > 0) resume() else emit() } }, if (timer.deadlineMs == 0L) 5000 else minOf(5000, timer.remaining()))
         }
+        if (sound.packaged) start(Uri.parse(sound.uri))
+        else store.fetch(listOf(sound.uri), emptyList(), {}, { if (token == previewToken) { previewing = false; error = "试听加载失败，请重试。"; emit() } }) { start(Uri.fromFile(it[0])) }
     }
     fun release() {
         cancelPending?.invoke(); cancelPending = null; handler.removeCallbacksAndMessages(null)

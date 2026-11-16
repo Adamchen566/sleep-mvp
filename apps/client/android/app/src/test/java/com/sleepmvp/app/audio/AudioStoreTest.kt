@@ -98,6 +98,15 @@ class AudioStoreTest {
         assertEquals("duration unknown", file, startBytes(file, 0, 65_000.0))
         assertEquals("smaller than the minimum", 1000L, startBytes(1000, hour, 65_000.0))
     }
+    @Test fun aLoopingSoundPlaysFromTheApkAndSpokenContentIsDownloaded() {
+        val published = "https://api.example.com/v1/audio/" + "a".repeat(64) + ".mp3"
+        assertEquals("asset:///public/audio/rain.wav", soundUri("/audio/rain.wav"))
+        assertEquals("asset:///public/content-test/audio/nature-rain-01.mp3", soundUri("/content-test/audio/nature-rain-01.mp3"))
+        assertEquals(published, soundUri(published))
+        assertTrue(isPackaged(soundUri("/audio/rain.wav")!!)); assertFalse(isPackaged(published))
+        for (refused in listOf("/audio/../secret.wav", "/other/rain.wav", "file:///sdcard/a.mp3", "http://api.example.com/" + "a".repeat(64) + ".mp3", "https://api.example.com/v1/audio/rain.mp3", "$published?x=1"))
+            assertEquals(refused, null, soundUri(refused))
+    }
     @Test fun startsBeforeTheDownloadFinishesAndReadsThroughToTheEnd() {
         val sound = ByteArray(1_000_000) { (it % 241).toByte() }
         served = sound; pauseAfter = 200_000; release = CountDownLatch(1)

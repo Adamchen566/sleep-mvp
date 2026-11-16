@@ -13,7 +13,8 @@ const gradle=await readFile(root+'apps/client/android/app/build.gradle','utf8');
 const versionCode=Number(/versionCode (\d+)/.exec(gradle)?.[1]),versionName=/versionName "([^"]+)"/.exec(gradle)?.[1];
 if(!existsSync(values.apk))fail('Missing '+values.apk+'; run npm run android:release first.');
 const bytes=(await stat(values.apk)).size;
-if(bytes>60*1048576)fail(`APK is ${(bytes/1048576).toFixed(0)} MB. Sounds must not be in it; build with VITE_AUDIO_BASE set.`);
+// The APK holds the looping sounds (about 140 MB). Much more than that means spoken audio was packaged too, and it belongs on the server.
+if(bytes>300*1048576)fail(`APK is ${(bytes/1048576).toFixed(0)} MB. Spoken audio must not be in it; build with npm run android:sync.`);
 const latestPath=resolve(values.dir,'latest.json'),previous=existsSync(latestPath)?JSON.parse(await readFile(latestPath,'utf8')):null;
 // Android refuses downgrades, so a lower number could never reach anyone; fix forward with a new versionCode.
 if(previous&&versionCode<previous.versionCode)fail(`versionCode ${versionCode} is lower than the published ${previous.versionCode}.`);

@@ -1,6 +1,6 @@
 import {describe,it,expect} from 'vitest';
 import {spawnSync} from 'node:child_process';
-import {existsSync,mkdtempSync,readdirSync,readFileSync,rmSync,writeFileSync} from 'node:fs';
+import {existsSync,mkdtempSync,readdirSync,readFileSync,rmSync,truncateSync,writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import Database from 'better-sqlite3';
@@ -11,10 +11,12 @@ import {audioIndex} from '../../tools/audio-index.mjs';
 const withDir=async(run:(dir:string)=>Promise<void>|void)=>{const dir=mkdtempSync(join(tmpdir(),'distribution-'));try{await run(dir);}finally{rmSync(dir,{recursive:true,force:true});}};
 const run=(script:string,args:string[],env:Record<string,string>)=>spawnSync(process.execPath,[script,...args],{encoding:'utf8',env:{...process.env,ENV_FILE:join(tmpdir(),'no-such-env-file'),...env}});
 
-describe('sounds outside the APK',()=>{
-  it('publishes every sound in the app catalog under its SHA-256',()=>{
+describe('packaged sounds and published recordings',()=>{
+  it('packages every looping sound and publishes every spoken recording under its SHA-256',()=>{
     const index=new Map(audioIndex().map(item=>[item.assetUrl,item]));
-    for(const content of catalog)expect(index.get(content.assetUrl)?.file,content.id).toMatch(/^[0-9a-f]{64}\.(wav|mp3)$/);
+    for(const content of catalog){const item=index.get(content.assetUrl);expect(item?.file,content.id).toMatch(/^[0-9a-f]{64}\.(wav|mp3)$/);expect(item?.packaged,content.id).toBe(content.loop);}
+    expect(catalog.filter(content=>content.loop).every(content=>['nature','noise','asmr'].includes(content.kind))).toBe(true);
+    expect(catalog.filter(content=>!content.loop).every(content=>['knowledge','fiction','interview'].includes(content.kind))).toBe(true);
   });
   it('serves published sounds with resume, and only well-formed names',()=>withDir(async dir=>{
     const name='a'.repeat(64)+'.mp3';writeFileSync(join(dir,name),'0123456789');writeFileSync(join(dir,'secret.txt'),'no');
@@ -37,16 +39,16 @@ describe('app releases',()=>{
       const published=run('tools/publish-app.mjs',['--notes','修复问题','--apk',apk,'--dir',releases],{});expect(published.status,published.stderr).toBe(0);
       const latest=(await app.inject('/v1/app/latest')).json();
       expect(latest).toMatchObject({notes:'修复问题',bytes:14,minSupportedCode:0});expect(latest.sha256).toMatch(/^[0-9a-f]{64}$/);expect(latest.url).toBe('/v1/app/apk/'+latest.versionCode);
-      const download=await app.inject(latest.url);expect(download.statusCode).toBe(200);expect(download.headers['content-type']).toContain('android.package-archive');expect(download.body).toBe('fake apk bytes');
+      const download=await app.inject(latest.url);expect(download.statusCode).toBe(200);expect(download.headers['content-type']).toContain('android.package-archive');expect(download.headers['content-disposition']).toBe(`attachment; filename="mianyu-${latest.versionCode}.apk"`);expect(download.body).toBe('fake apk bytes');
       expect((await app.inject({url:latest.url,headers:{range:'bytes=5-'}})).body).toBe('apk bytes');
       expect((await app.inject('/v1/app/apk/1')).statusCode).toBe(404);expect((await app.inject('/v1/app/apk/..%2Flatest')).statusCode).toBe(404);
     }finally{await app.close();}
   }));
-  it('refuses a downgrade and an APK that still contains the sounds',()=>withDir(dir=>{
+  it('refuses a downgrade and an APK far larger than the packaged sounds',()=>withDir(dir=>{
     const apk=join(dir,'in.apk');writeFileSync(apk,'x');writeFileSync(join(dir,'latest.json'),JSON.stringify({versionCode:9999,minSupportedCode:0}));
     const lower=run('tools/publish-app.mjs',['--notes','n','--apk',apk,'--dir',dir],{});expect(lower.status).toBe(1);expect(lower.stderr).toContain('lower');
     expect(JSON.parse(readFileSync(join(dir,'latest.json'),'utf8')).versionCode).toBe(9999);
-    const big=join(dir,'big.apk');writeFileSync(big,Buffer.alloc(61*1048576));
+    const big=join(dir,'big.apk');writeFileSync(big,'');truncateSync(big,301*1048576);
     const fresh=join(dir,'fresh');const heavy=run('tools/publish-app.mjs',['--notes','n','--apk',big,'--dir',fresh],{});expect(heavy.status).toBe(1);expect(existsSync(fresh)).toBe(false);
   }));
 });
