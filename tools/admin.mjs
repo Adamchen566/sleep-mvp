@@ -48,7 +48,7 @@ try{
   else if(command==='set-ai-limit'){const target=user();console.log(aiKeys.setLimit(target.id,daily(extra))?'Daily limit updated.':'This user has no key yet.');}
   else if(command==='disable-ai-key'){const target=user();console.log(aiKeys.disable(target.id)?'Key disabled; this user now gets rule-based recommendations.':'This user has no key.');}
   else if(command==='delete-user'){const target=user();db.prepare('DELETE FROM users WHERE id=?').run(target.id);console.log('Deleted '+target.username+' and the data it owned.');}
-  // Recovery codes are no longer shown in the app; until phone verification exists, a forgotten password is reset here
+  // There are no recovery codes; until phone verification exists, a forgotten password is reset here
   // after the user asks through 使用反馈. The temporary password is printed once; send it to the user. The app has no change-password screen yet, so it stays in use.
   else if(command==='reset-password'){const target=user(),alphabet='abcdefghjkmnpqrstuvwxyz23456789',bytes=randomBytes(10),temporary=[...bytes].map(b=>alphabet[b%alphabet.length]).join('');
     db.prepare('UPDATE users SET password_hash=? WHERE id=?').run(await passwordHash(temporary),target.id);const out=db.prepare('DELETE FROM sessions WHERE owner_id=?').run(target.id);

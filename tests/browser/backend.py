@@ -37,7 +37,6 @@ try:
         page.goto('http://localhost:5177/?preview=1');page.wait_for_load_state('networkidle')
         settings(page,'收藏');page.get_by_role('button',name='收藏露台夏雨',exact=True).click();close(page)
         login(page,'browserreader',True)
-        check('Registration displays a one-time recovery code',len(page.get_by_label('新恢复码').input_value())>=32)
         check('Quota is loaded from the real service',page.get_by_label('可用生成次数').inner_text()=='2 次')
         close(page)
         settings(page,'声音偏好');page.get_by_role('slider',name='露台夏雨推荐偏好',exact=True).fill('87');close(page);page.wait_for_timeout(650)

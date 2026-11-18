@@ -21,11 +21,11 @@ export function authService(db:SleepDatabase,now:()=>number){
   return {
     async register(username:unknown,password:unknown){
       const canonical=canonicalName(username);requireValue(/^[\p{L}\p{N}_-]{2,32}$/u.test(canonical),'用户名可用文字、数字、下划线');
-      const hash=await passwordHash(password),recoveryCode=secret();
+      const hash=await passwordHash(password);
       return atomic(db,()=>{if(db.prepare('SELECT 1 FROM users WHERE canonical=?').get(canonical))throw new ApiError(409,'USERNAME_TAKEN','用户名已被使用');
         const user:User={id:randomUUID(),username:(username as string).normalize('NFKC').trim(),role:'user'};
         db.prepare('INSERT INTO users VALUES(?,?,?,?,?,?)').run(user.id,user.username,canonical,hash,user.role,now());
-        db.prepare('INSERT INTO recovery_codes VALUES(?,?,NULL)').run(user.id,digest(recoveryCode));return {...mint(user),recoveryCode};});
+        return mint(user);});
     },
     async login(username:unknown,password:unknown){
       const canonical=canonicalName(username),value=text(password,1,128,'密码');const user=db.prepare('SELECT * FROM users WHERE canonical=?').get(canonical) as UserRow|undefined;
@@ -34,10 +34,5 @@ export function authService(db:SleepDatabase,now:()=>number){
     },
     session(token:string|undefined):Session|null{if(!token)return null;const tokenHash=digest(token);const row=db.prepare('SELECT u.id,u.username,u.role,s.csrf FROM sessions s JOIN users u ON u.id=s.owner_id WHERE s.token_hash=? AND s.expires_at>?').get(tokenHash,now()) as (User&{csrf:string})|undefined;return row?{user:userView(row),csrf:row.csrf,tokenHash}:null;},
     logout(session:Session){db.prepare('DELETE FROM sessions WHERE token_hash=?').run(session.tokenHash);},
-    async recover(username:unknown,recoveryCode:unknown,password:unknown){
-      const canonical=canonicalName(username),code=text(recoveryCode,32,128,'恢复码'),hash=await passwordHash(password);
-      return atomic(db,()=>{const row=db.prepare('SELECT u.id FROM users u JOIN recovery_codes r ON r.owner_id=u.id WHERE u.canonical=? AND r.code_hash=? AND r.used_at IS NULL').get(canonical,digest(code)) as {id:string}|undefined;
-        if(!row)throw new ApiError(401,'RECOVERY_FAILED','恢复凭据无效');const nextCode=secret();db.prepare('UPDATE users SET password_hash=? WHERE id=?').run(hash,row.id);db.prepare('UPDATE recovery_codes SET code_hash=?,used_at=NULL WHERE owner_id=?').run(digest(nextCode),row.id);db.prepare('DELETE FROM sessions WHERE owner_id=?').run(row.id);return {ok:true,recoveryCode:nextCode};});
-    },
   };
 }

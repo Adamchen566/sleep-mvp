@@ -24,7 +24,7 @@ export class AccountController{
   async refresh(){if(!this.user)return;this.state.quota=await api<QuotaState>('/quota');this.emit();}
   async restore(){const session=await api<{user:AccountUser|null;csrfToken?:string}>('/me');if(!session.user){await setSessionToken('');return;}this.state.user=session.user;setCsrf(session.csrfToken??'');this.emit();this.dataListener?.(await this.read());const dirty=await getLocal(this.prefix+'/dirty',false);this.cloud=await getLocal<CloudSnapshot|null>(this.prefix+'/cloud',null);if(dirty)await this.sync();else await this.adopt(await api<CloudSnapshot>('/sync'));await this.refresh();}
   async authenticate(mode:'login'|'register',username:string,password:string){
-    const result=await api<{user:AccountUser;csrfToken:string;sessionToken?:string;recoveryCode?:string}>('/auth/'+mode,'POST',{username,password});
+    const result=await api<{user:AccountUser;csrfToken:string;sessionToken?:string}>('/auth/'+mode,'POST',{username,password});
     if(result.sessionToken)await setSessionToken(result.sessionToken);
     this.state.user=result.user;setCsrf(result.csrfToken);this.emit();
     const alreadyImported=await getLocal(this.prefix+'/anonymous-imported',false),dirty=await getLocal(this.prefix+'/dirty',false);
@@ -36,7 +36,6 @@ export class AccountController{
     catch{await setLocal(this.prefix+'/dirty',true);this.state.error='同步失败，本机内容已保留';this.emit();}
     await this.refresh().catch(()=>{this.state.error='额度暂时无法加载';this.emit();});return result;
   }
-  async recover(username:string,recoveryCode:string,password:string){return api('/auth/recover','POST',{username,recoveryCode,password});}
   async logout(){await this.queue.catch(()=>{});try{await api('/auth/logout','POST',{});}finally{await setSessionToken('');}setCsrf('');this.state={user:null,quota:null,syncing:false,error:null};this.cloud=null;this.emit();this.dataListener?.(await this.read('anonymous'));}
   async persist(field:keyof LocalData,value:LocalData[keyof LocalData]){const prefix=this.prefix;this.localVersion++;await setLocal(prefix+'/'+field,value);if(this.user&&this.prefix===prefix){await setLocal(prefix+'/dirty',true);await this.sync();}}
   async sync(){if(!this.user)return;const owner=this.user.id;const next=this.queue.catch(()=>{}).then(async()=>{if(this.user?.id!==owner)return;this.state.syncing=true;this.emit();const version=this.localVersion;

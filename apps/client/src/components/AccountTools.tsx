@@ -8,8 +8,8 @@ type Receipt={id:string;receipt:string};
 const message=(error:unknown)=>error instanceof Error?error.message:'请重试';
 
 export function AccountPane({account,state,admin}:{account:AccountController;state:AccountState;admin:()=>void}){
-  // No recovery codes: the server still returns one on sign-up, but it is not shown. Phone verification will replace it later;
-  // until then a forgotten password is reset by hand through 使用反馈.
+  // No recovery codes and no password change: phone verification will replace them later. Until then a forgotten password
+  // is reset by an administrator (tools/admin.mjs reset-password) after the user asks through 使用反馈.
   const [mode,setMode]=useState<'login'|'register'>('login'),[username,setUsername]=useState(''),[password,setPassword]=useState(''),[error,setError]=useState(''),[busy,setBusy]=useState(false);
   const work=async(fn:()=>Promise<unknown>)=>{setError('');setBusy(true);try{await fn();}catch(e){setError(message(e));}finally{setBusy(false);}};
   const submit=(event:React.FormEvent)=>{event.preventDefault();void work(async()=>{await account.authenticate(mode,username,password);setPassword('');});};

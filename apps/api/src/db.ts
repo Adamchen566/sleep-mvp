@@ -7,7 +7,8 @@ export function openDatabase(path:string){
   db.exec(`
     CREATE TABLE IF NOT EXISTS users(id TEXT PRIMARY KEY,username TEXT NOT NULL,canonical TEXT UNIQUE NOT NULL,password_hash TEXT NOT NULL,role TEXT NOT NULL DEFAULT 'user' CHECK(role IN ('user','admin')),created_at INTEGER NOT NULL);
     CREATE TABLE IF NOT EXISTS sessions(token_hash TEXT PRIMARY KEY,owner_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,csrf TEXT NOT NULL,expires_at INTEGER NOT NULL);
-    CREATE TABLE IF NOT EXISTS recovery_codes(owner_id TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,code_hash TEXT UNIQUE NOT NULL,used_at INTEGER);
+    -- Recovery codes were removed on 2026-11-19 (phone verification will replace them); drop any that older versions stored.
+    DROP TABLE IF EXISTS recovery_codes;
     CREATE TABLE IF NOT EXISTS preferences(owner_id TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,revision INTEGER NOT NULL,json TEXT NOT NULL);
     CREATE TABLE IF NOT EXISTS favorites(owner_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,content_id TEXT NOT NULL,revision INTEGER NOT NULL,deleted INTEGER NOT NULL DEFAULT 0,PRIMARY KEY(owner_id,content_id));
     CREATE TABLE IF NOT EXISTS combos(owner_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,id TEXT NOT NULL,name TEXT NOT NULL,layers_json TEXT NOT NULL,revision INTEGER NOT NULL,deleted INTEGER NOT NULL DEFAULT 0,PRIMARY KEY(owner_id,id));

@@ -80,9 +80,8 @@ export function createApplication(options:AppOptions={}){
     const result=await auth[action](body.username,body.password);
     // The Android app cannot use the SameSite cookie across origins, so it asks for the session token and sends it as a Bearer header.
     const native=request.headers['x-session-transport']==='bearer';if(!native)reply.header('Set-Cookie',sessionCookie(result.token));
-    return {user:result.user,csrfToken:result.csrf,...(native?{sessionToken:result.token}:{}),...('recoveryCode' in result?{recoveryCode:result.recoveryCode}:{})};
+    return {user:result.user,csrfToken:result.csrf,...(native?{sessionToken:result.token}:{})};
   });
-  app.post('/v1/auth/recover',async request=>{rate(`recover:${request.ip}`,10,15*60000);const body=record(request.body);return auth.recover(body.username,body.recoveryCode,body.password);});
   app.post('/v1/auth/logout',async(request,reply)=>{auth.logout(requireSession(request));reply.header('Set-Cookie',sessionCookie('',0));return {ok:true};});
   app.get('/v1/me',request=>{const session=contexts.get(request);return session?{user:session.user,csrfToken:session.csrf}:{user:null};});
   app.get('/v1/quota',request=>quota.state(requireSession(request).user.id));
