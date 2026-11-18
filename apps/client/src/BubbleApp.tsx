@@ -141,16 +141,22 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
     {hold&&<i className="hold-ring" style={{left:hold.x,top:hold.y}} aria-hidden="true"/>}
     <Sheet open={panel!==null} title={title} onClose={up} back={!!panel&&parentOf[panel]!==undefined}>
       {panel==='menu'&&<nav className="menu-list" aria-label="菜单">
-        <Row label="声音库" onClick={()=>open('library')}/>
-        <Row label="睡眠定时" note={timed?clock(audio.remainingMs):minutesText(minutes)} onClick={()=>{setDraftMinutes(minutes);open('timer');}}/>
-        <Row label="声音偏好" note={mood?moods.find(([key])=>key===mood)?.[1]:undefined} onClick={()=>open('taste')}/>
-        <Row label="收藏与组合" onClick={()=>open('saved')}/>
-        <Row label="登录与同步" note={accountState.user?.username??''} onClick={()=>open('account')}/>
-        <Row label="夜聊" note="AI" onClick={()=>open('chat')}/>
-        <Row label="使用反馈" onClick={()=>open('feedback')}/>
-        <Row label="操作说明" onClick={()=>{close();setTutorial(true);}}/>
-        <Row label="内测说明" onClick={()=>open('notice')}/>
-        {canUpdate&&<Row label="检查更新" note={update?'有新版本':''} onClick={()=>open('update')}/>}
+        <div className="menu-group" role="group" aria-label="声音">
+          <Row label="声音库" onClick={()=>open('library')}/>
+          <Row label="睡眠定时" note={timed?clock(audio.remainingMs):minutesText(minutes)} onClick={()=>{setDraftMinutes(minutes);open('timer');}}/>
+          <Row label="声音偏好" note={mood?moods.find(([key])=>key===mood)?.[1]:undefined} onClick={()=>open('taste')}/>
+          <Row label="收藏与组合" onClick={()=>open('saved')}/>
+        </div>
+        <div className="menu-group" role="group" aria-label="账号">
+          <Row label="登录与同步" note={accountState.user?.username??''} onClick={()=>open('account')}/>
+          <Row label="夜聊" note="AI" onClick={()=>open('chat')}/>
+        </div>
+        <div className="menu-group" role="group" aria-label="帮助">
+          <Row label="操作说明" onClick={()=>{close();setTutorial(true);}}/>
+          <Row label="使用反馈" onClick={()=>open('feedback')}/>
+          <Row label="内测说明" onClick={()=>open('notice')}/>
+          {canUpdate&&<Row label="检查更新" note={update?'有新版本':''} onClick={()=>open('update')}/>}
+        </div>
         <p className="menu-version">版本 {import.meta.env.VITE_APP_VERSION}</p>
       </nav>}
       {panel==='library'&&<div className="quiet-form">
