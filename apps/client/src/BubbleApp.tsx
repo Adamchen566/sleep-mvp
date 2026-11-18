@@ -15,10 +15,11 @@ import {recommend as pick,moods,type Heard,type Mood} from './services/recommend
 import {loadMood,saveMood} from './services/night';
 import {canUpdate,findUpdate,type FoundUpdate} from './services/update';
 import {ChatPane} from './components/ChatPane';
+import {Tutorial} from './components/Tutorial';
 
 // Minimal by design: the main screen is a greeting, a title and the bubbles of what is playing. Everything else sits behind a quiet menu.
 // Opening the app plays the last mix; nothing on screen asks for attention.
-const account=new AccountController(),sceneKey='bubble-scene:v12',heardKey='heard:v1',timerKey='timer-minutes:v1';
+const account=new AccountController(),sceneKey='bubble-scene:v12',heardKey='heard:v1',timerKey='timer-minutes:v1',tutorialKey='tutorial-seen:v1';
 type Panel='menu'|'library'|'timer'|'taste'|'saved'|'account'|'feedback'|'admin'|'notice'|'update'|'chat'|null;
 const titles:Record<Exclude<Panel,null>,string>={menu:'菜单',library:'声音库',timer:'睡眠定时',taste:'声音偏好',saved:'收藏与组合',account:'登录与同步',feedback:'使用反馈',admin:'处理反馈',notice:'内测说明',update:'软件更新',chat:'夜聊'};
 const kindName:Record<string,string>={nature:'自然',noise:'噪音',asmr:'ASMR',knowledge:'知识',fiction:'故事',interview:'访谈'};
@@ -47,6 +48,8 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
   const [tokens,setTokens]=useState<string[]>([]),tokensRef=useRef<string[]>([]),preferenceDirty=useRef(false),[favorites,setFavorites]=useState<string[]>([]),[combos,setCombos]=useState<SavedCombo[]>([]);
   const [accountState,setAccountState]=useState<AccountState>({user:null,quota:null,syncing:false,error:null});
   const [toast,setToast]=useState(''),[filter,setFilter]=useState('nature'),[update,setUpdate]=useState<FoundUpdate|null>(null);
+  const [tutorial,setTutorial]=useState(false);
+  const closeTutorial=()=>{setTutorial(false);void setLocal(tutorialKey,true).catch(()=>{});};
   const [mood,setMood]=useState<Mood|null>(null),moodRef=useRef<Mood|null>(null);
   const [minutes,setMinutes]=useState(30),[draftMinutes,setDraftMinutes]=useState(30),recent=useRef<string[]>([]),heard=useRef<Heard>({}),lastTick=useRef(0);
   const notify=(error:unknown)=>setToast(error instanceof Error?error.message:String(error));
@@ -99,6 +102,8 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
     void Promise.all([getLocal<unknown>(sceneKey,null),getLocal<string[]>('anonymous/favorites',[]),getLocal<SavedCombo[]>('anonymous/combos',[]),getLocal<string[]>('anonymous/preferences',[]),getLocal<Heard>(heardKey,{}),getLocal<number>(timerKey,30),loadMood()]).catch(()=>[null,[],[],[],{},30,null] as [unknown,string[],SavedCombo[],string[],Heard,number,Mood|null]).then(async([saved,f,c,p,h,m,tonight])=>{if(!mounted)return;moodRef.current=tonight;setMood(tonight);
       heard.current=h;const restored=validateScene(saved);commitScene(restored.active.length?restored:structuredClone(defaults));setFavorites(f.filter(id=>catalog.some(x=>x.id===id)));setCombos(c);tokensRef.current=p;setTokens(p);ready.current=true;
       void account.restore().catch(()=>{});void findUpdate().then(found=>{if(!mounted)return;setUpdate(found);if(found?.level==='required')open('update');}).catch(()=>{});
+      // First launch explains the gestures once.
+      void getLocal<boolean>(tutorialKey,false).then(seen=>{if(mounted&&!seen)setTutorial(true);}).catch(()=>{});
       const length=Number.isInteger(m)&&m>=5&&m<=240?m:30;setMinutes(length);if(length!==30)await engine.setTimer(length).catch(()=>{});
       const current=++sequence.current;await engine.switchTo(layersOf(sceneRef.current.active,mutedRef.current),'manual');if(current===sequence.current){await engine.resume();needsUnlock.current=false;}}).catch(()=>{ready.current=true;});
     // A browser may refuse sound until the first touch; that touch starts it. Coming back after the sleep timer ended starts a new night.
@@ -108,7 +113,7 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
     return()=>{mounted=false;unsubscribe();accountOff();dataOff();document.body.classList.remove('deep-sea');document.removeEventListener('pointerdown',unlock);document.removeEventListener('keydown',unlock);document.removeEventListener('visibilitychange',visible);};
   },[engine]);
   // Android's back key asks here first: an open sheet closes; otherwise the app goes to the background (see MainActivity).
-  useEffect(()=>{const back=()=>{if(!panel)return false;up();return true;};(window as any).__sleepBack=back;return()=>{if((window as any).__sleepBack===back)delete (window as any).__sleepBack;};},[panel]);
+  useEffect(()=>{const back=()=>{if(tutorial){closeTutorial();return true;}if(!panel)return false;up();return true;};(window as any).__sleepBack=back;return()=>{if((window as any).__sleepBack===back)delete (window as any).__sleepBack;};},[panel,tutorial]);
   useEffect(()=>{if(!ready.current)return;const timer=setTimeout(()=>{void setLocal(sceneKey,scene).catch(()=>{});},180);return()=>clearTimeout(timer);},[scene]);
   useEffect(()=>{if(!ready.current||!preferenceDirty.current)return;const timer=setTimeout(()=>{preferenceDirty.current=false;void run(()=>account.persist('preferences',tokens));},300);return()=>clearTimeout(timer);},[tokens]);
   useEffect(()=>{if(!toast)return;const timer=setTimeout(()=>setToast(''),Math.min(6000,1600+toast.length*110));return()=>clearTimeout(timer);},[toast]);
@@ -143,6 +148,7 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
         <Row label="登录与同步" note={accountState.user?.username??''} onClick={()=>open('account')}/>
         <Row label="夜聊" note="AI" onClick={()=>open('chat')}/>
         <Row label="使用反馈" onClick={()=>open('feedback')}/>
+        <Row label="操作说明" onClick={()=>{close();setTutorial(true);}}/>
         <Row label="内测说明" onClick={()=>open('notice')}/>
         {canUpdate&&<Row label="检查更新" note={update?'有新版本':''} onClick={()=>open('update')}/>}
         <p className="menu-version">版本 {import.meta.env.VITE_APP_VERSION}</p>
@@ -188,6 +194,7 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
         <p>想注销账号、删除数据，在“使用反馈”里告诉我们。</p>
       </div>}
     </Sheet>
+    <Tutorial open={tutorial} onClose={closeTutorial}/>
     {toast&&<div className={'toast'+(warning.test(toast)?' warn':'')} role="status"><Icon name={warning.test(toast)?'alert':'check'} size={18}/><span>{toast}</span></div>}
   </>;
 }

@@ -348,3 +348,55 @@ input[type=datetime-local].name-input{color-scheme:dark}
 .hold-ring{position:fixed;z-index:60;width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;border:1.5px solid var(--mint);pointer-events:none;opacity:.8;animation:hold-grow .55s linear forwards}
 @keyframes hold-grow{from{transform:scale(1)}to{transform:scale(3.2);opacity:.25}}
 .manipulating .bubble-position{transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .35s ease}
+
+/* 单指调音量：按住气泡出现音量环，上下滑调节 */
+.volume-ring{position:absolute;inset:-14px;width:calc(100% + 28px);height:calc(100% + 28px);transform:rotate(-90deg);pointer-events:none;opacity:0;transition:opacity .3s ease;overflow:visible}
+.volume-ring.on{opacity:1}
+.volume-ring circle{fill:none;stroke:rgba(167,229,211,.16);stroke-width:2.4}
+.volume-ring circle.fill{stroke:var(--mint);stroke-linecap:round;stroke-dasharray:100;transition:stroke-dashoffset .15s ease}
+
+/* 操作说明弹窗 */
+.tutorial-layer{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:20px}
+.tutorial-scrim{position:absolute;inset:0;background:rgba(2,6,9,.62);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);animation:tu-fade .3s ease}
+.tutorial-card{position:relative;width:min(380px,100%);border-radius:28px;background:var(--glass-strong);border:1px solid var(--hair);padding:16px 20px 20px;outline:0;animation:tu-rise .4s cubic-bezier(.22,1,.36,1)}
+.tutorial-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:15px;color:var(--soft)}
+.tutorial-top button{min-height:44px;padding:0 4px;font-size:16px;color:var(--soft)}
+.tutorial-art{position:relative;height:200px;border-radius:20px;background:rgba(3,8,11,.4);overflow:hidden}
+.tutorial-title{font:300 21px/1.4 var(--serif);margin:16px 0 6px}
+.tutorial-text{font-size:16px;line-height:1.7;color:var(--soft);min-height:82px}
+.tutorial-dots{display:flex;gap:6px;justify-content:center;margin:10px 0 16px}
+.tutorial-dots i{width:6px;height:6px;border-radius:3px;background:var(--hair-strong);transition:width .3s ease,background .3s ease}
+.tutorial-dots i.on{width:18px;background:var(--mint)}
+.tutorial-actions{display:flex;gap:10px}.tutorial-actions .btn{flex:1;font-size:16px}
+.tutorial-actions .btn:disabled{opacity:.35}
+.tu-orb{position:absolute;border-radius:50%;background:rgb(var(--rgb));border:2px dashed transparent}
+.tu-finger{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:rgba(233,246,242,.55);border:2px solid var(--foam)}
+.tu-hold{position:absolute;width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;border:1.5px solid var(--mint);animation:tu-ring 2.6s infinite}
+.tu-sheet{position:absolute;left:0;right:0;bottom:0;height:76px;border-radius:18px 18px 0 0;background:#14394a;padding:12px 16px;font-size:15px;color:var(--soft);line-height:1.7;animation:tu-sheet 2.6s infinite cubic-bezier(.22,1,.36,1)}
+.tu-ring{position:absolute;left:50%;top:50%;width:150px;height:150px;transform:translate(-50%,-50%) rotate(-90deg)}
+.tu-ring circle{fill:none;stroke:rgba(167,229,211,.16);stroke-width:4;animation:tu-arc-show 3.2s infinite}
+.tu-ring circle.fill{stroke:var(--mint);stroke-linecap:round;stroke-dasharray:415;animation:tu-arc 3.2s infinite}
+.tu-grow{transform:translate(-50%,-50%);animation:tu-grow 3.2s infinite cubic-bezier(.22,1,.36,1)}
+.tu-slide{animation:tu-slide 3.2s infinite cubic-bezier(.22,1,.36,1)}
+.tu-corner{position:absolute;bottom:0;width:70px;height:70px;animation:tu-show 2.8s infinite}
+.tu-corner svg{position:absolute;bottom:14px}
+.tu-corner.keep{left:0;border-top-right-radius:100%;background:rgba(242,213,138,.3);color:#f2d58a}.tu-corner.keep svg{left:14px}
+.tu-corner.drop{right:0;border-top-left-radius:100%;background:rgba(232,154,143,.3);color:#e89a8f}.tu-corner.drop svg{right:14px}
+.tu-drag{position:absolute;animation:tu-drag 2.8s infinite cubic-bezier(.22,1,.36,1)}
+.tu-shuffle{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);color:var(--soft)}
+.tu-tap{animation:tu-tap 2.4s infinite}.tu-show{animation:tu-show 2.6s infinite}
+.tu-dim{animation:tu-dim 2.4s infinite}.tu-mute{animation:tu-mute 2.6s infinite}.tu-swap{animation:tu-swap 2.6s infinite cubic-bezier(.22,1,.36,1)}
+@keyframes tu-fade{from{opacity:0}}
+@keyframes tu-rise{from{opacity:0;transform:translateY(24px) scale(.97)}}
+@keyframes tu-tap{0%,100%{transform:scale(1);opacity:0}20%{opacity:1}35%{transform:scale(.8)}50%{transform:scale(1)}80%{opacity:0}}
+@keyframes tu-ring{0%{transform:scale(1);opacity:0}15%{opacity:.9}70%{transform:scale(3.4);opacity:.3}100%{opacity:0}}
+@keyframes tu-dim{0%,30%{opacity:1}45%,80%{opacity:.35}95%,100%{opacity:1}}
+@keyframes tu-mute{0%,30%{background:rgb(var(--rgb));border-color:transparent}45%,80%{background:transparent;border-color:rgb(var(--rgb))}95%,100%{background:rgb(var(--rgb));border-color:transparent}}
+@keyframes tu-grow{0%,35%{transform:translate(-50%,-50%) scale(1)}70%,85%{transform:translate(-50%,-50%) scale(1.4)}100%{transform:translate(-50%,-50%) scale(1)}}
+@keyframes tu-slide{0%{opacity:0;transform:translateY(0)}8%,35%{opacity:1;transform:translateY(0)}70%,85%{opacity:1;transform:translateY(-46px)}100%{opacity:0;transform:translateY(0)}}
+@keyframes tu-arc-show{0%,20%{opacity:0}30%,85%{opacity:1}100%{opacity:0}}
+@keyframes tu-arc{0%,20%{opacity:0;stroke-dashoffset:300}30%,35%{opacity:1;stroke-dashoffset:300}70%,85%{opacity:1;stroke-dashoffset:120}100%{opacity:0;stroke-dashoffset:300}}
+@keyframes tu-drag{0%,10%{transform:translate(0,0) scale(1)}55%{transform:translate(-78px,58px) scale(1)}70%,85%{transform:translate(-90px,70px) scale(.5);opacity:.7}100%{transform:translate(0,0) scale(1);opacity:1}}
+@keyframes tu-show{0%,10%{opacity:0;transform:scale(.5)}25%,90%{opacity:1;transform:scale(1)}100%{opacity:0}}
+@keyframes tu-swap{0%,30%{opacity:1;transform:scale(1)}45%,55%{opacity:0;transform:scale(.6)}70%,100%{opacity:1;transform:scale(1)}}
+@keyframes tu-sheet{0%,45%{transform:translateY(100%)}60%,85%{transform:none}100%{transform:translateY(100%)}}
