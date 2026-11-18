@@ -1,0 +1,50 @@
+import React,{useEffect,useRef,useState} from 'react';
+import {api} from '../services/api';
+import {getLocal,setLocal} from '../storage/local';
+import type {AccountState} from '../services/account';
+import './chat.css';
+
+// Night-time chat. Replies come from the server's /v1/chat, which relays to the AI gateway; the gateway key never reaches the phone.
+// History stays on this phone only (per account) and is cut to the newest turns the server accepts.
+type Message={role:'user'|'assistant';content:string};
+const KEEP=20,MAX_CHARS=1000;
+const message=(error:unknown)=>error instanceof Error?error.message:'请重试';
+
+export function ChatPane({state,login}:{state:AccountState;login:()=>void}){
+  const key=state.user?'user/'+state.user.id+'/chat:v1':'';
+  const [messages,setMessages]=useState<Message[]>([]),[draft,setDraft]=useState(''),[busy,setBusy]=useState(false),[error,setError]=useState(''),[loaded,setLoaded]=useState(false);
+  const end=useRef<HTMLDivElement>(null);
+  useEffect(()=>{if(!key)return;let active=true;setLoaded(false);void getLocal<Message[]>(key,[]).then(value=>{if(active){setMessages(value);setLoaded(true);}});return()=>{active=false;};},[key]);
+  useEffect(()=>{end.current?.scrollIntoView({block:'end'});},[messages,busy]);
+  if(!state.user)return <div className="quiet-form">
+    <p className="quiet-text center">睡不着的时候，可以在这里说几句。登录后才能使用。</p>
+    <button className="btn mint full" onClick={login}>去登录</button>
+  </div>;
+  const save=(next:Message[])=>{const kept=next.slice(-KEEP);setMessages(kept);void setLocal(key,kept);};
+  const length=Array.from(draft.trim()).length;
+  const send=async(event:React.FormEvent)=>{
+    event.preventDefault();if(busy||!length||length>MAX_CHARS)return;
+    const next=[...messages,{role:'user' as const,content:draft.trim()}];save(next);setDraft('');setBusy(true);setError('');
+    try{const result=await api<{reply:string}>('/chat','POST',{messages:next.slice(-KEEP)},{},50000);save([...next,{role:'assistant',content:result.reply}]);}
+    catch(e){setError(message(e));}finally{setBusy(false);}
+  };
+  // A failed turn leaves the user's words in place; "retry" sends the same history again.
+  const retry=async()=>{setBusy(true);setError('');try{const result=await api<{reply:string}>('/chat','POST',{messages:messages.slice(-KEEP)},{},50000);save([...messages,{role:'assistant',content:result.reply}]);}catch(e){setError(message(e));}finally{setBusy(false);}};
+  const last=messages[messages.length-1];
+  return <div className="chat-pane">
+    <div className="chat-log" aria-live="polite">
+      {!messages.length&&loaded&&<p className="quiet-text center">想说什么都可以。聊完记得放下手机。</p>}
+      {messages.map((m,i)=><p key={i} className={'chat-msg '+m.role}>{m.content}</p>)}
+      {busy&&<p className="chat-msg assistant pending" role="status">……</p>}
+      {error&&<p className="quiet-error" role="status">{error}{last?.role==='user'&&<button className="chat-retry" onClick={()=>void retry()}>重试</button>}</p>}
+      <div ref={end}/>
+    </div>
+    <form className="chat-input" onSubmit={e=>void send(e)}>
+      <textarea className="field" aria-label="想说的话" placeholder="想说什么" rows={2} value={draft} disabled={!loaded} onChange={e=>setDraft(e.target.value)}
+        onKeyDown={e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.nativeEvent.isComposing){e.preventDefault();void send(e);}}}/>
+      <button className="btn mint sm" type="submit" disabled={busy||!loaded||!length||length>MAX_CHARS}>发送</button>
+    </form>
+    {length>MAX_CHARS&&<p className="quiet-error">最多 {MAX_CHARS} 字，现在 {length} 字</p>}
+    <p className="chat-foot">回复由 AI 生成，可能不准确，不能代替医生。{messages.length>0&&!busy&&<button className="chat-clear" onClick={()=>save([])}>清空</button>}</p>
+  </div>;
+}

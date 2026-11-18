@@ -9,8 +9,8 @@ export class RequestError extends Error{
   status:number;code:string;details:unknown;
   constructor(status:number,body:{code?:string;message?:string;details?:unknown}){super(body.message??'服务暂不可用');this.status=status;this.code=body.code??'REQUEST_FAILED';this.details=body.details;}
 }
-export async function api<T>(path:string,method='GET',body?:unknown,extra:Record<string,string>={}):Promise<T>{
+export async function api<T>(path:string,method='GET',body?:unknown,extra:Record<string,string>={},timeoutMs=12000):Promise<T>{
   const token=bearer?await (sessionToken??=getLocal('session-token','')):'';
-  const response=await fetch(base+'/v1'+path,{method,credentials:bearer?'omit':'include',headers:{...(body!==undefined?{'Content-Type':'application/json'}:{}),...(bearer?{'X-Session-Transport':'bearer'}:{}),...(token?{Authorization:'Bearer '+token}:{}),...(csrfToken&&!token?{'X-CSRF-Token':csrfToken}:{}),...extra},...(body!==undefined?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(12000)});
+  const response=await fetch(base+'/v1'+path,{method,credentials:bearer?'omit':'include',headers:{...(body!==undefined?{'Content-Type':'application/json'}:{}),...(bearer?{'X-Session-Transport':'bearer'}:{}),...(token?{Authorization:'Bearer '+token}:{}),...(csrfToken&&!token?{'X-CSRF-Token':csrfToken}:{}),...extra},...(body!==undefined?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(timeoutMs)});
   const result=await response.json().catch(()=>({message:'服务暂不可用'}));if(!response.ok)throw new RequestError(response.status,result);return result as T;
 }
