@@ -1,6 +1,6 @@
 """Bundle the user's approved test content without changing delivery QA history."""
 from pathlib import Path
-import csv,hashlib,json,os,shutil
+import csv,hashlib,json,os,shutil,subprocess
 # CONTENT_WORK points at a checkout holding the real audio when this one only has Git LFS pointers.
 ROOT=Path(__file__).resolve().parents[1];WORK=Path(os.environ.get('CONTENT_WORK') or ROOT/'content-work').resolve();OUT=ROOT/'apps/client/public/content-test'
 APPROVAL={'status':'user_approved_for_app_test','date':'2026-10-28','quote':'所有的新内容都直接通过审核,加入app测试','humanListeningClaimed':False,'humanFactReviewClaimed':False}
@@ -9,28 +9,42 @@ def source_path(path):
     value=(WORK/path).resolve()
     if not value.is_relative_to(WORK.resolve()):raise ValueError('Invalid delivery path')
     return value
-def copy_asset(item,id):
+# Loops ship inside the app, so they are re-encoded to 96 kbps MP3: the APK drops from 151 MB to about 84 MB, and the user
+# chose this rate after listening on 2026-11-19. LAME keeps the gapless header, so looping stays seamless. Spoken content is copied as delivered.
+LOOP_BITRATE='96k'
+previous={a['id']:a for a in load(OUT/'catalog.json')['assets']} if (OUT/'catalog.json').is_file() else {}
+def encode_loop(original,id,sha):
+    destination=OUT/'audio'/(id+'.mp3');old=previous.get(id)
+    # Re-use the earlier encode only when it was made from this exact delivery file; ffmpeg versions may not encode byte-identically.
+    if not(destination.exists() and old and old.get('sourceSha256')==sha and old.get('sha256')==hashlib.sha256(destination.read_bytes()).hexdigest()):
+        destination.parent.mkdir(parents=True,exist_ok=True)
+        subprocess.run(['ffmpeg','-v','error','-y','-i',str(original),'-map','0:a','-map_metadata','-1','-c:a','libmp3lame','-b:a',LOOP_BITRATE,'-ar','44100',str(destination)],check=True)
+    out=destination.read_bytes()
+    return '/content-test/audio/'+destination.name,hashlib.sha256(out).hexdigest(),len(out),sha
+def loop_source(text):return text.replace('MP3 192kbps encoding','MP3 96kbps encoding') if '192kbps' in text else text.rstrip()+' App copy: MP3 96 kbps.'
+def copy_asset(item,id,loop=False):
     original=source_path(item['path']);raw=original.read_bytes();sha=hashlib.sha256(raw).hexdigest()
     if sha!=item['sha256']:raise ValueError('Changed delivery asset: '+id)
+    if loop:return encode_loop(original,id,sha)
     destination=OUT/'audio'/(id+original.suffix)
     if destination.exists() and hashlib.sha256(destination.read_bytes()).hexdigest()!=sha:raise ValueError('Refusing to overwrite a different imported asset: '+id)
     destination.parent.mkdir(parents=True,exist_ok=True)
     if not destination.exists():shutil.copy2(original,destination)
-    return '/content-test/audio/'+destination.name,sha,len(raw)
+    return '/content-test/audio/'+destination.name,sha,len(raw),None
 items=load(WORK/'candidates.json')['items'];recipes=load(WORK/'recipes.json')['items'];scripts=load(WORK/'scripts/index.json')
 colors={'rain':'#6f9699','ocean':'#7098aa','stream':'#7ba8a5','forest':'#82a195','wind':'#849fa9','fire':'#c4a286','white':'#b4bbc1','pink':'#b19ea5','brown':'#ad9f89'}
 symbols={'rain':'rain','ocean':'waves','stream':'waves','forest':'forest','wind':'forest','fire':'fire','white':'noise','pink':'noise','brown':'noise','tapping':'noise','pages':'pages','brushing':'pages','writing':'pages'}
 assets=[]
 for c in items:
-    url,sha,size=copy_asset(c['distribution'],c['content_id'])
-    assets.append({'id':c['content_id'],'title':c['title'],'subtitle':c['intro'],'kind':c['kind'],'category':c['category'],'tags':list(dict.fromkeys(c.get('keywords',[])+[c['category_zh']])),'assetUrl':url,'durationMs':round(c['distribution']['duration_seconds']*1000),'loop':True,'color':colors.get(c['category'],'#bbaf93'),'symbol':symbols[c['category']],'source':c['attribution'],'licenseName':'CC0 1.0' if c['source_id'].startswith('bsb-') else '本地制作 · 见制作记录','sourceUrl':None,'licenseUrl':'https://creativecommons.org/publicdomain/zero/1.0/' if c['source_id'].startswith('bsb-') else None,'sha256':sha,'bytes':size,'approval':APPROVAL,'qualityNotes':c.get('missing_reason','')})
+    url,sha,size,source_sha=copy_asset(c['distribution'],c['content_id'],loop=True)
+    assets.append({'id':c['content_id'],'title':c['title'],'subtitle':c['intro'],'kind':c['kind'],'category':c['category'],'tags':list(dict.fromkeys(c.get('keywords',[])+[c['category_zh']])),'assetUrl':url,'durationMs':round(c['distribution']['duration_seconds']*1000),'loop':True,'color':colors.get(c['category'],'#bbaf93'),'symbol':symbols[c['category']],'source':loop_source(c['attribution']),'licenseName':'CC0 1.0' if c['source_id'].startswith('bsb-') else '本地制作 · 见制作记录','sourceUrl':None,'licenseUrl':'https://creativecommons.org/publicdomain/zero/1.0/' if c['source_id'].startswith('bsb-') else None,'sha256':sha,'sourceSha256':source_sha,'bytes':size,'approval':APPROVAL,'qualityNotes':c.get('missing_reason','')})
 with (WORK/'sources.csv').open(encoding='utf-8-sig',newline='') as f:source_rows=list(csv.DictReader(f))
 with (WORK/'rights.csv').open(encoding='utf-8-sig',newline='') as f:right_rows=list(csv.DictReader(f))
 for c in assets:
     rights=next((r for r in right_rows if r['content_id']==c['id']),None)
     if rights:c['sourceUrl']=rights.get('per_file_url') or None;c['licenseUrl']=rights.get('license_url') or c['licenseUrl'];c['licenseName']=rights.get('license_name') or c['licenseName']
 for path in sorted((WORK/'supplements').glob('*/catalog.json')):
-    c=load(path);url,sha,size=copy_asset(c['distribution'],c['content_id'])
+    c=load(path);url,sha,size,_=copy_asset(c['distribution'],c['content_id'])
     assets.append({'id':c['content_id'],'title':'Rob Marsden 访谈','subtitle':c['intro'],'kind':'interview','category':c['category'],'tags':['访谈','英语','艺术'],'assetUrl':url,'durationMs':round(c['distribution']['duration_seconds']*1000),'loop':False,'color':'#b1a3bb','symbol':'user','source':c['attribution'],'sourceUrl':c['source_url'],'licenseName':c['license'],'licenseUrl':c['license_url'],'sha256':sha,'bytes':size,'approval':APPROVAL,'qualityNotes':'用户批准用于App测试；历史试听记录仍为未进行。','manualOnly':True})
 # Editorial tier A sounds from the expanded library, admitted by the user on 2026-10-30 without per-item listening.
 TIER_A_APPROVAL={'status':'user_approved_for_app','date':'2026-10-30','quote':'先把a类都纳入app直接使用','basis':'editorial_tier_A','humanListeningClaimed':False,'humanFactReviewClaimed':False}
@@ -42,9 +56,9 @@ present={c['id'] for c in assets}
 for c in library:
     er=(screening.get(c['content_id']) or {}).get('editorial_review') or {}
     if c['primary_group']!='sound' or not er.get('tier','').startswith('A') or c['content_id'] in present:continue
-    url,sha,size=copy_asset(c['distribution'],c['content_id']);category=APP_CATEGORY.get(c['category'],c['category'])
+    url,sha,size,source_sha=copy_asset(c['distribution'],c['content_id'],loop=True);category=APP_CATEGORY.get(c['category'],c['category'])
     kind='noise' if c['category'] in HUM else 'asmr' if c['subgroup']=='asmr' else 'nature'
-    assets.append({'id':c['content_id'],'title':c['title'],'subtitle':TIER_A_SUBTITLES[c['content_id']],'kind':kind,'category':category,'tags':list(dict.fromkeys([c['category'],*c.get('keywords',[])])),'assetUrl':url,'durationMs':round(c['distribution']['duration_seconds']*1000),'loop':True,'color':colors.get(category,'#9aa3ad' if kind=='noise' else '#bbaf93'),'symbol':symbols.get(category,'noise' if kind!='nature' else 'forest'),'source':c['source']['attribution'],'sourceUrl':c['source'].get('url'),'licenseName':c['source'].get('license'),'licenseUrl':'https://creativecommons.org/publicdomain/zero/1.0/' if 'CC0' in (c['source'].get('license') or '') else None,'sha256':sha,'bytes':size,'approval':TIER_A_APPROVAL,'qualityNotes':'编辑分级A；尚无人逐条试听。试听要点：'+er.get('note',''),**({'manualOnly':True} if c['content_id']=='asmr-clock-01' else {})})
+    assets.append({'id':c['content_id'],'title':c['title'],'subtitle':TIER_A_SUBTITLES[c['content_id']],'kind':kind,'category':category,'tags':list(dict.fromkeys([c['category'],*c.get('keywords',[])])),'assetUrl':url,'durationMs':round(c['distribution']['duration_seconds']*1000),'loop':True,'color':colors.get(category,'#9aa3ad' if kind=='noise' else '#bbaf93'),'symbol':symbols.get(category,'noise' if kind!='nature' else 'forest'),'source':loop_source(c['source']['attribution']),'sourceUrl':c['source'].get('url'),'licenseName':c['source'].get('license'),'licenseUrl':'https://creativecommons.org/publicdomain/zero/1.0/' if 'CC0' in (c['source'].get('license') or '') else None,'sha256':sha,'sourceSha256':source_sha,'bytes':size,'approval':TIER_A_APPROVAL,'qualityNotes':'编辑分级A；尚无人逐条试听。试听要点：'+er.get('note',''),**({'manualOnly':True} if c['content_id']=='asmr-clock-01' else {})})
 # Finished narrations. A script changed after its audio was made stays out until it is narrated again.
 SPOKEN_APPROVAL={'status':'user_approved_for_app','date':'2026-11-01','quote':'先用现有的素材发布一版','basis':'finished_narration','humanListeningClaimed':False,'humanFactReviewClaimed':False}
 SPOKEN_KIND={'lecture':'knowledge','story':'fiction','journey':'fiction','poetry':'fiction','shuffle':'fiction','bulletin':'fiction','dialogue':'interview'}
@@ -63,7 +77,7 @@ for job in load(WORK/'lectures/配音分配.json')['items']:
     if not path.is_file():continue
     m=load(path);c=spoken_index[id]
     if m['segments_missing'] or m['script_sha256']!=hashlib.sha256(script.read_bytes()).hexdigest():print('Skipped, not current: '+id);continue
-    url,sha,size=copy_asset(m['distribution'],id);kind=SPOKEN_KIND[c['kind']]
+    url,sha,size,_=copy_asset(m['distribution'],id);kind=SPOKEN_KIND[c['kind']]
     # Stimulation 3 (怪谈) and anything the script notes mark as explicit-only are played when chosen by hand, never recommended.
     stimulation=c.get('stimulation') or 1;manual=stimulation>=3 or c.get('recommendation_policy')=='explicit_selection_only' or c.get('default_recommendation') is False
     assets.append({'id':id,'title':c['title'],'subtitle':c.get('intro') or c.get('hook_first_sentence') or '','kind':kind,'category':spoken_topic(c,kind,stimulation),'subject':c.get('field') or c.get('category') or c['kind'],'stimulation':stimulation,'tags':c.get('tags',[]),'assetUrl':url,'durationMs':round(m['duration_seconds']*1000),'loop':False,'color':SPOKEN_COLOR[kind],'symbol':'user' if kind=='interview' else 'pages','source':'AI 撰写，AI 合成语音（'+label+'，Qwen3-TTS）','sourceUrl':next(iter(c.get('source_urls') or []),None),'licenseName':'AI 生成内容','licenseUrl':None,'sha256':sha,'bytes':size,'approval':SPOKEN_APPROVAL,'qualityNotes':'未经人工试听；稿件状态 '+c['status']+'；工具标记 '+str(len(m['flagged_segments']))+' 段。',**({'manualOnly':True} if manual else {})})
