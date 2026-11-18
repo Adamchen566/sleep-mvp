@@ -9,6 +9,7 @@ import {BubbleStage} from './components/BubbleStage';
 import {Sheet} from './components/Sheet';
 import {AccountPane,FeedbackPane,AdminPane} from './components/AccountTools';
 import {UpdatePane} from './components/UpdatePane';
+import {ChatPane} from './components/ChatPane';
 import {Icon,Sparks} from './components/Visuals';
 import {MAX_LAYERS} from '@sleep/playback';
 import {recommend as pick,moods,type Heard,type Mood} from './services/recommendations';
@@ -18,8 +19,8 @@ import {canUpdate,findUpdate,type FoundUpdate} from './services/update';
 // Minimal by design: the main screen is a greeting, a title and the bubbles of what is playing. Everything else sits behind a quiet menu.
 // Opening the app plays the last mix; nothing on screen asks for attention.
 const account=new AccountController(),sceneKey='bubble-scene:v12',heardKey='heard:v1',timerKey='timer-minutes:v1';
-type Panel='menu'|'library'|'detail'|'timer'|'taste'|'saved'|'account'|'feedback'|'admin'|'notice'|'update'|null;
-const titles:Record<Exclude<Panel,null>,string>={menu:'菜单',library:'声音库',detail:'',timer:'睡眠定时',taste:'声音偏好',saved:'收藏与组合',account:'登录与同步',feedback:'使用反馈',admin:'处理反馈',notice:'内测说明',update:'软件更新'};
+type Panel='menu'|'library'|'detail'|'timer'|'taste'|'saved'|'account'|'feedback'|'admin'|'notice'|'update'|'chat'|null;
+const titles:Record<Exclude<Panel,null>,string>={menu:'菜单',library:'声音库',detail:'',timer:'睡眠定时',taste:'声音偏好',saved:'收藏与组合',account:'登录与同步',feedback:'使用反馈',admin:'处理反馈',notice:'内测说明',update:'软件更新',chat:'夜聊'};
 const kindName:Record<string,string>={nature:'自然',noise:'噪音',asmr:'ASMR',knowledge:'知识',fiction:'故事',interview:'访谈'};
 const filters:[string,string][]=[['nature','自然'],['noise','噪音'],['asmr','ASMR'],['fiction','故事'],['knowledge','知识'],['mixes','组合']];
 const layersOf=(active:BubbleItem[])=>active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop}));
@@ -116,6 +117,7 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
         <Row label="睡眠定时" note={timed?clock(audio.remainingMs):minutesText(minutes)} onClick={()=>{setDraftMinutes(minutes);open('timer');}}/>
         <Row label="声音偏好" note={mood?moods.find(([key])=>key===mood)?.[1]:undefined} onClick={()=>open('taste')}/>
         <Row label="收藏与组合" onClick={()=>open('saved')}/>
+        <Row label="夜聊" note="AI" onClick={()=>open('chat')}/>
         <Row label="登录与同步" note={accountState.user?.username??''} onClick={()=>open('account')}/>
         <Row label="使用反馈" onClick={()=>open('feedback')}/>
         <Row label="内测说明" onClick={()=>open('notice')}/>
@@ -157,6 +159,7 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
       </div>}
       {panel==='account'&&<AccountPane account={account} state={accountState} admin={()=>open('admin')}/>}
       {panel==='feedback'&&<FeedbackPane state={accountState}/>}
+      {panel==='chat'&&<ChatPane state={accountState} login={()=>open('account')}/>}
       {panel==='admin'&&accountState.user?.role==='admin'&&<AdminPane/>}
       {panel==='update'&&<UpdatePane found={update} onFound={setUpdate}/>}
       {panel==='notice'&&<div className="quiet-form notice">

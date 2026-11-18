@@ -13,9 +13,10 @@ import {ApiError,record} from './errors.ts';
 import {recommendationService,type RecommendationOptions,type RecommendationContent} from './recommendations.ts';
 import {aiKeyService} from './aikeys.ts';
 import {ratingService} from './ratings.ts';
+import {chatService,type ChatOptions} from './chat.ts';
 
 const project=fileURLToPath(new URL('../../../',import.meta.url));
-export type AppOptions={databasePath?:string;audioRoot?:string;now?:()=>number;origins?:string[];production?:boolean;recommendation?:RecommendationOptions;aiKeySecret?:string;trustProxy?:string|false;releaseRoot?:string;audioPublishRoot?:string};
+export type AppOptions={databasePath?:string;audioRoot?:string;now?:()=>number;origins?:string[];production?:boolean;recommendation?:RecommendationOptions;aiKeySecret?:string;trustProxy?:string|false;releaseRoot?:string;audioPublishRoot?:string;chat?:ChatOptions};
 const constantEqual=(a:string,b:string)=>{const x=Buffer.from(a),y=Buffer.from(b);return x.length===y.length&&timingSafeEqual(x,y);};
 const cookieToken=(header:string|undefined)=>header?.split(';').map(x=>x.trim()).find(x=>x.startsWith('sleep_session='))?.slice('sleep_session='.length);
 export function createApplication(options:AppOptions={}){
@@ -32,7 +33,7 @@ export function createApplication(options:AppOptions={}){
   const imported=existsSync(importedPath)?JSON.parse(readFileSync(importedPath,'utf8')) as {assets:(RecommendationContent&{durationMs:number;sha256:string;source:string})[];recipes:unknown[];drafts:unknown[]}: {assets:[],recipes:[],drafts:[]};
   const sync=syncService(db,new Set([...fixture.assets,...imported.assets].map(asset=>asset.id)));
   const ratings=ratingService(db,now,new Set([...fixture.assets,...imported.assets].map(asset=>asset.id)));
-  const recommendation=recommendationService(db,now,imported.assets,options.recommendation);
+  const recommendation=recommendationService(db,now,imported.assets,options.recommendation),chat=chatService(options.chat);
   const audioRoot=options.audioRoot??resolve(project,process.env.AUDIO_ROOT??'data/audio');
   // Behind a reverse proxy on the same machine every request arrives from 127.0.0.1; TRUST_PROXY=loopback reads the forwarded client address instead.
   // Only set it when that proxy overwrites X-Forwarded-For itself (Caddy does; a raw TCP tunnel does not).
@@ -66,10 +67,12 @@ export function createApplication(options:AppOptions={}){
     reply.status(status&&status<500?status:500).send({code:status&&status<500?'INVALID_INPUT':'INTERNAL_ERROR',message:status&&status<500?'输入格式不正确':'服务暂不可用',requestId:request.id,retryable:!status||status>=500});
   });
   app.options('/v1/*',(request,reply)=>{if(!request.headers.origin||!origins.has(request.headers.origin))throw new ApiError(403,'ORIGIN_REJECTED','请求来源无效');reply.code(204).header('Access-Control-Allow-Methods','GET,POST,PUT,OPTIONS').header('Access-Control-Allow-Headers','Content-Type,Authorization,X-CSRF-Token,X-Session-Transport,X-Feedback-Receipt').header('Access-Control-Max-Age','600').send();});
-  app.get('/v1/health',()=>({ok:true,storage:'sqlite',generationAvailable:false,voicesReady:false,recommendation:{...recommendation.status(),userKeys:aiKeys.enabledCount()},mode:process.env.SERVER_MODE==='formal'?'formal':'beta'}));
+  app.get('/v1/health',()=>({ok:true,storage:'sqlite',generationAvailable:false,voicesReady:false,recommendation:{...recommendation.status(),userKeys:aiKeys.enabledCount()},chat:chat.status(),mode:process.env.SERVER_MODE==='formal'?'formal':'beta'}));
   app.post('/v1/recommendations',async request=>{const user=contexts.get(request)?.user;rate(`recommend:${user?.id??request.ip}`,8,60000);const owner=digest('recommend:'+(user?.id??request.ip));
     // Signed-in users use the key the administrator assigned to them, else the optional server key; anonymous callers get rules only.
     return recommendation.recommend(owner,record(request.body),user?aiKeys.access(user.id):{credential:null,reason:'login_required'});});
+  // Signed-in users only, so every reply has an owner; the gateway also enforces its own per-user quotas.
+  app.post('/v1/chat',async request=>{const user=requireSession(request).user;rate(`chat:${user.id}`,10,60000);rate(`chat-day:${user.id}`,100,86400000);return chat.reply(digest('chat:'+user.id),record(request.body).messages);});
   app.get('/v1/catalog',()=>({mode:'app-test',items:[...fixture.assets.map(asset=>({id:asset.id,durationMs:asset.durationMs,sha256:asset.sha256,source:'self-authored-procedural-fixture',technicalFixture:true,available:true})),...imported.assets.map(asset=>({...asset,technicalFixture:false,available:true}))],recipes:imported.recipes,drafts:imported.drafts}));
   app.get('/v1/voices',()=>({items:[],configured:false}));
   for(const action of ['register','login'] as const)app.post(`/v1/auth/${action}`,async(request,reply)=>{
