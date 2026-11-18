@@ -10,9 +10,12 @@ def source_path(path):
     value=(WORK/path).resolve()
     if not value.is_relative_to(WORK.resolve()):raise ValueError('Invalid delivery path')
     return value
-# Loops ship inside the app, so they are re-encoded to 96 kbps MP3: the APK drops from 151 MB to about 84 MB, and the user
-# chose this rate after listening on 2026-11-19. LAME keeps the gapless header, so looping stays seamless.
+# Only a few loops ship inside the app (user, 2026-11-19: "选定几个固定的声音打包进app,其他的白噪音保留192k原格式进服务器"):
+# the default mix plus one of each everyday sound, so a fresh install still plays offline. They are re-encoded to 96 kbps MP3, the
+# rate the user chose after listening; LAME keeps the gapless header, so looping stays seamless. Every other loop keeps its original
+# 192 kbps file and is downloaded from the server the first time it is played, like spoken content.
 LOOP_BITRATE='96k'
+PACKAGED_LOOPS={'nature-rain-01','nature-fire-01','asmr-pages-01','nature-ocean-01','nature-stream-01','nature-forest-01','noise-white-01','noise-pink-01','noise-brown-01'}
 # Spoken content is delivered at -27 LUFS, which the user found far too quiet on a phone (2026-11-19). The app copy is brought to
 # podcast loudness instead, and the player gives it SPOKEN_GAIN rather than the loop headroom (packages/playback).
 SPOKEN_LOUDNESS='I=-16:TP=-1.5:LRA=11'
@@ -26,6 +29,9 @@ def encoded(destination,sha):
     return '/content-test/audio/'+destination.name,hashlib.sha256(out).hexdigest(),len(out),sha
 def encode_loop(original,id,sha):
     destination=OUT/'audio'/(id+'.mp3')
+    if id not in PACKAGED_LOOPS:
+        if not destination.exists() or hashlib.sha256(destination.read_bytes()).hexdigest()!=sha:destination.write_bytes(original.read_bytes())
+        return encoded(destination,sha)
     if not reusable(destination,id,sha):
         destination.parent.mkdir(parents=True,exist_ok=True)
         subprocess.run(['ffmpeg','-v','error','-y','-i',str(original),'-map','0:a','-map_metadata','-1','-c:a','libmp3lame','-b:a',LOOP_BITRATE,'-ar','44100',str(destination)],check=True)
@@ -42,7 +48,9 @@ def encode_spoken(original,id,sha):
         subprocess.run(['ffmpeg','-v','error','-y','-i',str(original),'-map','0:a','-map_metadata','-1','-af',second+',aresample=48000','-c:a','libmp3lame','-b:a','192k' if stereo else '128k',str(partial)],check=True)
         partial.replace(destination)
     return encoded(destination,sha)
-def loop_source(text):return text.replace('MP3 192kbps encoding','MP3 96kbps encoding') if '192kbps' in text else text.rstrip()+' App copy: MP3 96 kbps.'
+def loop_source(text,id):
+    if id not in PACKAGED_LOOPS:return text
+    return text.replace('MP3 192kbps encoding','MP3 96kbps encoding') if '192kbps' in text else text.rstrip()+' App copy: MP3 96 kbps.'
 encodes=ThreadPoolExecutor(max_workers=4)
 def copy_asset(item,id,loop=False):
     """Loops are encoded now. Spoken items return futures in place of the sha and size, filled in before the catalog is written."""
@@ -57,7 +65,7 @@ symbols={'rain':'rain','ocean':'waves','stream':'waves','forest':'forest','wind'
 assets=[]
 for c in items:
     url,sha,size,source_sha=copy_asset(c['distribution'],c['content_id'],loop=True)
-    assets.append({'id':c['content_id'],'title':c['title'],'subtitle':c['intro'],'kind':c['kind'],'category':c['category'],'tags':list(dict.fromkeys(c.get('keywords',[])+[c['category_zh']])),'assetUrl':url,'durationMs':round(c['distribution']['duration_seconds']*1000),'loop':True,'color':colors.get(c['category'],'#bbaf93'),'symbol':symbols[c['category']],'source':loop_source(c['attribution']),'licenseName':'CC0 1.0' if c['source_id'].startswith('bsb-') else '本地制作 · 见制作记录','sourceUrl':None,'licenseUrl':'https://creativecommons.org/publicdomain/zero/1.0/' if c['source_id'].startswith('bsb-') else None,'sha256':sha,'sourceSha256':source_sha,'bytes':size,'approval':APPROVAL,'qualityNotes':c.get('missing_reason','')})
+    assets.append({'id':c['content_id'],'title':c['title'],'subtitle':c['intro'],'kind':c['kind'],'category':c['category'],'tags':list(dict.fromkeys(c.get('keywords',[])+[c['category_zh']])),'assetUrl':url,'durationMs':round(c['distribution']['duration_seconds']*1000),'loop':True,'packaged':c['content_id'] in PACKAGED_LOOPS,'color':colors.get(c['category'],'#bbaf93'),'symbol':symbols[c['category']],'source':loop_source(c['attribution'],c['content_id']),'licenseName':'CC0 1.0' if c['source_id'].startswith('bsb-') else '本地制作 · 见制作记录','sourceUrl':None,'licenseUrl':'https://creativecommons.org/publicdomain/zero/1.0/' if c['source_id'].startswith('bsb-') else None,'sha256':sha,'sourceSha256':source_sha,'bytes':size,'approval':APPROVAL,'qualityNotes':c.get('missing_reason','')})
 with (WORK/'sources.csv').open(encoding='utf-8-sig',newline='') as f:source_rows=list(csv.DictReader(f))
 with (WORK/'rights.csv').open(encoding='utf-8-sig',newline='') as f:right_rows=list(csv.DictReader(f))
 for c in assets:
@@ -78,7 +86,7 @@ for c in library:
     if c['primary_group']!='sound' or not er.get('tier','').startswith('A') or c['content_id'] in present:continue
     url,sha,size,source_sha=copy_asset(c['distribution'],c['content_id'],loop=True);category=APP_CATEGORY.get(c['category'],c['category'])
     kind='noise' if c['category'] in HUM else 'asmr' if c['subgroup']=='asmr' else 'nature'
-    assets.append({'id':c['content_id'],'title':c['title'],'subtitle':TIER_A_SUBTITLES[c['content_id']],'kind':kind,'category':category,'tags':list(dict.fromkeys([c['category'],*c.get('keywords',[])])),'assetUrl':url,'durationMs':round(c['distribution']['duration_seconds']*1000),'loop':True,'color':colors.get(category,'#9aa3ad' if kind=='noise' else '#bbaf93'),'symbol':symbols.get(category,'noise' if kind!='nature' else 'forest'),'source':loop_source(c['source']['attribution']),'sourceUrl':c['source'].get('url'),'licenseName':c['source'].get('license'),'licenseUrl':'https://creativecommons.org/publicdomain/zero/1.0/' if 'CC0' in (c['source'].get('license') or '') else None,'sha256':sha,'sourceSha256':source_sha,'bytes':size,'approval':TIER_A_APPROVAL,'qualityNotes':'编辑分级A；尚无人逐条试听。试听要点：'+er.get('note',''),**({'manualOnly':True} if c['content_id']=='asmr-clock-01' else {})})
+    assets.append({'id':c['content_id'],'title':c['title'],'subtitle':TIER_A_SUBTITLES[c['content_id']],'kind':kind,'category':category,'tags':list(dict.fromkeys([c['category'],*c.get('keywords',[])])),'assetUrl':url,'durationMs':round(c['distribution']['duration_seconds']*1000),'loop':True,'packaged':c['content_id'] in PACKAGED_LOOPS,'color':colors.get(category,'#9aa3ad' if kind=='noise' else '#bbaf93'),'symbol':symbols.get(category,'noise' if kind!='nature' else 'forest'),'source':loop_source(c['source']['attribution'],c['content_id']),'sourceUrl':c['source'].get('url'),'licenseName':c['source'].get('license'),'licenseUrl':'https://creativecommons.org/publicdomain/zero/1.0/' if 'CC0' in (c['source'].get('license') or '') else None,'sha256':sha,'sourceSha256':source_sha,'bytes':size,'approval':TIER_A_APPROVAL,'qualityNotes':'编辑分级A；尚无人逐条试听。试听要点：'+er.get('note',''),**({'manualOnly':True} if c['content_id']=='asmr-clock-01' else {})})
 # Finished narrations. A script changed after its audio was made stays out until it is narrated again.
 SPOKEN_APPROVAL={'status':'user_approved_for_app','date':'2026-11-01','quote':'先用现有的素材发布一版','basis':'finished_narration','humanListeningClaimed':False,'humanFactReviewClaimed':False}
 SPOKEN_KIND={'lecture':'knowledge','story':'fiction','journey':'fiction','poetry':'fiction','shuffle':'fiction','bulletin':'fiction','dialogue':'interview'}

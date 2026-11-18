@@ -12,9 +12,13 @@ const withDir=async(run:(dir:string)=>Promise<void>|void)=>{const dir=mkdtempSyn
 const run=(script:string,args:string[],env:Record<string,string>)=>spawnSync(process.execPath,[script,...args],{encoding:'utf8',env:{...process.env,ENV_FILE:join(tmpdir(),'no-such-env-file'),...env}});
 
 describe('packaged sounds and published recordings',()=>{
-  it('packages every looping sound and publishes every spoken recording under its SHA-256',()=>{
+  it('packages only the chosen loops and publishes every other sound under its SHA-256',()=>{
     const index=new Map(audioIndex().map(item=>[item.assetUrl,item]));
-    for(const content of catalog){const item=index.get(content.assetUrl);expect(item?.file,content.id).toMatch(/^[0-9a-f]{64}\.(wav|mp3)$/);expect(item?.packaged,content.id).toBe(content.loop);}
+    for(const content of catalog){const item=index.get(content.assetUrl);expect(item?.file,content.id).toMatch(/^[0-9a-f]{64}\.(wav|mp3)$/);expect(item?.packaged,content.id).toBe(content.packaged??content.loop);if(item?.packaged)expect(content.loop,content.id).toBe(true);}
+    // A fresh install must still play the default mix offline, and the rest of the loops come from the server.
+    const packaged=catalog.filter(content=>content.packaged).map(content=>content.id);
+    expect(packaged).toEqual(expect.arrayContaining(['nature-rain-01','nature-fire-01','asmr-pages-01']));
+    expect(packaged.length).toBeLessThan(15);expect(catalog.filter(content=>content.loop&&content.packaged===false).length).toBeGreaterThan(30);
     expect(catalog.filter(content=>content.loop).every(content=>['nature','noise','asmr'].includes(content.kind))).toBe(true);
     expect(catalog.filter(content=>!content.loop).every(content=>['knowledge','fiction','interview'].includes(content.kind))).toBe(true);
   });
