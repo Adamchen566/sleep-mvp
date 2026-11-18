@@ -320,3 +320,31 @@ input[type=datetime-local].name-input{color-scheme:dark}
 .sheet-head h2{font-size:20px}
 .sheet-head.has-back{justify-content:flex-start;gap:4px;padding-left:10px}
 .sheet-back{border-color:transparent!important;color:var(--soft)}
+
+/* 手势（2026-11-19）：单击背景播放/暂停，长按背景出菜单；轻点气泡静音；拖动时左下角收藏、右下角移出。全部用缓出曲线，不硬切。 */
+.app-shell.quiet{touch-action:none}
+.is-paused .bubble{opacity:.35;transition:opacity .5s ease}
+.bubble{transition:opacity .5s ease}
+.bubble-position.is-muted .bubble{background:transparent;box-shadow:none;border:2px dashed rgb(var(--rgb)/.8);color:rgb(var(--rgb))}
+.bubble-position .bubble{transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .4s ease,background .3s ease}
+.bubble-position{transition:width .3s cubic-bezier(.2,.8,.2,1),height .3s cubic-bezier(.2,.8,.2,1),transform .35s cubic-bezier(.22,1,.36,1),opacity .35s ease}
+.bubble-position.is-sinking{transform:translate(-50%,-50%) scale(.62);opacity:.75}
+.bubble-position.is-leaving{transition:opacity .26s ease,transform .26s cubic-bezier(.22,1,.36,1);opacity:0;transform:translate(-50%,-50%) scale(.2)}
+.corner{position:fixed;bottom:0;z-index:50;width:132px;height:132px;pointer-events:none;opacity:0;transform:scale(.4);
+  transition:opacity .35s cubic-bezier(.22,1,.36,1),transform .45s cubic-bezier(.22,1,.36,1),width .35s cubic-bezier(.22,1,.36,1),height .35s cubic-bezier(.22,1,.36,1),background .3s ease}
+.corner svg{position:absolute;bottom:calc(30px + env(safe-area-inset-bottom));transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.corner.keep{left:0;border-top-right-radius:100%;background:rgba(242,213,138,.2);color:#f2d58a;transform-origin:0 100%}
+.corner.keep svg{left:30px}
+.corner.drop{right:0;border-top-left-radius:100%;background:rgba(232,154,143,.2);color:#e89a8f;transform-origin:100% 100%}
+.corner.drop svg{right:30px}
+.corner.show{opacity:1;transform:scale(1)}
+.corner.hot{width:164px;height:164px}
+.corner.keep.hot{background:rgba(242,213,138,.4)}
+.corner.drop.hot{background:rgba(232,154,143,.4)}
+.corner.hot svg{transform:scale(1.25)}
+.quiet-shuffle{align-self:center;width:48px;height:48px;flex:none;margin:-4px 0 calc(4px + env(safe-area-inset-bottom));border-radius:50%;display:grid;place-items:center;color:var(--faint);opacity:.75;transition:opacity .3s ease,transform .35s cubic-bezier(.22,1,.36,1)}
+.is-dragging .quiet-shuffle{opacity:0;transform:scale(.6)}
+.quiet .quiet-hint{margin-bottom:4px}
+.hold-ring{position:fixed;z-index:60;width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;border:1.5px solid var(--mint);pointer-events:none;opacity:.8;animation:hold-grow .55s linear forwards}
+@keyframes hold-grow{from{transform:scale(1)}to{transform:scale(3.2);opacity:.25}}
+.manipulating .bubble-position{transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .35s ease}

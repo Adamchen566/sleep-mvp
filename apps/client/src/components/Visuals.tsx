@@ -1,7 +1,7 @@
 import React from 'react';
 export function Icon({name,size=24}:{name:string;size?:number}){const shapes:Record<string,React.ReactNode>={
   moon:<path d="M20.7 14.3A8.9 8.9 0 0 1 9.7 3.4 9 9 0 1 0 20.7 14.3Z"/>,
-  play:<path d="m9 5 11 7-11 7Z"/>,pause:<><path d="M8 5v14M16 5v14"/></>,
+  play:<path d="m9 5 11 7-11 7Z"/>,star:<path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8Z"/>,pause:<><path d="M8 5v14M16 5v14"/></>,
   shuffle:<><path d="m17 3 4 4-4 4M3 17l4-1 9-9h5M3 7l4 1 9 9h5m-4-4 4 4-4 4"/></>,
   plus:<path d="M12 5v14M5 12h14"/>,close:<path d="m6 6 12 12M6 18 18 6"/>,
   bookmark:<path d="M6 3h12v18l-6-4-6 4Z"/>,
