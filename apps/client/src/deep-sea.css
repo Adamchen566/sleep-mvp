@@ -274,6 +274,7 @@ input[type=datetime-local].name-input{color-scheme:dark}
 .quiet-menu .update-dot{top:9px;right:9px;width:6px;height:6px;opacity:.8}
 .quiet .soundscape{margin:6px -22px 0}
 .quiet-status{min-height:24px;text-align:center;font-size:15px;color:var(--soft)}
+.quiet-hint{margin:0 0 calc(10px + env(safe-area-inset-bottom));text-align:center;font-size:15px;line-height:1.5;color:var(--soft);opacity:.7}
 .quiet .bubble-content h2{font-size:16px}
 .quiet .bubble-volume{font-size:15px}
 .toast span{font-size:15px}

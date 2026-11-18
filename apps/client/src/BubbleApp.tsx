@@ -110,6 +110,7 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
           <BubbleStage items={scene.active} width={size.width} height={size.height} volume={setVolume} position={setPosition} detail={item=>{setDetailId(item.id);open('detail');}}/>
         </section>
         <p className="quiet-status" role="status">{audio.status==='loading'?'正在准备声音'+(audio.progress?` ${audio.progress}%`:'…'):audio.status==='paused'?'已暂停':audio.status==='ended'?'定时结束了':''}</p>
+        <p className="quiet-hint">双指捏合气泡改变大小，可以调整对应声音的音量</p>
       </main>
     </div>
     <Sheet open={panel!==null} title={title} onClose={up} back={!!panel&&parentOf[panel]!==undefined}>
