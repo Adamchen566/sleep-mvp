@@ -8,25 +8,26 @@ type Receipt={id:string;receipt:string};
 const message=(error:unknown)=>error instanceof Error?error.message:'请重试';
 
 export function AccountPane({account,state,admin}:{account:AccountController;state:AccountState;admin:()=>void}){
-  const [mode,setMode]=useState<'login'|'register'|'recover'>('login'),[username,setUsername]=useState(''),[password,setPassword]=useState(''),[code,setCode]=useState(''),[savedCode,setSavedCode]=useState(''),[error,setError]=useState(''),[busy,setBusy]=useState(false);
+  // No recovery codes: the server still returns one on sign-up, but it is not shown. Phone verification will replace it later;
+  // until then a forgotten password is reset by hand through 使用反馈.
+  const [mode,setMode]=useState<'login'|'register'>('login'),[username,setUsername]=useState(''),[password,setPassword]=useState(''),[error,setError]=useState(''),[busy,setBusy]=useState(false);
   const work=async(fn:()=>Promise<unknown>)=>{setError('');setBusy(true);try{await fn();}catch(e){setError(message(e));}finally{setBusy(false);}};
-  const submit=(event:React.FormEvent)=>{event.preventDefault();void work(async()=>{if(mode==='recover'){const result=await account.recover(username,code,password) as {recoveryCode?:string};setSavedCode(result.recoveryCode??'');setMode('login');setPassword('');setCode('');setError('密码已更新，请登录');return;}const result=await account.authenticate(mode,username,password);setSavedCode(result.recoveryCode??'');setPassword('');});};
+  const submit=(event:React.FormEvent)=>{event.preventDefault();void work(async()=>{await account.authenticate(mode,username,password);setPassword('');});};
   return <div className="quiet-form">
-    {savedCode&&<div className="recovery-card"><label htmlFor="new-recovery-code">恢复码，请保存好。重置密码时要用，关掉后不再显示。</label><input id="new-recovery-code" className="field" readOnly value={savedCode} onFocus={e=>e.currentTarget.select()}/></div>}
     {state.user?<>
       <p className="quiet-text">已登录：{state.user.username}{state.syncing?'，正在同步':''}</p>
       <button className="quiet-row" disabled={busy||state.syncing} onClick={()=>void work(async()=>{await account.sync();await account.refresh();})}>立即同步</button>
       {state.user.role==='admin'&&<button className="quiet-row" onClick={admin}>处理反馈</button>}
-      <button className="quiet-row" disabled={busy} onClick={()=>void work(async()=>{await account.logout();setSavedCode('');})}>退出登录</button>
+      <button className="quiet-row" disabled={busy} onClick={()=>void work(()=>account.logout())}>退出登录</button>
     </>:<>
       <p className="quiet-text">登录后，换手机也能接着用收藏和偏好。不登录也能正常收听。</p>
-      <div className="quiet-tabs">{([['login','登录'],['register','注册'],['recover','找回密码']] as const).map(([value,label])=><button key={value} className={mode===value?'on':''} aria-pressed={mode===value} disabled={busy} onClick={()=>{setMode(value);setError('');}}>{label}</button>)}</div>
+      <div className="quiet-tabs">{([['login','登录'],['register','注册']] as const).map(([value,label])=><button key={value} className={mode===value?'on':''} aria-pressed={mode===value} disabled={busy} onClick={()=>{setMode(value);setError('');}}>{label}</button>)}</div>
       <form onSubmit={submit} className="quiet-form">
         <input className="field" aria-label="用户名" autoComplete="username" placeholder="用户名" value={username} maxLength={32} required onChange={e=>setUsername(e.target.value)}/>
-        {mode==='recover'&&<input className="field" aria-label="恢复码" placeholder="恢复码" autoComplete="off" required value={code} onChange={e=>setCode(e.target.value)}/>}
-        <input type="password" className="field" aria-label={mode==='recover'?'新密码':'密码'} autoComplete={mode==='login'?'current-password':'new-password'} placeholder={mode==='recover'?'新密码':'密码'} required value={password} onChange={e=>setPassword(e.target.value)}/>
-        <button className="btn mint full" type="submit" disabled={busy}>{busy?'正在提交…':mode==='register'?'注册':mode==='recover'?'重置密码':'登录'}</button>
+        <input type="password" className="field" aria-label="密码" autoComplete={mode==='login'?'current-password':'new-password'} placeholder="密码" required value={password} onChange={e=>setPassword(e.target.value)}/>
+        <button className="btn mint full" type="submit" disabled={busy}>{busy?'正在提交…':mode==='register'?'注册':'登录'}</button>
       </form>
+      <p className="quiet-text">忘记密码的话，在“使用反馈”里告诉我们用户名，会人工帮你重置。以后会改成手机号验证。</p>
     </>}
     {(error||state.error)&&<p className="quiet-error" role="status">{error||state.error}</p>}
   </div>;

@@ -14,7 +14,8 @@ const usage=`Usage:
   node tools/admin.mjs set-ai-limit <username> <daily>
   node tools/admin.mjs disable-ai-key <username>
   node tools/admin.mjs ai-usage [days]                 per-user calls, failures and tokens (default 7 days)
-  node tools/admin.mjs delete-user <username>          permanently delete the account and everything it owns`;
+  node tools/admin.mjs delete-user <username>          permanently delete the account and everything it owns
+  node tools/admin.mjs reset-password <username>       set a temporary password and sign the account out everywhere`;
 if(command==='init-secret'){
   // Losing this secret only means re-entering each user's key; leaking it together with data/sleep.db exposes all keys.
   if(existsSync(envPath)&&/^AI_KEY_SECRET=.+/m.test(readFileSync(envPath,'utf8'))){console.log('AI_KEY_SECRET already set; not replaced.');process.exit(0);}
@@ -22,7 +23,7 @@ if(command==='init-secret'){
 }
 if(existsSync(envPath))process.loadEnvFile(envPath);
 const {createApplication}=await import('../apps/api/src/app.ts');
-const {digest}=await import('../apps/api/src/auth.ts');
+const {digest,passwordHash}=await import('../apps/api/src/auth.ts');
 const {app,db,aiKeys}=createApplication();
 const canonical=value=>value.normalize('NFKC').trim().toLowerCase();
 const user=()=>{if(!username){console.error(usage);process.exit(1);}const row=db.prepare('SELECT id,username FROM users WHERE canonical=?').get(canonical(username));if(!row){console.error('No matching account: '+username);process.exit(1);}return row;};
@@ -47,6 +48,12 @@ try{
   else if(command==='set-ai-limit'){const target=user();console.log(aiKeys.setLimit(target.id,daily(extra))?'Daily limit updated.':'This user has no key yet.');}
   else if(command==='disable-ai-key'){const target=user();console.log(aiKeys.disable(target.id)?'Key disabled; this user now gets rule-based recommendations.':'This user has no key.');}
   else if(command==='delete-user'){const target=user();db.prepare('DELETE FROM users WHERE id=?').run(target.id);console.log('Deleted '+target.username+' and the data it owned.');}
+  // Recovery codes are no longer shown in the app; until phone verification exists, a forgotten password is reset here
+  // after the user asks through 使用反馈. The temporary password is printed once; send it to the user. The app has no change-password screen yet, so it stays in use.
+  else if(command==='reset-password'){const target=user(),alphabet='abcdefghjkmnpqrstuvwxyz23456789',bytes=randomBytes(10),temporary=[...bytes].map(b=>alphabet[b%alphabet.length]).join('');
+    db.prepare('UPDATE users SET password_hash=? WHERE id=?').run(await passwordHash(temporary),target.id);const out=db.prepare('DELETE FROM sessions WHERE owner_id=?').run(target.id);
+    console.log(`Temporary password for ${target.username}: ${temporary}
+Signed out of ${out.changes} session(s).`);}
   else if(command==='ai-usage'){
     const days=daily(username,7),since=Date.now()-days*86400000;
     const rows=aiKeys.list().map(k=>{const s=db.prepare("SELECT COUNT(*) AS calls,SUM(status='success') AS ok,SUM(status='failed') AS failed,COALESCE(SUM(input_tokens),0) AS input,COALESCE(SUM(output_tokens),0) AS output,(SELECT error_code FROM recommendation_attempts WHERE owner_hash=? AND status='failed' ORDER BY created_at DESC LIMIT 1) AS lastError FROM recommendation_attempts WHERE owner_hash=? AND created_at>=?").get(digest('recommend:'+k.owner_id),digest('recommend:'+k.owner_id),since);
