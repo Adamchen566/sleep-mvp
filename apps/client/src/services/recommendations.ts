@@ -14,7 +14,7 @@ export type Recommendation={layers:Layer[];why:string;voiceId:string|null};
 // Every score is on the 0–1 scale of a preference weight, so each adjustment below reads as "worth this many preference points".
 
 // A topic chosen as an interest starts at 80, so 70 and above means the listener asked for it.
-const ASKED=70;
+export const ASKED=70;
 const FAVOURITE=.10,IN_MIX=.04,JUST_SUGGESTED=.12;
 // Spoken content is not replayed like a sound: something new comes first, and something just heard waits about two weeks.
 const UNHEARD=.15,HEARD=.30,HEARD_FADES_MS=14*86400000;
@@ -26,7 +26,7 @@ const VOICE_GAIN=.85,BED_GAIN=.25,MIX_GAIN=.45,QUIET_GAIN=.3;
 // Tonight's state nudges the looping sounds per kind or category.
 const moodBoost:Record<Mood,Record<string,number>>={racing:{noise:.15,'nature/rain':.06,'nature/ocean':.06,'nature/stream':.06,asmr:-.08},tired:{nature:.12,noise:-.04},story:{'asmr/pages':.1,'asmr/writing':.08,'nature/fire':.06},quiet:{'noise/brown':.1,'noise/pink':.08,nature:.04,asmr:-.1}};
 const moodText:Record<Mood,string>={racing:'思绪停不下来',tired:'有点累',story:'想听点故事',quiet:'只要安静'};
-const soundNames:Record<string,string>={rain:'雨声',ocean:'海浪',stream:'溪流',forest:'林间声',wind:'风声',fire:'篝火',tapping:'轻敲',pages:'翻页',brushing:'刷擦',writing:'书写',white:'白噪音',pink:'粉红噪音',brown:'棕色噪音',train:'列车声',car:'车内声',boat:'船舱声',ventilation:'通风声',purring:'猫咪呼噜'};
+export const soundNames:Record<string,string>={rain:'雨声',ocean:'海浪',stream:'溪流',forest:'林间声',wind:'风声',fire:'篝火',tapping:'轻敲',pages:'翻页',brushing:'刷擦',writing:'书写',white:'白噪音',pink:'粉红噪音',brown:'棕色噪音',train:'列车声',car:'车内声',boat:'船舱声',ventilation:'通风声',purring:'猫咪呼噜'};
 const soundName=(c:Content)=>soundNames[c.category??'']??c.title;
 const topicNames=Object.fromEntries(interests);
 const hash=(text:string)=>{let h=0;for(const ch of text)h=(h*31+ch.charCodeAt(0))>>>0;return h;};

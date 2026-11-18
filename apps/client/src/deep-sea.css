@@ -265,3 +265,55 @@ input[type=datetime-local].name-input{color-scheme:dark}
 .text-link{flex:none;font-size:12.5px;color:var(--mint);padding:2px 0}
 .admin-ratings{padding:14px;border-radius:18px;border:1px solid var(--hair);background:rgba(167,229,211,.05);font-size:13px;color:var(--soft);line-height:1.7}
 .admin-ratings b{color:var(--foam);font-weight:400}
+
+/* 极简（2026-11-19）：首页只有问候、标题和气泡；其余放进右上角菜单。不用小于 15px 的字。 */
+.quiet .brand{font-size:16px}
+.quiet .brand>span:nth-child(2){font-size:18px}
+.quiet-menu{position:relative;width:44px;height:44px;margin-right:-10px;display:grid;place-items:center;border-radius:50%;color:var(--faint);opacity:.7}
+.quiet-menu:hover,.quiet-menu:focus-visible{opacity:1;color:var(--soft)}
+.quiet-menu .update-dot{top:9px;right:9px;width:6px;height:6px;opacity:.8}
+.quiet .soundscape{margin:6px -22px 0}
+.quiet-status{min-height:24px;text-align:center;font-size:15px;color:var(--soft)}
+.quiet .bubble-content h2{font-size:16px}
+.quiet .bubble-volume{font-size:15px}
+.toast span{font-size:15px}
+.menu-list{display:grid}
+.menu-row{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:54px;padding:0 4px;font-size:17px;color:var(--foam);text-align:left;border-bottom:1px solid var(--hair)}
+.menu-row:last-of-type{border-bottom:0}
+.menu-note{font-size:15px;color:var(--soft);font-variant-numeric:tabular-nums;flex:none}
+.menu-list .menu-version{font-size:15px;color:var(--faint);margin-top:14px}
+.quiet-form{display:grid;gap:16px}
+.quiet-text{font-size:15px;line-height:1.7;color:var(--soft);overflow-wrap:anywhere}
+.quiet-text.center{text-align:center}
+.quiet-error{font-size:15px;color:var(--coral)}
+.field{width:100%;min-height:52px;padding:12px 16px;border-radius:16px;border:1px solid var(--hair-strong);background:rgba(3,8,11,.35);font-size:16px;line-height:1.6;resize:vertical}
+.field::placeholder{color:var(--faint)}
+.quiet-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.quiet-tabs button{min-height:44px;padding:0 16px;border-radius:999px;font-size:16px;color:var(--soft)}
+.quiet-tabs button.on{color:var(--mint);background:rgba(167,229,211,.1)}
+.quiet-row{min-height:52px;font-size:17px;text-align:left;border-bottom:1px solid var(--hair)}
+.quiet-card{display:grid;gap:6px;padding:14px 16px;border-radius:16px;border:1px solid var(--hair);text-align:left;font-size:16px}
+.quiet-card span{font-size:15px;color:var(--soft)}
+.quiet-card[aria-pressed=true]{border-color:rgba(167,229,211,.5)}
+.quiet-reply{color:var(--mint)}
+.quiet-slider{display:grid;gap:8px;font-size:16px;color:var(--soft)}
+.quiet-slider em{font-style:normal;color:var(--foam);font-variant-numeric:tabular-nums}
+.quiet-pair{display:flex;gap:12px}.quiet-pair .btn{flex:1}
+.quiet-form .btn{font-size:16px}
+.sound-list{display:grid}
+.sound-pick{display:flex;align-items:center;gap:14px;min-height:54px;font-size:17px;text-align:left;color:var(--soft);border-bottom:1px solid var(--hair)}
+.sound-pick i{width:14px;height:14px;flex:none;border-radius:50%;border:1.5px solid rgb(var(--rgb)/.6)}
+.sound-pick span:first-of-type{flex:1}
+.sound-pick.on{color:var(--foam)}
+.sound-pick.on i{background:rgb(var(--rgb));border-color:rgb(var(--rgb));box-shadow:0 0 12px rgb(var(--rgb)/.7)}
+.saved-row{display:flex;align-items:center;gap:6px}.saved-row .menu-row{flex:1;min-width:0}
+.saved-row .menu-row span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.quiet-x{width:44px;height:44px;flex:none;display:grid;place-items:center;color:var(--faint)}
+.quiet-heading{font:400 17px/1.4 var(--sans);color:var(--foam);margin:6px 0 -4px}
+.choice-row{display:flex;flex-wrap:wrap;gap:10px}
+.choice{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--hair);font-size:16px;color:var(--soft);transition:color .2s,border-color .2s,background .2s}
+.choice.on{color:var(--mint);border-color:rgba(167,229,211,.45);background:rgba(167,229,211,.1)}
+.notice p{font-size:16px;line-height:1.8;color:var(--soft)}
+.recovery-card{display:grid;gap:8px}.recovery-card label{font-size:15px}
+.update-sheet p{font-size:16px}
+.sheet-head h2{font-size:20px}
