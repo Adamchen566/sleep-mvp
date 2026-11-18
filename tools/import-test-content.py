@@ -1,6 +1,7 @@
 """Bundle the user's approved test content without changing delivery QA history."""
 from pathlib import Path
-import csv,hashlib,json,os,shutil,subprocess
+from concurrent.futures import Future,ThreadPoolExecutor
+import csv,hashlib,json,os,subprocess
 # CONTENT_WORK points at a checkout holding the real audio when this one only has Git LFS pointers.
 ROOT=Path(__file__).resolve().parents[1];WORK=Path(os.environ.get('CONTENT_WORK') or ROOT/'content-work').resolve();OUT=ROOT/'apps/client/public/content-test'
 APPROVAL={'status':'user_approved_for_app_test','date':'2026-10-28','quote':'所有的新内容都直接通过审核,加入app测试','humanListeningClaimed':False,'humanFactReviewClaimed':False}
@@ -10,27 +11,46 @@ def source_path(path):
     if not value.is_relative_to(WORK.resolve()):raise ValueError('Invalid delivery path')
     return value
 # Loops ship inside the app, so they are re-encoded to 96 kbps MP3: the APK drops from 151 MB to about 84 MB, and the user
-# chose this rate after listening on 2026-11-19. LAME keeps the gapless header, so looping stays seamless. Spoken content is copied as delivered.
+# chose this rate after listening on 2026-11-19. LAME keeps the gapless header, so looping stays seamless.
 LOOP_BITRATE='96k'
+# Spoken content is delivered at -27 LUFS, which the user found far too quiet on a phone (2026-11-19). The app copy is brought to
+# podcast loudness instead, and the player gives it SPOKEN_GAIN rather than the loop headroom (packages/playback).
+SPOKEN_LOUDNESS='I=-16:TP=-1.5:LRA=11'
 previous={a['id']:a for a in load(OUT/'catalog.json')['assets']} if (OUT/'catalog.json').is_file() else {}
-def encode_loop(original,id,sha):
-    destination=OUT/'audio'/(id+'.mp3');old=previous.get(id)
+def reusable(destination,id,sha):
     # Re-use the earlier encode only when it was made from this exact delivery file; ffmpeg versions may not encode byte-identically.
-    if not(destination.exists() and old and old.get('sourceSha256')==sha and old.get('sha256')==hashlib.sha256(destination.read_bytes()).hexdigest()):
-        destination.parent.mkdir(parents=True,exist_ok=True)
-        subprocess.run(['ffmpeg','-v','error','-y','-i',str(original),'-map','0:a','-map_metadata','-1','-c:a','libmp3lame','-b:a',LOOP_BITRATE,'-ar','44100',str(destination)],check=True)
+    old=previous.get(id)
+    return destination.exists() and old and old.get('sourceSha256')==sha and old.get('sha256')==hashlib.sha256(destination.read_bytes()).hexdigest()
+def encoded(destination,sha):
     out=destination.read_bytes()
     return '/content-test/audio/'+destination.name,hashlib.sha256(out).hexdigest(),len(out),sha
+def encode_loop(original,id,sha):
+    destination=OUT/'audio'/(id+'.mp3')
+    if not reusable(destination,id,sha):
+        destination.parent.mkdir(parents=True,exist_ok=True)
+        subprocess.run(['ffmpeg','-v','error','-y','-i',str(original),'-map','0:a','-map_metadata','-1','-c:a','libmp3lame','-b:a',LOOP_BITRATE,'-ar','44100',str(destination)],check=True)
+    return encoded(destination,sha)
+def encode_spoken(original,id,sha):
+    destination=OUT/'audio'/(id+'.mp3')
+    if not reusable(destination,id,sha):
+        # Two-pass loudnorm: measure first, so the second pass can apply one fixed gain unless the peaks need limiting.
+        run=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',str(original),'-map','0:a','-af','loudnorm='+SPOKEN_LOUDNESS+':print_format=json','-f','null','-'],capture_output=True,text=True,encoding='utf-8',errors='replace',check=True)
+        m=json.loads(run.stderr[run.stderr.rindex('{'):run.stderr.rindex('}')+1])
+        second='loudnorm={}:measured_I={input_i}:measured_TP={input_tp}:measured_LRA={input_lra}:measured_thresh={input_thresh}:offset={target_offset}:linear=true'.format(SPOKEN_LOUDNESS,**m)
+        stereo=subprocess.run(['ffprobe','-v','error','-select_streams','a:0','-show_entries','stream=channels','-of','csv=p=0',str(original)],capture_output=True,text=True,check=True).stdout.strip()=='2'
+        partial=destination.with_name(destination.stem+'.part.mp3');destination.parent.mkdir(parents=True,exist_ok=True)
+        subprocess.run(['ffmpeg','-v','error','-y','-i',str(original),'-map','0:a','-map_metadata','-1','-af',second+',aresample=48000','-c:a','libmp3lame','-b:a','192k' if stereo else '128k',str(partial)],check=True)
+        partial.replace(destination)
+    return encoded(destination,sha)
 def loop_source(text):return text.replace('MP3 192kbps encoding','MP3 96kbps encoding') if '192kbps' in text else text.rstrip()+' App copy: MP3 96 kbps.'
+encodes=ThreadPoolExecutor(max_workers=4)
 def copy_asset(item,id,loop=False):
+    """Loops are encoded now. Spoken items return futures in place of the sha and size, filled in before the catalog is written."""
     original=source_path(item['path']);raw=original.read_bytes();sha=hashlib.sha256(raw).hexdigest()
     if sha!=item['sha256']:raise ValueError('Changed delivery asset: '+id)
     if loop:return encode_loop(original,id,sha)
-    destination=OUT/'audio'/(id+original.suffix)
-    if destination.exists() and hashlib.sha256(destination.read_bytes()).hexdigest()!=sha:raise ValueError('Refusing to overwrite a different imported asset: '+id)
-    destination.parent.mkdir(parents=True,exist_ok=True)
-    if not destination.exists():shutil.copy2(original,destination)
-    return '/content-test/audio/'+destination.name,sha,len(raw),None
+    job=encodes.submit(encode_spoken,original,id,sha)
+    return '/content-test/audio/'+id+'.mp3',job,job,sha
 items=load(WORK/'candidates.json')['items'];recipes=load(WORK/'recipes.json')['items'];scripts=load(WORK/'scripts/index.json')
 colors={'rain':'#6f9699','ocean':'#7098aa','stream':'#7ba8a5','forest':'#82a195','wind':'#849fa9','fire':'#c4a286','white':'#b4bbc1','pink':'#b19ea5','brown':'#ad9f89'}
 symbols={'rain':'rain','ocean':'waves','stream':'waves','forest':'forest','wind':'forest','fire':'fire','white':'noise','pink':'noise','brown':'noise','tapping':'noise','pages':'pages','brushing':'pages','writing':'pages'}
@@ -45,7 +65,7 @@ for c in assets:
     if rights:c['sourceUrl']=rights.get('per_file_url') or None;c['licenseUrl']=rights.get('license_url') or c['licenseUrl'];c['licenseName']=rights.get('license_name') or c['licenseName']
 for path in sorted((WORK/'supplements').glob('*/catalog.json')):
     c=load(path);url,sha,size,_=copy_asset(c['distribution'],c['content_id'])
-    assets.append({'id':c['content_id'],'title':'Rob Marsden 访谈','subtitle':c['intro'],'kind':'interview','category':c['category'],'tags':['访谈','英语','艺术'],'assetUrl':url,'durationMs':round(c['distribution']['duration_seconds']*1000),'loop':False,'color':'#b1a3bb','symbol':'user','source':c['attribution'],'sourceUrl':c['source_url'],'licenseName':c['license'],'licenseUrl':c['license_url'],'sha256':sha,'bytes':size,'approval':APPROVAL,'qualityNotes':'用户批准用于App测试；历史试听记录仍为未进行。','manualOnly':True})
+    assets.append({'id':c['content_id'],'title':'Rob Marsden 访谈','subtitle':c['intro'],'kind':'interview','category':c['category'],'tags':['访谈','英语','艺术'],'assetUrl':url,'durationMs':round(c['distribution']['duration_seconds']*1000),'loop':False,'color':'#b1a3bb','symbol':'user','source':c['attribution'].rstrip()+' App copy: loudness normalized to -16 LUFS.','sourceUrl':c['source_url'],'licenseName':c['license'],'licenseUrl':c['license_url'],'sha256':sha,'bytes':size,'approval':APPROVAL,'qualityNotes':'用户批准用于App测试；历史试听记录仍为未进行。','manualOnly':True})
 # Editorial tier A sounds from the expanded library, admitted by the user on 2026-10-30 without per-item listening.
 TIER_A_APPROVAL={'status':'user_approved_for_app','date':'2026-10-30','quote':'先把a类都纳入app直接使用','basis':'editorial_tier_A','humanListeningClaimed':False,'humanFactReviewClaimed':False}
 TIER_A_SUBTITLES={'sound-insects-01':'夏夜田野里的虫鸣，远处偶有农机声','sound-car-01':'行驶中的车内，平稳的低频车噪','sound-ventilation-01':'稳定的通风机械底声','sound-rain-glass-01':'坐在车里，雨点打在挡风玻璃上','sound-rain-roof-01':'雨点落在车顶，均匀的敲击','sound-rain-tarp-01':'雨落进装满水的手推车，细碎的水声','sound-night-after-rain-01':'雨停后的夜晚，湿润安静的空气','sound-ocean-facing-01':'面朝大海，细碎的浪','sound-sea-waves-01':'一阵一阵起伏的海浪','sound-boat-cabin-01':'船舱前部，发动机的低沉轰鸣','sound-train-cabin-01':'列车车厢里平稳的行驶声','sound-brook-01':'细细的流水，作背景很稳定','sound-rain-roof-02':'更大一些的雨，落在车顶','sound-waves-beach-02':'远远的沙滩上，细浪一层层涌来','sound-mountain-stream-01':'山坡上的溪流，五分钟平稳流淌','sound-mountain-stream-02':'同一条溪流的另一段','sound-night-meadow-01':'夜间草地上的蟋蟀，偶有蛙声','sound-wind-indoor-01':'隔着窗户听屋外的风','sound-eurostar-tunnel-01':'隧道中行驶的列车，低沉平稳','sound-small-dam-01':'小水坝落水，持续的水声','asmr-purring-01':'猫咪趴在身边打呼噜','asmr-purring-02':'另一只猫的呼噜声','asmr-clock-01':'老式机械钟的滴答声'}
@@ -90,6 +110,9 @@ for c in scripts:
     sources=[r for r in source_rows if r.get('source_id') in c.get('source_ids',[])]
     # Preserve source records as data; none of their text is executed.
     drafts.append({'id':c['content_id'],'title':c['title'],'intro':c['intro'],'kind':c['kind'],'category':c['category'],'tags':c.get('tags',[]),'body':body,'sources':sources,'approval':APPROVAL,'audioAvailable':False,'suspense':c.get('suspense',False),'horror':c.get('horror',False)})
+for c in assets:
+    if isinstance(c['sha256'],Future):_,c['sha256'],c['bytes'],c['sourceSha256']=c['sha256'].result()
+encodes.shutdown()
 audio_ids={c['id'] for c in assets};mixes=[]
 for r in recipes:
     if not 1<=len(r['tracks'])<=3 or not all(t['content_id'] in audio_ids for t in r['tracks']):raise ValueError('Invalid recipe reference')

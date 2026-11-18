@@ -804,12 +804,12 @@
       "loop": false,
       "color": "#b1a3bb",
       "symbol": "user",
-      "source": "Taming your Inner Artist podcast - Episode 2 - Rob Marsden Interview (2023), by Sharon Coleclough, Agata Lulkowska and Robert Marsden. Source: https://eprints.staffs.ac.uk/7647/ . Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/ . Local playback copy: full duration retained; volume changed by -12.20 dB and re-encoded to MP3 192 kbps. No endorsement implied. Supplied without warranties; license legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en .",
+      "source": "Taming your Inner Artist podcast - Episode 2 - Rob Marsden Interview (2023), by Sharon Coleclough, Agata Lulkowska and Robert Marsden. Source: https://eprints.staffs.ac.uk/7647/ . Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/ . Local playback copy: full duration retained; volume changed by -12.20 dB and re-encoded to MP3 192 kbps. No endorsement implied. Supplied without warranties; license legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en . App copy: loudness normalized to -16 LUFS.",
       "sourceUrl": "https://eprints.staffs.ac.uk/7647/",
       "licenseName": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "sha256": "3d4e6fe6621aebae4a4845564b5bfa8dd6f834a4396c71cca727de6a995c24c3",
-      "bytes": 70558396,
+      "sha256": "010ee1056abdd88a76e941913c3b7db2c2dcaae943918bc0b813199087394730",
+      "bytes": 70558316,
       "approval": {
         "status": "user_approved_for_app_test",
         "date": "2026-10-28",
@@ -818,7 +818,8 @@
         "humanFactReviewClaimed": false
       },
       "qualityNotes": "用户批准用于App测试；历史试听记录仍为未进行。",
-      "manualOnly": true
+      "manualOnly": true,
+      "sourceSha256": "3d4e6fe6621aebae4a4845564b5bfa8dd6f834a4396c71cca727de6a995c24c3"
     },
     {
       "id": "sound-insects-01",
@@ -1580,7 +1581,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "11a8e3e51a12d161def055fb50b05196c6592360f4cdaea4bddb4b0bb7ef9ceb",
+      "sha256": "fe9bcace051d12b319d80f60732ac721d115cf11b10ed090db0e17818f944089",
       "bytes": 6715820,
       "approval": {
         "status": "user_approved_for_app",
@@ -1590,7 +1591,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 1 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 1 段。",
+      "sourceSha256": "11a8e3e51a12d161def055fb50b05196c6592360f4cdaea4bddb4b0bb7ef9ceb"
     },
     {
       "id": "fiction-daily-02",
@@ -1615,7 +1617,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "ff4ff500d162f404892e50f2de598582e559374e8c170a3dfbb6e10f34d27d32",
+      "sha256": "175ed686d62309f26f96e6d606e4c0736af99a7e8e3bab2ac9096a9aa30788cc",
       "bytes": 4585772,
       "approval": {
         "status": "user_approved_for_app",
@@ -1625,7 +1627,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "ff4ff500d162f404892e50f2de598582e559374e8c170a3dfbb6e10f34d27d32"
     },
     {
       "id": "fiction-suspense-01",
@@ -1650,7 +1653,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "365d6ac6fa1fda82a897fa40f8e2706912c015710386a2f3c1085f3b24401df4",
+      "sha256": "a4fe257faad6aa0fdd398515813274b248ab927aa68386fec6c9079554ecbdfe",
       "bytes": 4530860,
       "approval": {
         "status": "user_approved_for_app",
@@ -1660,7 +1663,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "365d6ac6fa1fda82a897fa40f8e2706912c015710386a2f3c1085f3b24401df4"
     },
     {
       "id": "fiction-horror-01",
@@ -1685,7 +1689,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "304a83423b76368924c04d4286d58cd781ea3a6318154b787a60e8f4478d1e24",
+      "sha256": "e33de0a416eae01cb044db287e447645a8b54a0ea47650380156ac73ea7e39fa",
       "bytes": 4619564,
       "approval": {
         "status": "user_approved_for_app",
@@ -1696,7 +1700,8 @@
         "humanFactReviewClaimed": false
       },
       "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
-      "manualOnly": true
+      "manualOnly": true,
+      "sourceSha256": "304a83423b76368924c04d4286d58cd781ea3a6318154b787a60e8f4478d1e24"
     },
     {
       "id": "fiction-horror-02",
@@ -1721,7 +1726,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "d719c5251edc98cc4fc1e30f89895c270865af0eeb97fb6e1aa3ae4097036ae2",
+      "sha256": "803012f563ac5ca6e00d17543c9906a666b459f41174d99d50415994a3b6908b",
       "bytes": 4398764,
       "approval": {
         "status": "user_approved_for_app",
@@ -1732,7 +1737,8 @@
         "humanFactReviewClaimed": false
       },
       "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
-      "manualOnly": true
+      "manualOnly": true,
+      "sourceSha256": "d719c5251edc98cc4fc1e30f89895c270865af0eeb97fb6e1aa3ae4097036ae2"
     },
     {
       "id": "fiction-suspense-02",
@@ -1757,7 +1763,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "84325dae4fdfb7674a141339b1eef06f86604a54dc93048283699c9d61ed9b7d",
+      "sha256": "f5072356a9fc6f3b163dca358ed43c73a50ddaf806baa3ff1d6feb94af7a6810",
       "bytes": 4677548,
       "approval": {
         "status": "user_approved_for_app",
@@ -1767,7 +1773,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "84325dae4fdfb7674a141339b1eef06f86604a54dc93048283699c9d61ed9b7d"
     },
     {
       "id": "knowledge-history-01",
@@ -1791,7 +1798,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "e6150a445bd6efbe4e0533f4a87f9015277105f1a9e873344223e63d81bd9be4",
+      "sha256": "7d5054e50892d4ba286ffc762a671e865d45f49900c5efda3e41b8c0b027a6ff",
       "bytes": 4643372,
       "approval": {
         "status": "user_approved_for_app",
@@ -1801,7 +1808,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "e6150a445bd6efbe4e0533f4a87f9015277105f1a9e873344223e63d81bd9be4"
     },
     {
       "id": "knowledge-science-02",
@@ -1825,7 +1833,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "be053c6e5cdde9eefd8d64bfe3b68b1321333aa4d18719d39af54dcded596e12",
+      "sha256": "ecf2aad00480d728769f74413339ff4d0f98b204b38d3153dffe01abd0d1024a",
       "bytes": 4748204,
       "approval": {
         "status": "user_approved_for_app",
@@ -1835,7 +1843,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "be053c6e5cdde9eefd8d64bfe3b68b1321333aa4d18719d39af54dcded596e12"
     },
     {
       "id": "knowledge-history-02",
@@ -1859,7 +1868,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "6d9ec8f50f59b4e2cd4f96063a91bfde70f7f16efa5d185c738f866873d633d5",
+      "sha256": "7c10d77c59b072d073c4ce9571f5ed510e75476349667cb5c6376246d195ddf4",
       "bytes": 4628012,
       "approval": {
         "status": "user_approved_for_app",
@@ -1869,7 +1878,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "6d9ec8f50f59b4e2cd4f96063a91bfde70f7f16efa5d185c738f866873d633d5"
     },
     {
       "id": "knowledge-science-01",
@@ -1893,7 +1903,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "d46efc311783f00871e40a4a3281331b188d07cc5b75a087bf8758717294870c",
+      "sha256": "573a8debdf5b28e9c539a202bb0b34742efb31d5920416c72536829b34b3c02c",
       "bytes": 4658732,
       "approval": {
         "status": "user_approved_for_app",
@@ -1903,7 +1913,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "d46efc311783f00871e40a4a3281331b188d07cc5b75a087bf8758717294870c"
     },
     {
       "id": "knowledge-technology-01",
@@ -1927,7 +1938,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "9c55c112e814863eb937d4166d13ba04a9441e1efe17537f2175f4ba81d99d10",
+      "sha256": "aba9d61e46f2fcd7e61d55fbfbbd9d0695d8a85278ffbeae9774c3b324c7ba0e",
       "bytes": 4457900,
       "approval": {
         "status": "user_approved_for_app",
@@ -1937,7 +1948,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "9c55c112e814863eb937d4166d13ba04a9441e1efe17537f2175f4ba81d99d10"
     },
     {
       "id": "knowledge-business-01",
@@ -1961,7 +1973,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "1676422022a88be4feec3ebca58c321135c96c2808386a66f1022d55cdefb0af",
+      "sha256": "902efb5e2ba7b64620a527535737c62e3476f23b7764562d68af65faccd5b821",
       "bytes": 4646828,
       "approval": {
         "status": "user_approved_for_app",
@@ -1971,7 +1983,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "1676422022a88be4feec3ebca58c321135c96c2808386a66f1022d55cdefb0af"
     },
     {
       "id": "knowledge-business-02",
@@ -1995,7 +2008,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "436f7d754fc53b1f62a939bb224f481af1866524c497e7a200195860e3511d91",
+      "sha256": "e2061a7db97b63407c63b6bad7e69fbea5d91f3d2e8446a084ed6c0241485f4b",
       "bytes": 4594604,
       "approval": {
         "status": "user_approved_for_app",
@@ -2005,7 +2018,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "436f7d754fc53b1f62a939bb224f481af1866524c497e7a200195860e3511d91"
     },
     {
       "id": "knowledge-economy-01",
@@ -2029,7 +2043,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "94213ca06d28b7698f45838cec05e854bf57aaaeb58b48f23350ffb2ba6e4958",
+      "sha256": "e5d45d8bdbf40a882ef6166322ac729e601c92e33a05697b3b8c0668cf9941cf",
       "bytes": 4582700,
       "approval": {
         "status": "user_approved_for_app",
@@ -2039,7 +2053,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "94213ca06d28b7698f45838cec05e854bf57aaaeb58b48f23350ffb2ba6e4958"
     },
     {
       "id": "knowledge-economy-02",
@@ -2063,7 +2078,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "30dd6534626a66ff34ad9071239c908007c7c4bdbc50ab470a54462dface3e49",
+      "sha256": "1695f32c2d4731e3f57fdfe8733774db3539a4ba8d2ac3fe4ecf763d6113b841",
       "bytes": 4772012,
       "approval": {
         "status": "user_approved_for_app",
@@ -2073,7 +2088,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "30dd6534626a66ff34ad9071239c908007c7c4bdbc50ab470a54462dface3e49"
     },
     {
       "id": "knowledge-technology-02",
@@ -2097,7 +2113,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "a83f4cb6845c706af6ddced10b6f1313d2ed22b92a8e6c7e7bfffbd4dd91deb1",
+      "sha256": "c30ae6aa06c8c20a7a873628464b22ab24911b839442e5f6add6cd6188289cf1",
       "bytes": 4632236,
       "approval": {
         "status": "user_approved_for_app",
@@ -2107,7 +2123,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "a83f4cb6845c706af6ddced10b6f1313d2ed22b92a8e6c7e7bfffbd4dd91deb1"
     },
     {
       "id": "dialogue-debate-books-01",
@@ -2131,7 +2148,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "760c8d7c0255d0be413630de0628c4360b1746842b55622b6cd1b88c38e509a2",
+      "sha256": "df2c37145f5430dfab977026833260befa15503e067d5ca8b4b8223297b352fb",
       "bytes": 7831340,
       "approval": {
         "status": "user_approved_for_app",
@@ -2142,7 +2159,8 @@
         "humanFactReviewClaimed": false
       },
       "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
-      "manualOnly": true
+      "manualOnly": true,
+      "sourceSha256": "760c8d7c0255d0be413630de0628c4360b1746842b55622b6cd1b88c38e509a2"
     },
     {
       "id": "dialogue-interview-lighthouse-01",
@@ -2166,7 +2184,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "caf08836400e92b7758480a1ee093b860026e4ee5e50d07daae5b1c037fe90e6",
+      "sha256": "77b072b1090b1367eb101962d18a543b384958f03ef637c24a1bd9fda56b04c4",
       "bytes": 8597420,
       "approval": {
         "status": "user_approved_for_app",
@@ -2176,7 +2194,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "caf08836400e92b7758480a1ee093b860026e4ee5e50d07daae5b1c037fe90e6"
     },
     {
       "id": "batch50-shuffle-15",
@@ -2200,7 +2219,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "dad764f3f378d12fa98ae9e4e56194d11992fd9ab13ca20916e08ac84c97b726",
+      "sha256": "4e23c84ee26678f6c651ad57903c811c832fd3d7bd41e716b1a16431175a2095",
       "bytes": 15049004,
       "approval": {
         "status": "user_approved_for_app",
@@ -2210,7 +2229,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 1 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 1 段。",
+      "sourceSha256": "dad764f3f378d12fa98ae9e4e56194d11992fd9ab13ca20916e08ac84c97b726"
     },
     {
       "id": "journey-snowfield-train-01",
@@ -2235,7 +2255,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "2f9bff711bd210d55975f2a25b0fe1e7bde2aec59f8edbeb9ef7fc09873bd92c",
+      "sha256": "e6618ff60e8a48c5218055196758b78f1cbbfa770ff95617b11db5cf5fbae598",
       "bytes": 10640684,
       "approval": {
         "status": "user_approved_for_app",
@@ -2245,7 +2265,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "2f9bff711bd210d55975f2a25b0fe1e7bde2aec59f8edbeb9ef7fc09873bd92c"
     },
     {
       "id": "story-mystery-bookshop-letter-01",
@@ -2270,7 +2291,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "1d43acd6239d8a7dfd96ed2beee2748ef93f5476313152786e13d33270f964d6",
+      "sha256": "eef1218a78ad0986ef4332634981d771c37c59a10f186f2eeed007bbfcbf4ab5",
       "bytes": 11166764,
       "approval": {
         "status": "user_approved_for_app",
@@ -2280,7 +2301,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "1d43acd6239d8a7dfd96ed2beee2748ef93f5476313152786e13d33270f964d6"
     },
     {
       "id": "story-folklore-oldhouse-piano-01",
@@ -2305,7 +2327,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "cf09768bdbe55d10e5df1addec9b04f8b16d632edb0e51ae52336418ae8a6b79",
+      "sha256": "3c4b724217ba46563fa92240026d3b6d2403fc485bbb9e9f9c3e347d1a52f620",
       "bytes": 16851500,
       "approval": {
         "status": "user_approved_for_app",
@@ -2316,7 +2338,8 @@
         "humanFactReviewClaimed": false
       },
       "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 4 段。",
-      "manualOnly": true
+      "manualOnly": true,
+      "sourceSha256": "cf09768bdbe55d10e5df1addec9b04f8b16d632edb0e51ae52336418ae8a6b79"
     },
     {
       "id": "story-mystery-snow-watch-01",
@@ -2341,7 +2364,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "893bbc2bccd93282fbee09ac3bc9f51735b1a9c838e1e7eb4a595fde3aef5582",
+      "sha256": "29ba1a1d25f54e675f6fcb068f66c49f150dc234e760b93207e365081b748561",
       "bytes": 10839596,
       "approval": {
         "status": "user_approved_for_app",
@@ -2351,7 +2374,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "893bbc2bccd93282fbee09ac3bc9f51735b1a9c838e1e7eb4a595fde3aef5582"
     },
     {
       "id": "story-healing-snow-bakery-01",
@@ -2376,7 +2400,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "e3d12af208483e37f4cdfd76f915d54baf260676ee88f796801a6fbc6017eab2",
+      "sha256": "a8d1122acc9f951ad82885433ca63b03b808da90cce346b1327ed8d3720e826f",
       "bytes": 18249260,
       "approval": {
         "status": "user_approved_for_app",
@@ -2386,7 +2410,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 3 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 3 段。",
+      "sourceSha256": "e3d12af208483e37f4cdfd76f915d54baf260676ee88f796801a6fbc6017eab2"
     },
     {
       "id": "story-scifi-moonspring-01",
@@ -2410,7 +2435,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "691ff7056a453c4f85ef12aea7662bc1bb99bf56bacac9f1c1cad39005b3b89f",
+      "sha256": "14a6afc2bfc5e10b797f0ad9187f50efec11291e23b2cec2abf1fc8969a2dbb4",
       "bytes": 10914860,
       "approval": {
         "status": "user_approved_for_app",
@@ -2420,7 +2445,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "691ff7056a453c4f85ef12aea7662bc1bb99bf56bacac9f1c1cad39005b3b89f"
     },
     {
       "id": "story-scifi-cargo-night-01",
@@ -2445,7 +2471,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "dcad7855aae2206b7caf04f820c8b64998635626d4226541c25d1b9a720549de",
+      "sha256": "56c4e67145807fd6b8d966ad2de7b704fe3823350d9624326d33c597a72f84ec",
       "bytes": 10492076,
       "approval": {
         "status": "user_approved_for_app",
@@ -2455,7 +2481,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "dcad7855aae2206b7caf04f820c8b64998635626d4226541c25d1b9a720549de"
     },
     {
       "id": "lecture-history-textile-01",
@@ -2479,7 +2506,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "7adc154d8eee879fb89045934fb2cc00fcfd659b4612e1b2d61f651c27cb89a6",
+      "sha256": "b6308d98fc3cd2c8d5641a99b749f5a611465c1abb83c498ed24de702ec58f42",
       "bytes": 12826028,
       "approval": {
         "status": "user_approved_for_app",
@@ -2489,7 +2516,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "7adc154d8eee879fb89045934fb2cc00fcfd659b4612e1b2d61f651c27cb89a6"
     },
     {
       "id": "lecture-history-buddhism-01",
@@ -2513,7 +2541,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "dbd26a11fc58b302566bc73e9402c44df96ce05967a0eff2451b3a201dad83d4",
+      "sha256": "c4f96516490d65bf80f9a9e51ef84cbbd148ceeeb6e12b26c88c7f06d4262bf8",
       "bytes": 13116332,
       "approval": {
         "status": "user_approved_for_app",
@@ -2523,7 +2551,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "dbd26a11fc58b302566bc73e9402c44df96ce05967a0eff2451b3a201dad83d4"
     },
     {
       "id": "batch50-business-15",
@@ -2549,7 +2578,7 @@
       "sourceUrl": "https://zh.wikisource.org/wiki/夢粱錄/卷16",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "e3864f8c58ba8d2391b4bcce7b6dfc45952f28ece19f0074702bab1f9c70eb68",
+      "sha256": "568e2a76d218ee36a1f635eb85a01ab0452a36cb72719e8b6241ae71a2dadcdb",
       "bytes": 11898668,
       "approval": {
         "status": "user_approved_for_app",
@@ -2559,7 +2588,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "e3864f8c58ba8d2391b4bcce7b6dfc45952f28ece19f0074702bab1f9c70eb68"
     },
     {
       "id": "batch50-mystery-15",
@@ -2586,7 +2616,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "916e48c69a8cfab6df2a51fb8257a14016b20105bab79b382957818d12a9cf7b",
+      "sha256": "db0ec23660c6a91195dc9100e6b9700be2c80b61fe270c35adb6fc8b02a9370c",
       "bytes": 12192812,
       "approval": {
         "status": "user_approved_for_app",
@@ -2596,7 +2626,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "916e48c69a8cfab6df2a51fb8257a14016b20105bab79b382957818d12a9cf7b"
     },
     {
       "id": "batch50-astronomy-15",
@@ -2621,7 +2652,7 @@
       "sourceUrl": "https://science.nasa.gov/moon/moon-phases/",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "fdc94a51bb81344111e4918eeb9aacd526b51c8662b19e723f562d7688ad89f9",
+      "sha256": "c1b87f1c25f29099cb09a2f771ba44134eb726ec73eb5791bbc8e3e1349f838d",
       "bytes": 11437868,
       "approval": {
         "status": "user_approved_for_app",
@@ -2631,7 +2662,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "fdc94a51bb81344111e4918eeb9aacd526b51c8662b19e723f562d7688ad89f9"
     },
     {
       "id": "lecture-history-silkroad-01",
@@ -2655,7 +2687,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "1083b818a2b096bd64f0a064812fa69a05c1beaa891945eb863c2b28e8f91861",
+      "sha256": "86e4a6818a3927c6af18bdba2941dd8d4e2185162ef61ed76739cf7289082cd5",
       "bytes": 13195052,
       "approval": {
         "status": "user_approved_for_app",
@@ -2665,7 +2697,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "1083b818a2b096bd64f0a064812fa69a05c1beaa891945eb863c2b28e8f91861"
     },
     {
       "id": "batch50-journey-15",
@@ -2692,7 +2725,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "9a85006e56d23bbd2728adfeb11bb6bca10d9af06e5d83cd4acdaa65c41e7e3a",
+      "sha256": "d07f005eccb3f9fe27a15dfc9b09af8365396942ca08c166281a2d560e1505a8",
       "bytes": 11811116,
       "approval": {
         "status": "user_approved_for_app",
@@ -2702,7 +2735,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "9a85006e56d23bbd2728adfeb11bb6bca10d9af06e5d83cd4acdaa65c41e7e3a"
     },
     {
       "id": "batch50-art-15",
@@ -2727,7 +2761,7 @@
       "sourceUrl": "https://ylj.suzhou.gov.cn/szsylj/ylys/201903/484421d38f504f5787a8f307925e3ad7.shtml",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "c3c0a3a24dfb8bb81e6abc81628f955462b7bc41cfc9e659812b1778e41ec84e",
+      "sha256": "97e8e181d8b8ca42c11aab738c3f9fc57b1039d6902c0dfb5673f82f9547f14d",
       "bytes": 11929004,
       "approval": {
         "status": "user_approved_for_app",
@@ -2737,7 +2771,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "c3c0a3a24dfb8bb81e6abc81628f955462b7bc41cfc9e659812b1778e41ec84e"
     },
     {
       "id": "batch50-language-15",
@@ -2763,7 +2798,7 @@
       "sourceUrl": "https://zh.wikisource.org/wiki/說文解字/15",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "cd053ce09ef351cb3303c52a15e1b7a51c90c768fe34a1d6e2738d43f8ce1d92",
+      "sha256": "765eadf775711e117880cade45899d3408cea96c5689df30129f2e9790232976",
       "bytes": 11504684,
       "approval": {
         "status": "user_approved_for_app",
@@ -2773,7 +2808,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "cd053ce09ef351cb3303c52a15e1b7a51c90c768fe34a1d6e2738d43f8ce1d92"
     },
     {
       "id": "batch50-bulletin-15",
@@ -2797,7 +2833,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "db1f7e3c244bd4f975cbc439ff612c7f48dae8f67c032438e63ebbcbf768367c",
+      "sha256": "428663eaa962441948d5b35862b951dd6bc42ba43c165f8cd8a2a889d80a3c12",
       "bytes": 11497004,
       "approval": {
         "status": "user_approved_for_app",
@@ -2807,7 +2843,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "db1f7e3c244bd4f975cbc439ff612c7f48dae8f67c032438e63ebbcbf768367c"
     },
     {
       "id": "batch50-transport-15",
@@ -2833,7 +2870,7 @@
       "sourceUrl": "https://www.vikingeskibsmuseet.dk/en/professions/education/knowledge-of-sailing/sail-and-trim",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "81163c0379c5f908983656f77546c865829b3249ecd000ed2110dca2b4095c07",
+      "sha256": "8fd6e3e6887b476e766617fb6c76be6f086f074aefee27e8f3ab470d745f1c73",
       "bytes": 11252780,
       "approval": {
         "status": "user_approved_for_app",
@@ -2843,7 +2880,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "81163c0379c5f908983656f77546c865829b3249ecd000ed2110dca2b4095c07"
     },
     {
       "id": "batch50-history-15",
@@ -2869,7 +2907,7 @@
       "sourceUrl": "https://www.corpus.cam.ac.uk/articles/making-medieval-manuscripts",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "ee301ee3f30cfe7e7698bfc4c3dce2012e985d18540124277989c9e656ad3162",
+      "sha256": "040aa01d968f313f905eed9e930375b693fbf9c514dc5e854a73ae674f974e4f",
       "bytes": 11728172,
       "approval": {
         "status": "user_approved_for_app",
@@ -2879,7 +2917,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "ee301ee3f30cfe7e7698bfc4c3dce2012e985d18540124277989c9e656ad3162"
     },
     {
       "id": "batch50-agriculture-15",
@@ -2905,7 +2944,7 @@
       "sourceUrl": "https://img.dpm.org.cn/Uploads/File/2023/08/29/u64ed579217527.pdf",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "d272c24e151baa4a150363e9f8d9e1a7833c76e060be91af86dc663c2a604fa2",
+      "sha256": "14eaf74e449e36be1f5f66a28c5368c1085f4c665383210146c80b8d88388d5c",
       "bytes": 12097580,
       "approval": {
         "status": "user_approved_for_app",
@@ -2915,7 +2954,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "d272c24e151baa4a150363e9f8d9e1a7833c76e060be91af86dc663c2a604fa2"
     },
     {
       "id": "batch50-biology-15",
@@ -2940,7 +2980,7 @@
       "sourceUrl": "https://arboretum.harvard.edu/arnoldia-stories/bud-morphology/",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "4adbeb22e4a79a523c021e95854f8cf051e28e2e30cbab2cdd44286ccd87bd48",
+      "sha256": "de7bfa61644c61d59ec266b2618129dbccf099caade9d8e8932bea59089b9fe1",
       "bytes": 11420588,
       "approval": {
         "status": "user_approved_for_app",
@@ -2950,7 +2990,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "4adbeb22e4a79a523c021e95854f8cf051e28e2e30cbab2cdd44286ccd87bd48"
     },
     {
       "id": "batch50-aerospace-15-v2",
@@ -2976,7 +3017,7 @@
       "sourceUrl": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gliders/",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "5e9f234113805f2646bd3774546123dd972a6bb87f17c83f4660d3010de515e7",
+      "sha256": "3031e6398c1697823b7b9ca73ccf704c862d1b71760d443565af3c4e36c98250",
       "bytes": 10800428,
       "approval": {
         "status": "user_approved_for_app",
@@ -2986,7 +3027,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "5e9f234113805f2646bd3774546123dd972a6bb87f17c83f4660d3010de515e7"
     },
     {
       "id": "batch50-economy-15",
@@ -3010,7 +3052,7 @@
       "sourceUrl": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202110/t20211027_251864.shtml",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "12a353eabe02a8a4487bf5c924cbe1256e4e45efaf4ccbb1bbdae104387b05c5",
+      "sha256": "269000ec0c8e63dadff3aeba4f53b73de2c7d2b6888a36d35ce2e4583c9fc1b7",
       "bytes": 11525804,
       "approval": {
         "status": "user_approved_for_app",
@@ -3020,7 +3062,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "12a353eabe02a8a4487bf5c924cbe1256e4e45efaf4ccbb1bbdae104387b05c5"
     },
     {
       "id": "batch50-poetry-15",
@@ -3046,7 +3089,7 @@
       "sourceUrl": "https://zh.wikisource.org/wiki/春江花月夜_(張若虛)",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "ddbaddf4fd88f0257f44f0472f7be1a3125283f8512283f9a03e524dd080c26c",
+      "sha256": "f50b420f82a318e19bb300f6206b0389d985d39efb07fab496f85f14db7d2895",
       "bytes": 21414188,
       "approval": {
         "status": "user_approved_for_app",
@@ -3056,7 +3099,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 14 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 14 段。",
+      "sourceSha256": "ddbaddf4fd88f0257f44f0472f7be1a3125283f8512283f9a03e524dd080c26c"
     },
     {
       "id": "batch50-sports-15",
@@ -3081,7 +3125,7 @@
       "sourceUrl": "https://springfield.edu/about/birthplace-of-basketball",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "4f1f09639cb5abb1c792c36f1df1ef9fc282d36b854d8c50389271939d7de362",
+      "sha256": "90090637e3d3feeba99b914a94c678cdb570b76eb804209637d9da94f8ddf676",
       "bytes": 11193644,
       "approval": {
         "status": "user_approved_for_app",
@@ -3091,7 +3135,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "4f1f09639cb5abb1c792c36f1df1ef9fc282d36b854d8c50389271939d7de362"
     },
     {
       "id": "batch50-geography-15",
@@ -3116,7 +3161,7 @@
       "sourceUrl": "https://www.nps.gov/articles/meandering-stream.htm",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "ec95b6b6a9973d28364e41cff87aad5627e13cdac71a1a7b4b62de51a7777bc9",
+      "sha256": "9d9227412134ea189a2491f68b91b6c3d5c1edfc2ec70fe8da870dc8d12f3c2b",
       "bytes": 10967468,
       "approval": {
         "status": "user_approved_for_app",
@@ -3126,7 +3171,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "ec95b6b6a9973d28364e41cff87aad5627e13cdac71a1a7b4b62de51a7777bc9"
     },
     {
       "id": "batch50-technology-15",
@@ -3152,7 +3198,7 @@
       "sourceUrl": "https://paper.gatech.edu/early-papermaking",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "b7f7bc8e0c1ecc4d4a9c9c151cec27c7c76a767aa3b94b1397e0bfc810079015",
+      "sha256": "eefb917e59d8699e8f839f85d4b35880728746b5e9939067a6708ae341dc7ad4",
       "bytes": 11340332,
       "approval": {
         "status": "user_approved_for_app",
@@ -3162,7 +3208,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "b7f7bc8e0c1ecc4d4a9c9c151cec27c7c76a767aa3b94b1397e0bfc810079015"
     },
     {
       "id": "batch50-culture-15",
@@ -3188,7 +3235,7 @@
       "sourceUrl": "https://www.gutenberg.org/files/15327/15327-h/15327-h.htm",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "68e896bcab7061f5ff619b6eeacdf33f165a76f5e987aeb10c4f12f3bbccb13e",
+      "sha256": "2486295e7eac20593c54823d4d77c7fe3dd08a2e76caaa913b08ea1adfc008e2",
       "bytes": 11796524,
       "approval": {
         "status": "user_approved_for_app",
@@ -3198,7 +3245,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "68e896bcab7061f5ff619b6eeacdf33f165a76f5e987aeb10c4f12f3bbccb13e"
     },
     {
       "id": "batch50-healing-15",
@@ -3225,7 +3273,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "8d54d39efc0cc41bf44b2175320f0ad513804a83f13d64f1f0bc633e2a0f6790",
+      "sha256": "36508eeb99151145bfae62a914d45633241e2b3e33d176f2e12aec43960c932d",
       "bytes": 19390124,
       "approval": {
         "status": "user_approved_for_app",
@@ -3235,7 +3283,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "8d54d39efc0cc41bf44b2175320f0ad513804a83f13d64f1f0bc633e2a0f6790"
     },
     {
       "id": "batch50-philosophy-15",
@@ -3261,7 +3310,7 @@
       "sourceUrl": "https://zh.wikisource.org/wiki/莊子/逍遙遊",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "f17dcc04cdbf0fec6702f1ac487b2f8ecf0f2b706148d2bdcdb8e7937a8951ca",
+      "sha256": "1d0467cc300fbe44d56f48a5311805868f9a9995e6c787314afeaa73900d0324",
       "bytes": 11792300,
       "approval": {
         "status": "user_approved_for_app",
@@ -3271,7 +3320,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "f17dcc04cdbf0fec6702f1ac487b2f8ecf0f2b706148d2bdcdb8e7937a8951ca"
     },
     {
       "id": "batch50-science-15",
@@ -3296,7 +3346,7 @@
       "sourceUrl": "https://www.its.caltech.edu/~atomic/snowcrystals/faceting/faceting.htm",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "627f85f35691c77c2a0d0e02415b15e9527dfc37378ebccd7f868483b330a564",
+      "sha256": "2e444edb722d916263117c3e0cda7ba71a09b10920aa17d5b486800e84c5513f",
       "bytes": 10769324,
       "approval": {
         "status": "user_approved_for_app",
@@ -3306,7 +3356,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "627f85f35691c77c2a0d0e02415b15e9527dfc37378ebccd7f868483b330a564"
     },
     {
       "id": "batch50-scifi-15",
@@ -3333,7 +3384,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "b302e8222c1a305dcc354075ff86705fcbcaf23b739798cb8a02e21a3e69e079",
+      "sha256": "6995b4362e5cb1002a632f9da8b58651402d4720d4f64ceac629c2c8e5df5e1d",
       "bytes": 12524204,
       "approval": {
         "status": "user_approved_for_app",
@@ -3343,7 +3394,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "b302e8222c1a305dcc354075ff86705fcbcaf23b739798cb8a02e21a3e69e079"
     },
     {
       "id": "batch50-folklore-15",
@@ -3370,7 +3422,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "d69c0d297f094a96e105d95c35dc8d934ea8d28ce2fcc79f655a1b4b2360d565",
+      "sha256": "79bd9c9f0ae75351e5574cca568045fb1a7dc891991da8cdd4ee903e59d625d5",
       "bytes": 11779244,
       "approval": {
         "status": "user_approved_for_app",
@@ -3381,7 +3433,8 @@
         "humanFactReviewClaimed": false
       },
       "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
-      "manualOnly": true
+      "manualOnly": true,
+      "sourceSha256": "d69c0d297f094a96e105d95c35dc8d934ea8d28ce2fcc79f655a1b4b2360d565"
     },
     {
       "id": "batch50-health-15",
@@ -3407,7 +3460,7 @@
       "sourceUrl": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "f272e3a039d15510e81a30bcde40f5decdf2595ba6ff39ab2278c0a8f4651df0",
+      "sha256": "f0bc18f79f35e051febe36c88fbe73971624d831850e53f9c048dc859cf1b2fd",
       "bytes": 11558828,
       "approval": {
         "status": "user_approved_for_app",
@@ -3417,7 +3470,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "f272e3a039d15510e81a30bcde40f5decdf2595ba6ff39ab2278c0a8f4651df0"
     },
     {
       "id": "story-folklore-inn-room13-01",
@@ -3443,7 +3497,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "18e74184a600267d51c92fc4c70410d7c4146fc667ce4ba9fcc59533c1d8b7e6",
+      "sha256": "097f613cdaa404a16b3fd7c7ab26f63d5a578df3225239c3baad1688a1c68eb8",
       "bytes": 25047212,
       "approval": {
         "status": "user_approved_for_app",
@@ -3454,7 +3508,8 @@
         "humanFactReviewClaimed": false
       },
       "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 1 段。",
-      "manualOnly": true
+      "manualOnly": true,
+      "sourceSha256": "18e74184a600267d51c92fc4c70410d7c4146fc667ce4ba9fcc59533c1d8b7e6"
     },
     {
       "id": "story-mystery-lighthouse-log-01",
@@ -3480,7 +3535,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "405c003f1015d158442df0a178ec103829f318351598162892d889cc5a897aab",
+      "sha256": "bb6b660e84dc9cd4a96b2c034ad78062357de6e1411b02f54184b0266736d217",
       "bytes": 27227564,
       "approval": {
         "status": "user_approved_for_app",
@@ -3490,7 +3545,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 4 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 4 段。",
+      "sourceSha256": "405c003f1015d158442df0a178ec103829f318351598162892d889cc5a897aab"
     },
     {
       "id": "dialogue-life-librarian-canal-01",
@@ -3516,7 +3572,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "b952c10d8cc02ce0dc87258c30658a937f4c9adc353186fb98dec250221f00cd",
+      "sha256": "17b6cb53e50f81064efe0f03dad031e9541cd7a31fd00f9c524aa81d40688fb6",
       "bytes": 44709932,
       "approval": {
         "status": "user_approved_for_app",
@@ -3526,7 +3582,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 9 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 9 段。",
+      "sourceSha256": "b952c10d8cc02ce0dc87258c30658a937f4c9adc353186fb98dec250221f00cd"
     },
     {
       "id": "batch50-shuffle-60",
@@ -3550,7 +3607,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "ace52513695f0dc7eae893da44500fbf2aa656b0fdec1e75ab192c92fa4f46fc",
+      "sha256": "98691d77b04f3b8b48cb5c9debbca5c2105f2f05c2b53dd7479ace4242b36d30",
       "bytes": 59784620,
       "approval": {
         "status": "user_approved_for_app",
@@ -3560,7 +3617,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "ace52513695f0dc7eae893da44500fbf2aa656b0fdec1e75ab192c92fa4f46fc"
     },
     {
       "id": "batch50-poetry-60",
@@ -3584,7 +3642,7 @@
       "sourceUrl": "https://zh.wikisource.org/zh-hans/如夢令_(李清照)/如夢令_(昨夜雨疏風驟)",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "f6af479a573a6abf4ebc0e9e567856ac2279148bc33737241335f2a63962c05a",
+      "sha256": "1462302112f2c4ff7ae1ca8cdbfab2310e50eecf76f1e7341ad1ae505cdd3732",
       "bytes": 73088300,
       "approval": {
         "status": "user_approved_for_app",
@@ -3594,7 +3652,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 12 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 12 段。",
+      "sourceSha256": "f6af479a573a6abf4ebc0e9e567856ac2279148bc33737241335f2a63962c05a"
     },
     {
       "id": "batch50-healing-60",
@@ -3620,7 +3679,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "29b4e5442a2fc6b28128eb7e485dc051768470f2af2124b6ffd3f2cd06886833",
+      "sha256": "76ec8b7c436d00e7893f00234a300c8799dbbc321bbada08655e26f81c75753c",
       "bytes": 72891308,
       "approval": {
         "status": "user_approved_for_app",
@@ -3630,7 +3689,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 4 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 4 段。",
+      "sourceSha256": "29b4e5442a2fc6b28128eb7e485dc051768470f2af2124b6ffd3f2cd06886833"
     },
     {
       "id": "batch50-journey-60",
@@ -3656,7 +3716,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "33ba8da69abc9688aa7b64cce47b3e944e615421fb9f5b3d0a010db41f7d2ad5",
+      "sha256": "e2cfa2cf3860ee25bc584f1eb3882732beb23ae412609dff6541c151b6af0e1e",
       "bytes": 47025068,
       "approval": {
         "status": "user_approved_for_app",
@@ -3666,7 +3726,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "33ba8da69abc9688aa7b64cce47b3e944e615421fb9f5b3d0a010db41f7d2ad5"
     },
     {
       "id": "batch50-biology-60",
@@ -3690,7 +3751,7 @@
       "sourceUrl": "https://arboretum.harvard.edu/arnoldia-stories/bud-morphology/",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "cb45958bea98948d73cdd00adb56d7d52399f71987621274ed336ded201d8f10",
+      "sha256": "d740e37b447e1ef6891c0ac8beab082ce8125f2cc8481fb1b72ff86676b9ea7a",
       "bytes": 45170348,
       "approval": {
         "status": "user_approved_for_app",
@@ -3700,7 +3761,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "cb45958bea98948d73cdd00adb56d7d52399f71987621274ed336ded201d8f10"
     },
     {
       "id": "batch50-mystery-60",
@@ -3728,7 +3790,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "5cd7d95020d51e1a28c1d03e66782549acb155865460522db29e92f65952500a",
+      "sha256": "7986d12abf6c2c5ca299aee717d56ecd54f5aec595a501119687dc6ecf11000e",
       "bytes": 47331116,
       "approval": {
         "status": "user_approved_for_app",
@@ -3738,7 +3800,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "5cd7d95020d51e1a28c1d03e66782549acb155865460522db29e92f65952500a"
     },
     {
       "id": "batch50-health-60",
@@ -3762,7 +3825,7 @@
       "sourceUrl": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "69acaa6cfeace33b9578dc0714b4772fa1ebcfb165be2d79b37173e80ab8bccc",
+      "sha256": "50c0c4f3fa378192bb3b42ed41e15f1daf249d7dd7e92736a23623941cde5e0e",
       "bytes": 44200748,
       "approval": {
         "status": "user_approved_for_app",
@@ -3772,7 +3835,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "69acaa6cfeace33b9578dc0714b4772fa1ebcfb165be2d79b37173e80ab8bccc"
     },
     {
       "id": "batch50-science-60",
@@ -3798,7 +3862,7 @@
       "sourceUrl": "https://openstax.org/books/college-physics-2e/pages/25-1-the-ray-aspect-of-light",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "d2e65936dec50c24096d8896101661c3fcb359149a281d2197b33e677782c6da",
+      "sha256": "29ae99f905a0ab70041ec9068f3bfa6592000040028f50a42283fe90dc37007a",
       "bytes": 41173676,
       "approval": {
         "status": "user_approved_for_app",
@@ -3808,7 +3872,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 1 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 1 段。",
+      "sourceSha256": "d2e65936dec50c24096d8896101661c3fcb359149a281d2197b33e677782c6da"
     },
     {
       "id": "batch50-bulletin-60",
@@ -3832,7 +3897,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "4fc85ab56b6dc1b9928dbcfb85d99bf609d43e60c68f7a579836e80b1c60f56c",
+      "sha256": "70f18975145480f58103e7218b32242b8fad0aba8abf6134500fdc56d3a1cb62",
       "bytes": 43910444,
       "approval": {
         "status": "user_approved_for_app",
@@ -3842,7 +3907,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "4fc85ab56b6dc1b9928dbcfb85d99bf609d43e60c68f7a579836e80b1c60f56c"
     },
     {
       "id": "batch50-history-60",
@@ -3868,7 +3934,7 @@
       "sourceUrl": "https://www.dpm.org.cn/vr/stone-moat/wyd_17.html",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "feb942413cfc7866973614e11a63d2b8c3f65396587e49415377e701b05ae6cf",
+      "sha256": "ae730110e2db98290be6b92b50fa0a2953cfca5c909ec46dc4e95976013f97a5",
       "bytes": 45205292,
       "approval": {
         "status": "user_approved_for_app",
@@ -3878,7 +3944,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "feb942413cfc7866973614e11a63d2b8c3f65396587e49415377e701b05ae6cf"
     },
     {
       "id": "batch50-philosophy-60",
@@ -3904,7 +3971,7 @@
       "sourceUrl": "https://www.ascsa.edu.gr/events/details/live-from-the-agora-the-royal-stoa",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "687a45fca63ee46c3d17559b48061a2c10ab63ed790f3ddd45a8bbe8c92d187e",
+      "sha256": "2b01f7d13ff8442efc9f3287b377c163109666ea11d97b69b585398f24a914ce",
       "bytes": 45067052,
       "approval": {
         "status": "user_approved_for_app",
@@ -3914,7 +3981,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "687a45fca63ee46c3d17559b48061a2c10ab63ed790f3ddd45a8bbe8c92d187e"
     },
     {
       "id": "batch50-language-60",
@@ -3940,7 +4008,7 @@
       "sourceUrl": "https://www.chnmuseum.cn/zp/zpml/201812/t20181218_26026.shtml",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "c2b1dc5a91823fa85f9f5e88008765b48e173347dfb79aa64bb2b6f95554613a",
+      "sha256": "987be522cc99d98aa4e23bbb4a19d119ba7f057581289a7f774563bda6f16e5d",
       "bytes": 44882348,
       "approval": {
         "status": "user_approved_for_app",
@@ -3950,7 +4018,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "c2b1dc5a91823fa85f9f5e88008765b48e173347dfb79aa64bb2b6f95554613a"
     },
     {
       "id": "batch50-art-60",
@@ -3975,7 +4044,7 @@
       "sourceUrl": "https://www.metmuseum.org/essays/chinese-handscrolls",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "ee2c720e93f6666e3904702cc8a7d2fa7405d07d8b5249ba3c16633a93a3741f",
+      "sha256": "11c3e7da922a38a6f3668aabcf663bdeb2a4b35a16e598c1aa7f9cd76f59fb5b",
       "bytes": 45970604,
       "approval": {
         "status": "user_approved_for_app",
@@ -3985,7 +4054,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "ee2c720e93f6666e3904702cc8a7d2fa7405d07d8b5249ba3c16633a93a3741f"
     },
     {
       "id": "batch50-agriculture-60",
@@ -4011,7 +4081,7 @@
       "sourceUrl": "https://www.fao.org/4/t7202e/t7202e07.htm",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "f60891bc2ce199d09c3ee37cd3195eb2026128ccdb7eb8e2ef79dba9c0f3929f",
+      "sha256": "55789dd3cce2acd7f905767b44d6d77e286275d19fafb8c5f79ac14aaf0f3ca1",
       "bytes": 45123884,
       "approval": {
         "status": "user_approved_for_app",
@@ -4021,7 +4091,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "f60891bc2ce199d09c3ee37cd3195eb2026128ccdb7eb8e2ef79dba9c0f3929f"
     },
     {
       "id": "batch50-astronomy-60",
@@ -4047,7 +4118,7 @@
       "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "d3377acba73918aa1aa81cb63ee1cd783359ef24bea682c9a880b02e352bb56d",
+      "sha256": "4283a59bf206669a5134906106fd54892c913b34ea2445450ef9c68c2c5aca14",
       "bytes": 44909612,
       "approval": {
         "status": "user_approved_for_app",
@@ -4057,7 +4128,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "d3377acba73918aa1aa81cb63ee1cd783359ef24bea682c9a880b02e352bb56d"
     },
     {
       "id": "batch50-culture-60",
@@ -4083,7 +4155,7 @@
       "sourceUrl": "https://www.gutenberg.org/cache/epub/79115/pg79115-images.html",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "c1cf4b0228b54ce992ad3e753ea7f0b5cf2daafdb435b176604861f9892b2fb2",
+      "sha256": "1c25d345b8b03263d6e45007d0570b7f377228c6bd9a79796b3d87855bc358ae",
       "bytes": 46001708,
       "approval": {
         "status": "user_approved_for_app",
@@ -4093,7 +4165,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "c1cf4b0228b54ce992ad3e753ea7f0b5cf2daafdb435b176604861f9892b2fb2"
     },
     {
       "id": "batch50-sports-60",
@@ -4118,7 +4191,7 @@
       "sourceUrl": "https://www.itftennis.com/media/2176/rackets-and-strings-history-of-rackets-and-strings.pdf",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "4edb967ecfc5eee3d71d771ec28d530b3041ca113b70f6292b6609729a97b14f",
+      "sha256": "c3fbd7b7fab4877ce4ee13b7907ff66cc1520051ab274f94ef4e4f77ec6f3a77",
       "bytes": 42629804,
       "approval": {
         "status": "user_approved_for_app",
@@ -4128,7 +4201,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "4edb967ecfc5eee3d71d771ec28d530b3041ca113b70f6292b6609729a97b14f"
     },
     {
       "id": "batch50-business-60",
@@ -4154,7 +4228,7 @@
       "sourceUrl": "https://archive.org/details/ourspecialcatalo00sear",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "9c8188fa86620456e26493f9047c5f220699cddf1d99a5068d722d9d357d2a65",
+      "sha256": "db7e47c308c7ea96742d48d9ba583032dd1ca86b5be2be931ab6271c763cb3b3",
       "bytes": 44935340,
       "approval": {
         "status": "user_approved_for_app",
@@ -4164,7 +4238,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "9c8188fa86620456e26493f9047c5f220699cddf1d99a5068d722d9d357d2a65"
     },
     {
       "id": "batch50-folklore-60",
@@ -4192,7 +4267,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "06abaa8b1dc872603f4e4e1f245390b6e8a52411ef58e20a15738302bab6053f",
+      "sha256": "031bd40f9b0eafe382821c96eca364d9e2c09f566e6d1d754d4606e944761c64",
       "bytes": 48529580,
       "approval": {
         "status": "user_approved_for_app",
@@ -4203,7 +4278,8 @@
         "humanFactReviewClaimed": false
       },
       "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
-      "manualOnly": true
+      "manualOnly": true,
+      "sourceSha256": "06abaa8b1dc872603f4e4e1f245390b6e8a52411ef58e20a15738302bab6053f"
     },
     {
       "id": "batch50-technology-60",
@@ -4227,7 +4303,7 @@
       "sourceUrl": "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/videos/porcelain/",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "b6f80ec1a3d46c8361cb185cfeea9d2ec1eaf9631706da02d68c038c9864ff66",
+      "sha256": "55b51df62e06f2db234ff180fb73392447a25f604ab53f50120c8b5f445a2935",
       "bytes": 42937004,
       "approval": {
         "status": "user_approved_for_app",
@@ -4237,7 +4313,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "b6f80ec1a3d46c8361cb185cfeea9d2ec1eaf9631706da02d68c038c9864ff66"
     },
     {
       "id": "batch50-economy-60",
@@ -4262,7 +4339,7 @@
       "sourceUrl": "https://wysgjgy.fujian.gov.cn/gygk/gygl/wlcx/201711/t20171114_5511798.htm",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "29e10f97946632f46efe62ce1211a77c27ef4dd53f5a74b922b291d80dce7c64",
+      "sha256": "cbd5350a68586adbc6f7873d6b263efc0c06e1e38841cab8dfedd2f4a718de06",
       "bytes": 44875436,
       "approval": {
         "status": "user_approved_for_app",
@@ -4272,7 +4349,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "29e10f97946632f46efe62ce1211a77c27ef4dd53f5a74b922b291d80dce7c64"
     },
     {
       "id": "batch50-aerospace-60",
@@ -4296,7 +4374,7 @@
       "sourceUrl": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/airplane-parts-function/",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "081e6e73050d8bbf2d7489ba8352f013da1021c34abee7bd9dfcd020eb25b931",
+      "sha256": "dc397e9fb651f7c0127bdf7eabc615a6896026cc45c40dd0d55a89c62a84c02c",
       "bytes": 41784236,
       "approval": {
         "status": "user_approved_for_app",
@@ -4306,7 +4384,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "081e6e73050d8bbf2d7489ba8352f013da1021c34abee7bd9dfcd020eb25b931"
     },
     {
       "id": "batch50-geography-60",
@@ -4332,7 +4411,7 @@
       "sourceUrl": "https://www.usgs.gov/water-science-school/science/groundwater-flow-and-water-cycle",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "4babc21f00973325258f5cf08270c0b36096cf16b34fe30122326a1800d0fa00",
+      "sha256": "64ee59843b09a5494f374a0e7239322a74d273122a13aa0b46496fda4f5ded0a",
       "bytes": 41880620,
       "approval": {
         "status": "user_approved_for_app",
@@ -4342,7 +4421,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "4babc21f00973325258f5cf08270c0b36096cf16b34fe30122326a1800d0fa00"
     },
     {
       "id": "batch50-scifi-60",
@@ -4368,7 +4448,7 @@
       "sourceUrl": null,
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "4261e0ce047be0d33f79f112d93985b360c6431b80eea6c59f84c0ec3be2a7d9",
+      "sha256": "ef13fc6c20fbf21fc1dcac9bed778186ebf596fa0ab9dca2c6942034b1b47489",
       "bytes": 47909036,
       "approval": {
         "status": "user_approved_for_app",
@@ -4378,7 +4458,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_editorial_review；工具标记 0 段。",
+      "sourceSha256": "4261e0ce047be0d33f79f112d93985b360c6431b80eea6c59f84c0ec3be2a7d9"
     },
     {
       "id": "batch50-transport-60",
@@ -4404,7 +4485,7 @@
       "sourceUrl": "https://www.nymr.co.uk/museum-collection/tracks-tales/edmondson-tickets/",
       "licenseName": "AI 生成内容",
       "licenseUrl": null,
-      "sha256": "58d9d6ce85cb5ad923aec459e52bf010043f617bc3272d34b7b25578dbc3c045",
+      "sha256": "9e285a260747e51ba0384b8b8d9797c2beabb435dbb1c0959b2e4920d713459c",
       "bytes": 42663596,
       "approval": {
         "status": "user_approved_for_app",
@@ -4414,7 +4495,8 @@
         "humanListeningClaimed": false,
         "humanFactReviewClaimed": false
       },
-      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。"
+      "qualityNotes": "未经人工试听；稿件状态 draft_awaiting_fact_review；工具标记 0 段。",
+      "sourceSha256": "58d9d6ce85cb5ad923aec459e52bf010043f617bc3272d34b7b25578dbc3c045"
     }
   ],
   "recipes": [

@@ -141,7 +141,8 @@ final class MixController: NSObject, AVAudioPlayerDelegate {
     }
     private func applyVolumes() {
         let fade = timer.gain()
-        for layer in layers { players[layer.contentId]?.volume = Float(min(max(layer.gain * headroom * 3 / Double(max(3, layers.count)) * fade, 0), 1)) }
+        // Spoken files arrive at podcast loudness and skip the loop headroom; see SPOKEN_GAIN in packages/playback.
+        for layer in layers { players[layer.contentId]?.volume = Float(min(max(layer.gain * (layer.loop ? headroom * 3 / Double(max(3, layers.count)) : 0.8) * fade, 0), 1)) }
     }
     func resume() {
         cancelPreview(); resumeAfterInterruption = false

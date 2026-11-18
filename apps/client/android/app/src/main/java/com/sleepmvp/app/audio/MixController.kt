@@ -171,7 +171,8 @@ class MixController(private val context: Context, private val changed: (JSObject
         if (remote.isEmpty()) { startPlayers(emptyMap()); return }
         cancelFetch = store.fetch(remote.map { it.uri }, remote.map { it.durationMs }, { if (!completed && id == revision && it != loadingPercent) { loadingPercent = it; emit() } }, { if (id == revision) fail("声音下载失败，请检查网络。$keep") }, { files -> startPlayers(remote.map { it.id }.zip(files).toMap()) })
     }
-    private fun applyVolumes() { val fade = timer.gain(); for (layer in layers) players[layer.contentId]?.volume = (layer.gain * headroom * 3f / maxOf(3, layers.size) * fade).coerceIn(0f, 1f) }
+    // Spoken files arrive at podcast loudness and skip the loop headroom; see SPOKEN_GAIN in packages/playback.
+    private fun applyVolumes() { val fade = timer.gain(); for (layer in layers) players[layer.contentId]?.volume = (layer.gain * (if (layer.loop) headroom * 3f / maxOf(3, layers.size) else 0.8f) * fade).coerceIn(0f, 1f) }
     fun resume() {
         cancelPreview(); resumeAfterFocus = false
         if (layers.isEmpty()) { error = "先选择一种声音。"; emit(); return }
