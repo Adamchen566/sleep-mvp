@@ -193,7 +193,7 @@ class MixController(private val context: Context, private val changed: (JSObject
         resetOnResume = true; status = "ended"; emit()
     }
     fun setGain(id: String, gain: Float) { require(gain.isFinite() && gain in 0f..1f); layers.find { it.contentId == id }?.gain = gain; applyVolumes(); emit() }
-    fun setTimer(minutes: Int) { require(minutes in listOf(15, 30, 60)); timer.start(minutes * 60_000L); resetOnResume = false; applyVolumes(); emit() }
+    fun setTimer(minutes: Int) { require(minutes in 5..240); timer.chosenMs = minutes * 60_000L; timer.start(); resetOnResume = false; applyVolumes(); emit() }
     private fun cancelPreview() { previewToken++; previewPlayer?.release(); previewPlayer = null; previewing = false }
     fun preview(id: String) {
         val sound = catalog[id] ?: throw IllegalArgumentException("样音不可用。")

@@ -8,7 +8,7 @@ export interface AudioEngine {
   unlock?():Promise<void>;
   switchTo(layers:Layer[],trigger:Trigger):Promise<PlaybackSnapshot>;
   pause():Promise<void>;resume():Promise<void>;stop():Promise<void>;
-  setGain(contentId:string,gain:number):Promise<void>;setTimer(minutes:15|30|60):Promise<void>;
+  setGain(contentId:string,gain:number):Promise<void>;setTimer(minutes:number):Promise<void>;
   preview(assetId:string):Promise<void>;snapshot():Promise<PlaybackSnapshot>;
   subscribe(listener:(snapshot:PlaybackSnapshot)=>void):()=>void;
 }

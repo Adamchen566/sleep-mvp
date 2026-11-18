@@ -7,7 +7,7 @@ export class NativeAudioEngine implements AudioEngine {
   private ready:Promise<void>;
   async switchTo(layers:Layer[],trigger:Trigger){await this.ready;return plugin.switchTo({layers,trigger});}
   async pause(){await this.ready;await plugin.pause();}async resume(){await this.ready;await plugin.resume();}async stop(){await this.ready;await plugin.stop();}
-  async setGain(contentId:string,gain:number){await this.ready;await plugin.setGain({contentId,gain});}async setTimer(minutes:15|30|60){await this.ready;await plugin.setTimer({minutes});}
+  async setGain(contentId:string,gain:number){await this.ready;await plugin.setGain({contentId,gain});}async setTimer(minutes:number){await this.ready;await plugin.setTimer({minutes});}
   async preview(assetId:string){await this.ready;await plugin.preview({assetId});}async snapshot(){await this.ready;return plugin.snapshot();}
   subscribe(callback:(state:PlaybackSnapshot)=>void){let disposed=false;let subscription:{remove():Promise<void>}|null=null;void this.ready.then(async()=>{const listener=await plugin.addListener('state',callback);if(disposed){await listener.remove();return;}subscription=listener;callback(await plugin.snapshot());});return()=>{disposed=true;void subscription?.remove();};}
 }

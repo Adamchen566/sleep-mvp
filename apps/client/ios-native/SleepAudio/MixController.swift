@@ -174,8 +174,8 @@ final class MixController: NSObject, AVAudioPlayerDelegate {
         applyVolumes(); emit()
     }
     func setTimer(minutes: Int) throws {
-        guard [15, 30, 60].contains(minutes) else { throw AudioError("定时只能选择15、30或60分钟。") }
-        timer.start(Int64(minutes) * 60_000); resetOnResume = false; applyVolumes(); emit()
+        guard (5...240).contains(minutes) else { throw AudioError("定时只能在5到240分钟之间。") }
+        timer.chosenMs = Int64(minutes) * 60_000; timer.start(); resetOnResume = false; applyVolumes(); emit()
     }
     private func cancelPreview() { previewPlayer?.stop(); previewPlayer = nil; previewing = false }
     func preview(_ id: String) throws {
