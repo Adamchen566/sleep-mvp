@@ -87,6 +87,8 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
     document.addEventListener('pointerdown',unlock,{passive:true});document.addEventListener('keydown',unlock);document.addEventListener('visibilitychange',visible);
     return()=>{mounted=false;unsubscribe();accountOff();dataOff();document.body.classList.remove('deep-sea');document.removeEventListener('pointerdown',unlock);document.removeEventListener('keydown',unlock);document.removeEventListener('visibilitychange',visible);};
   },[engine]);
+  // Android's back key asks here first: an open sheet closes; otherwise the app goes to the background (see MainActivity).
+  useEffect(()=>{const back=()=>{if(!panel)return false;setPanel(null);return true;};(window as any).__sleepBack=back;return()=>{if((window as any).__sleepBack===back)delete (window as any).__sleepBack;};},[panel]);
   useEffect(()=>{if(!ready.current)return;const timer=setTimeout(()=>{void setLocal(sceneKey,scene).catch(()=>{});},180);return()=>clearTimeout(timer);},[scene]);
   useEffect(()=>{if(!ready.current||!preferenceDirty.current)return;const timer=setTimeout(()=>{preferenceDirty.current=false;void run(()=>account.persist('preferences',tokens));},300);return()=>clearTimeout(timer);},[tokens]);
   useEffect(()=>{if(!toast)return;const timer=setTimeout(()=>setToast(''),Math.min(6000,1600+toast.length*110));return()=>clearTimeout(timer);},[toast]);
