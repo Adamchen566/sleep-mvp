@@ -317,3 +317,5 @@ input[type=datetime-local].name-input{color-scheme:dark}
 .recovery-card{display:grid;gap:8px}.recovery-card label{font-size:15px}
 .update-sheet p{font-size:16px}
 .sheet-head h2{font-size:20px}
+.sheet-head.has-back{justify-content:flex-start;gap:4px;padding-left:10px}
+.sheet-back{border-color:transparent!important;color:var(--soft)}

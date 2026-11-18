@@ -2,12 +2,13 @@ import React,{useEffect,useLayoutEffect,useRef,useState} from 'react';
 import {createPortal} from 'react-dom';
 import {Icon} from './Visuals';
 
-type Props={open:boolean;title:string;children:React.ReactNode;onClose:()=>void};
+type Props={open:boolean;title:string;children:React.ReactNode;onClose:()=>void;back?:boolean};
+// With `back`, the sheet is a page inside the menu: its header shows a back arrow, and closing it returns to the menu.
 /** Bottom sheet: keeps its last content while sliding away, traps focus and makes the page behind it inert. */
-export function Sheet({open,title,children,onClose}:Props){
+export function Sheet({open,title,children,onClose,back=false}:Props){
   const [present,setPresent]=useState(open),[shown,setShown]=useState(false);
   const panel=useRef<HTMLElement>(null),closeRef=useRef(onClose);closeRef.current=onClose;
-  const retained=useRef({title,children});if(open)retained.current={title,children};
+  const retained=useRef({title,children,back});if(open)retained.current={title,children,back};
   useLayoutEffect(()=>{if(open)setPresent(true);},[open]);
   useEffect(()=>{
     if(!present)return;
@@ -44,7 +45,7 @@ export function Sheet({open,title,children,onClose}:Props){
     <div className="sheet-scrim" onClick={()=>{if(open)closeRef.current();}}/>
     <section ref={panel} className="sheet" role="dialog" aria-modal="true" aria-label={view.title} tabIndex={-1}>
       <div className="sheet-grab" aria-hidden="true"/>
-      <div className="sheet-head"><h2>{view.title}</h2><button type="button" className="circle-button sm" aria-label="关闭" onClick={()=>closeRef.current()}><Icon name="close" size={18}/></button></div>
+      <div className={'sheet-head'+(view.back?' has-back':'')}>{view.back&&<button type="button" className="circle-button sm sheet-back" aria-label="返回菜单" onClick={()=>closeRef.current()}><Icon name="back" size={20}/></button>}<h2>{view.title}</h2>{!view.back&&<button type="button" className="circle-button sm" aria-label="关闭" onClick={()=>closeRef.current()}><Icon name="close" size={18}/></button>}</div>
       <div className="sheet-body">{view.children}</div>
     </section>
   </div>,document.body);
