@@ -40,7 +40,7 @@ class SleepAudioPlugin : Plugin() {
     }
     @PluginMethod fun switchTo(call: PluginCall) = call(call) { control ->
         val raw = call.getArray("layers") ?: throw IllegalArgumentException("缺少声音组合。")
-        val layers = (0 until raw.length()).map { raw.getJSONObject(it).let { row -> MixController.Layer(row.getString("contentId"), row.getDouble("gain").toFloat(), row.optBoolean("loop", true)) } }
+        val layers = (0 until raw.length()).map { raw.getJSONObject(it).let { row -> MixController.Layer(row.getString("contentId"), row.getDouble("gain").toFloat(), row.optBoolean("loop", true), row.optBoolean("paused", false)) } }
         val trigger = call.getString("trigger") ?: "manual"; require(trigger == "manual" || trigger == "auto")
         control.select(layers, trigger, { call.resolve(it) }, { call.reject(it) })
     }
@@ -48,6 +48,7 @@ class SleepAudioPlugin : Plugin() {
     @PluginMethod fun resume(call: PluginCall) = call(call) { it.resume(); call.resolve() }
     @PluginMethod fun stop(call: PluginCall) = call(call) { it.stop(); call.resolve() }
     @PluginMethod fun setGain(call: PluginCall) = call(call) { it.setGain(call.getString("contentId") ?: "", (call.getDouble("gain") ?: -1.0).toFloat()); call.resolve() }
+    @PluginMethod fun setPaused(call: PluginCall) = call(call) { it.setPaused(call.getString("contentId") ?: "", call.getBoolean("paused") ?: false); call.resolve() }
     @PluginMethod fun setTimer(call: PluginCall) = call(call) { it.setTimer(call.getInt("minutes") ?: 30); call.resolve() }
     @PluginMethod fun preview(call: PluginCall) = call(call) { it.preview(call.getString("assetId") ?: ""); call.resolve() }
     @PluginMethod fun snapshot(call: PluginCall) = call(call) { call.resolve(it.snapshot()) }

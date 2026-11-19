@@ -321,11 +321,11 @@ input[type=datetime-local].name-input{color-scheme:dark}
 .sheet-head.has-back{justify-content:flex-start;gap:4px;padding-left:10px}
 .sheet-back{border-color:transparent!important;color:var(--soft)}
 
-/* 手势（2026-11-19）：单击背景播放/暂停，长按背景出菜单；轻点气泡静音；拖动时左下角收藏、右下角移出。全部用缓出曲线，不硬切。 */
+/* 手势（2026-11-19）：单击背景播放/暂停，长按背景出菜单；轻点气泡暂停这一种声音；拖动时左下角收藏、右下角移出。全部用缓出曲线，不硬切。 */
 .app-shell.quiet{touch-action:none}
 .is-paused .bubble{opacity:.35;transition:opacity .5s ease}
 .bubble{transition:opacity .5s ease}
-.bubble-position.is-muted .bubble{background:transparent;box-shadow:none;border:2px dashed rgb(var(--rgb)/.8);color:rgb(var(--rgb))}
+.bubble-position.is-stopped .bubble{background:transparent;box-shadow:none;border:2px dashed rgb(var(--rgb)/.8);color:rgb(var(--rgb))}
 .bubble-position .bubble{transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .4s ease,background .3s ease}
 .bubble-position{transition:width .3s cubic-bezier(.2,.8,.2,1),height .3s cubic-bezier(.2,.8,.2,1),transform .35s cubic-bezier(.22,1,.36,1),opacity .35s ease}
 .bubble-position.is-sinking{transform:translate(-50%,-50%) scale(.62);opacity:.75}

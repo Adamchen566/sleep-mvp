@@ -10,7 +10,7 @@ struct AudioError: LocalizedError {
 // Same behaviour as the Android MixController: keep the two in step when changing playback rules.
 final class MixController: NSObject, AVAudioPlayerDelegate {
     struct Sound { let id: String; let title: String; let url: URL; let loop: Bool }
-    struct Layer { let contentId: String; var gain: Double; let loop: Bool }
+    struct Layer { let contentId: String; var gain: Double; let loop: Bool; var paused = false }
     var onChange: (([String: Any]) -> Void)?
     var catalog: [String: Sound] = [:]
     // CLOCK_MONOTONIC keeps counting while the phone sleeps, so a deadline holds behind the lock screen.
@@ -118,7 +118,7 @@ final class MixController: NSObject, AVAudioPlayerDelegate {
             if wasPlaying {
                 if trigger == "manual" { timer.start() }
                 resetOnResume = false
-                if activateSession() { status = "playing"; applyVolumes(); players.values.forEach { $0.play() } }
+                if activateSession() { status = "playing"; applyVolumes(); _ = playActive() }
                 else { status = "paused"; lastError = "其他应用正在使用声音，稍后点播放。" }
             } else { resetOnResume = trigger == "manual" || resetOnResume; status = "paused" }
             emit(); success(snapshot())
@@ -153,7 +153,7 @@ final class MixController: NSObject, AVAudioPlayerDelegate {
         }
         if !activateSession() { lastError = "其他应用正在使用声音，稍后点播放。"; status = "paused"; emit(); return }
         status = "playing"; lastError = nil; applyVolumes()
-        if players.values.map({ $0.play() }).contains(false) { lastError = "声音播放中断，请重试。"; pause(); return }
+        if !playActive() { lastError = "声音播放中断，请重试。"; pause(); return }
         emit()
     }
     func pause(manual: Bool = true) {
@@ -173,6 +173,18 @@ final class MixController: NSObject, AVAudioPlayerDelegate {
         guard gain.isFinite, gain >= 0, gain <= 1 else { throw AudioError("音量无效。") }
         if let index = layers.firstIndex(where: { $0.contentId == id }) { layers[index].gain = gain }
         applyVolumes(); emit()
+    }
+    // A paused layer keeps its player and position; only the others play. False when one of them would not start.
+    private func playActive() -> Bool {
+        var started = true
+        for layer in layers { guard let player = players[layer.contentId] else { continue }; if layer.paused { player.pause() } else if !player.play() { started = false } }
+        return started
+    }
+    func setPaused(_ id: String, paused: Bool) {
+        guard let index = layers.firstIndex(where: { $0.contentId == id }), layers[index].paused != paused else { return }
+        layers[index].paused = paused
+        if status == "playing", let player = players[id] { if paused { player.pause() } else { player.play() } }
+        emit()
     }
     func setTimer(minutes: Int) throws {
         guard (5...240).contains(minutes) else { throw AudioError("定时只能在5到240分钟之间。") }

@@ -24,7 +24,7 @@ type Panel='menu'|'library'|'timer'|'taste'|'saved'|'account'|'feedback'|'admin'
 const titles:Record<Exclude<Panel,null>,string>={menu:'菜单',library:'声音库',timer:'睡眠定时',taste:'声音偏好',saved:'收藏与组合',account:'登录与同步',feedback:'使用反馈',admin:'处理反馈',notice:'内测说明',update:'软件更新',chat:'夜聊'};
 const kindName:Record<string,string>={nature:'自然',noise:'噪音',asmr:'ASMR',knowledge:'知识',fiction:'故事',interview:'访谈'};
 const filters:[string,string][]=[['nature','自然'],['noise','噪音'],['asmr','ASMR'],['fiction','故事'],['knowledge','知识'],['mixes','组合']];
-const layersOf=(active:BubbleItem[],muted:string[]=[])=>active.map(item=>({contentId:item.id,gain:muted.includes(item.id)?0:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop}));
+const layersOf=(active:BubbleItem[],paused:string[]=[])=>active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop,paused:paused.includes(item.id)}));
 const tint=(c:Content)=>({'--rgb':visual(c).rgb} as React.CSSProperties);
 type Corner='keep'|'drop'|null;
 // The two corners a dragged bubble can be dropped into. The hit area is a little larger than the drawn quarter circle.
@@ -42,7 +42,7 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
   const idle:PlaybackSnapshot={status:'idle',revision:0,layers:[],remainingMs:0,durationMs:1800000,previewing:false,error:null};
   const [audio,setAudio]=useState(idle),audioRef=useRef(idle),[panel,setPanel]=useState<Panel>(null);
   // A tapped bubble is quieted, not removed; a dragged one may be dropped into a corner; holding the background opens the menu.
-  const [muted,setMuted]=useState<string[]>([]),mutedRef=useRef<string[]>([]),[dragging,setDragging]=useState<{id:string;corner:Corner}|null>(null),[leaving,setLeaving]=useState<string|null>(null),[hold,setHold]=useState<{x:number;y:number}|null>(null);
+  const [stopped,setStopped]=useState<string[]>([]),stoppedRef=useRef<string[]>([]),[dragging,setDragging]=useState<{id:string;corner:Corner}|null>(null),[leaving,setLeaving]=useState<string|null>(null),[hold,setHold]=useState<{x:number;y:number}|null>(null);
   const press=useRef<{x:number;y:number;pointers:number;long:boolean;locked:boolean;timer:number}|null>(null);
   const stage=useRef<HTMLElement>(null),[size,setSize]=useState({width:390,height:500});
   const [tokens,setTokens]=useState<string[]>([]),tokensRef=useRef<string[]>([]),preferenceDirty=useRef(false),[favorites,setFavorites]=useState<string[]>([]),[combos,setCombos]=useState<SavedCombo[]>([]);
@@ -54,14 +54,14 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
   const [minutes,setMinutes]=useState(30),[draftMinutes,setDraftMinutes]=useState(30),recent=useRef<string[]>([]),heard=useRef<Heard>({}),lastTick=useRef(0);
   const notify=(error:unknown)=>setToast(error instanceof Error?error.message:String(error));
   const run=async(fn:()=>Promise<unknown>)=>{try{await fn();}catch(error){notify(error);}};
-  const commitScene=(next:BubbleScene)=>{sceneRef.current=next;setScene(next);const kept=mutedRef.current.filter(id=>next.active.some(item=>item.id===id));if(kept.length!==mutedRef.current.length){mutedRef.current=kept;setMuted(kept);}};
+  const commitScene=(next:BubbleScene)=>{sceneRef.current=next;setScene(next);const kept=stoppedRef.current.filter(id=>next.active.some(item=>item.id===id));if(kept.length!==stoppedRef.current.length){stoppedRef.current=kept;setStopped(kept);}};
   // The menu is the second level; pages opened from it are the third. Leaving a page, or finishing what it is for, returns to the menu.
   const parentOf:Partial<Record<Exclude<Panel,null>,Panel>>={library:'menu',timer:'menu',taste:'menu',saved:'menu',account:'menu',feedback:'menu',notice:'menu',update:'menu',chat:'menu',admin:'account'};
   const close=()=>setPanel(null),open=(next:Exclude<Panel,null>)=>setPanel(next),up=()=>setPanel(current=>current?parentOf[current]??null:null);
   const playing=audio.status==='playing'||audio.status==='loading';
   // Changing the mix while paused only changes the mix; `play` is for an explicit request to hear it.
-  const apply=async(requested:BubbleItem[],play=false,failed:(error:unknown)=>void=notify)=>{const active=fitMix(requested),version=++sequence.current,before=sceneRef.current,stayPaused=!play&&audioRef.current.status==='paused'&&!needsUnlock.current;commitScene({version:1,active});try{await engine.switchTo(layersOf(active,mutedRef.current),'manual');if(version!==sequence.current)return false;if(active.length&&!stayPaused)await engine.resume();needsUnlock.current=false;return true;}catch(error){if(version===sequence.current){commitScene(before);failed(error);}return false;}};
-  const setVolume=(id:string,value:number)=>{const volume=Math.round(clamp(value,0,100));if(mutedRef.current.includes(id)){mutedRef.current=mutedRef.current.filter(x=>x!==id);setMuted(mutedRef.current);}commitScene({...sceneRef.current,active:sceneRef.current.active.map(item=>item.id===id?{...item,volume}:item)});void run(()=>engine.setGain(id,volume/100));};
+  const apply=async(requested:BubbleItem[],play=false,failed:(error:unknown)=>void=notify)=>{const active=fitMix(requested),version=++sequence.current,before=sceneRef.current,stayPaused=!play&&audioRef.current.status==='paused'&&!needsUnlock.current;commitScene({version:1,active});try{await engine.switchTo(layersOf(active,stoppedRef.current),'manual');if(version!==sequence.current)return false;if(active.length&&!stayPaused)await engine.resume();needsUnlock.current=false;return true;}catch(error){if(version===sequence.current){commitScene(before);failed(error);}return false;}};
+  const setVolume=(id:string,value:number)=>{const volume=Math.round(clamp(value,0,100));commitScene({...sceneRef.current,active:sceneRef.current.active.map(item=>item.id===id?{...item,volume}:item)});void run(()=>engine.setGain(id,volume/100));};
   const setPosition=(id:string,position:Point)=>commitScene({...sceneRef.current,active:sceneRef.current.active.map(item=>item.id===id?{...item,position}:item)});
   // Only one voice can be followed at a time, so picking another spoken item takes the place of the current one.
   const toggle=(id:string)=>{const active=sceneRef.current.active,spoken=isSpoken(id);if(active.some(item=>item.id===id)){void apply(active.filter(item=>item.id!==id));return;}const replaced=spoken?active.find(item=>isSpoken(item.id)):undefined;if(!replaced&&active.length>=MAX_LAYERS){notify('最多同时播放'+MAX_LAYERS+'种声音，先移出一种');return;}void apply([...active.filter(item=>item!==replaced),{id,volume:spoken?85:45,position:null}]);};
@@ -71,7 +71,8 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
     recent.current=[...new Set([...result.layers.map(l=>l.contentId),...recent.current])].slice(0,12);
     const items=result.layers.map(layer=>({id:layer.contentId,volume:Math.round(layer.gain*100),position:null}));let unavailable=false;
     if(!await apply(items,true,result.voiceId?()=>{unavailable=true;}:notify)&&unavailable&&await apply(items.filter(item=>item.id!==result.voiceId),true))setToast('人声暂时下载不了，先放环境声');};
-  const quiet=(item:BubbleItem)=>{const on=!mutedRef.current.includes(item.id);mutedRef.current=on?[...mutedRef.current,item.id]:mutedRef.current.filter(x=>x!==item.id);setMuted(mutedRef.current);void run(()=>engine.setGain(item.id,on?0:item.volume/100));};
+  // A tap pauses just this sound (a story keeps its place) and a second tap carries on from there.
+  const quiet=(item:BubbleItem)=>{const on=!stoppedRef.current.includes(item.id);stoppedRef.current=on?[...stoppedRef.current,item.id]:stoppedRef.current.filter(x=>x!==item.id);setStopped(stoppedRef.current);void run(()=>engine.setPaused(item.id,on));};
   const label=(id:string)=>{const c=catalog.find(x=>x.id===id);return c?visual(c).label:'';};
   const removeBubble=(id:string)=>{setLeaving(id);setTimeout(()=>{setLeaving(null);void apply(sceneRef.current.active.filter(item=>item.id!==id));},260);};
   const dropBubble=(item:BubbleItem,x:number,y:number,start:Point)=>{const corner=x<0?null:cornerAt(x,y);setDragging(null);
@@ -90,7 +91,7 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
   // Tonight's state lasts for the night; tapping it again clears it.
   const chooseMood=(next:Mood)=>{const value=moodRef.current===next?null:next;moodRef.current=value;setMood(value);void saveMood(value).catch(()=>{});};
   const startTimer=(value:number)=>void run(async()=>{await engine.setTimer(value);setMinutes(value);await setLocal(timerKey,value).catch(()=>{});up();});
-  const play=async()=>{await engine.switchTo(layersOf(sceneRef.current.active,mutedRef.current),'manual');await engine.resume();needsUnlock.current=false;};
+  const play=async()=>{await engine.switchTo(layersOf(sceneRef.current.active,stoppedRef.current),'manual');await engine.resume();needsUnlock.current=false;};
   // Remembers which recordings were heard, so 换一组 brings something new.
   const track=(value:PlaybackSnapshot)=>{const now=Date.now();if(value.status!=='playing'){if(lastTick.current){lastTick.current=0;void setLocal(heardKey,heard.current).catch(()=>{});}return;}const elapsed=lastTick.current?Math.min(5000,now-lastTick.current):0;lastTick.current=now;
     for(const layer of value.layers)if(!layer.loop&&elapsed){const item=catalog.find(c=>c.id===layer.contentId);if(item)heard.current[item.id]={at:now,ms:Math.min(item.durationMs,(heard.current[item.id]?.ms??0)+elapsed)};}};
@@ -105,7 +106,7 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
       // First launch explains the gestures once.
       void getLocal<boolean>(tutorialKey,false).then(seen=>{if(mounted&&!seen)setTutorial(true);}).catch(()=>{});
       const length=Number.isInteger(m)&&m>=5&&m<=240?m:30;setMinutes(length);if(length!==30)await engine.setTimer(length).catch(()=>{});
-      const current=++sequence.current;await engine.switchTo(layersOf(sceneRef.current.active,mutedRef.current),'manual');if(current===sequence.current){await engine.resume();needsUnlock.current=false;}}).catch(()=>{ready.current=true;});
+      const current=++sequence.current;await engine.switchTo(layersOf(sceneRef.current.active,stoppedRef.current),'manual');if(current===sequence.current){await engine.resume();needsUnlock.current=false;}}).catch(()=>{ready.current=true;});
     // A browser may refuse sound until the first touch; that touch starts it. Coming back after the sleep timer ended starts a new night.
     const unlock=()=>{if(ready.current&&needsUnlock.current&&sceneRef.current.active.length)void play().catch(()=>{});};
     const visible=()=>{if(document.visibilityState==='hidden')void setLocal(heardKey,heard.current).catch(()=>{});else if(ready.current&&audioRef.current.status==='ended')void play().catch(notify);};
@@ -128,8 +129,8 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
       </header>
       <main>
         <h1 className="hero-title">沉下去，慢慢地。</h1>
-        <section id="soundscape" className="soundscape" ref={stage} aria-label="声音空间：轻点背景播放或暂停，长按背景打开菜单；轻点气泡让它安静，拖到左下角收藏、右下角移出，双指捏合调音量">
-          <BubbleStage items={scene.active} width={size.width} height={size.height} volume={setVolume} position={setPosition} muted={muted} sinking={dragging?.corner?dragging.id:null} leaving={leaving}
+        <section id="soundscape" className="soundscape" ref={stage} aria-label="声音空间：轻点背景播放或暂停，长按背景打开菜单；轻点气泡暂停这一种，拖到左下角收藏、右下角移出，双指捏合调音量">
+          <BubbleStage items={scene.active} width={size.width} height={size.height} volume={setVolume} position={setPosition} stopped={stopped} sinking={dragging?.corner?dragging.id:null} leaving={leaving}
             tap={quiet} drag={(item,x,y)=>setDragging({id:item.id,corner:cornerAt(x,y)})} drop={dropBubble} remove={item=>removeBubble(item.id)}/>
         </section>
         <p className="quiet-status" role="status">{audio.status==='loading'?'正在准备声音'+(audio.progress?` ${audio.progress}%`:'…'):audio.status==='paused'?'已暂停':audio.status==='ended'?'定时结束了':''}</p>

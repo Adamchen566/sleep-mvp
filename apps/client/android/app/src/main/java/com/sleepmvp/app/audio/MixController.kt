@@ -26,7 +26,7 @@ import kotlin.math.pow
 @UnstableApi
 class MixController(private val context: Context, private val changed: (JSObject) -> Unit) {
     data class Sound(val id: String, val title: String, val uri: String, val loop: Boolean, val durationMs: Long) { val packaged get() = isPackaged(uri) }
-    data class Layer(val contentId: String, var gain: Float, val loop: Boolean)
+    data class Layer(val contentId: String, var gain: Float, val loop: Boolean, var paused: Boolean = false)
     private val handler = Handler(Looper.getMainLooper())
     private val audioManager = context.getSystemService(Context.AUDIO_SERVICE) as AudioManager
     val timer = SleepTimer { SystemClock.elapsedRealtime() }
@@ -89,7 +89,7 @@ class MixController(private val context: Context, private val changed: (JSObject
         .put("remainingMs", timer.remaining()).put("durationMs", timer.durationMs)
         .put("previewing", previewing).put("error", error ?: org.json.JSONObject.NULL)
         .put("progress", if (status == "loading") loadingPercent else org.json.JSONObject.NULL)
-        .put("layers", JSArray().apply { layers.forEach { put(JSObject().put("contentId", it.contentId).put("gain", it.gain).put("loop", it.loop)) } })
+        .put("layers", JSArray().apply { layers.forEach { put(JSObject().put("contentId", it.contentId).put("gain", it.gain).put("loop", it.loop).put("paused", it.paused)) } })
     fun select(next: List<Layer>, trigger: String, success: (JSObject) -> Unit, failure: (String) -> Unit) {
         if (next.size > 5 || next.count { !it.loop } > 1 || next.map { it.contentId }.distinct().size != next.size || next.any { !it.gain.isFinite() || it.gain !in 0f..1f || !catalog.containsKey(it.contentId) }) {
             failure("最多5种声音，其中人声一条，请检查声音和音量。"); return
@@ -98,7 +98,7 @@ class MixController(private val context: Context, private val changed: (JSObject
         cancelPreview(); val id = ++revision
         if (next.isEmpty()) {
             stop(); layers = emptyList()
-            onSessionPlayer?.invoke(MixPlayer(idlePlayer, this))
+            sessionSource = null; onSessionPlayer?.invoke(MixPlayer(idlePlayer, this))
             players.values.forEach { it.release() }; players.clear(); store.hold(emptyList())
             success(snapshot()); return
         }
@@ -130,11 +130,11 @@ class MixController(private val context: Context, private val changed: (JSObject
             players.clear(); players.putAll(mix)
             layers = next.map { it.copy() }
             store.hold(next.map { catalog.getValue(it.contentId) }.filter { !it.packaged }.map { it.uri })
-            onSessionPlayer?.invoke(MixPlayer(players.values.first(), this))
+            showSession()
             if (wasPlaying) {
                 if (trigger == "manual") timer.start()
                 resetOnResume = false
-                if (requestFocus()) { status = "playing"; applyVolumes(); players.values.forEach { it.play() } }
+                if (requestFocus()) { status = "playing"; applyVolumes(); playActive() }
                 else { status = "paused"; error = "其他应用正在使用声音，稍后点播放。" }
             } else { resetOnResume = trigger == "manual" || resetOnResume; status = "paused" }
             emit(); success(snapshot())
@@ -181,7 +181,7 @@ class MixController(private val context: Context, private val changed: (JSObject
         if (players.values.any { it.playbackState == Player.STATE_IDLE }) { select(layers.map { it.copy() }, "auto", { resume() }, {}); return }
         if (resetOnResume || timer.remaining() == 0L || status == "ended") { timer.start(); resetOnResume = false; if (status == "ended") players.values.forEach { it.seekTo(0) } }
         if (!requestFocus()) { error = "其他应用正在使用声音，稍后点播放。"; status = "paused"; emit(); return }
-        status = "playing"; error = null; applyVolumes(); players.values.forEach { it.play() }; emit()
+        status = "playing"; error = null; applyVolumes(); playActive(); emit()
     }
     fun pause(manual: Boolean = true) {
         cancelPending?.invoke(); cancelPending = null; revision++
@@ -195,6 +195,18 @@ class MixController(private val context: Context, private val changed: (JSObject
         resetOnResume = true; status = "ended"; emit()
     }
     fun setGain(id: String, gain: Float) { require(gain.isFinite() && gain in 0f..1f); layers.find { it.contentId == id }?.gain = gain; applyVolumes(); emit() }
+    // A paused layer keeps its player and position; only the others play.
+    private fun playActive() { for (layer in layers) players[layer.contentId]?.let { if (layer.paused) it.pause() else it.play() } }
+    // The notification follows a sound that is actually playing, so pausing one layer never reads as the whole mix stopping.
+    private var sessionSource: Player? = null
+    private fun showSession() { val p = players[layers.firstOrNull { !it.paused }?.contentId] ?: players.values.first(); if (p !== sessionSource) { sessionSource = p; onSessionPlayer?.invoke(MixPlayer(p, this)) } }
+    fun setPaused(id: String, paused: Boolean) {
+        val layer = layers.find { it.contentId == id } ?: return
+        if (layer.paused == paused) return
+        layer.paused = paused
+        if (status == "playing") players[id]?.let { if (paused) it.pause() else it.play() }
+        showSession(); emit()
+    }
     fun setTimer(minutes: Int) { require(minutes in 5..240); timer.chosenMs = minutes * 60_000L; timer.start(); resetOnResume = false; applyVolumes(); emit() }
     private fun cancelPreview() { previewToken++; previewPlayer?.release(); previewPlayer = null; previewing = false }
     fun preview(id: String) {

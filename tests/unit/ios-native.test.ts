@@ -33,7 +33,7 @@ describe('iOS project wiring',()=>{
   it('exposes every method the web layer calls on the SleepAudio plugin',()=>{
     const contract=readFileSync(resolve('apps/client/src/audio/native.ts'),'utf8'),plugin=readFileSync(join(native,'SleepAudio','SleepAudioPlugin.swift'),'utf8');
     const methods=[...contract.match(/type NativePlugin=\{(.*)\};/)![1].matchAll(/(?:^|;)(\w+)\(/g)].map(match=>match[1]).filter(name=>name!=='addListener');
-    expect(methods).toEqual(['configure','switchTo','pause','resume','stop','setGain','setTimer','preview','snapshot']);
+    expect(methods).toEqual(['configure','switchTo','pause','resume','stop','setGain','setPaused','setTimer','preview','snapshot']);
     for(const name of methods){expect(plugin).toContain(`CAPPluginMethod(name: "${name}"`);expect(plugin).toContain(`@objc func ${name}(_ call: CAPPluginCall)`);}
     expect(plugin).toContain('jsName = "SleepAudio"');
   });
