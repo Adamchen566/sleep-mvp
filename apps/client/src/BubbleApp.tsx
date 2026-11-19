@@ -1,7 +1,7 @@
 import React,{useEffect,useLayoutEffect,useRef,useState} from 'react';
 import type {AudioEngine,Content,Layer,PlaybackSnapshot} from '@sleep/contracts';
 import {catalog,recipes,recipeLayers} from './data/catalog';
-import {clamp,decodeWeights,defaults,fitMix,isSpoken,validateScene,visual,type BubbleItem,type BubbleScene,type Point} from './data/bubble-design';
+import {categoryKey,clamp,decodeWeights,defaults,fitMix,isSpoken,validateScene,visual,type BubbleItem,type BubbleScene,type Point} from './data/bubble-design';
 import {voiceChoices,bedChoices,isOn,toggleChoice,type Choice} from './data/preferences';
 import {getLocal,setLocal} from './storage/local';
 import {AccountController,type AccountState,type SavedCombo} from './services/account';
@@ -11,7 +11,7 @@ import {AccountPane,FeedbackPane,AdminPane} from './components/AccountTools';
 import {UpdatePane} from './components/UpdatePane';
 import {Icon,Sparks} from './components/Visuals';
 import {MAX_LAYERS} from '@sleep/playback';
-import {recommend as pick,moods,type Heard,type Mood} from './services/recommendations';
+import {recommend as pick,moods,soundNames,type Heard,type Mood} from './services/recommendations';
 import {loadMood,saveMood} from './services/night';
 import {canUpdate,findUpdate,type FoundUpdate} from './services/update';
 import {ChatPane} from './components/ChatPane';
@@ -29,6 +29,14 @@ const tint=(c:Content)=>({'--rgb':visual(c).rgb} as React.CSSProperties);
 type Corner='keep'|'drop'|null;
 // The two corners a dragged bubble can be dropped into. The hit area is a little larger than the drawn quarter circle.
 const cornerAt=(x:number,y:number):Corner=>{const r=Math.min(150,innerWidth*.4);return Math.hypot(x,innerHeight-y)<r?'keep':Math.hypot(innerWidth-x,innerHeight-y)<r?'drop':null;};
+// Holding the background offers a few looping sounds that are not playing yet: the categories you like first, one per category and
+// different kinds before a second of the same kind,
+// packaged ones before those that have to be downloaded, with a little shuffle so the same four do not always come up.
+const PICK=4,PICK_RADIUS=84;
+const pickable=(active:BubbleItem[],weights:Record<string,number>)=>{const playing=catalog.filter(c=>active.some(item=>item.id===c.id)),out:Content[]=[];
+  const ranked=catalog.filter(c=>c.loop&&!!c.approval&&!c.manualOnly&&!playing.some(p=>categoryKey(p)===categoryKey(c))).map(c=>({c,score:(weights[categoryKey(c)]??50)+(c.packaged===false?-6:0)+Math.random()*12})).sort((a,b)=>b.score-a.score);
+  for(const strict of [true,false])for(const {c} of ranked)if(out.length<PICK&&!out.includes(c)&&!out.some(o=>categoryKey(o)===categoryKey(c)||(strict&&o.kind===c.kind)))out.push(c);return out;};
+const shortName=(c:Content)=>{const label=visual(c).label;return label===c.title?soundNames[c.category??'']??label:label;};
 const fill=(value:number,min=0,max=100)=>({'--p':(value-min)/(max-min)*100+'%'} as React.CSSProperties);
 const clock=(ms:number)=>{const s=Math.max(0,Math.ceil(ms/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60);return (h?h+':'+String(m).padStart(2,'0'):String(m))+':'+String(s%60).padStart(2,'0');};
 const minutesText=(m:number)=>m<60?m+' 分钟':m%60?Math.floor(m/60)+' 小时 '+m%60+' 分':m/60+' 小时';
@@ -41,8 +49,9 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
   const [scene,setScene]=useState<BubbleScene>(structuredClone(defaults)),sceneRef=useRef(scene),sequence=useRef(0),ready=useRef(false),needsUnlock=useRef(true);
   const idle:PlaybackSnapshot={status:'idle',revision:0,layers:[],remainingMs:0,durationMs:1800000,previewing:false,error:null};
   const [audio,setAudio]=useState(idle),audioRef=useRef(idle),[panel,setPanel]=useState<Panel>(null);
-  // A tapped bubble is quieted, not removed; a dragged one may be dropped into a corner; holding the background opens the menu.
+  // A tapped bubble is paused, not removed; a dragged one may be dropped into a corner; holding the background offers sounds to add.
   const [stopped,setStopped]=useState<string[]>([]),stoppedRef=useRef<string[]>([]),[dragging,setDragging]=useState<{id:string;corner:Corner}|null>(null),[leaving,setLeaving]=useState<string|null>(null),[hold,setHold]=useState<{x:number;y:number}|null>(null);
+  const [picker,setPicker]=useState<{x:number;y:number;options:Content[]}|null>(null);
   const press=useRef<{x:number;y:number;pointers:number;long:boolean;locked:boolean;timer:number}|null>(null);
   const stage=useRef<HTMLElement>(null),[size,setSize]=useState({width:390,height:500});
   const [tokens,setTokens]=useState<string[]>([]),tokensRef=useRef<string[]>([]),preferenceDirty=useRef(false),[favorites,setFavorites]=useState<string[]>([]),[combos,setCombos]=useState<SavedCombo[]>([]);
@@ -78,9 +87,15 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
   const dropBubble=(item:BubbleItem,x:number,y:number,start:Point)=>{const corner=x<0?null:cornerAt(x,y);setDragging(null);
     if(corner==='keep'){setPosition(item.id,start);if(!favorites.includes(item.id))favorite(item.id);setToast('已收藏'+label(item.id));}
     else if(corner==='drop'){removeBubble(item.id);setToast('已移出'+label(item.id));}};
-  // Background: a still tap plays or pauses, a hold opens the menu. A second finger (a pinch) or a slide cancels both.
+  // Holding the background shows the picker around the finger; full mixes and an exhausted catalog say so instead.
+  const openPicker=(x:number,y:number)=>{if(sceneRef.current.active.length>=MAX_LAYERS){setToast('最多同时播放'+MAX_LAYERS+'种声音，先移出一种');return;}const options=pickable(sceneRef.current.active,decodeWeights(tokensRef.current));if(!options.length){open('library');return;}
+    const m=PICK_RADIUS+44;navigator.vibrate?.(10);setPicker({x:clamp(x,m,Math.max(m,innerWidth-m)),y:clamp(y,m,Math.max(m,innerHeight-m)),options});};
+  // The new bubble appears where the finger was held.
+  const addPicked=(c:Content)=>{const p=picker;setPicker(null);if(!p)return;const rect=stage.current?.getBoundingClientRect(),position=rect&&rect.width&&rect.height?{x:clamp((p.x-rect.left)/rect.width,.08,.92),y:clamp((p.y-rect.top)/rect.height,.08,.92)}:null;
+    if(sceneRef.current.active.length>=MAX_LAYERS){notify('最多同时播放'+MAX_LAYERS+'种声音，先移出一种');return;}void apply([...sceneRef.current.active,{id:c.id,volume:45,position}]);};
+  // Background: a still tap plays or pauses, a hold offers sounds to add. A second finger (a pinch) or a slide cancels both.
   const pressDown=(event:React.PointerEvent)=>{if((event.target as Element).closest('.bubble,button,a,input'))return;const p=press.current;if(p){p.pointers++;clearTimeout(p.timer);setHold(null);return;}
-    const x=event.clientX,y=event.clientY;press.current={x,y,pointers:1,long:false,locked:needsUnlock.current,timer:window.setTimeout(()=>{const q=press.current;if(!q||q.pointers>1)return;press.current=null;setHold(null);open('menu');},550)};setHold({x,y});};
+    const x=event.clientX,y=event.clientY;press.current={x,y,pointers:1,long:false,locked:needsUnlock.current,timer:window.setTimeout(()=>{const q=press.current;if(!q||q.pointers>1)return;press.current=null;setHold(null);openPicker(x,y);},550)};setHold({x,y});};
   const pressMove=(event:React.PointerEvent)=>{const p=press.current;if(p&&!p.long&&Math.hypot(event.clientX-p.x,event.clientY-p.y)>10){clearTimeout(p.timer);p.pointers=99;setHold(null);}};
   const pressUp=()=>{const p=press.current;if(!p)return;press.current=null;clearTimeout(p.timer);setHold(null);if(!p.long&&p.pointers===1&&!p.locked)togglePlay();};
   const favorite=(id:string)=>{const next=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];setFavorites(next);void run(()=>account.persist('favorites',next));};
@@ -114,7 +129,8 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
     return()=>{mounted=false;unsubscribe();accountOff();dataOff();document.body.classList.remove('deep-sea');document.removeEventListener('pointerdown',unlock);document.removeEventListener('keydown',unlock);document.removeEventListener('visibilitychange',visible);};
   },[engine]);
   // Android's back key asks here first: an open sheet closes; otherwise the app goes to the background (see MainActivity).
-  useEffect(()=>{const back=()=>{if(tutorial){closeTutorial();return true;}if(!panel)return false;up();return true;};(window as any).__sleepBack=back;return()=>{if((window as any).__sleepBack===back)delete (window as any).__sleepBack;};},[panel,tutorial]);
+  useEffect(()=>{const back=()=>{if(tutorial){closeTutorial();return true;}if(picker){setPicker(null);return true;}if(!panel)return false;up();return true;};(window as any).__sleepBack=back;return()=>{if((window as any).__sleepBack===back)delete (window as any).__sleepBack;};},[panel,tutorial,picker]);
+  useEffect(()=>{if(!picker)return;const key=(event:KeyboardEvent)=>{if(event.key==='Escape')setPicker(null);};document.addEventListener('keydown',key);return()=>document.removeEventListener('keydown',key);},[picker]);
   useEffect(()=>{if(!ready.current)return;const timer=setTimeout(()=>{void setLocal(sceneKey,scene).catch(()=>{});},180);return()=>clearTimeout(timer);},[scene]);
   useEffect(()=>{if(!ready.current||!preferenceDirty.current)return;const timer=setTimeout(()=>{preferenceDirty.current=false;void run(()=>account.persist('preferences',tokens));},300);return()=>clearTimeout(timer);},[tokens]);
   useEffect(()=>{if(!toast)return;const timer=setTimeout(()=>setToast(''),Math.min(6000,1600+toast.length*110));return()=>clearTimeout(timer);},[toast]);
@@ -129,7 +145,7 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
       </header>
       <main>
         <h1 className="hero-title">沉下去，慢慢地。</h1>
-        <section id="soundscape" className="soundscape" ref={stage} aria-label="声音空间：轻点背景播放或暂停，长按背景打开菜单；轻点气泡暂停这一种，拖到左下角收藏、右下角移出，双指捏合调音量">
+        <section id="soundscape" className="soundscape" ref={stage} aria-label="声音空间：轻点背景播放或暂停，长按背景添加声音；轻点气泡暂停这一种，拖到左下角收藏、右下角移出，双指捏合调音量">
           <BubbleStage items={scene.active} width={size.width} height={size.height} volume={setVolume} position={setPosition} stopped={stopped} sinking={dragging?.corner?dragging.id:null} leaving={leaving}
             tap={quiet} drag={(item,x,y)=>setDragging({id:item.id,corner:cornerAt(x,y)})} drop={dropBubble} remove={item=>removeBubble(item.id)}/>
         </section>
@@ -140,6 +156,11 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
     <div className={'corner keep'+(dragging?' show':'')+(dragging?.corner==='keep'?' hot':'')} aria-hidden="true"><Icon name="star" size={28}/></div>
     <div className={'corner drop'+(dragging?' show':'')+(dragging?.corner==='drop'?' hot':'')} aria-hidden="true"><Icon name="trash" size={28}/></div>
     {hold&&<i className="hold-ring" style={{left:hold.x,top:hold.y}} aria-hidden="true"/>}
+    {picker&&<div className="picker-layer" role="dialog" aria-label="添加声音">
+      <div className="picker-scrim" onPointerDown={()=>setPicker(null)}/>
+      {picker.options.map((c,i)=>{const a=-Math.PI/2+i*2*Math.PI/picker.options.length;return <button key={c.id} className="picker-sound" style={{...tint(c),left:picker.x+Math.cos(a)*PICK_RADIUS,top:picker.y+Math.sin(a)*PICK_RADIUS,animationDelay:i*40+'ms'} as React.CSSProperties} aria-label={'添加'+c.title} onClick={()=>addPicked(c)}>{shortName(c)}</button>;})}
+      <button className="picker-more" style={{left:picker.x,top:picker.y}} aria-label="打开声音库" onClick={()=>{setPicker(null);open('library');}}><Icon name="plus" size={20}/></button>
+    </div>}
     <Sheet open={panel!==null} title={title} onClose={up} back={!!panel&&parentOf[panel]!==undefined}>
       {panel==='menu'&&<nav className="menu-list" aria-label="菜单">
         <div className="menu-group" role="group" aria-label="声音">

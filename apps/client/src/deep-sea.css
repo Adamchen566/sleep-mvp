@@ -399,9 +399,19 @@ input[type=datetime-local].name-input{color-scheme:dark}
 @keyframes tu-drag{0%,10%{transform:translate(0,0) scale(1)}55%{transform:translate(-78px,58px) scale(1)}70%,85%{transform:translate(-90px,70px) scale(.5);opacity:.7}100%{transform:translate(0,0) scale(1);opacity:1}}
 @keyframes tu-show{0%,10%{opacity:0;transform:scale(.5)}25%,90%{opacity:1;transform:scale(1)}100%{opacity:0}}
 @keyframes tu-swap{0%,30%{opacity:1;transform:scale(1)}45%,55%{opacity:0;transform:scale(.6)}70%,100%{opacity:1;transform:scale(1)}}
+.tu-pop{margin:-20px 0 0 -20px;animation:tu-pop 2.6s infinite cubic-bezier(.22,1,.36,1) backwards}
+@keyframes tu-pop{0%,40%{opacity:0;transform:scale(.3)}55%,88%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.8)}}
 @keyframes tu-sheet{0%,45%{transform:translateY(100%)}60%,85%{transform:none}100%{transform:translateY(100%)}}
 
 /* 菜单分组：组与组之间空开，每组一块圆角底 */
 .menu-list{gap:14px}
 .menu-group{display:grid;border-radius:20px;background:rgba(3,8,11,.28);padding:0 16px}
 .menu-group .menu-row:last-child{border-bottom:0}
+/* 长按背景添加声音（2026-11-19）：手指周围冒出几种还没在播的声音，中间的加号打开声音库。点空白处收起。 */
+.picker-layer{position:fixed;inset:0;z-index:70}
+.picker-scrim{position:absolute;inset:0;background:rgb(5 14 20/.35);animation:tu-fade .25s ease}
+.picker-sound,.picker-more{position:absolute;transform:translate(-50%,-50%);border-radius:50%;display:flex;align-items:center;justify-content:center;animation:picker-pop .32s cubic-bezier(.22,1,.36,1) backwards}
+.picker-sound{width:76px;height:76px;background:rgb(var(--rgb)/.9);color:#10222b;font-size:17px;box-shadow:0 0 24px rgb(var(--rgb)/.35);border:0}
+.picker-more{width:48px;height:48px;background:transparent;color:var(--soft);border:1.5px solid rgb(255 255 255/.25)}
+.picker-sound:active,.picker-more:active{transform:translate(-50%,-50%) scale(.92)}
+@keyframes picker-pop{from{opacity:0;transform:translate(-50%,-50%) scale(.3)}}
