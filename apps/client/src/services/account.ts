@@ -36,6 +36,8 @@ export class AccountController{
     catch{await setLocal(this.prefix+'/dirty',true);this.state.error='同步失败，本机内容已保留';this.emit();}
     await this.refresh().catch(()=>{this.state.error='额度暂时无法加载';this.emit();});return result;
   }
+  /** Deletes the account on the server (the password is asked again), then forgets it here as logout does. */
+  async deleteAccount(password:string){await this.queue.catch(()=>{});await api('/account/delete','POST',{password});await setSessionToken('');setCsrf('');this.state={user:null,quota:null,syncing:false,error:null};this.cloud=null;this.emit();this.dataListener?.(await this.read('anonymous'));}
   async logout(){await this.queue.catch(()=>{});try{await api('/auth/logout','POST',{});}finally{await setSessionToken('');}setCsrf('');this.state={user:null,quota:null,syncing:false,error:null};this.cloud=null;this.emit();this.dataListener?.(await this.read('anonymous'));}
   async persist(field:keyof LocalData,value:LocalData[keyof LocalData]){const prefix=this.prefix;this.localVersion++;await setLocal(prefix+'/'+field,value);if(this.user&&this.prefix===prefix){await setLocal(prefix+'/dirty',true);await this.sync();}}
   async sync(){if(!this.user)return;const owner=this.user.id;const next=this.queue.catch(()=>{}).then(async()=>{if(this.user?.id!==owner)return;this.state.syncing=true;this.emit();const version=this.localVersion;

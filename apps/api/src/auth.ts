@@ -33,6 +33,17 @@ export function authService(db:SleepDatabase,now:()=>number){
       if(!user||!valid)throw new ApiError(401,'AUTH_FAILED','用户名或密码不正确');return mint(user);
     },
     session(token:string|undefined):Session|null{if(!token)return null;const tokenHash=digest(token);const row=db.prepare('SELECT u.id,u.username,u.role,s.csrf FROM sessions s JOIN users u ON u.id=s.owner_id WHERE s.token_hash=? AND s.expires_at>?').get(tokenHash,now()) as (User&{csrf:string})|undefined;return row?{user:userView(row),csrf:row.csrf,tokenHash}:null;},
+    // Self-service deletion (app stores require it). The password is asked again, so a borrowed unlocked phone cannot do it.
+    // Grants made to this user go with it; an account that has acted as administrator keeps its audit trail and must be handled on the server.
+    async deleteAccount(username:unknown,password:unknown){
+      const canonical=canonicalName(username),value=text(password,1,128,'密码');const user=db.prepare('SELECT * FROM users WHERE canonical=?').get(canonical) as UserRow|undefined;
+      const valid=await passwordMatches(value,user?.password_hash??'scrypt$131072$8$1$00000000000000000000000000000000$'+'00'.repeat(64));
+      if(!user||!valid)throw new ApiError(401,'AUTH_FAILED','用户名或密码不正确');
+      atomic(db,()=>{
+        if(db.prepare('SELECT 1 FROM admin_actions WHERE admin_id=? UNION ALL SELECT 1 FROM quota_grants WHERE admin_id=? LIMIT 1').get(user.id,user.id))throw new ApiError(409,'ADMIN_HISTORY','管理员账号请在服务器上处理');
+        db.prepare('DELETE FROM quota_grants WHERE owner_id=?').run(user.id);db.prepare('DELETE FROM users WHERE id=?').run(user.id);
+      });
+    },
     logout(session:Session){db.prepare('DELETE FROM sessions WHERE token_hash=?').run(session.tokenHash);},
   };
 }

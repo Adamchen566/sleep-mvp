@@ -1,6 +1,6 @@
 import Fastify,{type FastifyReply,type FastifyRequest} from 'fastify';
 import {createReadStream,existsSync,readFileSync} from 'node:fs';
-import {realpath,stat} from 'node:fs/promises';
+import {readFile,realpath,stat} from 'node:fs/promises';
 import {isAbsolute,relative,resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {timingSafeEqual} from 'node:crypto';
@@ -82,6 +82,12 @@ export function createApplication(options:AppOptions={}){
     const native=request.headers['x-session-transport']==='bearer';if(!native)reply.header('Set-Cookie',sessionCookie(result.token));
     return {user:result.user,csrfToken:result.csrf,...(native?{sessionToken:result.token}:{})};
   });
+  // From the app (signed in: the session names the account) or from the web page /account/delete (username and password).
+  app.post('/v1/account/delete',async(request,reply)=>{rate(`delete-ip:${request.ip}`,10,15*60000);const body=record(request.body),session=contexts.get(request);
+    await auth.deleteAccount(session?session.user.username:body.username,body.password);if(session)reply.header('Set-Cookie',sessionCookie('',0));return {ok:true};});
+  // Privacy policy, terms and the account deletion page: store listings link to these addresses.
+  for(const [path,file] of [['/privacy','privacy.html'],['/terms','terms.html'],['/account/delete','delete.html'],['/legal/legal.css','legal.css']])
+    app.get(path,async(_request,reply)=>{reply.header('Cache-Control','public, max-age=300').type(file.endsWith('.css')?'text/css; charset=utf-8':'text/html; charset=utf-8');return reply.send(await readFile(resolve(project,'apps/api/public',file)));});
   app.post('/v1/auth/logout',async(request,reply)=>{auth.logout(requireSession(request));reply.header('Set-Cookie',sessionCookie('',0));return {ok:true};});
   app.get('/v1/me',request=>{const session=contexts.get(request);return session?{user:session.user,csrfToken:session.csrf}:{user:null};});
   app.get('/v1/quota',request=>quota.state(requireSession(request).user.id));

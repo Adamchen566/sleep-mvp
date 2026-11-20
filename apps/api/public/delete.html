@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>注销眠屿账号</title><link rel="stylesheet" href="/legal/legal.css"></head>
+<body><main>
+<h1>注销眠屿账号</h1>
+<p>注销后，账号以及它拥有的收藏、组合、偏好、反馈和收听评价会立即从数据库删除，无法恢复。服务器备份最多保留 14 天后自然删除。手机上的收听记录和夜聊记录只在手机上，卸载 App 即清除。</p>
+<p>也可以在 App 内操作：菜单 →“登录与同步”→“注销账号”。</p>
+<form id="form">
+<input name="username" autocomplete="username" placeholder="用户名" required maxlength="32">
+<input name="password" type="password" autocomplete="current-password" placeholder="密码" required maxlength="128">
+<button type="submit">永久注销账号</button>
+</form>
+<p id="result" role="status"></p>
+<p><a href="/privacy">隐私政策</a></p>
+<script>
+const form=document.getElementById('form'),result=document.getElementById('result');
+form.addEventListener('submit',async event=>{
+  event.preventDefault();
+  if(!confirm('确定永久注销这个账号吗？此操作无法恢复。'))return;
+  const button=form.querySelector('button');button.disabled=true;result.textContent='正在处理…';
+  try{
+    const response=await fetch('/v1/account/delete',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username:form.username.value,password:form.password.value})});
+    const body=await response.json().catch(()=>({}));
+    result.textContent=response.ok?'账号已注销。':(body.message||'注销失败，请稍后再试');
+    if(response.ok)form.reset();
+  }catch{result.textContent='连接失败，请检查网络后再试';}
+  finally{button.disabled=false;}
+});
+</script>
+</main></body></html>

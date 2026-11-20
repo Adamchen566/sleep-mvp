@@ -13,12 +13,20 @@ export function AccountPane({account,state,admin}:{account:AccountController;sta
   const [mode,setMode]=useState<'login'|'register'>('login'),[username,setUsername]=useState(''),[password,setPassword]=useState(''),[error,setError]=useState(''),[busy,setBusy]=useState(false);
   const work=async(fn:()=>Promise<unknown>)=>{setError('');setBusy(true);try{await fn();}catch(e){setError(message(e));}finally{setBusy(false);}};
   const submit=(event:React.FormEvent)=>{event.preventDefault();void work(async()=>{await account.authenticate(mode,username,password);setPassword('');});};
+  const [deleting,setDeleting]=useState(false);
+  const remove=(event:React.FormEvent)=>{event.preventDefault();void work(async()=>{await account.deleteAccount(password);setPassword('');setDeleting(false);});};
   return <div className="quiet-form">
     {state.user?<>
       <p className="quiet-text">已登录：{state.user.username}{state.syncing?'，正在同步':''}</p>
       <button className="quiet-row" disabled={busy||state.syncing} onClick={()=>void work(async()=>{await account.sync();await account.refresh();})}>立即同步</button>
       {state.user.role==='admin'&&<button className="quiet-row" onClick={admin}>处理反馈</button>}
       <button className="quiet-row" disabled={busy} onClick={()=>void work(()=>account.logout())}>退出登录</button>
+      {deleting?<form onSubmit={remove} className="quiet-form">
+        <p className="quiet-text">注销后，账号和它的收藏、组合、偏好、反馈会立即删除，无法恢复。手机上的收听记录不受影响。</p>
+        <input type="password" className="field" aria-label="密码" autoComplete="current-password" placeholder="输入密码确认" required value={password} onChange={e=>setPassword(e.target.value)}/>
+        <button className="btn coral full" type="submit" disabled={busy}>{busy?'正在注销…':'永久注销账号'}</button>
+        <button className="btn ghost full" type="button" disabled={busy} onClick={()=>{setDeleting(false);setPassword('');}}>取消</button>
+      </form>:<button className="quiet-row" disabled={busy} onClick={()=>{setDeleting(true);setError('');}}>注销账号</button>}
     </>:<>
       <p className="quiet-text">登录后，换手机也能接着用收藏和偏好。不登录也能正常收听。</p>
       <div className="quiet-tabs">{([['login','登录'],['register','注册']] as const).map(([value,label])=><button key={value} className={mode===value?'on':''} aria-pressed={mode===value} disabled={busy} onClick={()=>{setMode(value);setError('');}}>{label}</button>)}</div>

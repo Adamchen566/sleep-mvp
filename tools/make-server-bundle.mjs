@@ -8,7 +8,7 @@ import {fileURLToPath} from 'node:url';
 // files it reads, the admin tools and the deployment templates. better-sqlite3 carries its Linux binary inside the npm package, so the
 // server needs Node.js and nothing else: no npm registry, no compiler, no Git. Audio, the database and .env.production are never in the archive.
 const root=fileURLToPath(new URL('../',import.meta.url)),out=join(root,'releases','server'),name='mianyu-server';
-const files=['package.json','package-lock.json','apps/api/package.json','apps/api/tsconfig.json','apps/api/src','apps/client/package.json','apps/client/public/audio/manifest.json','apps/client/public/content-test/catalog.json','packages/contracts','packages/playback','tools/admin.mjs','tools/backup-db.mjs'];
+const files=['package.json','package-lock.json','apps/api/package.json','apps/api/tsconfig.json','apps/api/src','apps/api/public','apps/client/package.json','apps/client/public/audio/manifest.json','apps/client/public/content-test/catalog.json','packages/contracts','packages/playback','tools/admin.mjs','tools/backup-db.mjs'];
 const run=(command,args,cwd)=>spawnSync(command,args,{cwd,encoding:'utf8',shell:process.platform==='win32'});
 // Staged outside the repository: inside it, a dependency missing from the bundle would still resolve from the repository's own node_modules.
 const work=mkdtempSync(join(tmpdir(),name+'-')),stage=join(work,name);

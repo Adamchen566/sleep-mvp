@@ -415,3 +415,8 @@ input[type=datetime-local].name-input{color-scheme:dark}
 .picker-more{width:48px;height:48px;background:transparent;color:var(--soft);border:1.5px solid rgb(255 255 255/.25)}
 .picker-sound:active,.picker-more:active{transform:translate(-50%,-50%) scale(.92)}
 @keyframes picker-pop{from{opacity:0;transform:translate(-50%,-50%) scale(.3)}}
+.consent{position:fixed;inset:0;display:grid;place-items:center;padding:16px;background:radial-gradient(120% 80% at 50% 0%,var(--reef),var(--deep) 60%,var(--abyss));overflow:auto;font-family:var(--sans)}
+.consent-card{width:100%;max-width:420px;display:grid;gap:14px;font-size:15px;line-height:1.7;color:var(--soft)}
+.consent-card h1{font-size:22px;font-weight:500;color:var(--foam);font-family:var(--serif);margin:0 0 4px}
+.consent-card a{color:var(--mint)}
+.consent-note{color:var(--coral)}
