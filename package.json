@@ -11,6 +11,7 @@
     "android:sync":"npm run typecheck --workspace @sleep/api && npm run build --workspace @sleep/client -- --mode android && npm exec --workspace @sleep/client -- cap sync android",
     "android:debug":"node tools/android-build.mjs",
     "android:release":"node tools/android-build.mjs --release",
+    "android:store":"node tools/android-build.mjs --play",
     "audio:generate":"node tools/generate-audio.mjs",
     "audio:publish":"node tools/publish-audio.mjs",
     "app:publish":"node tools/publish-app.mjs",

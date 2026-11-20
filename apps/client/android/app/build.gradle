@@ -28,6 +28,13 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    // direct: the APK we host ourselves; it checks /v1/app/latest and installs updates. play: the store build (AAB for Google Play,
+    // or an APK for Chinese stores) with no self-update, which stores forbid. Both share the application id and the signing key.
+    flavorDimensions = ['channel']
+    productFlavors {
+        direct { dimension 'channel'; isDefault true }
+        play { dimension 'channel' }
+    }
     signingConfigs {
         release {
             if (keystoreFile.exists()) {

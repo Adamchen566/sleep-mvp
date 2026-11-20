@@ -7,8 +7,8 @@ export type FoundUpdate={release:AppRelease;level:'available'|'required'};
 type UpdatePlugin={info():Promise<{versionCode:number;versionName:string}>;download(input:{url:string;sha256:string}):Promise<void>;install(input:{sha256:string}):Promise<{started:boolean}>;addListener(name:'progress',callback:(state:{percent:number})=>void):Promise<{remove():Promise<void>}>};
 const plugin=registerPlugin<UpdatePlugin>('AppUpdate');
 const CHECK_EVERY=24*3600000;
-// Sideloaded Android only: iOS and the web update through other channels.
-export const canUpdate=Capacitor.getPlatform()==='android';
+// The sideloaded Android build only. Store builds leave the native plugin out (stores forbid self-update); iOS and the web update elsewhere.
+export const canUpdate=Capacitor.getPlatform()==='android'&&Capacitor.isPluginAvailable('AppUpdate');
 export function updateLevel(installed:number,release:AppRelease|null):FoundUpdate['level']|null{return !release||release.versionCode<=installed?null:installed<release.minSupportedCode?'required':'available';}
 // At most once a day unless asked. A failed check throws and is not remembered, so the next launch tries again.
 export async function findUpdate(force=false):Promise<FoundUpdate|null>{
