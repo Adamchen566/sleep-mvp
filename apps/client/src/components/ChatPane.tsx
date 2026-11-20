@@ -15,6 +15,9 @@ export function ChatPane({state,login}:{state:AccountState;login:()=>void}){
   const key=state.user?'user/'+state.user.id+'/chat:v1':'';
   const [messages,setMessages]=useState<Message[]>([]),[draft,setDraft]=useState(''),[busy,setBusy]=useState(false),[error,setError]=useState(''),[loaded,setLoaded]=useState(false);
   const end=useRef<HTMLDivElement>(null);
+  // App stores require a way to report AI output. A report files the reply as feedback (kind ai-report) for the administrator.
+  const [reported,setReported]=useState<string[]>([]);
+  const report=async(content:string)=>{if(!confirm('举报这条回复？它会作为反馈发给开发者。'))return;try{await api('/feedback','POST',{kind:'ai-report',message:('举报夜聊回复：'+content).slice(0,500),idempotencyKey:crypto.randomUUID()});setReported(list=>[...list,content]);}catch(e){setError(message(e));}};
   useEffect(()=>{if(!key)return;let active=true;setLoaded(false);void getLocal<Message[]>(key,[]).then(value=>{if(active){setMessages(value);setLoaded(true);}});return()=>{active=false;};},[key]);
   useEffect(()=>{end.current?.scrollIntoView({block:'end'});},[messages,busy]);
   if(!state.user)return <div className="quiet-form">
@@ -36,7 +39,7 @@ export function ChatPane({state,login}:{state:AccountState;login:()=>void}){
     <div className="chat-log" aria-live="polite">
       {!messages.length&&loaded&&<div className="chat-hello"><img className="chat-avatar big" src={avatar} alt="沐离"/><p className="quiet-text center">我是沐离。睡不着的话，跟我说几句吧，说完记得放下手机。</p></div>}
       {messages.map((m,i)=>m.role==='assistant'
-        ?<div key={i} className="chat-row"><img className="chat-avatar" src={avatar} alt=""/><p className="chat-msg assistant">{m.content}</p></div>
+        ?<div key={i} className="chat-row"><img className="chat-avatar" src={avatar} alt=""/><p className="chat-msg assistant">{m.content}</p>{reported.includes(m.content)?<span className="chat-report done">已举报</span>:<button className="chat-report" aria-label="举报这条回复" onClick={()=>void report(m.content)}>举报</button>}</div>
         :<p key={i} className="chat-msg user">{m.content}</p>)}
       {busy&&<div className="chat-row"><img className="chat-avatar" src={avatar} alt=""/><p className="chat-msg assistant pending" role="status">……</p></div>}
       {error&&<p className="quiet-error" role="status">{error}{last?.role==='user'&&<button className="chat-retry" onClick={()=>void retry()}>重试</button>}</p>}
