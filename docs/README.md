@@ -22,6 +22,8 @@
 | iOS 账号 | [Apple 开发者账号开通](deployment/ios-cloud/Apple开发者账号开通.md) | 选账号类型、注册、身份验证、开通后要记下的信息 |
 | iOS 云端构建 | [Codemagic 构建与 TestFlight 发布](deployment/ios-cloud/README.md) | Windows 开发、云端生成 iOS 工程、签名上传、内测分发与验收；含配置模板。还没做过签名构建；iOS 的平台 reopen 在 2026-11-20 暂缓 |
 | 部署准备 | [家庭 PC 内测部署步骤](deployment/家庭PC内测部署步骤.md) | 旧路线，只作历史记录 |
+| 公司 | [注册公司办事单](company/注册公司办事单.md) | 给代理人和法定代表人对照着办：已定的登记内容、经营范围候选、要先问窗口的六个问题、办理步骤。公司还没开始办 |
+| 公司 | [税务登记和按期申报](company/税务登记和按期申报.md) | 公司成立后本人办税用：开业时一次性要做的事、申报日历、记账要求、申报记录表。公司还没注册，内容没有实际操作过 |
 | 调研 | [问卷报告说明](research/README.md) | 本地保存的原始问卷报告，保留隐私和原内容 |
 | 设计参考 | [设计 v1.2](design-reference-v12/frontend-design.md) | 当前界面的视觉依据；原型能力不能冒充真实后台能力 |
 | 实施历史 | [superpowers/plans](superpowers/plans) | 阶段内技术实施计划，不代替 OPC 审批和实际验证 |
