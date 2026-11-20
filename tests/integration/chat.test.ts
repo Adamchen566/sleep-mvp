@@ -55,6 +55,31 @@ describe('night chat through the AI gateway',()=>{
       expect((await send()).statusCode).toBe(429);expect(g.calls).toHaveLength(10);
     }finally{await f.app.close();}
   });
+  it('speaks as 沐离 and says which model is behind it only when configured',async()=>{
+    const g=gateway(()=>ok('嗯'));
+    const f=createApplication({databasePath:':memory:',origins:[origin],chat:{url:'https://gateway.invalid/',key:'k',fetcher:g.fetcher,modelLabel:'测试模型 X'}});
+    const signed=await f.auth.register('reader',password);
+    try{
+      await f.app.inject({method:'POST',url:'/v1/chat',headers:{authorization:'Bearer '+signed.token},payload:{messages:[{role:'user',content:'你是谁'}]}});
+      const prompt=JSON.parse(String(g.calls[0].init.body)).messages[0].content as string;
+      expect(prompt.startsWith('你是沐离。')).toBe(true);expect(prompt).toContain('测试模型 X');expect(prompt).not.toContain('当地时间');
+    }finally{await f.app.close();}
+  });
+  it('reads a tuned persona from the prompt file and falls back when it is missing',async()=>{
+    const {mkdtempSync,writeFileSync}=await import('node:fs');const {join}=await import('node:path');const {tmpdir}=await import('node:os');
+    const file=join(mkdtempSync(join(tmpdir(),'chat-')),'prompt.md');writeFileSync(file,'你叫小屿。\n');
+    const g=gateway(()=>ok('嗯'));
+    const f=createApplication({databasePath:':memory:',origins:[origin],chat:{url:'https://gateway.invalid/',key:'k',fetcher:g.fetcher,promptFile:file}});
+    const signed=await f.auth.register('reader',password);const headers={authorization:'Bearer '+signed.token};
+    try{
+      await f.app.inject({method:'POST',url:'/v1/chat',headers,payload:{messages:[{role:'user',content:'你是谁'}]}});
+      writeFileSync(file,'你叫阿眠。\n');
+      await f.app.inject({method:'POST',url:'/v1/chat',headers,payload:{messages:[{role:'user',content:'你是谁'}]}});
+      const prompts=g.calls.map(c=>JSON.parse(String(c.init.body)).messages[0].content as string);
+      expect(prompts[0].startsWith('你叫小屿。')).toBe(true);expect(prompts[1].startsWith('你叫阿眠。')).toBe(true);
+      expect(prompts[0]).toContain('不要猜');
+    }finally{await f.app.close();}
+  });
   it('validates and trims the history to the newest turns',()=>{
     expect(()=>parseMessages([])).toThrow();expect(()=>parseMessages([{role:'system',content:'x'}])).toThrow();
     expect(()=>parseMessages([{role:'user',content:'a'},{role:'assistant',content:'b'}])).toThrow(/最后一条/);

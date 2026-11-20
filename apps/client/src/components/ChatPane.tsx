@@ -2,6 +2,7 @@ import React,{useEffect,useRef,useState} from 'react';
 import {api} from '../services/api';
 import {getLocal,setLocal} from '../storage/local';
 import type {AccountState} from '../services/account';
+import avatar from '../assets/muli-avatar.svg';
 import './chat.css';
 
 // Night-time chat. Replies come from the server's /v1/chat, which relays to the AI gateway; the gateway key never reaches the phone.
@@ -33,9 +34,11 @@ export function ChatPane({state,login}:{state:AccountState;login:()=>void}){
   const last=messages[messages.length-1];
   return <div className="chat-pane">
     <div className="chat-log" aria-live="polite">
-      {!messages.length&&loaded&&<p className="quiet-text center">想说什么都可以。聊完记得放下手机。</p>}
-      {messages.map((m,i)=><p key={i} className={'chat-msg '+m.role}>{m.content}</p>)}
-      {busy&&<p className="chat-msg assistant pending" role="status">……</p>}
+      {!messages.length&&loaded&&<div className="chat-hello"><img className="chat-avatar big" src={avatar} alt="沐离"/><p className="quiet-text center">我是沐离。睡不着的话，跟我说几句吧，说完记得放下手机。</p></div>}
+      {messages.map((m,i)=>m.role==='assistant'
+        ?<div key={i} className="chat-row"><img className="chat-avatar" src={avatar} alt=""/><p className="chat-msg assistant">{m.content}</p></div>
+        :<p key={i} className="chat-msg user">{m.content}</p>)}
+      {busy&&<div className="chat-row"><img className="chat-avatar" src={avatar} alt=""/><p className="chat-msg assistant pending" role="status">……</p></div>}
       {error&&<p className="quiet-error" role="status">{error}{last?.role==='user'&&<button className="chat-retry" onClick={()=>void retry()}>重试</button>}</p>}
       <div ref={end}/>
     </div>

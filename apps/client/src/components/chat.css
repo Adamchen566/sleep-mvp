@@ -8,3 +8,8 @@
 .chat-input .field{flex:1;resize:none;min-height:48px}
 .chat-retry,.chat-clear{margin-left:10px;color:var(--mint);text-decoration:underline;text-underline-offset:3px}
 .chat-foot{margin:0;font-size:12px;color:var(--faint);text-align:center}
+.chat-row{display:flex;align-items:flex-end;gap:8px;max-width:92%}
+.chat-row .chat-msg{max-width:none}
+.chat-avatar{width:32px;height:32px;border-radius:50%;flex:none;border:1px solid var(--hair-strong)}
+.chat-avatar.big{width:72px;height:72px}
+.chat-hello{display:flex;flex-direction:column;align-items:center;gap:10px;padding-top:8px}
