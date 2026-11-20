@@ -5,7 +5,7 @@
   "project_type": "consumer",
   "stage": "06",
   "status": "running",
-  "approval_mode": "each-stage",
+  "approval_mode": "gate",
   "created_at": "2026-10-27T06:27:35.287390+00:00",
   "records": {
     "00": {
@@ -523,5 +523,85 @@
       }
     }
   ],
-  "updated_at": "2026-10-28T02:36:17.010579+00:00"
+  "updated_at": "2026-10-28T02:36:17.010579+00:00",
+  "legacy_approval_mode": "each-stage",
+  "flow": "opc-mvp-gates",
+  "approval_mode_changed": {
+    "time": "2026-11-20T08:06:01.635763+00:00",
+    "source": "Claude Code 会话（opc-mvp 接管）",
+    "quote": "换成关口审批（推荐）"
+  },
+  "gate": "G3",
+  "gate_status": "running",
+  "budget_hours": {
+    "G0": 4,
+    "G1": 6,
+    "G2": 6,
+    "G3": 35,
+    "G4": 6,
+    "G5": 3
+  },
+  "hours": [
+    {
+      "date": "2026-11-20",
+      "gate": "G3",
+      "hours": null,
+      "note": "opc-mvp 接管与状态迁移；Adam 实际投入未记录。10-28 至 11-19 的 G3 投入同样未记录"
+    }
+  ],
+  "gates": {
+    "G0": {
+      "legacy_stages": [
+        "00",
+        "01"
+      ],
+      "decision": {
+        "value": "APPROVE",
+        "source": "见 records.00 / records.01"
+      }
+    },
+    "G1": {
+      "legacy_stages": [
+        "02",
+        "03"
+      ],
+      "decision": {
+        "value": "APPROVE",
+        "source": "见 records.02 / records.03"
+      },
+      "gaps": [
+        "原型实验与「5 人 × 7 晚」未做：按 Adam 2026-11-20 决定「合并到 G4 内测（推荐）」，在 08 补证据"
+      ]
+    },
+    "G2": {
+      "legacy_stages": [
+        "04",
+        "05"
+      ],
+      "decision": {
+        "value": "APPROVE",
+        "source": "见 records.04 / records.05"
+      },
+      "gaps": [
+        "范围变更未拆成票；无 issue tracker"
+      ]
+    },
+    "G3": {
+      "legacy_stages": [
+        "06",
+        "07"
+      ],
+      "status": "running"
+    }
+  },
+  "pending_decisions": [
+    {
+      "what": "11-18 决定的平台 reopen（加入 iOS，回到 00）",
+      "state": "暂缓",
+      "quote": "先暂缓这个决定",
+      "time": "2026-11-20T08:06:01.635763+00:00",
+      "ref": ".opc/changes/20261116-first-beta-ios-cloud/reopen-platform-ios.md",
+      "note": "在 Adam 定下来之前，00—05 批准照旧有效，但涉及 iOS 的工作不算 G3 验收"
+    }
+  ]
 }
