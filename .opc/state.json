@@ -547,6 +547,12 @@
       "gate": "G3",
       "hours": null,
       "note": "opc-mvp 接管与状态迁移；Adam 实际投入未记录。10-28 至 11-19 的 G3 投入同样未记录"
+    },
+    {
+      "date": "2026-11-20",
+      "gate": "G3",
+      "hours": null,
+      "note": "Adam：“不卡死我的工时”。实际投入未记录"
     }
   ],
   "gates": {
@@ -558,7 +564,10 @@
       "decision": {
         "value": "APPROVE",
         "source": "见 records.00 / records.01"
-      }
+      },
+      "gaps": [
+        "上架前置条件清单没有写清：国内商店的主体、软著、APP 备案、服务器地域、生成式 AI 的要求。Adam 2026-11-20 定“渠道不算”后需要补"
+      ]
     },
     "G1": {
       "legacy_stages": [
@@ -597,11 +606,57 @@
   "pending_decisions": [
     {
       "what": "11-18 决定的平台 reopen（加入 iOS，回到 00）",
-      "state": "暂缓",
-      "quote": "先暂缓这个决定",
-      "time": "2026-11-20T08:06:01.635763+00:00",
+      "state": "已决定：iOS 要做，等 Apple 开发者账号开通后开工",
+      "quote": "iOS要做,等账号下来",
+      "time": "2026-11-20T09:43:43+00:00",
       "ref": ".opc/changes/20261116-first-beta-ios-cloud/reopen-platform-ios.md",
-      "note": "在 Adam 定下来之前，00—05 批准照旧有效，但涉及 iOS 的工作不算 G3 验收"
+      "note": "取代同日上午的“先暂缓这个决定”。是否按 reopen 回到 G0 逐关复核，还没有单独确认；state.json 的 gate 没有回退",
+      "history": [
+        {
+          "state": "暂缓",
+          "quote": "先暂缓这个决定",
+          "time": "2026-11-20T08:06:01.635763+00:00",
+          "note": "在 Adam 定下来之前，00—05 批准照旧有效，但涉及 iOS 的工作不算 G3 验收"
+        }
+      ]
+    },
+    {
+      "what": "首版范围冻结，以及和已批准规格不一致的地方",
+      "state": "待 Adam 决定",
+      "quote": "范围你再检查下告诉我",
+      "time": "2026-11-20T09:43:43+00:00",
+      "note": "检查结果已在本聊天给出，等 Adam 逐项选择"
     }
-  ]
+  ],
+  "decisions_log": [
+    {
+      "time": "2026-11-20T09:43:43+00:00",
+      "source": "Claude Code 会话（opc-mvp 复审）",
+      "topic": "渠道",
+      "quote": "渠道不算",
+      "meaning": "Google Play 公开上架不算“第 1 款上架”的完成标准。要补国内上架前置条件的调研（G0 缺口）"
+    },
+    {
+      "time": "2026-11-20T09:43:43+00:00",
+      "source": "Claude Code 会话（opc-mvp 复审）",
+      "topic": "工时",
+      "quote": "不卡死我的工时",
+      "meaning": "budget_hours 只作参考，不因超出上限砍范围或停工"
+    },
+    {
+      "time": "2026-11-20T09:43:43+00:00",
+      "source": "Claude Code 会话（opc-mvp 复审）",
+      "topic": "iOS",
+      "quote": "iOS要做,等账号下来",
+      "meaning": "iOS 在本轮范围内，等 Apple 开发者账号"
+    },
+    {
+      "time": "2026-11-20T09:43:43+00:00",
+      "source": "Claude Code 会话（opc-mvp 复审）",
+      "topic": "提交推送",
+      "quote": "提交推送",
+      "meaning": "授权提交并推送 2026-11-20 的文档更新和本次决定记录"
+    }
+  ],
+  "budget_hours_binding": false
 }
