@@ -184,7 +184,7 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
       {panel==='library'&&<div className="quiet-form">
         <div className="quiet-tabs" role="group" aria-label="分类">{filters.map(([key,label])=><button key={key} className={filter===key?'on':''} aria-pressed={filter===key} onClick={()=>setFilter(key)}>{label}</button>)}</div>
         {filter==='mixes'?recipes.filter(r=>'layers' in r).map(r=><button key={r.id} className="menu-row" onClick={()=>useLayers(recipeLayers(r))}><span>{r.name}</span></button>)
-        :<div className="sound-list">{catalog.filter(c=>c.kind===filter&&!!c.approval).map(c=>{const on=scene.active.some(x=>x.id===c.id);return <button key={c.id} className={'sound-pick'+(on?' on':'')} aria-pressed={on} style={tint(c)} onClick={()=>toggle(c.id)}><i aria-hidden="true"/><span>{c.title}</span>{!c.loop&&<span className="menu-note">{Math.round(c.durationMs/60000)} 分钟</span>}</button>;})}</div>}
+        :<>{(filter==='fiction'||filter==='knowledge')&&<p className="quiet-text">故事和知识由 AI 撰写，AI 合成语音。</p>}<div className="sound-list">{catalog.filter(c=>c.kind===filter&&!!c.approval).map(c=>{const on=scene.active.some(x=>x.id===c.id);return <button key={c.id} className={'sound-pick'+(on?' on':'')} aria-pressed={on} style={tint(c)} onClick={()=>toggle(c.id)}><i aria-hidden="true"/><span>{c.title}</span>{!c.loop&&<span className="menu-note">AI 合成 · {Math.round(c.durationMs/60000)} 分钟</span>}</button>;})}</div></>}
       </div>}
       {panel==='timer'&&<div className="quiet-form">
         <p className="timer-big">{timed?clock(audio.remainingMs):minutesText(draftMinutes)}</p>
