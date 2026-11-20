@@ -39,3 +39,5 @@ keystore.properties
 /releases/audio-publish/
 /releases/app-publish/
 /releases/server/
+
+releases/**/*.aab
