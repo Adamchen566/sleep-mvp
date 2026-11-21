@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { DUR, T, APP, WHITE_BOOST_DB } from './timeline.js';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
-const A = id => path.resolve(HERE, '../../apps/client/public/content-test/audio', id + '.mp3');
+const A = id => path.resolve(HERE, '../../../apps/client/public/content-test/audio', id + '.mp3');
 const TARGET_LUFS = -14.5, f = n => n.toFixed(3), ms = s => Math.round(s * 1000);
 const loop = v => (v / 100) * APP.loopHeadroom, voice = v => (v / 100) * APP.spokenGain;
 

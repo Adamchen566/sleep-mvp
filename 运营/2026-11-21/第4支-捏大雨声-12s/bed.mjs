@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { DUR, RAIN, VOICE, EV, FADE, volAt } from './timeline.js';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
-const APP = path.resolve(HERE, '../../apps/client/public/content-test/audio');
+const APP = path.resolve(HERE, '../../../apps/client/public/content-test/audio');
 const SR = 48000, FPS = 30, TARGET_LUFS = -13.5;
 const RAIN_FULL_DB = -20.6;   // 音量数字 100 时雨声的平均电平（dBFS）；85 时约 −22，30 时约 −31
 const VOICE_DB = -20;         // 口播有声部分的平均电平：比开头的雨声（30）高约 11 dB，听得清

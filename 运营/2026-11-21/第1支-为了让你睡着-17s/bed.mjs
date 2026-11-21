@@ -9,8 +9,8 @@ import { DUR, EV, VOL, VOL_SPRING, STORY } from './timeline.js';
 import { springTo, seg, ease } from './motion.js';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
-const APP = path.resolve(HERE, '../../apps/client/public/content-test/audio');
-const STORY_SEG = path.resolve(HERE, '../../content-work/lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/011.wav');
+const APP = path.resolve(HERE, '../../../apps/client/public/content-test/audio');
+const STORY_SEG = path.resolve(HERE, '../../../content-work/lectures/audio/story-healing-snow-bakery-01/老奶奶音/segments/011.wav');
 const SR = 48000;
 
 const decode = (file, ss, dur) => {

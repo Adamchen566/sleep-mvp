@@ -63,3 +63,5 @@
 - `index.html`：画面。`bed.mjs`：声音。
 - 重建：先 `node bed.mjs`（声音），再 `sh build.sh --grain 4`（画面、合成和技术检查，约 12 秒）。
 - 封面：`render.mjs . --size 1080x1920 --poster 4.3`。
+- 抖音封面两张：竖封面 3:4 从 `out/poster.png` 裁出（`ffmpeg -i out/poster.png -vf crop=1080:1440:0:180 out/cover-3x4.png`）；横封面 4:3 用 `render.mjs . --size 1440x1080 --still 4.3` 渲染后复制成 `out/cover-4x3.png`，画面里字在左、气泡在右（`index.html` 里的 `LAND` 分支，成片不走这条分支）。
+- 标题、话题和置顶评论在 `发布文案.md`。

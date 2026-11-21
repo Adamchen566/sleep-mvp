@@ -21,10 +21,11 @@ import { TAU, clamp, lerp, seg, ease, glide, spring, win, hash, rgba, stageSize,
 
 const { W, H } = stageSize();
 const ctx = setupCanvas(document.getElementById('c'), W, H);
-const U = W / 1080;
+const LAND = W > H;                                    // 只给 4:3 横版封面用（--size 1440x1080）：字在左、气泡在右。成片是竖屏，不走这条分支
+const U = LAND ? H / 1080 : W / 1080;
 
 const MINT = '#a7e5d3', FOAM = '#e9f6f2', SOFTC = '#8aa3ad';
-const LOGO = [396, 900], HOME = [540, 1090];
+const LOGO = [396, 900], HOME = LAND ? [1024, 560] : [540, 1090];
 const hexMix = (a, b, k) => { const p = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)); const A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(lerp(v, B[i], clamp(k))).toString(16).padStart(2, '0')).join(''); };
 const serif = (s, w = 300) => `${w} ${s}px "MY Serif"`, sans = (s, w = 500) => `${w} ${s}px "MY Sans"`;
 const R = vol => 110 + 3.2 * vol;                      // 气泡半径和音量成正比，和 App 一样是线性关系
@@ -134,7 +135,15 @@ function draw(s, t) {
   }
 
   // 顶部：一句问话 + 跟着变的大数字
-  if (s.topOut > 0) {
+  if (s.topOut > 0 && LAND) {                          // 横版封面：问句拆成两行放在左边，数字和小字在下面
+    ctx.save(); ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic'; ctx.globalAlpha = s.topOut;
+    const [l1, l2] = [TEXT.hook.slice(0, TEXT.hook.indexOf('，') + 1), TEXT.hook.slice(TEXT.hook.indexOf('，') + 1)];
+    ctx.font = serif(88 * U, 400); ctx.fillStyle = FOAM; ctx.fillText(l1, 84 * U, 338 * U); ctx.fillText(l2, 84 * U, 456 * U);
+    ctx.font = sans(190 * U, 700); ctx.fillStyle = MINT; ctx.fillText(String(Math.round(s.vol)), 76 * U, 690 * U);
+    const c = s.caps[s.caps.length - 1];
+    if (c) { ctx.font = sans(60 * U, 500); ctx.fillStyle = RAIN.color; ctx.fillText(c.text, 84 * U, 800 * U); }
+    ctx.restore();
+  } else if (s.topOut > 0) {
     ctx.save(); ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
     if (s.hook > 0) { ctx.globalAlpha = s.hook * s.topOut; ctx.font = serif(78 * U, 400); ctx.fillStyle = FOAM; ctx.fillText(TEXT.hook, 84 * U, (352 - (1 - s.hook) * 24) * U); }
     if (s.cta > 0) { ctx.globalAlpha = s.cta * s.topOut; ctx.font = serif(72 * U, 400); ctx.fillStyle = MINT; ctx.fillText(TEXT.cta, 84 * U, (352 + (1 - s.cta) * 30) * U); }
@@ -158,10 +167,19 @@ function draw(s, t) {
   }
 }
 
-window.DUR = DUR;
-window.render = t => { ctx.save(); draw(scene(t), t); ctx.restore(); };
+// 方形封面（抖音合集用，--size 1080x1080）：一个品牌色气泡 + 眠屿 + 一句话。成片是竖屏，不走这条分支。
+function drawSquare(t) {
+  draw({ bubble: { x: 540, y: 400, r: 236, color: MINT, m: 0, text: 0, pulse: 0.3, born: 1, vol: 45 }, fingers: [], topOut: 0, vol: 45, hook: 0, cta: 0, caps: [], brand: 0 }, t);
+  ctx.save(); ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+  ctx.font = serif(168 * U, 400); ctx.fillStyle = FOAM; ctx.fillText(TEXT.brand, W / 2, 846 * U);
+  ctx.font = serif(56 * U, 300); ctx.fillStyle = rgba(FOAM, 0.9); ctx.fillText(TEXT.tagline, W / 2, 954 * U);
+  ctx.restore();
+}
 
-await loadFonts([serif(78, 400), serif(72, 400), serif(132, 400), serif(56, 300), sans(168, 700), sans(60, 500), sans(42, 400), sans(38, 400)]);
+window.DUR = DUR;
+window.render = t => { ctx.save(); if (W === H) drawSquare(t); else draw(scene(t), t); ctx.restore(); };
+
+await loadFonts([serif(78, 400), serif(72, 400), serif(132, 400), serif(56, 300), serif(168, 400), sans(168, 700), sans(60, 500), sans(42, 400), sans(38, 400)]);
 window.render(0);
 window.READY = true;
 </script>

@@ -9,7 +9,7 @@ import { DUR, LAYERS, EV, FADE } from './timeline.js';
 import { seg, ease } from './motion.js';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
-const APP = path.resolve(HERE, '../../apps/client/public/content-test/audio');
+const APP = path.resolve(HERE, '../../../apps/client/public/content-test/audio');
 const SR = 48000, FPS = 30, TARGET_LUFS = -13.5;
 
 const decode = (file, ss, dur) => {

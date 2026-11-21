@@ -34,8 +34,9 @@ __pycache__/
 # Android build settings (not secrets, but local to each machine)
 !.env.*.example
 keystore.properties
-/releases/promo-*/frames/
-/releases/promo-*/assets/cache/
+/运营/**/frames/
+/运营/**/assets/cache/
+/运营/第1周素材/B站第1期/phone/
 /releases/audio-publish/
 /releases/app-publish/
 /releases/server/
