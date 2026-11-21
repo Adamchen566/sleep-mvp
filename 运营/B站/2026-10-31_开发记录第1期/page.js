@@ -126,7 +126,7 @@ window.film = (() => {
     el(e, `position:absolute;left:0;right:0;top:110px;text-align:center;font:500 38px/1 ${SANS};color:rgb(${MINT})`, '下一期');
     el(e, `position:absolute;left:0;right:0;top:176px;text-align:center;font:500 84px/1.25 ${SERIF};color:${FOAM}`, 'AI 写的稿子，到底怎么查');
     ui.ask = el(e, `position:absolute;left:0;right:0;top:400px;text-align:center;font:500 104px/1.35 ${SERIF};color:rgb(${AMBER});opacity:0`, '这版配音<br>哪句最假？');
-    el(e, `position:absolute;left:0;right:0;top:760px;text-align:center;font:400 30px/1.5 ${SANS};color:${MUTE}`, '旁白、节目声音和部分文案由 AI 生成 · 产品账号：抖音、小红书搜「群屿软件」');
+    el(e, `position:absolute;left:0;right:0;top:760px;text-align:center;font:400 30px/1.5 ${SANS};color:${MUTE}`, '旁白、节目声音和部分文案由 AI 生成 · 产品账号：抖音、小红书搜「知集软件」');
 
     // Always there: disclosure and subtitle.
     ui.tag = el(root, `position:absolute;right:40px;top:24px;padding:8px 16px;border-radius:10px;background:rgb(0 0 0 / .35);font:400 24px/1 ${SANS};color:${SOFT}`, '旁白为 AI 合成');

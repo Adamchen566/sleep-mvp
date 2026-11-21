@@ -46,7 +46,7 @@ const cards=[
   <div style="position:absolute;left:80px;right:60px;top:340px;font:500 92px/1.4 ${SERIF}">你想听<br>AI 讲什么故事？</div>
   <div style="position:absolute;left:84px;top:680px;font:400 46px/1.7 ${SANS};color:${SOFT}">选一个声音，再说一个题材。<br>呼声最高的，我先做。</div>
   <div style="position:absolute;left:84px;top:960px;font:400 36px/1.7 ${SANS};color:${MUTE}">节目还在制作中，App 叫眠屿，内测中。<br>放松用的声音和故事，不是治疗。</div>
-  ${foot('群屿软件 · 故事和声音均由 AI 生成')}`),
+  ${foot('知集软件 · 故事和声音均由 AI 生成')}`),
 ];
 const b=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--no-proxy-server','--allow-file-access-from-files']});
 const p=await b.newPage({viewport:{width:1080,height:1440}});p.on('pageerror',e=>console.log('pageerror',e.message));
