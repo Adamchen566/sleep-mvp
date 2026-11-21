@@ -21,7 +21,7 @@ import {Tutorial} from './components/Tutorial';
 // Opening the app plays the last mix; nothing on screen asks for attention.
 const account=new AccountController(),sceneKey='bubble-scene:v12',heardKey='heard:v1',timerKey='timer-minutes:v1',tutorialKey='tutorial-seen:v1';
 type Panel='menu'|'library'|'timer'|'taste'|'saved'|'account'|'feedback'|'admin'|'notice'|'update'|'chat'|null;
-const titles:Record<Exclude<Panel,null>,string>={menu:'菜单',library:'声音库',timer:'睡眠定时',taste:'声音偏好',saved:'收藏与组合',account:'登录与同步',feedback:'使用反馈',admin:'处理反馈',notice:'内测说明',update:'软件更新',chat:'夜聊'};
+const titles:Record<Exclude<Panel,null>,string>={menu:'菜单',library:'声音库',timer:'睡眠定时',taste:'声音偏好',saved:'收藏与组合',account:'登录与同步',feedback:'使用反馈',admin:'处理反馈',notice:'服务说明',update:'软件更新',chat:'夜聊'};
 const kindName:Record<string,string>={nature:'自然',noise:'噪音',asmr:'ASMR',knowledge:'知识',fiction:'故事',interview:'访谈'};
 const filters:[string,string][]=[['nature','自然'],['noise','噪音'],['asmr','ASMR'],['fiction','故事'],['knowledge','知识'],['mixes','组合']];
 const layersOf=(active:BubbleItem[],paused:string[]=[])=>active.map(item=>({contentId:item.id,gain:item.volume/100,loop:catalog.find(c=>c.id===item.id)!.loop,paused:paused.includes(item.id)}));
@@ -176,7 +176,7 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
         <div className="menu-group" role="group" aria-label="帮助">
           <Row label="操作说明" onClick={()=>{close();setTutorial(true);}}/>
           <Row label="使用反馈" onClick={()=>open('feedback')}/>
-          <Row label="内测说明" onClick={()=>open('notice')}/>
+          <Row label="服务说明" onClick={()=>open('notice')}/>
           {canUpdate&&<Row label="检查更新" note={update?'有新版本':''} onClick={()=>open('update')}/>}
         </div>
         <p className="menu-version">版本 {import.meta.env.VITE_APP_VERSION}</p>
@@ -215,11 +215,11 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
       {panel==='update'&&<UpdatePane found={update} onFound={setUpdate}/>}
       {panel==='chat'&&<ChatPane state={accountState} login={()=>open('account')}/>}
       {panel==='notice'&&<div className="quiet-form notice">
-        <p>这是邀请制内测。账号、同步、反馈和人声内容由眠屿的服务器提供，服务器维护时这些功能会暂停；自然声、噪音、ASMR 和下载过的人声仍能播放。</p>
-        <p>自然声、噪音和 ASMR 装在 App 里，不用流量。故事和知识第一次播放时边下载边播放；下载完后断网也能听。</p>
-        <p>登录后会保存用户名、加密后的密码，以及收藏、组合和声音偏好。发送反馈时会保存反馈内容。</p>
+        <p>账号、同步、反馈、夜聊和需要下载的声音由眠屿的服务器提供，服务器维护时这些功能会暂停；已经在手机上的声音仍能播放。</p>
+        <p>默认的几种自然声和噪音装在 App 里，不用流量。其他环境声第一次用到时下载，故事和知识第一次播放时边下载边播放；下载完后断网也能听。</p>
+        <p>登录后会保存用户名、加密后的密码，以及收藏、组合和声音偏好。发送反馈时会保存反馈内容。夜聊里说的话会发给 AI 模型服务来生成回复。</p>
         <p>“换一组”在你的手机上完成，只看你的声音偏好、今晚想要和听过的内容，不使用 AI 服务，也不把这些信息发出去。</p>
-        <p>想注销账号、删除数据，在“使用反馈”里告诉我们。</p>
+        <p>想注销账号、删除数据，在“登录与同步”里点“注销账号”。</p>
       </div>}
     </Sheet>
     <Tutorial open={tutorial} onClose={closeTutorial}/>
