@@ -3,7 +3,7 @@ import {createRequire} from 'module';
 import {mkdirSync,readFileSync,readdirSync,writeFileSync} from 'fs';
 import {dirname,join} from 'path';
 import {fileURLToPath} from 'url';
-const R=dirname(fileURLToPath(import.meta.url)),B=join(R,'..','B站第1期');
+const R=dirname(fileURLToPath(import.meta.url)),B=join(R,'..','..','B站','2026-10-31_开发记录第1期');
 const {chromium}=createRequire('D:/sleep/video-tools/pw/')('playwright-core');
 const arg=process.argv.slice(2);
 const b=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--no-proxy-server','--allow-file-access-from-files']});

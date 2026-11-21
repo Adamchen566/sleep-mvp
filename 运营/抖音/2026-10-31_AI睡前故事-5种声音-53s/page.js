@@ -72,7 +72,7 @@ window.film = (() => {
     let want = null;
     if (recA > 0) {
       const u = clamp((t - (n2.at - .35)) / (n3.at - .2 - (n2.at - .35))), ct = 1.6 + u * 6.6, f = clamp(Math.round(ct * 30) + 1, 1, clips.count);
-      want = `../B站第1期/phone/app/${String(f).padStart(4, '0')}.jpg`;
+      want = `../../B站/2026-10-31_开发记录第1期/phone/app/${String(f).padStart(4, '0')}.jpg`;
       const r0 = clips.rings.app[0], v = (ct - r0.at + .3) / .7;
       rings[0].style.opacity = v >= 0 && v <= 1 ? Math.min(1, v * 5) * Math.min(1, (1 - v) * 3.5) : 0;
       rings[0].style.left = PX + r0.x * K + 'px'; rings[0].style.top = PY + r0.y * K + 'px';

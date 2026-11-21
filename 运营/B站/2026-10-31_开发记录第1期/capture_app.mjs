@@ -12,7 +12,7 @@ const ctx=await browser.newContext({viewport:{width:432,height:768},deviceScaleF
 const page=await ctx.newPage(),cdp=await ctx.newCDPSession(page);
 page.on('pageerror',e=>console.log('pageerror',e.message));
 await page.route('**/v1/**',r=>r.abort());
-await page.addInitScript({path:'D:/sleep/sleep-mvp/运营/2026-10-31/宣传片-30s/clock.js'});
+await page.addInitScript({path:'D:/sleep/sleep-mvp/运营/抖音/2026-10-31_宣传片-30s/clock.js'});
 await page.goto('http://127.0.0.1:5191');
 await page.addStyleTag({content:'.toast{display:none!important}'});
 const step=(n=1)=>page.evaluate(n=>{for(let i=0;i<n;i++)__clock.step(1000/30);},n);
@@ -28,7 +28,7 @@ await tapAt(await center('button[aria-label="清空当前所有声音"]'));await
 await tapAt(await center('button[aria-label="完成组合"]'));await step(30);await wait(300);await step(45);await wait(200);
 
 // clips: name -> seconds, actions at seconds within the clip
-const out=join(R,'phone');mkdirSync(out,{recursive:true});mkdirSync('D:/sleep/sleep-mvp/运营/第1周素材/小红书图文/素材',{recursive:true});
+const out=join(R,'phone');mkdirSync(out,{recursive:true});mkdirSync('D:/sleep/sleep-mvp/运营/小红书/2026-10-31_AI写睡前故事-9图/素材',{recursive:true});
 const volumes=[];
 async function clip(name,seconds,actions=[]){
  const dir=join(out,name);mkdirSync(dir,{recursive:true});
@@ -46,16 +46,16 @@ const note=(clipName,at,x,y)=>{(rings[clipName]??=[]).push({at,x,y});};
 // app: the moods and bubbles, then a real pinch.
 let pinch=null;const pinchFrom=30,pinchTo=38;
 await clip('app',17,[
-{at:3.2,run:async()=>{await shot('D:/sleep/sleep-mvp/运营/第1周素材/小红书图文/素材/app-moods.jpg',2.5);const c=await center('button.mood:has-text("停不下来")');note('app',3.2,c[0],c[1]);await tapAt(c);for(let i=0;i<80;i++){await wait(60);if((await page.locator('.bubble').count())>=3)break;}await wait(500);}},
+{at:3.2,run:async()=>{await shot('D:/sleep/sleep-mvp/运营/小红书/2026-10-31_AI写睡前故事-9图/素材/app-moods.jpg',2.5);const c=await center('button.mood:has-text("停不下来")');note('app',3.2,c[0],c[1]);await tapAt(c);for(let i=0;i<80;i++){await wait(60);if((await page.locator('.bubble').count())>=3)break;}await wait(500);}},
  {at:9,run:async()=>{const [cx,cy]=await center('[data-id="nature-rain-01"]');pinch={cx,cy};(rings.pinch??=[]).push({from:9,to:12,cx,cy,pinchFrom,pinchTo});await touch('touchStart',[[cx-pinchFrom,cy-pinchFrom]]);await wait(30);await touch('touchStart',[[cx-pinchFrom,cy-pinchFrom],[cx+pinchFrom,cy+pinchFrom]]);await wait(30);}},
  {from:9,to:12,each:async u=>{if(!pinch)return;const e=u*u*(3-2*u),d=pinchFrom+(pinchTo-pinchFrom)*e;await touch('touchMove',[[pinch.cx-d,pinch.cy-d],[pinch.cx+d,pinch.cy+d]]);await wait(6);}},
  {at:12.1,run:async()=>{await touch('touchEnd',[]);await wait(30);}},
 ]);
-await shot('D:/sleep/sleep-mvp/运营/第1周素材/小红书图文/素材/app-home.jpg',2.5);
+await shot('D:/sleep/sleep-mvp/运营/小红书/2026-10-31_AI写睡前故事-9图/素材/app-home.jpg',2.5);
 // timer: open the real sheet and pick 30.
 await clip('timer',7,[
  {at:.8,run:async()=>{const c=await center('.timer-pill');note('timer',.8,c[0],c[1]);await tapAt(c);}},
- {at:5,run:async()=>{await shot('D:/sleep/sleep-mvp/运营/第1周素材/小红书图文/素材/app-timer.jpg',2.5);const c=await center('button[aria-label="30分钟"]');note('timer',5,c[0],c[1]);await tapAt(c);}},
+ {at:5,run:async()=>{await shot('D:/sleep/sleep-mvp/运营/小红书/2026-10-31_AI写睡前故事-9图/素材/app-timer.jpg',2.5);const c=await center('button[aria-label="30分钟"]');note('timer',5,c[0],c[1]);await tapAt(c);}},
 ]);
 // library: the real sound list scrolling.
 await clip('library',7,[
