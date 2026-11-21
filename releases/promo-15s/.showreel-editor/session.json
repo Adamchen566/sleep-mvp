@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "sourceSignature": "ff9c1f21c34f995abed7f3eb0f850c119204cf30334de24153fdb3c0adf51e18",
+  "tracks": [
+    {
+      "id": "voice",
+      "kind": "voice",
+      "name": "口播",
+      "file": "audio/narration.wav",
+      "sourceDuration": 17.6,
+      "gain": 1,
+      "mute": false,
+      "clips": [
+        {
+          "id": "voice-1",
+          "start": 0,
+          "in": 0,
+          "duration": 17.6,
+          "gain": 1,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ]
+    },
+    {
+      "id": "sfx",
+      "kind": "sfx",
+      "name": "音效",
+      "file": "audio/bed.wav",
+      "sourceDuration": 17.6,
+      "gain": 1,
+      "mute": false,
+      "clips": [
+        {
+          "id": "sfx-1",
+          "start": 0,
+          "in": 0,
+          "duration": 17.6,
+          "gain": 1,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>眠屿 · 一层一层</title>
+<style>
+  @font-face { font-family: "MY Serif"; src: url(fonts/NotoSerifSC-VF.ttf) format("truetype"); font-weight: 200 900; }
+  @font-face { font-family: "MY Sans"; src: url(fonts/NotoSansSC-VF.ttf) format("truetype"); font-weight: 100 900; }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script type="module" src="./preview.js"></script>
+<script type="module">
+// 眠屿 · 一层一层叠声音。画面只由 t 决定：scene(t) 给出每个气泡此刻的状态，draw() 把它画成 App 的深海样子。
+import { DUR, LAYERS, TEXT, EV } from './timeline.js';
+import { ENV, ENV_FPS } from './env.js';
+import { TAU, clamp, lerp, seg, ease, glide, spring, springTo, hash, rgba, stageSize, setupCanvas, loadFonts } from './motion.js';
+
+const { W, H } = stageSize();
+const ctx = setupCanvas(document.getElementById('c'), W, H);
+const U = W / 1080;
+
+const SOFT = { freq: 1.4, damp: 1 }, POP = { freq: 2.0, damp: 0.7 };
+const MINT = '#a7e5d3', FOAM = '#e9f6f2', SOFTC = '#8aa3ad';
+const LOGO = [396, 900];
+const L = LAYERS.map(l => l.at);
+const hexMix = (a, b, k) => { const p = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)); const A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(lerp(v, B[i], clamp(k))).toString(16).padStart(2, '0')).join(''); };
+const serif = (s, w = 300) => `${w} ${s}px "MY Serif"`, sans = (s, w = 500) => `${w} ${s}px "MY Sans"`;
+
+// 每来一层，已有的气泡让出位置。键是“这一刻起往哪儿去”，提前 0.3 秒开始让。
+const POS = {
+  rain: [[0, [540, 990]], [L[1] - 0.3, [370, 890]], [L[2] - 0.3, [320, 860]], [L[3] - 0.3, [300, 870]]],
+  fire: [[0, [755, 1130]], [L[2] - 0.3, [760, 840]], [L[3] - 0.3, [745, 810]]],
+  pages: [[0, [560, 1200]], [L[3] - 0.3, [600, 1160]]],
+  purr: [[0, [250, 1320]]],
+};
+const R = vol => 85 + 2.3 * vol;                       // 气泡半径和音量成正比，和 App 一样是线性关系
+const envAt = (id, t) => { const i = Math.floor(t * ENV_FPS); return i >= 0 && i < ENV[id].length ? ENV[id][i] : 0; };
+
+// ───────────────────────── 场景状态 ─────────────────────────
+function scene(t) {
+  const bubbles = LAYERS.map((l, i) => {
+    const t0 = i === 0 ? -0.18 : l.at;                 // 第一层在片头之前就开始上浮，第一帧已经在画面里
+    const k = spring(t - t0, POP), rise = glide(seg(t, t0, t0 + 0.8));
+    const p = springTo(t, POS[l.id], SOFT), r0 = R(l.vol);
+    const m = ease.inOutCubic(seg(t, EV.MERGE + i * 0.05, EV.MERGE + 0.8 + i * 0.05));
+    const from = i === 0 ? p[1] + 380 : 1920 + r0 + 40;
+    return {
+      id: l.id, n: i + 1, label: l.label, vol: l.vol, age: t - t0, m,
+      x: lerp(p[0], LOGO[0], m), y: lerp(lerp(from, p[1], rise), LOGO[1], m),
+      r: lerp(r0 * k, 26, m), color: hexMix(l.color, MINT, m),
+      a: i === 0 ? 1 : 1 - seg(m, 0.6, 1),
+      text: clamp(k * 1.4 - 0.4) * (1 - seg(t, EV.MERGE - 0.1, EV.MERGE + 0.12)),
+      pulse: envAt(l.id, t) * l.pulse * (1 - m),
+      born: seg(t, t0 + 0.12, t0 + 1.15),
+    };
+  }).filter(b => b.age > 0 && b.r > 1 && b.a > 0.01);
+
+  const topOut = 1 - seg(t, EV.MERGE - 0.05, EV.MERGE + 0.3);
+  const counters = LAYERS.map((l, i) => {
+    const a = i === 0 ? -1 : l.at, next = i < LAYERS.length - 1 ? L[i + 1] : Infinity;
+    return { n: i + 1, label: l.label, color: l.color, k: glide(seg(t, a - 0.02, a + 0.45)), out: 1 - ease.inCubic(seg(t, next - 0.2, next - 0.02)), bump: spring(t - a, { freq: 2.6, damp: 0.5 }) };
+  }).filter(c => c.k > 0 && c.out > 0);
+
+  return {
+    bubbles, counters, topOut,
+    hook: 1 - ease.inCubic(seg(t, EV.CTA - 0.3, EV.CTA - 0.05)),
+    cta: glide(seg(t, EV.CTA, EV.CTA + 0.5)),
+    dots: LAYERS.map(l => glide(seg(t, l.at - 0.02, l.at + 0.4))),
+    brand: ease.outCubic(seg(t, EV.BRAND, EV.BRAND + 0.6)),
+    merge: seg(t, EV.MERGE, EV.MERGE + 0.5),
+  };
+}
+
+const circle = (x, y, r) => { ctx.beginPath(); ctx.arc(x, y, Math.max(r, 0.01), 0, TAU); };
+
+// ───────────────────────── 画 ─────────────────────────
+function draw(s, t) {
+  const g = ctx.createRadialGradient(W / 2, 0, 0, W / 2, 0, H * 0.84);
+  g.addColorStop(0, '#0f2f3d'); g.addColorStop(0.6, '#061620'); g.addColorStop(1, '#03080b');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  for (let i = 0; i < 22; i++) {                       // App 背景里上浮的微光
+    const sp = 22 + hash(i, 2) * 34, y = H - ((hash(i, 3) * H + t * sp) % H), x = hash(i, 1) * W + Math.sin(t * 0.5 + i) * 16 * U;
+    ctx.globalAlpha = (0.1 + 0.3 * hash(i, 5)) * Math.sin(Math.PI * (H - y) / H);
+    ctx.fillStyle = MINT; circle(x, y, (1.4 + hash(i, 4) * 2.6) * U); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+
+  // 声波圈：每个气泡不停往外送一圈圈细线，声音跳一下，圈就亮一下
+  for (const b of s.bubbles) {
+    const live = (1 - b.m) * b.a * clamp(b.age * 2 - 0.3);
+    if (live <= 0.01) continue;
+    ctx.save(); ctx.lineWidth = 2.5 * U; ctx.strokeStyle = b.color;
+    for (let j = 0; j < 2; j++) {
+      const p = (t * 0.62 + hash(b.n, 7) + j / 2) % 1;
+      ctx.globalAlpha = live * (0.1 + 0.3 * b.pulse) * (1 - p) * (1 - p);
+      circle(b.x * U, b.y * U, (b.r + 10 + p * 96) * U); ctx.stroke();
+    }
+    if (b.born > 0 && b.born < 1) {                    // 刚冒出来时的一圈水纹
+      ctx.globalAlpha = live * 0.55 * (1 - b.born) * (1 - b.born); ctx.lineWidth = 4 * U;
+      circle(b.x * U, b.y * U, b.r * (1.05 + 0.75 * ease.outCubic(b.born)) * U); ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  for (const b of s.bubbles) {
+    const bob = Math.sin(t * 0.9 + b.n * 1.7) * 7 * (1 - b.m), x = b.x * U, y = (b.y + bob) * U, r = b.r * (1 + 0.045 * b.pulse) * U;
+    ctx.save(); ctx.globalAlpha = b.a;
+    ctx.shadowColor = rgba(b.color, 0.6 + 0.35 * b.pulse); ctx.shadowBlur = r * (0.4 + 0.35 * b.pulse); ctx.fillStyle = rgba(b.color, 0.9); circle(x, y, r * 0.96); ctx.fill();
+    ctx.shadowBlur = 0; ctx.shadowColor = 'transparent';
+    const hx = x - 0.32 * r, hy = y - 0.44 * r, gg = ctx.createRadialGradient(hx, hy, 0, hx, hy, r * 1.95);
+    gg.addColorStop(0, 'rgba(255,255,255,.95)'); gg.addColorStop(0.5, b.color); gg.addColorStop(1, rgba(b.color, 0.6));
+    ctx.fillStyle = gg; circle(x, y, r); ctx.fill();
+    ctx.save(); circle(x, y, r); ctx.clip();
+    const ig = ctx.createRadialGradient(x - 0.22 * r, y - 0.3 * r, r * 0.75, x - 0.22 * r, y - 0.3 * r, r * 1.45);
+    ig.addColorStop(0, 'rgba(0,0,0,0)'); ig.addColorStop(1, 'rgba(0,0,0,.2)'); ctx.fillStyle = ig; ctx.fillRect(x - r, y - r, 2 * r, 2 * r);
+    ctx.restore();
+    if (b.text > 0.02 && b.r > 60) {                   // 气泡里的名字和音量数字，比 App 里放大了一些，手机上才看得清
+      const size = clamp(b.r * 0.25, 44, 60) * U, num = Math.max(38 * U, size * 0.76), lh = size * 1.3, y0 = y - lh * 0.42;
+      ctx.globalAlpha = b.a * b.text; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.font = sans(size, 500); ctx.fillStyle = '#06231d'; ctx.fillText(b.label, x, y0);
+      ctx.font = sans(num, 400); ctx.fillStyle = 'rgba(6,35,29,.6)'; ctx.fillText(String(b.vol), x, y0 + lh);
+    }
+    ctx.restore();
+  }
+
+  // 顶部：一句问话 + “第 N 层”
+  if (s.topOut > 0) {
+    ctx.save(); ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+    if (s.hook > 0) { ctx.globalAlpha = s.hook * s.topOut; ctx.font = serif(78 * U, 400); ctx.fillStyle = FOAM; ctx.fillText(TEXT.hook, 84 * U, (352 - (1 - s.hook) * 24) * U); }
+    if (s.cta > 0) { ctx.globalAlpha = s.cta * s.topOut; ctx.font = serif(78 * U, 400); ctx.fillStyle = MINT; ctx.fillText(TEXT.cta, 84 * U, (352 + (1 - s.cta) * 30) * U); }
+    for (const c of s.counters) {
+      const a = c.k * c.out * s.topOut, dy = ((1 - c.k) * 46 - (1 - c.out) * 40) * U, base = 536 * U + dy;
+      ctx.globalAlpha = a; let x = 84 * U;
+      ctx.font = serif(84 * U, 300); ctx.fillStyle = rgba(FOAM, 0.78); ctx.fillText('第', x, base); x += ctx.measureText('第').width + 14 * U;
+      ctx.save(); const ns = 168 * U, sc = 0.82 + 0.18 * c.bump; ctx.font = sans(ns, 700); ctx.fillStyle = MINT; const nw = ctx.measureText(String(c.n)).width;
+      ctx.translate(x + nw / 2, base - ns * 0.36); ctx.scale(sc, sc); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(String(c.n), 0, 0); ctx.restore();
+      x += nw + 14 * U;
+      ctx.font = serif(84 * U, 300); ctx.fillStyle = rgba(FOAM, 0.78); ctx.fillText('层', x, base); x += ctx.measureText('层').width + 40 * U;
+      ctx.font = sans(64 * U, 500); ctx.fillStyle = c.color; ctx.fillText((c.n > 1 ? '＋ ' : '') + c.label, x, base - 6 * U);
+    }
+    ctx.restore();
+  }
+
+  if (s.brand > 0) {
+    ctx.save(); ctx.globalAlpha = s.brand; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+    ctx.fillStyle = FOAM; ctx.font = serif(132 * U, 400); ctx.fillText(TEXT.brand, 448 * U, (LOGO[1] + 4 + (1 - s.brand) * 18) * U);
+    ctx.textAlign = 'center'; ctx.font = serif(56 * U, 300); ctx.fillStyle = rgba(FOAM, 0.9); ctx.fillText(TEXT.tagline, W / 2, 1066 * U);
+    ctx.font = sans(42 * U, 400); ctx.fillStyle = SOFTC; ctx.fillText(TEXT.note, W / 2, (1236 + (1 - s.brand) * 14) * U);
+    ctx.restore();
+  }
+}
+
+window.DUR = DUR;
+window.render = t => { ctx.save(); draw(scene(t), t); ctx.restore(); };
+
+await loadFonts([serif(78, 400), serif(84, 300), serif(132, 400), sans(168, 700), sans(64, 500), sans(42, 400)]);
+window.render(0);
+window.READY = true;
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>眠屿（片内界面）</title>
+<!-- app.css 是真实 App（apps/client，v1.10）样式表的原文，没有改动。 -->
+<link rel="stylesheet" href="app.css">
+<style>
+  /* 片子逐帧渲染：过渡全部关掉，由 index.html 按时间直接算出每一帧的状态。 */
+  *, *::before, *::after { transition: none !important; }
+  :focus-visible { outline: none !important; }
+</style>
+</head>
+<body class="deep-sea"></body>
+</html>

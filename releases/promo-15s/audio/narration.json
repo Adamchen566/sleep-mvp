@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "source": {
+    "type": "user-audio",
+    "provenance": "user-provided",
+    "file": "audio/voice/voice-film.wav",
+    "sha256": "af2237f0743e0f7528764038e8f5428a5e7663169db42feca0a0f0f0ec31c113"
+  },
+  "alignment": "provided-timestamps",
+  "timingSource": {
+    "type": "user-timestamps",
+    "file": "audio/voice/voice-film.segments.json",
+    "sha256": "708b622e4b3f834d43ead0745ffefaeba7efce31dad45222497cf8526726bbc7"
+  },
+  "duration": 17.6,
+  "file": "audio/narration.wav",
+  "audioSha256": "af2237f0743e0f7528764038e8f5428a5e7663169db42feca0a0f0f0ec31c113",
+  "segments": [
+    {
+      "id": "s1",
+      "text": "为了让你睡着，我做了这个…",
+      "start": 0.35,
+      "end": 2.41
+    },
+    {
+      "id": "s2",
+      "text": "白噪音、翻书声、睡前故事。",
+      "start": 3.25,
+      "end": 5.427
+    },
+    {
+      "id": "s3",
+      "text": "气泡多大，声音就多大。",
+      "start": 8.85,
+      "end": 10.697
+    },
+    {
+      "id": "s4",
+      "text": "懒得挑？点一下，配好一组。",
+      "start": 11.35,
+      "end": 13.637
+    },
+    {
+      "id": "s5",
+      "text": "时间到，它们自己退场。",
+      "start": 14.3,
+      "end": 16.13
+    }
+  ],
+  "missing": []
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "sourceSignature": "4f6a1b24a35f468910972c71a7c8346e343b4f2015b6fcbfbe223a864665fb93",
+  "tracks": [
+    {
+      "id": "mix",
+      "kind": "mix",
+      "name": "原始混音",
+      "file": "audio/final.wav",
+      "sourceDuration": 15,
+      "gain": 1,
+      "mute": false,
+      "clips": [
+        {
+          "id": "mix-1",
+          "start": 0,
+          "in": 0,
+          "duration": 15,
+          "gain": 1,
+          "fadeIn": 0,
+          "fadeOut": 0
+        }
+      ]
+    }
+  ]
+}

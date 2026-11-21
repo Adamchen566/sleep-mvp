@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>眠屿 · 捏大雨声</title>
+<style>
+  @font-face { font-family: "MY Serif"; src: url(fonts/NotoSerifSC-VF.ttf) format("truetype"); font-weight: 200 900; }
+  @font-face { font-family: "MY Sans"; src: url(fonts/NotoSansSC-VF.ttf) format("truetype"); font-weight: 100 900; }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script type="module" src="./preview.js"></script>
+<script type="module">
+// 眠屿 · 捏大雨声。画面只由 t 决定：音量数字读 timeline.js 的 volAt(t)，气泡大小、数字、雨丝都跟着它走，声音也是同一个数。
+import { DUR, RAIN, TEXT, EV, VOLS, volAt } from './timeline.js';
+import { ENV, ENV_FPS } from './env.js';
+import { TAU, clamp, lerp, seg, ease, glide, spring, win, hash, rgba, stageSize, setupCanvas, loadFonts } from './motion.js';
+
+const { W, H } = stageSize();
+const ctx = setupCanvas(document.getElementById('c'), W, H);
+const U = W / 1080;
+
+const MINT = '#a7e5d3', FOAM = '#e9f6f2', SOFTC = '#8aa3ad';
+const LOGO = [396, 900], HOME = [540, 1090];
+const hexMix = (a, b, k) => { const p = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)); const A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(lerp(v, B[i], clamp(k))).toString(16).padStart(2, '0')).join(''); };
+const serif = (s, w = 300) => `${w} ${s}px "MY Serif"`, sans = (s, w = 500) => `${w} ${s}px "MY Sans"`;
+const R = vol => 110 + 3.2 * vol;                      // 气泡半径和音量成正比，和 App 一样是线性关系
+const envAt = t => { const i = Math.floor(t * ENV_FPS); return i >= 0 && i < ENV.length ? ENV[i] : 0; };
+
+// 三次捏合：[手指落下, 开始捏, 捏完, 手指离开]
+const PINCHES = [[EV.UP - 0.28, EV.UP, EV.UP1, EV.UP1 + 0.4], [EV.DOWN - 0.28, EV.DOWN, EV.DOWN1, EV.DOWN1 + 0.4], [EV.MID - 0.28, EV.MID, EV.MID1, EV.MID1 + 0.4]];
+// 数字旁边的小字：每次手指落下时换一句
+const CAPS = [[-1, PINCHES[0][0]], [PINCHES[0][0], PINCHES[1][0]], [PINCHES[1][0], EV.CTA], [EV.CTA, EV.MERGE]];
+
+// ───────────────────────── 场景状态 ─────────────────────────
+function scene(t) {
+  const vol = volAt(t), t0 = -0.18;                    // 气泡在片头之前就开始上浮，第一帧已经在画面里
+  const k = spring(t - t0, { freq: 2.0, damp: 0.7 }), rise = glide(seg(t, t0, t0 + 0.8));
+  const m = ease.inOutCubic(seg(t, EV.MERGE, EV.MERGE + 0.8)), r0 = R(vol);
+  const bubble = {
+    vol, m, x: lerp(HOME[0], LOGO[0], m), y: lerp(lerp(HOME[1] + 380, HOME[1], rise), LOGO[1], m),
+    r: lerp(r0 * k, 26, m), color: hexMix(RAIN.color, MINT, m),
+    text: clamp(k * 1.4 - 0.4) * (1 - seg(t, EV.MERGE - 0.1, EV.MERGE + 0.12)),
+    pulse: envAt(t) * 0.35 * (1 - m), born: seg(t, t0 + 0.12, t0 + 1.15),
+  };
+  const fingers = [];
+  for (const [a, , , d] of PINCHES) {
+    const al = win(t, a, d, 0.18, 0.25);
+    if (al > 0) { const o = bubble.r * 0.6 * 0.7071; fingers.push({ x: bubble.x + o, y: bubble.y - o, a: al }, { x: bubble.x - o, y: bubble.y + o, a: al }); }
+  }
+  const topOut = 1 - seg(t, EV.MERGE - 0.05, EV.MERGE + 0.3);
+  return {
+    bubble, fingers, topOut, vol,
+    hook: 1 - ease.inCubic(seg(t, EV.CTA - 0.3, EV.CTA - 0.05)),
+    cta: glide(seg(t, EV.CTA, EV.CTA + 0.5)),
+    caps: CAPS.map(([a, b], i) => ({ text: TEXT.caps[i], k: i === 0 ? 1 : glide(seg(t, a, a + 0.4)), out: 1 - ease.inCubic(seg(t, b - 0.2, b - 0.02)) })).filter((c, i) => t >= CAPS[i][0] && c.out > 0),
+    brand: ease.outCubic(seg(t, EV.BRAND, EV.BRAND + 0.6)),
+  };
+}
+
+const circle = (x, y, r) => { ctx.beginPath(); ctx.arc(x, y, Math.max(r, 0.01), 0, TAU); };
+
+// ───────────────────────── 画 ─────────────────────────
+function draw(s, t) {
+  const g = ctx.createRadialGradient(W / 2, 0, 0, W / 2, 0, H * 0.84);
+  g.addColorStop(0, '#0f2f3d'); g.addColorStop(0.6, '#061620'); g.addColorStop(1, '#03080b');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  for (let i = 0; i < 22; i++) {                       // App 背景里上浮的微光
+    const sp = 22 + hash(i, 2) * 34, y = H - ((hash(i, 3) * H + t * sp) % H), x = hash(i, 1) * W + Math.sin(t * 0.5 + i) * 16 * U;
+    ctx.globalAlpha = (0.1 + 0.3 * hash(i, 5)) * Math.sin(Math.PI * (H - y) / H);
+    ctx.fillStyle = MINT; circle(x, y, (1.4 + hash(i, 4) * 2.6) * U); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+
+  // 雨丝（片子加的，App 里没有）：音量数字越大，雨丝越多、越亮。每根雨丝有自己的门槛，过了门槛才慢慢显出来。
+  const b = s.bubble, level = s.vol / 100 * (1 - b.m) * clamp(t * 3);
+  ctx.save(); ctx.strokeStyle = RAIN.color; ctx.lineCap = 'round';
+  for (let i = 0; i < 150; i++) {
+    const a = clamp((level - (i + 1) / 170) * 7); if (a <= 0) continue;
+    const sp = 1500 + hash(i, 12) * 900, len = (46 + hash(i, 13) * 70) * U, span = H + 300 * U;
+    const y = ((hash(i, 11) * span + t * sp * U) % span) - 150 * U, x = hash(i, 10) * (W + 200 * U) - 60 * U - y * 0.09;
+    ctx.globalAlpha = a * (0.1 + 0.26 * hash(i, 14)); ctx.lineWidth = (1.6 + hash(i, 15) * 1.6) * U;
+    ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - len * 0.09, y + len); ctx.stroke();
+  }
+  ctx.restore();
+
+  // 声波圈：音量越大，圈越亮、送得越远
+  const live = (1 - b.m) * clamp((t + 0.18) * 2 - 0.3), loud = s.vol / 100;
+  if (live > 0.01) {
+    ctx.save(); ctx.lineWidth = 2.5 * U; ctx.strokeStyle = b.color;
+    for (let j = 0; j < 3; j++) {
+      const p = (t * 0.62 + j / 3) % 1;
+      ctx.globalAlpha = live * (0.05 + 0.5 * loud + 0.2 * b.pulse) * (1 - p) * (1 - p);
+      circle(b.x * U, b.y * U, (b.r + 10 + p * (40 + 190 * loud)) * U); ctx.stroke();
+    }
+    if (b.born > 0 && b.born < 1) {                    // 刚冒出来时的一圈水纹
+      ctx.globalAlpha = live * 0.55 * (1 - b.born) * (1 - b.born); ctx.lineWidth = 4 * U;
+      circle(b.x * U, b.y * U, b.r * (1.05 + 0.75 * ease.outCubic(b.born)) * U); ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  { // 气泡
+    const bob = Math.sin(t * 0.9 + 1.7) * 7 * (1 - b.m), x = b.x * U, y = (b.y + bob) * U, r = b.r * (1 + 0.03 * b.pulse) * U;
+    ctx.save();
+    ctx.shadowColor = rgba(b.color, 0.6 + 0.35 * b.pulse); ctx.shadowBlur = Math.min(r * (0.4 + 0.35 * b.pulse), 150 * U); ctx.fillStyle = rgba(b.color, 0.9); circle(x, y, r * 0.96); ctx.fill();
+    ctx.shadowBlur = 0; ctx.shadowColor = 'transparent';
+    const hx = x - 0.32 * r, hy = y - 0.44 * r, gg = ctx.createRadialGradient(hx, hy, 0, hx, hy, r * 1.95);
+    gg.addColorStop(0, 'rgba(255,255,255,.95)'); gg.addColorStop(0.5, b.color); gg.addColorStop(1, rgba(b.color, 0.6));
+    ctx.fillStyle = gg; circle(x, y, r); ctx.fill();
+    ctx.save(); circle(x, y, r); ctx.clip();
+    const ig = ctx.createRadialGradient(x - 0.22 * r, y - 0.3 * r, r * 0.75, x - 0.22 * r, y - 0.3 * r, r * 1.45);
+    ig.addColorStop(0, 'rgba(0,0,0,0)'); ig.addColorStop(1, 'rgba(0,0,0,.2)'); ctx.fillStyle = ig; ctx.fillRect(x - r, y - r, 2 * r, 2 * r);
+    ctx.restore();
+    if (b.text > 0.02 && b.r > 60) {                   // 气泡里的名字和音量数字，比 App 里放大了一些，手机上才看得清
+      const size = clamp(b.r * 0.25, 44, 78) * U, num = Math.max(38 * U, size * 0.82), lh = size * 1.3, y0 = y - lh * 0.42;
+      ctx.globalAlpha = b.text; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.font = sans(size, 500); ctx.fillStyle = '#06231d'; ctx.fillText(RAIN.label, x, y0);
+      ctx.font = sans(num, 400); ctx.fillStyle = 'rgba(6,35,29,.6)'; ctx.fillText(String(Math.round(b.vol)), x, y0 + lh);
+    }
+    ctx.restore();
+  }
+
+  // 手指：浅色圆点，外面一圈深色，压在浅色气泡上也看得见
+  for (const f of s.fingers) {
+    const x = f.x * U, y = (f.y + Math.sin(t * 0.9 + 1.7) * 7) * U;
+    ctx.save(); ctx.globalAlpha = f.a;
+    ctx.fillStyle = 'rgba(3,20,26,.5)'; circle(x, y, 44 * U); ctx.fill();
+    ctx.fillStyle = 'rgba(255,255,255,.92)'; circle(x, y, 30 * U); ctx.fill();
+    ctx.restore();
+  }
+
+  // 顶部：一句问话 + 跟着变的大数字
+  if (s.topOut > 0) {
+    ctx.save(); ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+    if (s.hook > 0) { ctx.globalAlpha = s.hook * s.topOut; ctx.font = serif(78 * U, 400); ctx.fillStyle = FOAM; ctx.fillText(TEXT.hook, 84 * U, (352 - (1 - s.hook) * 24) * U); }
+    if (s.cta > 0) { ctx.globalAlpha = s.cta * s.topOut; ctx.font = serif(72 * U, 400); ctx.fillStyle = MINT; ctx.fillText(TEXT.cta, 84 * U, (352 + (1 - s.cta) * 30) * U); }
+    const base = 536 * U, ns = 168 * U, n = String(Math.round(s.vol));
+    ctx.globalAlpha = s.topOut; ctx.font = sans(ns, 700); ctx.fillStyle = MINT; ctx.fillText(n, 78 * U, base);
+    const nx = 78 * U + ctx.measureText('88').width + 36 * U;   // 小字的位置按两位数留宽，数字变的时候它不晃
+    for (const c of s.caps) {
+      ctx.globalAlpha = c.k * c.out * s.topOut; ctx.font = sans(60 * U, 500); ctx.fillStyle = RAIN.color;
+      ctx.fillText(c.text, nx, base - 14 * U + ((1 - c.k) * 36 - (1 - c.out) * 30) * U);
+    }
+    ctx.restore();
+  }
+
+  if (s.brand > 0) {
+    ctx.save(); ctx.globalAlpha = s.brand; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+    ctx.fillStyle = FOAM; ctx.font = serif(132 * U, 400); ctx.fillText(TEXT.brand, 448 * U, (LOGO[1] + 4 + (1 - s.brand) * 18) * U);
+    ctx.textAlign = 'center'; ctx.font = serif(56 * U, 300); ctx.fillStyle = rgba(FOAM, 0.9); ctx.fillText(TEXT.tagline, W / 2, 1066 * U);
+    ctx.font = sans(42 * U, 400); ctx.fillStyle = SOFTC; ctx.fillText(TEXT.note, W / 2, (1236 + (1 - s.brand) * 14) * U);
+    ctx.font = sans(38 * U, 400); ctx.fillStyle = rgba(SOFTC, 0.85); ctx.fillText(TEXT.ai, W / 2, (1304 + (1 - s.brand) * 14) * U);
+    ctx.restore();
+  }
+}
+
+window.DUR = DUR;
+window.render = t => { ctx.save(); draw(scene(t), t); ctx.restore(); };
+
+await loadFonts([serif(78, 400), serif(72, 400), serif(132, 400), serif(56, 300), sans(168, 700), sans(60, 500), sans(42, 400), sans(38, 400)]);
+window.render(0);
+window.READY = true;
+</script>
+</body>
+</html>

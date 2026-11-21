@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>眠屿 · 一次完整的使用</title>
+<style>
+  @font-face { font-family: "MY Serif"; src: url(fonts/NotoSerifSC-VF.ttf) format("truetype"); font-weight: 200 900; }
+  @font-face { font-family: "MY Sans"; src: url(fonts/NotoSansSC-VF.ttf) format("truetype"); font-weight: 100 900; }
+  html, body { margin: 0; background: #03080b; overflow: hidden; }
+  #frame { position: fixed; left: 0; top: 0; overflow: hidden; }
+  #app { position: absolute; left: 0; top: 0; width: 432px; height: 768px; border: 0; transform-origin: 0 0; background: #03080b; }
+  #ov { position: absolute; left: 0; top: 0; display: block; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="frame"><iframe id="app" src="app/app.html" title="眠屿"></iframe><canvas id="ov"></canvas></div>
+<script type="module" src="./preview.js"></script>
+<script type="module">
+// 眠屿 · 一次完整的使用。
+// 下面一层（iframe）是 App 自己的界面：结构是在真实 App 里走这条流程时逐个状态抓下来的（app/states.json），样式是 App 的样式表原样（app/app.css）。
+// 这个脚本只做三件事：按时间 t 摆出对应的界面状态；把 App 里会走动的数字（定时倒计时、滑杆）算出来；在最上面一层画手指、说明文字和落版。
+// 画面只由 t 决定。
+import { DUR, T, APP, TEXT } from './timeline.js';
+import { TAU, clamp, lerp, seg, win, ease, glide, bezier, pulse, rgba, stageSize, setupCanvas, loadFonts } from './motion.js';
+
+const { W, H } = stageSize();
+const K = W / 432;                                     // App 按 432×768 排版，整体放大到片子尺寸
+const frame = document.getElementById('frame'), iframe = document.getElementById('app');
+frame.style.width = W + 'px'; frame.style.height = H + 'px'; iframe.style.transform = `scale(${K})`;
+const ctx = setupCanvas(document.getElementById('ov'), W, H);
+const U = W / 1080;
+const MINT = '#a7e5d3', FOAM = '#e9f6f2', SOFTC = '#8aa3ad';
+const serif = (s, w = 300) => `${w} ${s}px "MY Serif"`, sans = (s, w = 500) => `${w} ${s}px "MY Sans"`;
+const sheetEase = bezier(0.22, 1, 0.36, 1), cssEase = bezier(0.25, 0.1, 0.25, 1);   // App 弹层用的两条曲线
+const SHEET_MS = 0.34, SCRIM_MS = 0.28;
+
+// ───────────────────────── 装入 App 的界面 ─────────────────────────
+await new Promise(res => { if (iframe.contentDocument?.readyState === 'complete' && iframe.contentDocument.body?.classList.contains('deep-sea')) res(); else iframe.addEventListener('load', res, { once: true }); });
+const doc = iframe.contentDocument;
+const STATES = await (await fetch('app/states.json')).json();
+const parse = html => new DOMParser().parseFromString(html, 'text/html');
+const part = (name, sel) => parse(STATES[name]).querySelector(sel);
+const home = parse(STATES['home-white']);
+doc.body.innerHTML = home.querySelector('#root').outerHTML + '<div class="sheet-layer" data-state="open" style="display:none"><div class="sheet-scrim"></div><section class="sheet" role="dialog" aria-modal="true" tabindex="-1"></section></div>';
+const $ = sel => doc.querySelector(sel);
+const el = { bubbles: $('#bubbles'), status: $('.quiet-status'), layer: $('.sheet-layer'), scrim: $('.sheet-scrim'), sheet: $('.sheet'), shell: $('.app-shell') };
+const BUBBLES = { white: part('home-white', '#bubbles').innerHTML, story: part('home-story', '#bubbles').innerHTML };
+const SHEETS = Object.fromEntries([['menu1', 'menu-1'], ['timer', 'timer-30'], ['menu2', 'menu-2'], ['taste', 'taste'], ['tasteOn', 'taste-story'], ['menu3', 'menu-3']].map(([k, n]) => [k, part(n, '.sheet').innerHTML]));
+
+// App 里的两个小函数，原样照写（BubbleApp.tsx）
+const clock = msLeft => { const s = Math.max(0, Math.ceil(msLeft / 1000)), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60); return (h ? h + ':' + String(m).padStart(2, '0') : String(m)) + ':' + String(s % 60).padStart(2, '0'); };
+const minutesText = m => m < 60 ? m + ' 分钟' : m % 60 ? Math.floor(m / 60) + ' 小时 ' + m % 60 + ' 分' : m / 60 + ' 小时';
+
+// ───────────────────────── 时间 → 状态 ─────────────────────────
+// 定时还剩多少毫秒：打开时按默认 30 分钟计；点“从现在起 5 分钟”后重新计；“换一组”是一次手动切换，App 会再从 5 分钟重新计。
+const remaining = t => 1000 * (t < T.PLAY ? APP.defaultTimerMin * 60 : t < T.SET ? APP.defaultTimerMin * 60 - (t - T.PLAY) : t < T.SHUF ? APP.timerMin * 60 - (t - T.SET) : Math.max(0, APP.timerMin * 60 - (t - T.SHUF)));
+const panelAt = t => t < T.MENU || t >= T.CLOSE + SHEET_MS ? null : t < T.TIMER ? 'menu1' : t < T.SET ? 'timer' : t < T.TASTE ? 'menu2' : t < T.MOOD ? 'taste' : t < T.SHUF ? 'tasteOn' : 'menu3';
+const sliderAt = t => Math.round(lerp(APP.defaultTimerMin, APP.timerMin, ease.inOutCubic(seg(t, T.DRAG0, T.DRAG1))) / 5) * 5;   // 滑杆每格 5 分钟
+const statusAt = t => t < T.PLAY || (t >= T.SHUF && t < T.STORY0) ? '正在准备声音…' : t >= T.TIMER_END ? '定时结束了' : '';
+
+const cur = { bubbles: null, panel: undefined };
+const setText = (node, text) => { if (node && node.textContent !== text) node.textContent = text; };
+function showPanel(key) {
+  if (cur.panel === key) return;
+  cur.panel = key;
+  if (!key) { el.layer.style.display = 'none'; el.sheet.innerHTML = ''; return; }
+  el.layer.style.display = ''; el.sheet.innerHTML = SHEETS[key];
+}
+function applyApp(t) {
+  const bk = t < T.SHUF ? 'white' : 'story';
+  if (cur.bubbles !== bk) { cur.bubbles = bk; el.bubbles.innerHTML = BUBBLES[bk]; }
+  setText(el.status, statusAt(t));
+
+  const key = panelAt(t); showPanel(key);
+  if (key) {
+    const open = sheetEase(seg(t, T.MENU, T.MENU + SHEET_MS)) * (1 - sheetEase(seg(t, T.CLOSE, T.CLOSE + SHEET_MS)));
+    el.sheet.style.transform = `translate(-50%, ${((1 - open) * 100).toFixed(3)}%)`;
+    el.scrim.style.opacity = (cssEase(seg(t, T.MENU, T.MENU + SCRIM_MS)) * (1 - cssEase(seg(t, T.CLOSE, T.CLOSE + SCRIM_MS)))).toFixed(4);
+    const left = clock(remaining(t));
+    if (key.startsWith('menu')) setText(el.sheet.querySelector('.menu-group .menu-row:nth-child(2) .menu-note'), left);
+    if (key === 'timer') {
+      const v = sliderAt(t), input = el.sheet.querySelector('input[type=range]');
+      setText(el.sheet.querySelector('.timer-big'), left);
+      if (input.value !== String(v)) { input.value = String(v); input.setAttribute('value', String(v)); }
+      input.style.setProperty('--p', (v - 5) / 235 * 100 + '%');
+      setText(el.sheet.querySelector('.quiet-slider em'), minutesText(v));
+      setText(el.sheet.querySelector('.btn.mint.full'), '从现在起 ' + minutesText(v));
+    }
+  }
+  // App 里自己在动的东西（上浮的微光、气泡的轻轻浮动）是 CSS 动画：停住，再按 t 摆到该在的位置。
+  for (const a of doc.getAnimations()) {
+    const inBubble = a.effect?.target?.closest?.('#bubbles');
+    a.pause(); a.currentTime = Math.max(0, (t - (inBubble ? (bk === 'white' ? 0 : T.SHUF) : -60)) * 1000);
+  }
+}
+
+// ───────────────────────── 手指落点（装好界面后量一次） ─────────────────────────
+const center = (node, fx = 0.5, fy = 0.5) => { const r = node.getBoundingClientRect(); return [(r.left + r.width * fx) * K, (r.top + r.height * fy) * K]; };
+const byText = (sel, text) => [...el.sheet.querySelectorAll(sel)].find(n => n.textContent.includes(text));
+function measure() {
+  const P = {};
+  P.menu = center($('.quiet-menu'));
+  el.sheet.style.transform = 'translate(-50%, 0%)';
+  showPanel('menu1'); P.timer = center(byText('.menu-row', '睡眠定时'), 0.3);
+  showPanel('timer'); { const r = el.sheet.querySelector('input[type=range]').getBoundingClientRect(), pad = 13, x = v => (r.left + pad + (r.width - 2 * pad) * (v - 5) / 235) * K; P.drag = [[x(30), (r.top + r.height / 2) * K], [x(5), (r.top + r.height / 2) * K]]; P.set = center(el.sheet.querySelector('.btn.mint.full')); }
+  showPanel('menu2'); P.taste = center(byText('.menu-row', '声音偏好'), 0.3);
+  showPanel('taste'); P.mood = center(byText('.choice', '想听故事'));
+  showPanel('tasteOn'); P.shuf = center(el.sheet.querySelector('.sheet-footer .btn'));
+  showPanel('menu3'); P.close = center(el.sheet.querySelector('.sheet-head button'));
+  showPanel(null);
+  return P;
+}
+
+// ───────────────────────── 最上面一层：手指、说明文字、落版 ─────────────────────────
+const TAPS = [['menu', T.MENU], ['timer', T.TIMER], ['set', T.SET], ['taste', T.TASTE], ['mood', T.MOOD], ['shuf', T.SHUF], ['close', T.CLOSE]];
+const mmss = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+function captionAt(t) {
+  const c = (a, b, l1, l2 = '') => ({ a: win(t, a, b, 0.4, 0.35), l1, l2 });
+  if (t < T.MENU) return c(1.3, T.MENU - 0.2, TEXT.open);
+  if (t >= T.CLOSE + 0.5 && t < T.STORY1) return c(T.CLOSE + 0.5, T.STORY1, TEXT.story, `故事 ${mmss(clamp(t - T.STORY0, 0, APP.storyLen))} / ${mmss(Math.ceil(APP.storyLen))} · 定时还剩 ${clock(remaining(t))}`);
+  if (t >= T.STORY1 && t < T.FADE0) return c(T.STORY1 + 0.1, T.FADE0, TEXT.next, `定时还剩 ${clock(remaining(t))}`);
+  if (t >= T.FADE0 && t < T.TIMER_END) return c(T.FADE0 + 0.05, T.TIMER_END, TEXT.fade, `定时还剩 ${clock(remaining(t))}`);
+  if (t >= T.TIMER_END && t < T.CARD + 0.4) return c(T.TIMER_END + 0.1, T.CARD + 0.4, TEXT.ended);
+  return null;
+}
+const circle = (x, y, r) => { ctx.beginPath(); ctx.arc(x, y, Math.max(r, 0.01), 0, TAU); };
+function finger(x, y, a, press) {
+  ctx.save(); ctx.globalAlpha = a;
+  if (press > 0.01) { ctx.strokeStyle = rgba(MINT, 0.7 * press); ctx.lineWidth = 3 * U; circle(x, y, (34 + 46 * (1 - press)) * U); ctx.stroke(); }   // 落指时的一圈
+  const r = 34 * U * (1 - 0.16 * press);
+  ctx.strokeStyle = 'rgba(3,20,26,.55)'; ctx.lineWidth = 8 * U; circle(x, y, r); ctx.stroke();        // 深色外圈：落在浅色按钮上也看得见
+  ctx.fillStyle = 'rgba(233,246,242,.3)'; ctx.strokeStyle = 'rgba(233,246,242,.95)'; ctx.lineWidth = 3.5 * U;
+  circle(x, y, r); ctx.fill(); ctx.stroke(); ctx.restore();
+}
+function drawOverlay(t, P) {
+  ctx.clearRect(0, 0, W, H);
+  for (const [name, at] of TAPS) {
+    const a = win(t, at - 0.5, at + 0.3, 0.2, 0.22); if (a <= 0) continue;
+    const k = glide(seg(t, at - 0.5, at - 0.06)), [x, y] = P[name];
+    finger(x + (1 - k) * 46 * U, y + (1 - k) * 70 * U, a, pulse(t, at, 0.2));
+  }
+  const da = win(t, T.DRAG0 - 0.45, T.DRAG1 + 0.3, 0.2, 0.22);
+  if (da > 0) {
+    const k = glide(seg(t, T.DRAG0 - 0.45, T.DRAG0 - 0.06)), d = ease.inOutCubic(seg(t, T.DRAG0, T.DRAG1));
+    finger(lerp(P.drag[0][0], P.drag[1][0], d) + (1 - k) * 46 * U, P.drag[0][1] + (1 - k) * 70 * U, da, t >= T.DRAG0 && t <= T.DRAG1 ? 0.6 : pulse(t, T.DRAG0, 0.2));
+  }
+  const c = captionAt(t);
+  if (c && c.a > 0) {
+    ctx.save(); ctx.globalAlpha = c.a; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+    ctx.font = sans(41 * U, 500); ctx.fillStyle = MINT; ctx.fillText(c.l1, 55 * U, (338 + (1 - c.a) * 10) * U);
+    if (c.l2) { ctx.font = sans(35 * U, 400); ctx.fillStyle = SOFTC; ctx.fillText(c.l2, 55 * U, (392 + (1 - c.a) * 10) * U); }
+    ctx.restore();
+  }
+  const intro = 1 - ease.outCubic(seg(t, 0, 0.6));
+  if (intro > 0) { ctx.fillStyle = `rgba(3,8,11,${intro})`; ctx.fillRect(0, 0, W, H); }
+  const card = ease.inOutCubic(seg(t, T.CARD, T.CARD + 0.9));
+  if (card > 0) {
+    ctx.fillStyle = `rgba(3,8,11,${0.94 * card})`; ctx.fillRect(0, 0, W, H);
+    const b = ease.outCubic(seg(t, T.CARD + 0.5, T.CARD + 1.2));
+    ctx.save(); ctx.globalAlpha = b; ctx.textBaseline = 'middle';
+    const g = ctx.createRadialGradient(388 * U, 890 * U, 0, 396 * U, 900 * U, 30 * U); g.addColorStop(0, '#fff'); g.addColorStop(0.6, MINT); g.addColorStop(1, rgba(MINT, 0.7));
+    ctx.shadowColor = rgba(MINT, 0.7); ctx.shadowBlur = 26 * U; ctx.fillStyle = g; circle(396 * U, 900 * U, 26 * U); ctx.fill(); ctx.shadowBlur = 0; ctx.shadowColor = 'transparent';
+    ctx.textAlign = 'left'; ctx.fillStyle = FOAM; ctx.font = serif(132 * U, 400); ctx.fillText(TEXT.brand, 448 * U, (904 + (1 - b) * 18) * U);
+    ctx.textAlign = 'center'; ctx.font = serif(56 * U, 300); ctx.fillStyle = rgba(FOAM, 0.9); ctx.fillText(TEXT.tagline, W / 2, 1066 * U);
+    ctx.font = sans(42 * U, 400); ctx.fillStyle = SOFTC; ctx.fillText(TEXT.note, W / 2, (1236 + (1 - b) * 14) * U);
+    ctx.restore();
+  }
+}
+
+await loadFonts([serif(132, 400), serif(56, 300), sans(41, 500), sans(35, 400), sans(42, 400)]);
+await doc.fonts.ready;
+const P = measure();
+window.DUR = DUR;
+window.render = t => { applyApp(t); drawOverlay(t, P); };
+window.render(0);
+window.READY = true;
+</script>
+</body>
+</html>
