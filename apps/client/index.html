@@ -1,2 +1,17 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/><meta name="theme-color" content="#0a2330"/><meta name="color-scheme" content="dark"/><meta name="description" content="眠屿，睡前把喜欢的声音轻轻放在一起，慢慢沉下去。"/><link rel="icon" href="/icons/icon-32.png" type="image/png" sizes="32x32"/><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192"/><link rel="apple-touch-icon" href="/icons/icon-180.png"/><title>眠屿 · 你的声音小岛</title></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>
+<html lang="zh-CN"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/><meta name="theme-color" content="#0a2330"/><meta name="color-scheme" content="dark"/><meta name="description" content="眠屿，睡前把喜欢的声音轻轻放在一起，慢慢沉下去。"/><link rel="icon" href="/icons/icon-32.png" type="image/png" sizes="32x32"/><link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192"/><link rel="apple-touch-icon" href="/icons/icon-180.png"/><title>眠屿 · 你的声音小岛</title>
+<!-- The first screen (see src/launch.ts). Styled here, not in deep-sea.css, so it is painted before any script or stylesheet loads. -->
+<style>
+#launch{position:fixed;inset:0;z-index:1000;background:#0a2330;transition:opacity .45s ease}
+#launch.leaving{opacity:0;pointer-events:none}
+/* Same orb, size and place as the Android splash (288dp, centred), so the hand-over from the native splash does not jump. */
+.launch-orb{position:absolute;left:50%;top:50%;width:288px;height:288px;margin:-144px 0 0 -144px}
+.launch-name,.launch-maker{position:absolute;left:0;right:0;margin:0;text-align:center;animation:launch-in .5s ease .1s both}
+.launch-name{top:calc(50% + 100px);font:300 24px/1.3 'Noto Serif CJK SC','Noto Serif SC','Source Han Serif SC','Songti SC','STSong','SimSun',serif;letter-spacing:.12em;color:#e9f6f2}
+/* 知集软件出品: text 13px (the SVG is drawn at 3x), centred, its bottom 10% above the screen edge and always clear of the gesture bar. */
+.launch-maker{bottom:max(10%,calc(env(safe-area-inset-bottom) + 28px));line-height:0}
+.launch-maker img{display:block;margin:0 auto;width:108px;height:18.33px}
+@media (max-height:560px){.launch-orb{width:192px;height:192px;margin:-96px 0 0 -96px}.launch-name{top:calc(50% + 66px)}}
+@keyframes launch-in{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){#launch{transition:none}.launch-name,.launch-maker{animation:none}}
+</style></head><body><div id="launch" aria-hidden="true"><img class="launch-orb" src="/brand/launch-orb.webp" alt=""/><p class="launch-name">眠屿</p><p class="launch-maker"><img src="/brand/zhiji-endorse-zh.svg" alt=""/></p></div><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>

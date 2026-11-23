@@ -180,6 +180,7 @@ export default function BubbleApp({engine}:{engine:AudioEngine}){
           {canUpdate&&<Row label="检查更新" note={update?'有新版本':''} onClick={()=>open('update')}/>}
         </div>
         <p className="menu-version">版本 {import.meta.env.VITE_APP_VERSION}</p>
+        <footer className="menu-maker"><img src="/brand/zhiji-endorse-zh.svg" alt="知集软件出品" width="100" height="17"/><small>© 2026 知集软件</small></footer>
       </nav>}
       {panel==='library'&&<div className="quiet-form">
         <div className="quiet-tabs" role="group" aria-label="分类">{filters.map(([key,label])=><button key={key} className={filter===key?'on':''} aria-pressed={filter===key} onClick={()=>setFilter(key)}>{label}</button>)}</div>
