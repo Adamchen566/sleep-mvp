@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>眠屿 · OPC 风格 · AI 睡前故事</title>
+<style>
+  @font-face { font-family: "Smiley"; src: url(fonts/SmileySans-Oblique.ttf) format("truetype"); }
+  @font-face { font-family: "Noto"; src: url(fonts/NotoSansSC-VF.ttf) format("truetype"); font-weight: 100 900; }
+  @font-face { font-family: "Grotesk"; src: url(fonts/SpaceGrotesk.ttf) format("truetype"); font-weight: 300 700; }
+  html, body { margin: 0; background: #0E1B33; overflow: hidden; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script type="module">
+// 第 8 支：按《OPC 宣传片品牌风格说明》深色版做。痛点 → 笨办法 → 黄色光标操作真实截图 → 诚实交代 → 光标点一下收拢成落版。
+// 黄色只给光标。界面全是 releases/android/商店素材 里的真实截图，没有改色。画面只由 t 决定。
+// 成片 1080×1920；封面：?w=1080&h=1440（3:4）、?w=1440&h=1080（4:3）走 drawCover。
+import { DUR, VOICE, EV, CLICKS, SHOT, TEXT } from './timeline.js';
+import { ENV_V, ENV_FPS } from './env.js';
+import { TAU, clamp, lerp, seg, ease, glide, spring, hash, stageSize, setupCanvas, loadFonts, loadImage } from './motion.js';
+
+window.READY = false;   // 截图和字体加载完之前不让渲染器开拍
+const { W, H } = stageSize();
+const ctx = setupCanvas(document.getElementById('c'), W, H);
+const COVER = H < 1900 || W > H;
+const U = COVER ? Math.min(W, H) / 1080 : W / 1080;
+const C = { bg: '#0E1B33', text: '#E9ECF2', blue: '#5B86FF', yellow: '#FFC531', gray: '#5C6A84' };
+const smiley = s => `${s * U}px "Smiley"`, noto = (s, w = 500) => `${w} ${s * U}px "Noto"`, grot = (s, w = 600) => `${w} ${s * U}px "Grotesk"`;
+const rgba = (h, a) => { const n = parseInt(h.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${a})`; };
+const circle = (x, y, r) => { ctx.beginPath(); ctx.arc(x, y, Math.max(r, 0.01), 0, TAU); };
+const rrect = (x, y, w, h, r) => { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); };
+const sp = (t, o) => spring(t, o ?? { freq: 2.4, damp: 0.82 });          // 界面元素：轻快
+const heavy = t => spring(t, { freq: 1.8, damp: 0.95 });                  // 展示大字：稍重，落定不晃
+
+let IMG = {};
+// 手机（真实截图 1080×2400 缩到 620 宽）
+const PS = 620 / 1080, PW = 620, PH = 2400 * PS, PX = 540 - PW / 2, PTOP = 400;
+const phoneTop = t => lerp(1920 + 80, PTOP, sp(t - EV.PHONE));
+const phonePt = ([sx, sy], t) => [PX + sx * PS, phoneTop(t) + sy * PS];
+
+// 机位：一串状态，按时间依次混过去（推近到被点的按钮，再拉远）
+const mixCam = (a, b, k) => ({ z: lerp(a.z, b.z, k), fx: lerp(a.fx, b.fx, k), fy: lerp(a.fy, b.fy, k), tx: lerp(a.tx, b.tx, k), ty: lerp(a.ty, b.ty, k) });
+function cam(t) {
+  let c = { z: 1, fx: 540, fy: 960, tx: 540, ty: 960 };
+  const item = phonePt(SHOT.library.focus, t), tim = phonePt(SHOT.timer.focus, t), mid = [540, PTOP + PH / 2];
+  c = mixCam(c, { z: 1.42, fx: item[0], fy: item[1], tx: 540, ty: 1010 }, ease.inOutCubic(seg(t, EV.TAP_ITEM + 0.1, EV.TAP_ITEM + 0.85)));
+  c = mixCam(c, { z: 1.28, fx: tim[0], fy: tim[1], tx: 540, ty: 1060 }, ease.inOutCubic(seg(t, EV.SWAP, EV.SWAP + 0.8)));
+  c = mixCam(c, { z: 0.5, fx: mid[0], fy: mid[1], tx: 540, ty: 700 }, ease.inOutCubic(seg(t, EV.HONEST, EV.HONEST + 0.7)));
+  return c;
+}
+const toScreen = ([x, y], c) => [c.tx + (x - c.fx) * c.z, c.ty + (y - c.fy) * c.z];
+
+// 光标路线：[到达时刻, 目标]。目标是手机里的点（跟着机位走）或屏幕上的点
+const CURSOR = [
+  [EV.TAP_TAB - 0.75, { screen: [1180, 1250] }],
+  [EV.TAP_TAB, { phone: SHOT.library.tab }],
+  [EV.TAP_ITEM, { phone: SHOT.library.item }],
+  [EV.TAP_TIMER, { phone: SHOT.timer.button }],
+  [EV.CLICK_END, { phone: [540, 1200] }],
+];
+function cursorAt(t, c) {
+  const pos = tg => tg.screen ? tg.screen : toScreen(phonePt(tg.phone, t), c);
+  if (t < CURSOR[0][0]) { const k = ease.outCubic(seg(t, EV.TAP_TAB - 1.3, CURSOR[0][0])); return [lerp(1180, CURSOR[0][1].screen[0], k), lerp(1250, CURSOR[0][1].screen[1], k)]; }
+  for (let i = 1; i < CURSOR.length; i++) {
+    const [ta, a] = CURSOR[i - 1], [tb, b] = CURSOR[i];
+    if (t < tb) { const k = ease.inOutCubic(seg(t, tb - 0.7, tb - 0.05)); const pa = pos(a), pb = pos(b); return [lerp(pa[0], pb[0], k), lerp(pa[1], pb[1], k)]; }
+  }
+  return pos(CURSOR[CURSOR.length - 1][1]);
+}
+
+function drawCursor(x, y, t, alpha, k = 1) {
+  if (alpha <= 0) return;
+  ctx.save(); ctx.globalAlpha = alpha;
+  for (const tc of CLICKS) {                         // 点击：先压一下，再放出一圈波纹
+    const p = seg(t, tc, tc + 0.55);
+    if (p > 0 && p < 1) { ctx.strokeStyle = rgba(C.yellow, 0.7 * (1 - p)); ctx.lineWidth = 4 * U; circle(x, y, (26 + 70 * ease.outCubic(p)) * U); ctx.stroke(); }
+  }
+  const press = Math.max(...CLICKS.map(tc => Math.sin(Math.PI * seg(t, tc - 0.08, tc + 0.12))));
+  const r = 26 * k * (1 - 0.18 * press) * U;
+  ctx.shadowColor = 'rgba(0,0,0,.35)'; ctx.shadowBlur = 18 * U; ctx.shadowOffsetY = 4 * U;
+  ctx.fillStyle = rgba(C.yellow, 0.28); circle(x, y, r + 12 * k * U); ctx.fill();
+  ctx.shadowColor = 'transparent';
+  ctx.fillStyle = C.yellow; circle(x, y, r); ctx.fill();
+  ctx.restore();
+}
+
+function drawPhone(t, c, collapse) {
+  const top = phoneTop(t);
+  if (top > 1920 + 60) return;
+  ctx.save();
+  ctx.translate(c.tx, c.ty); ctx.scale(c.z * (1 - collapse), c.z * (1 - collapse)); ctx.translate(-c.fx, -c.fy);
+  ctx.globalAlpha = 1 - collapse;
+  ctx.shadowColor = 'rgba(0,0,0,.45)'; ctx.shadowBlur = 50; ctx.shadowOffsetY = 18;
+  rrect(PX, top, PW, PH, 54); ctx.fillStyle = '#061620'; ctx.fill();
+  ctx.shadowColor = 'transparent';
+  ctx.save(); rrect(PX, top, PW, PH, 54); ctx.clip();
+  ctx.drawImage(IMG.library, PX, top, PW, PH);
+  const wipe = ease.inOutCubic(seg(t, EV.SWAP, EV.SWAP + 0.55));   // 定时的面板从下面推上来（App 里也是底部面板）
+  if (wipe > 0) { const y = top + PH * (1 - wipe); ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.globalAlpha = wipe; ctx.fillRect(PX, top, PW, PH); ctx.globalAlpha = 1 - collapse; ctx.drawImage(IMG.timer, PX, y, PW, PH); }   // 整屏滑上来
+  ctx.restore();
+  rrect(PX, top, PW, PH, 54); ctx.lineWidth = 3; ctx.strokeStyle = rgba(C.gray, 0.9); ctx.stroke();
+  ctx.restore();
+}
+
+function bigLines(lines, x, y0, gap, t0, t, out) {
+  lines.forEach((s, i) => {
+    const k = i === 0 && t0 <= 0 ? 1 : heavy(t - t0 - i * 0.45);
+    if (k <= 0.001) return;
+    ctx.globalAlpha = clamp(k) * out; ctx.font = smiley(128); ctx.fillStyle = C.text;
+    ctx.fillText(s, x + (1 - k) * 60 * U, y0 + i * gap);
+  });
+}
+
+function caption(text, t, a, b) {
+  const k = Math.min(sp(t - a), 1 - ease.inCubic(seg(t, b - 0.25, b)));
+  if (k <= 0.01) return;
+  ctx.save(); ctx.globalAlpha = clamp(k); ctx.font = noto(44, 700);
+  const w = ctx.measureText(text).width + 64 * U, x = 84 * U, y = (250 - (1 - clamp(k)) * 20) * U;
+  rrect(x, y, w, 88 * U, 20 * U); ctx.fillStyle = C.blue; ctx.fill();
+  ctx.fillStyle = C.bg; ctx.textBaseline = 'middle'; ctx.fillText(text, x + 32 * U, y + 46 * U);
+  ctx.restore();
+}
+
+
+// ───────── 背景层（用户 2026-11-24：“背景太单调，整体画面太干净”）─────────
+// 藏青渐变 + 缓慢漂动的大光斑（蓝 / 青，模糊）+ 上浮的小光点。都不用黄色。
+const BOKEH = Array.from({ length: 8 }, (_, i) => ({
+  x: hash(i, 21), y: hash(i, 22), r: 180 + hash(i, 23) * 260, a: 0.07 + hash(i, 24) * 0.09,
+  col: i % 3 === 0 ? '#3FB6B0' : i % 3 === 1 ? '#5B86FF' : '#7C8CFF', sp: 0.04 + hash(i, 25) * 0.05, ph: hash(i, 26) * TAU,
+}));
+function background(t, wide = 1) {
+  const g = ctx.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, '#16285A'); g.addColorStop(0.45, '#0E1B33'); g.addColorStop(1, '#081226');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  // 大光斑：慢慢漂
+  ctx.save(); ctx.globalCompositeOperation = 'lighter';
+  for (const b of BOKEH) {
+    const x = (b.x * W + Math.sin(t * b.sp * TAU + b.ph) * 90 * U), y = (b.y * H + Math.cos(t * b.sp * TAU * 0.8 + b.ph) * 120 * U), r = b.r * U * wide;
+    const gr = ctx.createRadialGradient(x, y, 0, x, y, r);
+    gr.addColorStop(0, rgba(b.col, b.a)); gr.addColorStop(1, rgba(b.col, 0));
+    ctx.fillStyle = gr; ctx.fillRect(x - r, y - r, 2 * r, 2 * r);
+  }
+  ctx.restore();
+  // 小光点：往上飘
+  for (let i = 0; i < 46; i++) {
+    const sp = 18 + hash(i, 2) * 40, y = H - ((hash(i, 3) * H + t * sp * U) % H), x = hash(i, 1) * W + Math.sin(t * 0.5 + i) * 14 * U;
+    ctx.globalAlpha = (0.12 + 0.35 * hash(i, 5)) * Math.sin(Math.PI * (H - y) / H);
+    ctx.fillStyle = i % 4 === 0 ? '#9FE3DA' : C.text; circle(x, y, (1.2 + hash(i, 4) * 2.4) * U); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+}
+// 痛点段：右上方一个很淡的大钟面，时针指 1 点，分针慢慢走
+function clockFace(t, a) {
+  if (a <= 0) return;
+  const cx = 780 * U, cy = 520 * U, R = 300 * U;
+  ctx.save(); ctx.globalAlpha = a; ctx.strokeStyle = rgba(C.blue, 0.35); ctx.lineWidth = 3 * U;
+  circle(cx, cy, R); ctx.stroke();
+  for (let i = 0; i < 60; i++) {
+    const an = i / 60 * TAU - Math.PI / 2, l = i % 5 === 0 ? 26 : 10;
+    ctx.globalAlpha = a * (i % 5 === 0 ? 0.5 : 0.25); ctx.lineWidth = (i % 5 === 0 ? 4 : 2) * U;
+    ctx.beginPath(); ctx.moveTo(cx + Math.cos(an) * (R - 14 * U), cy + Math.sin(an) * (R - 14 * U)); ctx.lineTo(cx + Math.cos(an) * (R - (14 + l) * U), cy + Math.sin(an) * (R - (14 + l) * U)); ctx.stroke();
+  }
+  const m = (t * 0.8) / 60 * TAU, hr = TAU / 12 + m / 12;
+  ctx.globalAlpha = a * 0.6; ctx.lineCap = 'round';
+  ctx.lineWidth = 8 * U; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.sin(hr) * R * 0.5, cy - Math.cos(hr) * R * 0.5); ctx.stroke();
+  ctx.lineWidth = 5 * U; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.sin(m) * R * 0.78, cy - Math.cos(m) * R * 0.78); ctx.stroke();
+  ctx.fillStyle = rgba(C.blue, 0.8); circle(cx, cy, 8 * U); ctx.fill();
+  ctx.restore();
+}
+// “刷视频”段：下方一部虚影手机，里面的信息流不停往上刷（示意，不是任何真实 App）
+function feed(t, a, lift) {
+  if (a <= 0) return;
+  const w = 380 * U, h = 640 * U, x = 540 * U - w / 2, y = (1260 - lift) * U;
+  ctx.save(); ctx.globalAlpha = a;
+  rrect(x, y, w, h, 44 * U); ctx.fillStyle = 'rgba(8,18,38,.55)'; ctx.fill(); ctx.lineWidth = 3 * U; ctx.strokeStyle = rgba(C.gray, 0.9); ctx.stroke();
+  ctx.save(); rrect(x + 14 * U, y + 14 * U, w - 28 * U, h - 28 * U, 32 * U); ctx.clip();
+  const cardH = 230 * U, off = (t * 900 * U) % cardH;                         // 刷得很快
+  for (let i = -1; i < 4; i++) {
+    const cy = y + 14 * U + i * cardH - off, k = (i + 1 + Math.floor(t * 900 * U / cardH)) % 3;
+    ctx.fillStyle = [rgba('#3FB6B0', 0.35), rgba(C.blue, 0.4), rgba('#7C8CFF', 0.32)][k];
+    rrect(x + 26 * U, cy + 12 * U, w - 52 * U, cardH - 70 * U, 18 * U); ctx.fill();
+    ctx.fillStyle = rgba(C.text, 0.25); ctx.fillRect(x + 26 * U, cy + cardH - 48 * U, (w - 52) * 0.7, 12 * U); ctx.fillRect(x + 26 * U, cy + cardH - 28 * U, (w - 52) * 0.45, 10 * U);
+  }
+  ctx.restore(); ctx.restore();
+}
+
+function draw(t) {
+  background(t);
+  const c = cam(t);
+  const collapse = ease.inCubic(seg(t, EV.CLICK_END + 0.05, EV.CLICK_END + 0.45));
+  ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'left';
+
+  // 痛点：时间 + 两行大字（第一帧就在）
+  const painOut = 1 - ease.inCubic(seg(t, EV.LAZY - 0.15, EV.LAZY + 0.2));
+  clockFace(t, painOut * clamp(t * 3 + 0.4));
+  if (painOut > 0) {
+    ctx.save(); ctx.globalAlpha = painOut; ctx.font = grot(72, 600); ctx.fillStyle = C.blue; ctx.fillText('01:00', 84 * U, 760 * U);
+    ctx.fillStyle = C.blue; ctx.fillRect(84 * U, 788 * U, 120 * U, 8 * U); ctx.restore();
+    bigLines(TEXT.pain, 84 * U, 960 * U, 160 * U, 0, t, painOut);
+  }
+  // 笨办法：被推上来的手机顶走
+  const push = (2000 - phoneTop(t)) / 1600;
+  const lazyIn = t >= EV.LAZY ? 1 : 0;
+  if (lazyIn) feed(t, clamp(spring(t - EV.LAZY - 0.3, { freq: 2.2, damp: 0.85 })) * (1 - clamp(push * 2.2)), push * 500);
+  if (lazyIn && push < 1) {
+    ctx.save(); ctx.translate(0, -push * 700 * U);
+    bigLines(TEXT.lazy, 84 * U, 960 * U, 160 * U, EV.LAZY, t, 1 - clamp(push * 1.6));
+    ctx.restore();
+  }
+
+  drawPhone(t, c, collapse);
+  caption(TEXT.cap1, t, EV.PHONE + 0.3, EV.SWAP);
+  caption(TEXT.cap2, t, EV.SWAP + 0.1, EV.HONEST);
+
+  // 诚实交代
+  const hk = Math.min(1, 1 - ease.inCubic(seg(t, EV.CLICK_END, EV.CLICK_END + 0.35)));
+  if (t > EV.HONEST && hk > 0) {
+    ctx.save();
+    TEXT.honest.forEach((s, i) => { const k = heavy(t - EV.HONEST - 0.25 - i * 0.4); ctx.globalAlpha = clamp(k) * hk; ctx.font = smiley(120); ctx.fillStyle = C.text; ctx.fillText(s, (84 + (1 - k) * 50) * U, (1280 + i * 150) * U); });
+    const k = sp(t - EV.HONEST - 1.2); ctx.globalAlpha = clamp(k) * hk; ctx.font = noto(40, 400); ctx.fillStyle = C.gray; ctx.fillText('还在打磨，欢迎来试', 88 * U, 1530 * U);
+    ctx.restore();
+  }
+
+  // 落版：光标点一下，界面收拢
+  const b = sp(t - EV.BRAND);
+  if (b > 0.001) {
+    ctx.save(); ctx.textAlign = 'center';
+    ctx.globalAlpha = clamp(b); ctx.font = smiley(176); ctx.fillStyle = C.text; ctx.fillText(TEXT.brand, W / 2, (900 + (1 - b) * 40) * U);
+    const b2 = sp(t - EV.BRAND - 0.25); ctx.globalAlpha = clamp(b2); ctx.font = noto(50, 400); ctx.fillStyle = C.text; ctx.fillText(TEXT.tagline, W / 2, 1010 * U);
+    const b3 = sp(t - EV.BRAND - 0.5); ctx.globalAlpha = clamp(b3);
+    ctx.font = noto(42, 500); const sw = ctx.measureText(TEXT.sign).width;
+    ctx.fillStyle = C.blue; ctx.fillRect(W / 2 - sw / 2 - 30 * U, 1100 * U, 8 * U, 52 * U);
+    ctx.fillStyle = C.text; ctx.fillText(TEXT.sign, W / 2 + 8 * U, 1142 * U);
+    ctx.font = noto(30, 400); ctx.fillStyle = C.gray; ctx.fillText(TEXT.note, W / 2, 1560 * U);
+    ctx.restore();
+  }
+
+  // 光标最后画，压在一切上面
+  const cIn = seg(t, EV.TAP_TAB - 1.3, EV.TAP_TAB - 1.0), cOut = 1 - seg(t, EV.CLICK_END + 0.3, EV.CLICK_END + 0.6);
+  const [cx, cy] = cursorAt(t, c);
+  drawCursor(cx * U, cy * U, t, Math.min(cIn, cOut));
+}
+
+// 封面（3:4 和 4:3）：痛点大字 + 真实截图 + 黄色光标
+function drawCover() {
+  background(3);
+  const land = W > H;
+  ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'left';
+  const x = 84 * U, y = land ? 330 * U : 250 * U;
+  ctx.font = grot(60, 600); ctx.fillStyle = C.blue; ctx.fillText('01:00', x, y - 120 * U); ctx.fillRect(x, y - 96 * U, 100 * U, 7 * U);
+  ctx.font = smiley(land ? 104 : 112); ctx.fillStyle = C.text;
+  ctx.fillText(TEXT.pain[0], x, y + 20 * U); ctx.fillText(TEXT.pain[1], x, y + (land ? 150 : 160) * U);
+  ctx.font = noto(land ? 38 : 42, 500); ctx.fillStyle = C.text;
+  ctx.fillText('我做了个小 App：', x, y + (land ? 270 : 290) * U); ctx.fillText('睡前故事 AI 写，AI 读', x, y + (land ? 330 : 354) * U);
+  const pw = (land ? 380 : 440) * U, ph = pw * 2400 / 1080, px = land ? W - pw - 120 * U : W - pw - 70 * U, py = land ? 90 * U : 700 * U;
+  ctx.save(); ctx.shadowColor = 'rgba(0,0,0,.45)'; ctx.shadowBlur = 40 * U; ctx.shadowOffsetY = 14 * U;
+  rrect(px, py, pw, ph, 40 * U); ctx.fillStyle = '#061620'; ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.save(); rrect(px, py, pw, ph, 40 * U); ctx.clip(); ctx.drawImage(IMG.library, px, py, pw, ph); ctx.restore();
+  rrect(px, py, pw, ph, 40 * U); ctx.lineWidth = 2.5 * U; ctx.strokeStyle = rgba(C.gray, 0.9); ctx.stroke(); ctx.restore();
+  const s = pw / 1080; drawCursor(px + SHOT.library.tab[0] * s + 22 * U, py + SHOT.library.tab[1] * s + 22 * U, -1, 1, 0.5);
+}
+
+window.DUR = DUR;
+window.render = t => { ctx.save(); if (COVER) drawCover(); else draw(t); ctx.restore(); };
+const [library, timer] = await Promise.all([loadImage(SHOT.library.file), loadImage(SHOT.timer.file)]);
+IMG = { library, timer };
+await loadFonts([smiley(128), smiley(176), noto(44, 700), noto(50, 400), noto(42, 500), noto(40, 400), noto(30, 400), grot(72, 600)]);
+window.render(0);
+window.READY = true;
+</script>
+</body>
+</html>

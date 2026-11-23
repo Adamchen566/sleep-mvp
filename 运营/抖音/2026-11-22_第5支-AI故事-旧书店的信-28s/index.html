@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>眠屿 · AI 故事 · 旧书店的信</title>
+<style>
+  @font-face { font-family: "MY Serif"; src: url(fonts/NotoSerifSC-VF.ttf) format("truetype"); font-weight: 200 900; }
+  @font-face { font-family: "MY Sans"; src: url(fonts/NotoSansSC-VF.ttf) format("truetype"); font-weight: 100 900; }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script type="module">
+// 眠屿 · AI 故事「旧书店里夹着的一封信」。声音从第一帧就是故事本身；字幕一句一屏；最后问一个能猜的问题。
+// 画面只由 t 决定。成片 1080×1920；4:3 封面用 ?w=1440&h=1080（LAND 分支）。
+import { DUR, STORY, SUBS, RAIN, EV, TEXT } from './timeline.js';
+import { ENV_V, ENV_R, ENV_FPS } from './env.js';
+import { TAU, clamp, lerp, seg, ease, glide, spring, hash, rgba, stageSize, setupCanvas, loadFonts } from './motion.js';
+
+const { W, H } = stageSize();
+const ctx = setupCanvas(document.getElementById('c'), W, H);
+const LAND = W > H, U = LAND ? H / 1080 : W / 1080;
+const MINT = '#a7e5d3', FOAM = '#e9f6f2', SOFTC = '#8aa3ad', PINK = STORY.color;
+const serif = (s, w = 400) => `${w} ${s * U}px "MY Serif"`, sans = (s, w = 500) => `${w} ${s * U}px "MY Sans"`;
+const envAt = (E, t) => { const i = Math.floor(t * ENV_FPS); return i >= 0 && i < E.length ? E[i] : 0; };
+const circle = (x, y, r) => { ctx.beginPath(); ctx.arc(x, y, Math.max(r, 0.01), 0, TAU); };
+const hexMix = (a, b, k) => { const p = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)); const A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(lerp(v, B[i], clamp(k))).toString(16).padStart(2, '0')).join(''); };
+
+// 位置（竖屏坐标，单位 = U 像素）。横版封面另给一套。
+const P = LAND
+  ? { story: [1090, 470], rain: [1300, 760], logo: [1060, 540] }
+  : { story: [470, 840], rain: [790, 1030], logo: [396, 900] };
+
+function bubble(x, y, r, color, label, pulse, alpha = 1, textA = 1) {
+  ctx.save(); ctx.globalAlpha = alpha;
+  ctx.shadowColor = rgba(color, 0.55 + 0.35 * pulse); ctx.shadowBlur = Math.min(r * (0.4 + 0.35 * pulse), 150 * U);
+  ctx.fillStyle = rgba(color, 0.9); circle(x, y, r * 0.96); ctx.fill();
+  ctx.shadowBlur = 0; ctx.shadowColor = 'transparent';
+  const hx = x - 0.32 * r, hy = y - 0.44 * r, gg = ctx.createRadialGradient(hx, hy, 0, hx, hy, r * 1.95);
+  gg.addColorStop(0, 'rgba(255,255,255,.95)'); gg.addColorStop(0.5, color); gg.addColorStop(1, rgba(color, 0.6));
+  ctx.fillStyle = gg; circle(x, y, r); ctx.fill();
+  if (label && textA > 0.02 && r > 50 * U) {
+    ctx.globalAlpha = alpha * textA; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.font = sans(clamp(r / U * 0.24, 34, 64), 500); ctx.fillStyle = '#1b1218'; ctx.fillText(label, x, y);
+  }
+  ctx.restore();
+}
+
+function rings(x, y, r, color, loud, t, alpha) {
+  if (alpha <= 0.01) return;
+  ctx.save(); ctx.lineWidth = 2.5 * U; ctx.strokeStyle = color;
+  for (let j = 0; j < 3; j++) {
+    const p = (t * 0.55 + j / 3) % 1;
+    ctx.globalAlpha = alpha * (0.06 + 0.5 * loud) * (1 - p) * (1 - p);
+    circle(x, y, r + (10 + p * (40 + 170 * loud)) * U); ctx.stroke();
+  }
+  ctx.restore();
+}
+
+function draw(t) {
+  // 底色 + 上浮微光（和 App 的深海底色一致）
+  const g = ctx.createRadialGradient(W / 2, 0, 0, W / 2, 0, H * 0.84);
+  g.addColorStop(0, '#2a2030'); g.addColorStop(0.55, '#0b1620'); g.addColorStop(1, '#03080b');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  for (let i = 0; i < 22; i++) {
+    const sp = 22 + hash(i, 2) * 34, y = H - ((hash(i, 3) * H + t * sp) % H), x = hash(i, 1) * W + Math.sin(t * 0.5 + i) * 16 * U;
+    ctx.globalAlpha = (0.1 + 0.3 * hash(i, 5)) * Math.sin(Math.PI * (H - y) / H);
+    ctx.fillStyle = MINT; circle(x, y, (1.4 + hash(i, 4) * 2.6) * U); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+
+  // 窗上的雨丝（片子加的）：很淡，配合故事里的“雨水沿着窗玻璃往下滑”
+  const m = ease.inOutCubic(seg(t, EV.MERGE, EV.MERGE + 0.8));
+  ctx.save(); ctx.strokeStyle = RAIN.color; ctx.lineCap = 'round';
+  for (let i = 0; i < 70; i++) {
+    const sp = 1300 + hash(i, 12) * 700, len = (40 + hash(i, 13) * 60) * U, span = H + 300 * U;
+    const y = ((hash(i, 11) * span + t * sp * U) % span) - 150 * U, x = hash(i, 10) * (W + 200 * U) - 60 * U - y * 0.09;
+    ctx.globalAlpha = (1 - m) * (0.05 + 0.12 * hash(i, 14)); ctx.lineWidth = (1.4 + hash(i, 15) * 1.2) * U;
+    ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - len * 0.09, y + len); ctx.stroke();
+  }
+  ctx.restore();
+
+  // 两个气泡：故事（大）和雨声（小），故事的气泡跟着人声动
+  const kS = spring(t + 0.25, { freq: 2.0, damp: 0.72 }), kR = spring(t - 0.35, { freq: 2.0, damp: 0.72 });
+  const eV = envAt(ENV_V, t), eR = envAt(ENV_R, t);
+  const bob = Math.sin(t * 0.9 + 1.7) * 7 * U * (1 - m);
+  const sx = lerp(P.story[0], P.logo[0], m) * U, sy = lerp(P.story[1], P.logo[1], m) * U + bob;
+  const sr = lerp(250 * kS * (1 + 0.035 * eV), 26, m) * U;
+  const rx = lerp(P.rain[0], P.logo[0], m) * U, ry = lerp(P.rain[1], P.logo[1], m) * U - bob * 0.6;
+  const rr = lerp(118 * kR * (1 + 0.03 * eR), 20, m) * U;
+  rings(sx, sy, sr, PINK, eV * 0.9, t, 1 - m);
+  bubble(rx, ry, rr, hexMix(RAIN.color, MINT, m), RAIN.label, eR * 0.3, (1 - m * 0.6) * clamp((t - 0.2) * 3), 1 - seg(t, EV.MERGE - 0.1, EV.MERGE + 0.15));
+  bubble(sx, sy, sr, hexMix(PINK, MINT, m), '故事', eV * 0.4, 1, 1 - seg(t, EV.MERGE - 0.1, EV.MERGE + 0.15));
+
+  const out = 1 - seg(t, EV.MERGE - 0.1, EV.MERGE + 0.3);
+  ctx.save(); ctx.textBaseline = 'alphabetic';
+  if (LAND) {
+    // 4:3 横版封面：左边标题 + 第一句字幕
+    ctx.textAlign = 'left';
+    ctx.font = serif(72); ctx.fillStyle = FOAM; ctx.fillText(TEXT.top, 84 * U, 230 * U);
+    ctx.font = sans(38, 400); ctx.fillStyle = SOFTC; ctx.fillText(TEXT.meta, 84 * U, 300 * U);
+    ctx.font = serif(62); ctx.fillStyle = FOAM;
+    SUBS[0].lines.forEach((s, i) => ctx.fillText(s, 84 * U, (520 + i * 100) * U));
+  } else if (out > 0) {
+    // 顶部：一直在的说明
+    ctx.textAlign = 'left'; ctx.globalAlpha = out;
+    const top = clamp(t * 4 + 1) * (1 - seg(t, EV.CTA - 0.3, EV.CTA));
+    if (top > 0) {
+      ctx.globalAlpha = out * top;
+      ctx.font = serif(76); ctx.fillStyle = FOAM; ctx.fillText(TEXT.top, 84 * U, 330 * U);
+      ctx.font = sans(40, 400); ctx.fillStyle = SOFTC; ctx.fillText(TEXT.meta, 86 * U, 410 * U);
+    }
+    // 问句
+    const c = glide(seg(t, EV.CTA, EV.CTA + 0.6));
+    if (c > 0) {
+      ctx.globalAlpha = out * c;
+      ctx.font = serif(92); ctx.fillStyle = PINK; ctx.fillText(TEXT.cta, 84 * U, (340 + (1 - c) * 30) * U);
+      const c2 = glide(seg(t, EV.CTA + 0.7, EV.CTA + 1.3));
+      ctx.globalAlpha = out * c2; ctx.font = sans(44, 400); ctx.fillStyle = SOFTC; ctx.fillText(TEXT.cta2, 88 * U, (430 + (1 - c2) * 20) * U);
+    }
+    // 字幕：一句一屏，居中，放在气泡下面、抖音底部文案区上面
+    ctx.textAlign = 'center';
+    for (const s of SUBS) {
+      const a = Math.min(s.t0 === 0 ? 1 : glide(seg(t, s.t0, s.t0 + 0.35)), 1 - ease.inCubic(seg(t, s.t1 - 0.25, s.t1)));
+      if (a <= 0) continue;
+      ctx.globalAlpha = a * out; ctx.font = serif(60, 500);
+      const y0 = 1330 - (s.lines.length - 1) * 44;
+      s.lines.forEach((line, i) => {
+        ctx.fillStyle = 'rgba(3,10,14,.55)'; ctx.fillText(line, W / 2 + 2 * U, (y0 + i * 88 + 3) * U);
+        ctx.fillStyle = FOAM; ctx.fillText(line, W / 2, (y0 + i * 88 + (1 - a) * 10) * U);
+      });
+    }
+  }
+  ctx.restore();
+
+  // 落版
+  const b = ease.outCubic(seg(t, EV.BRAND, EV.BRAND + 0.6));
+  if (b > 0 && !LAND) {
+    ctx.save(); ctx.globalAlpha = b; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+    ctx.fillStyle = FOAM; ctx.font = serif(132); ctx.fillText(TEXT.brand, 448 * U, (P.logo[1] + 4 + (1 - b) * 18) * U);
+    ctx.textAlign = 'center'; ctx.font = serif(56, 300); ctx.fillStyle = rgba(FOAM, 0.9); ctx.fillText(TEXT.tagline, W / 2, 1066 * U);
+    ctx.font = sans(38, 400); ctx.fillStyle = SOFTC; ctx.fillText(TEXT.note, W / 2, (1236 + (1 - b) * 14) * U);
+    ctx.fillText(TEXT.note2, W / 2, (1300 + (1 - b) * 14) * U);
+    ctx.restore();
+  }
+}
+
+window.DUR = DUR;
+window.render = t => { ctx.save(); draw(t); ctx.restore(); };
+await loadFonts([serif(76), serif(92), serif(60, 500), serif(62), serif(72), serif(132), serif(56, 300), sans(40, 400), sans(44, 400), sans(38, 400), sans(64, 500)]);
+window.render(0);
+window.READY = true;
+</script>
+</body>
+</html>

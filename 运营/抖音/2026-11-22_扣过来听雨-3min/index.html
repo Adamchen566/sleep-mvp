@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>眠屿 · 扣过来听雨</title>
+<style>
+  @font-face { font-family: "MY Serif"; src: url(fonts/NotoSerifSC-VF.ttf) format("truetype"); font-weight: 200 900; }
+  @font-face { font-family: "MY Sans"; src: url(fonts/NotoSansSC-VF.ttf) format("truetype"); font-weight: 100 900; }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script type="module">
+// 眠屿 · 扣过来听雨（3 分钟）。这条的主角是声音：画面只有夜色和雨丝，开头一句话，结尾一句晚安。
+// 画面只由 t 决定。成片 1080×1920；4:3 封面用 ?w=1440&h=1080。
+import { TAU, clamp, seg, glide, ease, hash, rgba, stageSize, setupCanvas, loadFonts } from './motion.js';
+
+const DUR = 180;
+const { W, H } = stageSize();
+const ctx = setupCanvas(document.getElementById('c'), W, H);
+const U = Math.min(W, H) / 1080;
+const RAIN = '#a8c8e8', FOAM = '#e9f2f8';
+const serif = (s, w = 300) => `${w} ${s * U}px "MY Serif"`, sans = (s, w = 400) => `${w} ${s * U}px "MY Sans"`;
+
+const LINES = [['睡不着的话，', 0], ['把手机扣过来，', 0.9], ['听 3 分钟雨。', 1.8]];
+const TEXT_OUT = [8.0, 9.6], END = [172, 174.5], BLACK = [177.4, 180];
+
+// 雨丝：三层远近，速度 × 周期都由 hash 定，只看 t
+const DROPS = Array.from({ length: 170 }, (_, i) => {
+  const z = i < 90 ? 0 : i < 145 ? 1 : 2;              // 0 远 1 中 2 近
+  return {
+    x: hash(i, 1), y: hash(i, 3), z,
+    v: [700, 1050, 1500][z] * (0.85 + 0.3 * hash(i, 2)),
+    len: [38, 70, 120][z] * (0.8 + 0.4 * hash(i, 4)),
+    a: [0.07, 0.13, 0.2][z] * (0.7 + 0.6 * hash(i, 5)),
+    w: [1, 1.6, 2.4][z],
+  };
+});
+const SLANT = Math.tan(7 * Math.PI / 180);
+
+function draw(t) {
+  // 夜色
+  const g = ctx.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, '#0a1019'); g.addColorStop(1, '#13202f');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  const breath = 0.85 + 0.15 * Math.sin(t * TAU / 9);
+  const glow = ctx.createRadialGradient(W * 0.5, H * 0.3, 0, W * 0.5, H * 0.3, Math.max(W, H) * 0.55);
+  glow.addColorStop(0, rgba('#2c4361', 0.55 * breath)); glow.addColorStop(1, rgba('#2c4361', 0));
+  ctx.fillStyle = glow; ctx.fillRect(0, 0, W, H);
+
+  // 雨
+  ctx.lineCap = 'round';
+  const span = H + 300 * U;
+  for (const d of DROPS) {
+    const y = ((d.y * span + d.v * U * t) % span) - 150 * U;
+    const x = d.x * (W + H * SLANT) - (y + 150 * U) * SLANT;
+    const len = d.len * U;
+    ctx.strokeStyle = rgba(RAIN, d.a); ctx.lineWidth = d.w * U;
+    ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - len * SLANT, y + len); ctx.stroke();
+  }
+
+  // 开头一句话
+  const out = 1 - ease.inOutCubic(seg(t, TEXT_OUT[0], TEXT_OUT[1]));
+  ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+  if (out > 0) {
+    ctx.font = serif(76);
+    LINES.forEach(([s, t0], i) => {
+      const k = t0 === 0 ? 1 : glide(seg(t, t0, t0 + 0.7));
+      if (k <= 0) return;
+      ctx.fillStyle = rgba(FOAM, 0.92 * k * out);
+      ctx.fillText(s, W / 2, H * 0.4 + (i - 1) * 118 * U + (1 - k) * 18 * U);
+    });
+  }
+  // 小字：声音名字
+  const tag = 1 - seg(t, END[0] - 1, END[0]);
+  ctx.font = sans(30); ctx.fillStyle = rgba(FOAM, 0.34 * tag);
+  ctx.fillText('露台夏雨 · 眠屿 App 里的一段声音', W / 2, H * 0.4 + 260 * U);
+
+  // 结尾
+  // 结尾：雨和夜色压暗，“晚安”留在画面上定格（不整段黑屏）
+  const dim = 0.42 * ease.inOutCubic(seg(t, BLACK[0], BLACK[1]));
+  if (dim > 0) { ctx.fillStyle = `rgba(0,0,0,${dim})`; ctx.fillRect(0, 0, W, H); }
+  const night = glide(seg(t, END[0], END[1]));
+  if (night > 0) { ctx.font = serif(92); ctx.fillStyle = rgba(FOAM, 0.9 * night * (1 - 0.35 * dim)); ctx.fillText('晚安', W / 2, H * 0.43); }
+}
+
+window.DUR = DUR;
+window.render = t => { ctx.save(); draw(t); ctx.restore(); };
+await loadFonts([serif(76), serif(92), sans(30)]);
+window.READY = true;
+</script>
+</body>
+</html>

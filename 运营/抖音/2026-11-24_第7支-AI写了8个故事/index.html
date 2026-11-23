@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>眠屿 · AI 写了 8 个睡前故事</title>
+<style>
+  @font-face { font-family: "MY Serif"; src: url(fonts/NotoSerifSC-VF.ttf) format("truetype"); font-weight: 200 900; }
+  @font-face { font-family: "MY Sans"; src: url(fonts/NotoSansSC-VF.ttf) format("truetype"); font-weight: 100 900; }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script type="module">
+// 眠屿 · 我让 AI 写了 8 个睡前故事。8 个带编号的气泡围成一圈；放到哪个故事的原声，哪个气泡就放大到中间。
+// 画面只由 t 决定。成片 1080×1920；4:3 封面用 ?w=1440&h=1080（LAND 分支）。
+import { DUR, STORIES, CLIPS, EV, TEXT } from './timeline.js';
+import { ENV_V, ENV_FPS } from './env.js';
+import { TAU, clamp, lerp, seg, win, ease, glide, spring, hash, rgba, stageSize, setupCanvas, loadFonts } from './motion.js';
+
+const { W, H } = stageSize();
+const ctx = setupCanvas(document.getElementById('c'), W, H);
+const LAND = W > H, U = LAND ? H / 1080 : W / 1080;
+const MINT = '#a7e5d3', FOAM = '#e9f6f2', SOFTC = '#8aa3ad', PINK = '#e2becc';
+const serif = (s, w = 400) => `${w} ${s * U}px "MY Serif"`, sans = (s, w = 500) => `${w} ${s * U}px "MY Sans"`;
+const envAt = t => { const i = Math.floor(t * ENV_FPS); return i >= 0 && i < ENV_V.length ? ENV_V[i] : 0; };
+const circle = (x, y, r) => { ctx.beginPath(); ctx.arc(x, y, Math.max(r, 0.01), 0, TAU); };
+const rgbHex = s => '#' + s.split(' ').map(v => (+v).toString(16).padStart(2, '0')).join('');
+
+// 圈的中心、半径（单位 = U 像素）
+const RING = LAND ? { x: 1130, y: 540, r: 236 } : { x: 540, y: 930, r: 330 };
+const FOCUS = LAND ? { x: 1130, y: 540 } : { x: 540, y: 930 };
+const LOGO = [396, 900];
+const SMALL = 64, BIG = 205;
+const ringPos = i => { const a = -Math.PI / 2 + i * TAU / 8; return [RING.x + Math.cos(a) * RING.r, RING.y + Math.sin(a) * RING.r]; };
+
+const storyClips = CLIPS.filter(c => c.kind === 'story');
+// 某个故事此刻被放大的程度（0–1）
+const focusOf = n => { const c = storyClips.find(c => c.n === n); return c ? win(t0g, c.at - 0.3, c.at + c.len + 0.15, 0.4, 0.35) : 0; };
+let t0g = 0;
+
+function bubble(x, y, r, color, alpha, pulse) {
+  ctx.save(); ctx.globalAlpha = alpha;
+  ctx.shadowColor = rgba(color, 0.5 + 0.35 * pulse); ctx.shadowBlur = Math.min(r * (0.45 + 0.3 * pulse), 140 * U);
+  ctx.fillStyle = rgba(color, 0.9); circle(x, y, r * 0.96); ctx.fill();
+  ctx.shadowBlur = 0; ctx.shadowColor = 'transparent';
+  const hx = x - 0.32 * r, hy = y - 0.44 * r, gg = ctx.createRadialGradient(hx, hy, 0, hx, hy, r * 1.95);
+  gg.addColorStop(0, 'rgba(255,255,255,.95)'); gg.addColorStop(0.5, color); gg.addColorStop(1, rgba(color, 0.6));
+  ctx.fillStyle = gg; circle(x, y, r); ctx.fill();
+  ctx.restore();
+}
+
+function draw(t) {
+  t0g = t;
+  // 底色 + 上浮微光
+  const g = ctx.createRadialGradient(W / 2, 0, 0, W / 2, 0, H * 0.84);
+  g.addColorStop(0, '#20283a'); g.addColorStop(0.55, '#0b1620'); g.addColorStop(1, '#03080b');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  for (let i = 0; i < 22; i++) {
+    const sp = 22 + hash(i, 2) * 34, y = H - ((hash(i, 3) * H + t * sp) % H), x = hash(i, 1) * W + Math.sin(t * 0.5 + i) * 16 * U;
+    ctx.globalAlpha = (0.1 + 0.3 * hash(i, 5)) * Math.sin(Math.PI * (H - y) / H);
+    ctx.fillStyle = MINT; circle(x, y, (1.4 + hash(i, 4) * 2.6) * U); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+
+  const m = ease.inOutCubic(seg(t, EV.MERGE, EV.MERGE + 0.8));
+  const anyFocus = Math.max(...STORIES.map(s => focusOf(s.n)));
+  const cta = glide(seg(t, EV.CTA, EV.CTA + 0.5));
+  const e = envAt(t);
+
+  // 8 个气泡：先画没放大的，再画放大的（压在上面）
+  const order = [...STORIES].sort((a, b) => focusOf(a.n) - focusOf(b.n));
+  for (const s of order) {
+    const i = s.n - 1, f = focusOf(s.n);
+    const born = spring(t + 0.45 - EV.RING - i * 0.13, { freq: 2.2, damp: 0.7 });   // 第 1 个气泡在第一帧已经冒出一半
+    if (born <= 0.001) continue;
+    const [rx, ry] = ringPos(i), bob = Math.sin(t * 0.9 + i * 0.8) * 6 * (1 - m);
+    const x = lerp(lerp(rx, FOCUS.x, ease.inOutCubic(f)), LOGO[0], m) * U, y = (lerp(lerp(ry, FOCUS.y, ease.inOutCubic(f)), LOGO[1], m) + bob) * U;
+    const r = lerp(lerp(SMALL, BIG, ease.inOutCubic(f)) * born * (1 + 0.04 * e * f), 24, m) * U;
+    const dim = 1 - 0.62 * anyFocus * (1 - f);
+    const color = rgbHex(s.rgb);
+    bubble(x, y, r, color, dim * (1 - m * 0.85 * (i === 0 ? 0 : 1)), e * f);
+    // 编号
+    const ta = dim * (1 - seg(t, EV.MERGE - 0.1, EV.MERGE + 0.2)) * clamp(born * 1.5 - 0.3);
+    if (ta > 0.02) {
+      ctx.save(); ctx.globalAlpha = ta; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#1b1420';
+      ctx.font = sans(lerp(46, 110, ease.inOutCubic(f)) * (1 + 0.12 * cta * (1 - f)), 700); ctx.fillText(String(s.n), x, y + 2 * U);
+      ctx.restore();
+    }
+  }
+  // 放大时的声波圈
+  for (const s of STORIES) {
+    const f = focusOf(s.n); if (f < 0.05) continue;
+    ctx.save(); ctx.lineWidth = 2.5 * U; ctx.strokeStyle = rgbHex(s.rgb);
+    for (let j = 0; j < 3; j++) {
+      const p = (t * 0.6 + j / 3) % 1;
+      ctx.globalAlpha = f * (0.08 + 0.45 * e) * (1 - p) * (1 - p);
+      circle(FOCUS.x * U, FOCUS.y * U, (BIG + 10 + p * 150) * U); ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  const out = 1 - seg(t, EV.MERGE - 0.1, EV.MERGE + 0.3);
+  ctx.save(); ctx.textBaseline = 'alphabetic';
+  const tx = 84 * U;
+  if (LAND) {
+    ctx.textAlign = 'left';
+    ctx.font = serif(84); ctx.fillStyle = FOAM; ctx.fillText('我让 AI 写了', tx, 330 * U); ctx.fillText('8 个睡前故事', tx, 450 * U);
+    ctx.font = sans(46, 500); ctx.fillStyle = PINK; ctx.fillText('你想先听哪个？', tx + 4 * U, 600 * U);
+    ctx.font = sans(36, 400); ctx.fillStyle = SOFTC; ctx.fillText('悬疑 · 怪谈 · 治愈 · 科幻', tx + 4 * U, 680 * U);
+  } else if (out > 0) {
+    ctx.textAlign = 'left';
+    // 顶部：开头一句 → 正在放的故事标题 → 问句
+    const hook = 1 - seg(t, 2.45, 2.75);
+    if (hook > 0) { ctx.globalAlpha = out * hook; ctx.font = serif(76); ctx.fillStyle = FOAM; ctx.fillText(TEXT.hook, tx, 330 * U); }
+    for (const c of storyClips) {
+      const a = Math.min(glide(seg(t, c.at - 0.25, c.at + 0.2)), 1 - ease.inCubic(seg(t, c.at + c.len, c.at + c.len + 0.3)));
+      if (a <= 0) continue;
+      const s = STORIES[c.n - 1];
+      ctx.globalAlpha = out * a;
+      ctx.font = sans(40, 500); ctx.fillStyle = rgbHex(s.rgb); ctx.fillText(`${s.n} 号 · ${s.genre}`, tx, 300 * U);
+      ctx.font = serif(64); ctx.fillStyle = FOAM; ctx.fillText(`《${s.title}》`, tx - 20 * U, 390 * U);
+    }
+    if (cta > 0) {
+      ctx.globalAlpha = out * cta;
+      ctx.font = serif(92); ctx.fillStyle = PINK; ctx.fillText(TEXT.cta, tx, (340 + (1 - cta) * 30) * U);
+      ctx.font = sans(48, 500); ctx.fillStyle = FOAM; ctx.fillText(TEXT.cta2, tx + 4 * U, (430 + (1 - cta) * 20) * U);
+    }
+    // 字幕：每段一屏，在圈下面、抖音底部文案区上面
+    ctx.textAlign = 'center';
+    for (const c of storyClips) {   // 口播那两句已经是顶部大字，不再重复做字幕
+      const a = Math.min(c.at < 0.5 ? 1 : glide(seg(t, c.at - 0.1, c.at + 0.25)), 1 - ease.inCubic(seg(t, c.at + c.len, c.at + c.len + 0.25)));
+      if (a <= 0) continue;
+      ctx.globalAlpha = a * out; ctx.font = serif(c.kind === 'story' ? 62 : 56, 500);
+      const y = 1400 * U;
+      ctx.fillStyle = 'rgba(3,10,14,.55)'; ctx.fillText(c.text, W / 2 + 2 * U, y + 3 * U);
+      ctx.fillStyle = c.kind === 'story' ? FOAM : rgba(FOAM, 0.85); ctx.fillText(c.text, W / 2, y + (1 - a) * 10 * U);
+    }
+  }
+  ctx.restore();
+
+  // 落版
+  const b = ease.outCubic(seg(t, EV.BRAND, EV.BRAND + 0.6));
+  if (b > 0 && !LAND) {
+    ctx.save(); ctx.globalAlpha = b; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+    ctx.fillStyle = MINT; circle(LOGO[0] * U, LOGO[1] * U, 24 * U); ctx.fill();
+    ctx.fillStyle = FOAM; ctx.font = serif(132); ctx.fillText(TEXT.brand, 448 * U, (LOGO[1] + 4 + (1 - b) * 18) * U);
+    ctx.textAlign = 'center'; ctx.font = serif(56, 300); ctx.fillStyle = rgba(FOAM, 0.9); ctx.fillText(TEXT.tagline, W / 2, 1066 * U);
+    ctx.font = sans(36, 400); ctx.fillStyle = SOFTC; ctx.fillText(TEXT.note, W / 2, (1236 + (1 - b) * 14) * U);
+    ctx.fillText(TEXT.note2, W / 2, (1296 + (1 - b) * 14) * U);
+    ctx.restore();
+  }
+}
+
+window.DUR = DUR;
+window.render = t => { ctx.save(); draw(t); ctx.restore(); };
+await loadFonts([serif(76), serif(84), serif(92), serif(64), serif(62, 500), serif(56, 500), serif(132), serif(56, 300), sans(40, 500), sans(46, 500), sans(48, 500), sans(46, 700), sans(110, 700), sans(36, 400)]);
+window.render(0);
+window.READY = true;
+</script>
+</body>
+</html>
