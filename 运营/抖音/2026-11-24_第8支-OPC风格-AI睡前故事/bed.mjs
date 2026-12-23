@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// bed.mjs — 音轨 audio/final.wav：克隆口播 + 很轻的 App 雨声 + 代码合成的 click / pop 音效（品牌说明：只给光标点击和卡片落定配音效）。
+// bed.mjs — 音轨 audio/final.wav：真人口播 + 很轻的 App 雨声 + 代码合成的 click / pop 音效（品牌说明：只给光标点击和卡片落定配音效）。
 // 并导出人声逐帧起伏 env.js。用法：node bed.mjs
 import { execFileSync, spawnSync } from 'node:child_process';
 import fs from 'node:fs';

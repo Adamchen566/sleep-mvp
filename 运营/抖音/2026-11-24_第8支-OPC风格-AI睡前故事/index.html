@@ -248,12 +248,15 @@ function drawCover() {
   background(3);
   const land = W > H;
   ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'left';
-  const x = 84 * U, y = land ? 330 * U : 250 * U;
-  ctx.font = grot(60, 600); ctx.fillStyle = C.blue; ctx.fillText('01:00', x, y - 120 * U); ctx.fillRect(x, y - 96 * U, 100 * U, 7 * U);
+  // 横封面不放截图（抖音会判“请勿使用截屏当封面”），字居中
+  if (land) ctx.textAlign = 'center';
+  const x = land ? W / 2 : 84 * U, y = land ? 450 * U : 250 * U;
+  ctx.font = grot(60, 600); ctx.fillStyle = C.blue; ctx.fillText('01:00', x, y - 120 * U); ctx.fillRect(land ? x - 50 * U : x, y - 96 * U, 100 * U, 7 * U);
   ctx.font = smiley(land ? 104 : 112); ctx.fillStyle = C.text;
   ctx.fillText(TEXT.pain[0], x, y + 20 * U); ctx.fillText(TEXT.pain[1], x, y + (land ? 150 : 160) * U);
   ctx.font = noto(land ? 38 : 42, 500); ctx.fillStyle = C.text;
   ctx.fillText('我做了个小 App：', x, y + (land ? 270 : 290) * U); ctx.fillText('睡前故事 AI 写，AI 读', x, y + (land ? 330 : 354) * U);
+  if (land) return;
   const pw = (land ? 380 : 440) * U, ph = pw * 2400 / 1080, px = land ? W - pw - 120 * U : W - pw - 70 * U, py = land ? 90 * U : 700 * U;
   ctx.save(); ctx.shadowColor = 'rgba(0,0,0,.45)'; ctx.shadowBlur = 40 * U; ctx.shadowOffsetY = 14 * U;
   rrect(px, py, pw, ph, 40 * U); ctx.fillStyle = '#061620'; ctx.fill(); ctx.shadowColor = 'transparent';

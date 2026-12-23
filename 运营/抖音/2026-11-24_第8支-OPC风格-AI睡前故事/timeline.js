@@ -4,13 +4,13 @@
 
 export const DUR = 19;
 
-// 口播：VoiceStudio“我的声音”克隆合成（每句 3 个 seed 里取时长居中的一版）。at = 放在片子的第几秒。
+// 口播：用户本人录音（audio/voice-real/source.m4a，2026-11-24），按停顿切成 5 句；克隆版留在 audio/voice/ 备查。at = 放在片子的第几秒。
 export const VOICE = [
-  { file: 'audio/voice/v1.wav', at: 0.15, len: 2.64, text: '凌晨一点，脑子还停不下来。' },
-  { file: 'audio/voice/v2.wav', at: 3.1, len: 1.77, text: '刷视频，越刷越清醒。' },
-  { file: 'audio/voice/v3.wav', at: 5.4, len: 3.67, text: '我做了个小 App，睡前故事是 AI 写、AI 读的。' },
-  { file: 'audio/voice/v4.wav', at: 10.0, len: 2.69, text: '定好时间，到点声音慢慢变小。' },
-  { file: 'audio/voice/v5.wav', at: 13.4, len: 1.66, text: '现在安卓内测，免费。' },
+  { file: 'audio/voice-real/r1.wav', at: 0.15, len: 2.36, text: '凌晨一点，脑子还停不下来。' },
+  { file: 'audio/voice-real/r2.wav', at: 3.1, len: 2.07, text: '刷视频，越刷越清醒。' },
+  { file: 'audio/voice-real/r3.wav', at: 5.4, len: 3.21, text: '我做了个小 App，睡前故事是 AI 写、AI 读的。' },
+  { file: 'audio/voice-real/r4.wav', at: 10.0, len: 2.63, text: '定好时间，到点声音慢慢变小。' },
+  { file: 'audio/voice-real/r5.wav', at: 13.4, len: 1.91, text: '现在安卓内测，免费。' },
 ];
 
 // 垫底：App 里的“露台夏雨”，很轻
@@ -48,7 +48,7 @@ export const TEXT = {
   brand: '眠屿',
   tagline: '沉下去，慢慢地。',
   sign: '一个人做的 · 知集软件',
-  note: '故事由 AI 撰写、AI 合成语音朗读 · 口播为 AI 克隆声音',
+  note: '故事由 AI 撰写、AI 合成语音朗读',
 };
 
 export const SHOTS = [
