@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>眠屿 · B站产品亮相</title>
+<style>
+  @font-face { font-family: "MY Serif"; src: url(fonts/NotoSerifSC-VF.ttf) format("truetype"); font-weight: 200 900; }
+  @font-face { font-family: "MY Sans"; src: url(fonts/NotoSansSC-VF.ttf) format("truetype"); font-weight: 100 900; }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script type="module">
+// 眠屿 · B 站产品亮相（横屏 1920×1080）。现在是风格帧阶段：时间表是按口播稿字数估的，等用户录音后按真实句段时间重排。
+// 画面只由 t 决定。左边手机里是 App 真实截图，右边是大字和数字；背景有渐变、漂移的光斑和上浮的微光（用户要求“不要太干净”）。
+import { TAU, clamp, lerp, seg, ease, glide, hash, rgba, stageSize, setupCanvas, loadFonts, loadImage } from './motion.js';
+
+window.READY = false;   // 字体和截图加载完之前，不让渲染器开始截图
+const DUR = 210;
+const { W, H } = stageSize();
+const ctx = setupCanvas(document.getElementById('c'), W, H);
+const U = Math.min(W / 1920, H / 1080);
+const MINT = '#a7e5d3', FOAM = '#e9f6f2', SOFTC = '#9fb6bf', PINK = '#e8b8c4', BLUE = '#a8c8e8', GOLD = '#ded0a0';
+const serif = (s, w = 400) => `${w} ${s * U}px "MY Serif"`, sans = (s, w = 500) => `${w} ${s * U}px "MY Sans"`;
+
+// 估算的段落时间（秒），录音后重排
+const SC = { hook: [0, 10], why: [10, 35], demo: [35, 115], ai: [115, 170], state: [170, 195], end: [195, DUR] };
+const inSc = (t, k) => t >= SC[k][0] && t < SC[k][1];
+const local = (t, k) => t - SC[k][0];
+// 风格帧用的示例字幕（每段第一句）
+const SUB = {
+  hook: '我问了二十六个人，睡前听什么。',
+  why: '问卷里还有一个数：二十六个人里有十三个，最怕的是“越听越精神”。',
+  demo: '觉得哪个吵，两根手指一捏，泡泡变小，声音也跟着变小。',
+  ai: '它真的会写错，而且写得特别像真的。',
+  state: '安卓版在小范围内测，免费，没有广告，不用手机号注册。',
+  end: '',
+};
+const DEMO = [   // 演示段：[开始秒（段内）, 截图, 序号, 大字, 小字]
+  [0, 'home', '第一', '打开就响', '接着放你上次听的那一组'],
+  [14, 'home', '第二', '两根手指一捏', '泡泡变小，声音也跟着变小'],
+  [32, 'add', '第三', '长按，再叠一层', '雨声底下加点翻书声'],
+  [48, 'story', '第四', '换一组', '想听故事，它配一条睡前故事'],
+  [64, 'timer', '最后', '定个时', '最后十秒慢慢变小，不会把你吵醒'],
+];
+let IMG = {};
+
+function roundRect(x, y, w, h, r) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); }
+const circle = (x, y, r) => { ctx.beginPath(); ctx.arc(x, y, Math.max(r, 0.01), 0, TAU); };
+
+function background(t) {
+  const g = ctx.createRadialGradient(W * 0.3, -H * 0.1, 0, W * 0.3, -H * 0.1, W * 1.1);
+  g.addColorStop(0, '#12384a'); g.addColorStop(0.55, '#071924'); g.addColorStop(1, '#03090d');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  // 漂移的模糊光斑
+  const spots = [[MINT, 0.22, 0.30, 520], [BLUE, 0.78, 0.25, 460], [PINK, 0.65, 0.85, 420], [GOLD, 0.12, 0.88, 360]];
+  spots.forEach(([c, x, y, r], i) => {
+    const px = (x + 0.04 * Math.sin(t * 0.07 + i * 1.7)) * W, py = (y + 0.05 * Math.cos(t * 0.05 + i)) * H, rr = r * U;
+    const sg = ctx.createRadialGradient(px, py, 0, px, py, rr);
+    sg.addColorStop(0, rgba(c, 0.13)); sg.addColorStop(1, rgba(c, 0));
+    ctx.fillStyle = sg; ctx.fillRect(px - rr, py - rr, rr * 2, rr * 2);
+  });
+  // 上浮的微光
+  for (let i = 0; i < 46; i++) {
+    const sp = 14 + hash(i, 2) * 26, y = H - ((hash(i, 3) * H + t * sp * U) % H), x = hash(i, 1) * W + Math.sin(t * 0.4 + i) * 14 * U;
+    ctx.globalAlpha = (0.08 + 0.3 * hash(i, 5)) * Math.sin(Math.PI * (H - y) / H);
+    ctx.fillStyle = i % 3 ? MINT : FOAM; circle(x, y, (1.2 + hash(i, 4) * 2.4) * U); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+}
+
+function phone(img, a, t) {
+  if (!img || a <= 0) return;
+  const h = 900 * U, w = h * 1080 / 2400, x = 300 * U, y = (90 + (1 - a) * 40) * U + Math.sin(t * 0.6) * 4 * U;
+  ctx.save(); ctx.globalAlpha = a;
+  ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 80 * U; ctx.shadowOffsetY = 30 * U;
+  roundRect(x, y, w, h, 46 * U); ctx.fillStyle = '#000'; ctx.fill();
+  ctx.shadowColor = 'transparent';
+  ctx.save(); roundRect(x, y, w, h, 46 * U); ctx.clip(); ctx.drawImage(img, x, y, w, h); ctx.restore();
+  ctx.lineWidth = 3 * U; ctx.strokeStyle = 'rgba(255,255,255,.16)'; roundRect(x, y, w, h, 46 * U); ctx.stroke();
+  ctx.restore();
+  return { x, y, w, h };
+}
+
+function subtitle(text, a) {
+  if (!text || a <= 0) return;
+  ctx.save(); ctx.globalAlpha = a; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic'; ctx.font = sans(42, 500);
+  ctx.fillStyle = 'rgba(0,0,0,.5)'; ctx.fillText(text, W / 2 + 2 * U, 1018 * U + 2 * U);
+  ctx.fillStyle = FOAM; ctx.fillText(text, W / 2, 1018 * U);
+  ctx.restore();
+}
+
+function bar(x, y, label, n, of, color, k) {
+  const full = 760 * U;
+  ctx.font = sans(40, 500); ctx.fillStyle = FOAM; ctx.textAlign = 'left'; ctx.fillText(label, x, y);
+  roundRect(x, y + 26 * U, full, 34 * U, 17 * U); ctx.fillStyle = 'rgba(255,255,255,.08)'; ctx.fill();
+  roundRect(x, y + 26 * U, full * n / of * k, 34 * U, 17 * U); ctx.fillStyle = color; ctx.fill();
+  ctx.font = sans(64, 700); ctx.fillStyle = color; const num = `${Math.round(n * k)}`, nw = ctx.measureText(num).width; ctx.fillText(num, x + full + 36 * U, y + 60 * U);
+  ctx.font = sans(32, 400); ctx.fillStyle = SOFTC; ctx.fillText(`/ ${of}`, x + full + 36 * U + nw + 12 * U, y + 60 * U);
+}
+
+function draw(t) {
+  background(t);
+  ctx.textBaseline = 'alphabetic';
+  if (inSc(t, 'hook')) {
+    const l = local(t, 'hook'), a = ease.outCubic(seg(l, 0, 0.6)), b = ease.outCubic(seg(l, 3.2, 4));
+    ctx.textAlign = 'left';
+    ctx.globalAlpha = a; ctx.font = serif(300, 500); ctx.fillStyle = MINT; ctx.fillText('26', 300 * U, 560 * U);
+    ctx.font = serif(64); ctx.fillStyle = FOAM; ctx.fillText('个人告诉我，睡前听什么', 330 * U, 680 * U);
+    ctx.globalAlpha = b; ctx.font = sans(52, 500); ctx.fillStyle = PINK;
+    ctx.fillText('11 人：挑内容太费时间，越挑越精神', 330 * U, 790 * U);
+    ctx.globalAlpha = 1; subtitle(SUB.hook, 1);
+  }
+  if (inSc(t, 'why')) {
+    const l = local(t, 'why'), k = ease.outCubic(seg(l, 0.5, 2.5));
+    ctx.textAlign = 'left'; ctx.font = serif(72); ctx.fillStyle = FOAM; ctx.fillText('26 份问卷', 300 * U, 300 * U);
+    ctx.font = sans(34, 400); ctx.fillStyle = SOFTC; ctx.fillText('2026 年 10 月 · 多选题 · 按 26 人算', 302 * U, 360 * U);
+    bar(300 * U, 500 * U, '挑内容费时、找不到', 11, 26, BLUE, k);
+    bar(300 * U, 680 * U, '最怕“越听越精神”', 13, 26, PINK, ease.outCubic(seg(l, 1.5, 3.5)));
+    subtitle(SUB.why, 1);
+  }
+  if (inSc(t, 'demo')) {
+    const l = local(t, 'demo'); let i = DEMO.length - 1; while (i > 0 && l < DEMO[i][0]) i--;
+    const [t0, key, no, big, small] = DEMO[i], a = glide(seg(l, t0, t0 + 0.6));
+    const p = phone(IMG[key], 1, t);
+    if (i === 1 && p) {   // 两指捏合的示意
+      const cx = p.x + p.w * 0.5, cy = p.y + p.h * 0.42, o = lerp(70, 30, ease.inOutCubic(seg(l - t0, 1, 2.2))) * U;
+      for (const s of [-1, 1]) { ctx.fillStyle = 'rgba(3,20,26,.5)'; circle(cx + s * o, cy - s * o, 30 * U); ctx.fill(); ctx.fillStyle = 'rgba(255,255,255,.92)'; circle(cx + s * o, cy - s * o, 20 * U); ctx.fill(); }
+    }
+    ctx.save(); ctx.globalAlpha = a; ctx.textAlign = 'left';
+    ctx.font = sans(40, 600); ctx.fillStyle = MINT; ctx.fillText(no, 900 * U, 400 * U);
+    ctx.font = serif(104, 500); ctx.fillStyle = FOAM; ctx.fillText(big, 900 * U, (530 + (1 - a) * 20) * U);
+    ctx.font = sans(44, 400); ctx.fillStyle = SOFTC; ctx.fillText(small, 904 * U, 620 * U);
+    // 进度：五步
+    DEMO.forEach((d, j) => { ctx.fillStyle = j <= i ? MINT : 'rgba(255,255,255,.18)'; roundRect((904 + j * 96) * U, 700 * U, 80 * U, 8 * U, 4 * U); ctx.fill(); });
+    ctx.restore();
+    subtitle(SUB.demo, 1);
+  }
+  if (inSc(t, 'ai')) {
+    const l = local(t, 'ai'), a = glide(seg(l, 0, 0.8)), b = glide(seg(l, 1.2, 2));
+    phone(IMG.story, 1, t);
+    ctx.textAlign = 'left'; ctx.globalAlpha = a;
+    ctx.font = serif(180, 500); ctx.fillStyle = FOAM; ctx.fillText('131', 900 * U, 400 * U);
+    ctx.font = serif(60); ctx.fillText('条声音和节目', 1240 * U, 400 * U);
+    ctx.globalAlpha = b; ctx.font = sans(52, 500); ctx.fillStyle = PINK; ctx.fillText('讲话的部分约 32 小时', 904 * U, 510 * U);
+    ctx.font = sans(40, 400); ctx.fillStyle = SOFTC; ctx.fillText('稿子 AI 写 · 声音 AI 配', 904 * U, 580 * U);
+    ctx.globalAlpha = b;
+    roundRect(904 * U, 660 * U, 640 * U, 150 * U, 24 * U); ctx.fillStyle = 'rgba(232,184,196,.10)'; ctx.fill();
+    ctx.font = sans(36, 500); ctx.fillStyle = FOAM; ctx.fillText('每篇稿子后面一张核对清单', 940 * U, 722 * U);
+    ctx.font = sans(32, 400); ctx.fillStyle = SOFTC; ctx.fillText('哪句话靠什么 · 拿不拿得准', 940 * U, 774 * U);
+    ctx.globalAlpha = 1; subtitle(SUB.ai, 1);
+  }
+  if (inSc(t, 'state')) {
+    const l = local(t, 'state');
+    ctx.textAlign = 'left'; ctx.font = serif(72); ctx.fillStyle = FOAM; ctx.fillText('现在的进度', 300 * U, 300 * U);
+    [['✓', '安卓版小范围内测', '免费 · 没有广告 · 不用手机号', MINT], ['…', 'iPhone 版', '还在做', GOLD], ['…', '推荐', '现在是本地规则，还不是 AI', GOLD]].forEach(([m, a1, b1, c], j) => {
+      const k = glide(seg(l, 0.4 + j * 0.6, 1.0 + j * 0.6)); ctx.globalAlpha = k;
+      ctx.font = sans(56, 700); ctx.fillStyle = c; ctx.fillText(m, 300 * U, (460 + j * 150) * U);
+      ctx.font = sans(50, 500); ctx.fillStyle = FOAM; ctx.fillText(a1, 400 * U, (460 + j * 150) * U);
+      ctx.font = sans(36, 400); ctx.fillStyle = SOFTC; ctx.fillText(b1, 402 * U, (512 + j * 150) * U);
+    });
+    ctx.globalAlpha = 1; subtitle(SUB.state, 1);
+  }
+  if (inSc(t, 'end')) {
+    const l = local(t, 'end'), a = glide(seg(l, 0, 0.8));
+    ctx.globalAlpha = a; ctx.textAlign = 'center';
+    ctx.fillStyle = MINT; ctx.shadowColor = rgba(MINT, 0.8); ctx.shadowBlur = 30 * U; circle(W / 2 - 170 * U, 470 * U, 24 * U); ctx.fill(); ctx.shadowBlur = 0; ctx.shadowColor = 'transparent';
+    ctx.font = serif(150, 500); ctx.fillStyle = FOAM; ctx.fillText('眠屿', W / 2 + 40 * U, 520 * U);
+    ctx.font = serif(52, 300); ctx.fillText('一个人做的睡前声音 App', W / 2, 640 * U);
+    ctx.font = sans(40, 500); ctx.fillStyle = PINK; ctx.fillText('你睡前听什么？最怕它哪一点？', W / 2, 770 * U);
+    ctx.font = sans(30, 400); ctx.fillStyle = SOFTC; ctx.fillText('故事由 AI 撰写，AI 合成语音朗读 · 安卓小范围内测中', W / 2, 900 * U);
+    ctx.globalAlpha = 1;
+  }
+}
+
+window.DUR = DUR;
+window.render = t => { ctx.save(); draw(t); ctx.restore(); };
+const names = { home: '1-主页.png', add: '2-添加声音.png', story: '4-故事.png', timer: '5-睡眠定时.png' };
+const loaded = await Promise.all(Object.entries(names).map(async ([k, f]) => [k, await loadImage('assets/' + f)]));
+IMG = Object.fromEntries(loaded);
+await loadFonts([serif(300, 500), serif(64), serif(72), serif(104, 500), serif(180, 500), serif(60), serif(150, 500), serif(52, 300), sans(52, 500), sans(42, 500), sans(40, 600), sans(44, 400), sans(64, 700), sans(32, 400), sans(36, 500), sans(56, 700), sans(50, 500), sans(30, 400)]);
+window.render(0);
+window.READY = true;
+</script>
+</body>
+</html>

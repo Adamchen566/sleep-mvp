@@ -1,0 +1,4 @@
+fonts/*.ttf
+qa/
+out/
+audio/*.wav

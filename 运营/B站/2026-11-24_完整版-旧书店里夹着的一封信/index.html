@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>眠屿 · 完整版 · 旧书店里夹着的一封信</title>
+<style>
+  @font-face { font-family: "MY Serif"; src: url(fonts/NotoSerifSC-VF.ttf) format("truetype"); font-weight: 200 900; }
+  @font-face { font-family: "MY Sans"; src: url(fonts/NotoSansSC-VF.ttf) format("truetype"); font-weight: 100 900; }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script type="module">
+// B 站完整版节目：《旧书店里夹着的一封信》（App 里的 AI 故事原音，御姐音）。横屏 1920×1080，约 11 分 44 秒。
+// 画面是一个慢慢呼吸的场景：打烊后的旧书店，左边书架，台灯，窗外下雨。字幕逐句烧在下方。
+// 画面只由 t 决定。随故事走：发现信封后桌上多一只信封；进入收尾段（438 秒起）雨变小、灯变暗、镜头更慢。
+import { TAU, clamp, lerp, seg, ease, hash, noise1, rgba, stageSize, setupCanvas, loadFonts } from './motion.js';
+
+window.READY = false;   // 字体和字幕加载完之前，不让渲染器开始截图
+const { W, H } = stageSize();
+const ctx = setupCanvas(document.getElementById('c'), W, H);
+const U = Math.min(W / 1920, H / 1080);
+const serif = (s, w = 400) => `${w} ${s * U}px "MY Serif"`, sans = (s, w = 400) => `${w} ${s * U}px "MY Sans"`;
+const CREAM = '#f1e6d2', PINK = '#e8b8c4', AMBER = '#f0b878';
+
+const { DUR } = await fetch('timing.json').then(r => r.json());
+const SUBS = (await fetch('subs.json').then(r => r.json())).cues;
+const T_LETTER = 88.6;   // 009 段：“她发现里面夹着一只信封”
+const T_FADE = 438.1;    // 046 段起是收尾段
+const T_RAIN_SMALL = 499.8; // 051 段：“窗外的雨渐渐小了”
+const T_END = 697.9;     // 故事音频结束
+const COVER_T = 473.51;  // 封面底图（cover.py）
+
+// ── 场景尺寸（世界坐标，镜头再做缓慢漂移） ──
+const WIN = { x: 1060 * U, y: 110 * U, w: 760 * U, h: 640 * U };
+const LAMP = { x: 640 * U, y: 360 * U };
+const TABLE_Y = 790 * U;
+
+// 书架是静态的：只画一次到离屏画布
+const shelf = document.createElement('canvas');
+shelf.width = Math.round(980 * U); shelf.height = Math.round(H);
+{
+  const g = shelf.getContext('2d');
+  const cols = ['#5a3b2e', '#3f4a3a', '#6b4b34', '#3a3f52', '#7a5a3c', '#4d3340', '#5e5440', '#2f3a3a', '#6e4a42', '#47402f'];
+  g.fillStyle = '#1b1310'; g.fillRect(0, 0, shelf.width, shelf.height);
+  for (let r = 0; r < 6; r++) {
+    const y0 = (40 + r * 170) * U, hh = 150 * U;
+    let x = 20 * U, i = 0;
+    while (x < shelf.width - 30 * U) {
+      const k = r * 97 + i, bw = (16 + hash(k, 1) * 26) * U, bh = hh * (0.62 + hash(k, 2) * 0.36);
+      const lean = hash(k, 3) > 0.93;
+      g.save(); g.translate(x, y0 + hh);
+      if (lean) g.rotate(-0.12);
+      g.fillStyle = cols[Math.floor(hash(k, 4) * cols.length)];
+      g.fillRect(0, -bh, bw, bh);
+      g.fillStyle = 'rgba(255,230,190,0.10)';
+      g.fillRect(bw * 0.18, -bh * 0.82, bw * 0.64, 2 * U); g.fillRect(bw * 0.18, -bh * 0.22, bw * 0.64, 2 * U);
+      g.fillStyle = 'rgba(0,0,0,0.25)'; g.fillRect(bw - 2 * U, -bh, 2 * U, bh);
+      g.restore();
+      x += bw + (lean ? 10 : 1.5) * U; i++;
+      if (hash(k, 5) > 0.95) x += 40 * U;
+    }
+    g.fillStyle = '#2a1c15'; g.fillRect(0, y0 + hh, shelf.width, 14 * U);
+    g.fillStyle = 'rgba(255,210,160,0.06)'; g.fillRect(0, y0 + hh, shelf.width, 2 * U);
+  }
+}
+
+// 雨渐小、灯渐暗
+const rainAmt = t => lerp(1, 0.55, ease.inOutCubic(seg(t, T_FADE, T_FADE + 40))) * lerp(1, 0.55, ease.inOutCubic(seg(t, T_RAIN_SMALL, T_RAIN_SMALL + 30)));
+const lampAmt = t => lerp(1, 0.72, ease.inOutCubic(seg(t, T_FADE, T_END))) * (1 + 0.025 * (noise1(t * 0.7, 3) - 0.5));
+
+function background(t) {
+  const g = ctx.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, '#120d0c'); g.addColorStop(0.6, '#1d1511'); g.addColorStop(1, '#140e0b');
+  ctx.fillStyle = g; ctx.fillRect(-100 * U, -100 * U, W + 200 * U, H + 200 * U);
+  ctx.globalAlpha = 0.55; ctx.drawImage(shelf, -40 * U, 0); ctx.globalAlpha = 1;
+  // 书架往右渐暗，接到墙
+  const fade = ctx.createLinearGradient(560 * U, 0, 980 * U, 0);
+  fade.addColorStop(0, 'rgba(22,15,12,0)'); fade.addColorStop(1, 'rgba(22,15,12,1)');
+  ctx.fillStyle = fade; ctx.fillRect(500 * U, 0, 520 * U, H);
+  // 地板：让藤椅落在地上，桌子右边不再是一条硬边
+  const fl = ctx.createLinearGradient(0, 760 * U, 0, H);
+  fl.addColorStop(0, '#1c130f'); fl.addColorStop(1, '#0d0907');
+  ctx.fillStyle = fl; ctx.fillRect(900 * U, 770 * U, W, H);
+}
+
+function windowScene(t) {
+  const { x, y, w, h } = WIN, r = rainAmt(t);
+  ctx.save();
+  ctx.beginPath(); ctx.rect(x, y, w, h); ctx.clip();
+  const sky = ctx.createLinearGradient(0, y, 0, y + h);
+  sky.addColorStop(0, '#0d1626'); sky.addColorStop(0.7, '#162338'); sky.addColorStop(1, '#1f2a3a');
+  ctx.fillStyle = sky; ctx.fillRect(x, y, w, h);
+  // 窗外的街灯和车灯，失焦成光斑，慢慢漂
+  ctx.globalCompositeOperation = 'lighter';
+  for (let i = 0; i < 22; i++) {
+    const px = x + ((hash(i, 11) * w + t * (2 + hash(i, 12) * 5) * U) % (w + 160 * U)) - 80 * U;
+    const py = y + h * (0.45 + hash(i, 13) * 0.5) + Math.sin(t * 0.07 + i) * 6 * U;
+    const rad = (30 + hash(i, 14) * 70) * U;
+    const warm = hash(i, 15) > 0.4;
+    const a = (0.10 + 0.12 * hash(i, 16)) * (0.75 + 0.25 * Math.sin(t * 0.3 + i * 1.7));
+    const rg = ctx.createRadialGradient(px, py, 0, px, py, rad);
+    rg.addColorStop(0, warm ? `rgba(255,190,120,${a})` : `rgba(140,180,235,${a})`);
+    rg.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = rg; ctx.fillRect(px - rad, py - rad, rad * 2, rad * 2);
+  }
+  // 玻璃上的雨丝
+  ctx.strokeStyle = `rgba(190,210,240,${0.16 * r + 0.04})`; ctx.lineWidth = 1.2 * U;
+  const nStreak = Math.round(150 * r);
+  ctx.beginPath();
+  for (let i = 0; i < nStreak; i++) {
+    const sx = x + hash(i, 21) * w, sp = (900 + hash(i, 22) * 600) * U, len = (30 + hash(i, 23) * 50) * U;
+    const sy = y - len + ((t * sp + hash(i, 24) * 5000 * U) % (h + len * 2));
+    ctx.moveTo(sx, sy); ctx.lineTo(sx - 6 * U, sy + len);
+  }
+  ctx.stroke();
+  // 顺着玻璃往下滑的水珠，带一条细细的水痕
+  ctx.globalCompositeOperation = 'source-over';
+  const nDrop = Math.round(46 * (0.4 + 0.6 * r));
+  for (let i = 0; i < nDrop; i++) {
+    const dx = x + hash(i, 31) * w, period = 14 + hash(i, 32) * 22, ph = ((t + hash(i, 33) * period) % period) / period;
+    const stall = ease.inOutCubic(clamp(ph * 1.25)); // 先停住，再滑
+    const dy = y + h * (0.05 + 0.95 * stall) + noise1(t * 0.4 + i, 7) * 4 * U;
+    const dr = (2.5 + hash(i, 34) * 4) * U;
+    const trail = ctx.createLinearGradient(dx, dy - 90 * U, dx, dy);
+    trail.addColorStop(0, 'rgba(200,220,250,0)'); trail.addColorStop(1, 'rgba(200,220,250,0.12)');
+    ctx.fillStyle = trail; ctx.fillRect(dx - dr * 0.35, dy - 90 * U * stall, dr * 0.7, 90 * U * stall);
+    const dg = ctx.createRadialGradient(dx - dr * 0.3, dy - dr * 0.3, 0, dx, dy, dr);
+    dg.addColorStop(0, 'rgba(255,240,220,0.55)'); dg.addColorStop(0.6, 'rgba(170,190,220,0.22)'); dg.addColorStop(1, 'rgba(120,140,170,0)');
+    ctx.fillStyle = dg; ctx.beginPath(); ctx.arc(dx, dy, dr, 0, TAU); ctx.fill();
+  }
+  // 玻璃上台灯的反光
+  const ref = ctx.createRadialGradient(x + w * 0.22, y + h * 0.55, 0, x + w * 0.22, y + h * 0.55, 260 * U);
+  ref.addColorStop(0, `rgba(255,200,140,${0.07 * lampAmt(t)})`); ref.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.fillStyle = ref; ctx.fillRect(x, y, w, h);
+  ctx.restore();
+  // 窗框和十字窗棂
+  ctx.strokeStyle = '#2b1e17'; ctx.lineWidth = 22 * U; ctx.strokeRect(x, y, w, h);
+  ctx.lineWidth = 12 * U; ctx.beginPath();
+  ctx.moveTo(x + w / 2, y); ctx.lineTo(x + w / 2, y + h); ctx.moveTo(x, y + h * 0.42); ctx.lineTo(x + w, y + h * 0.42); ctx.stroke();
+  ctx.strokeStyle = 'rgba(255,200,150,0.10)'; ctx.lineWidth = 2 * U; ctx.strokeRect(x - 11 * U, y - 11 * U, w + 22 * U, h + 22 * U);
+  // 窗台
+  ctx.fillStyle = '#2a1d16'; ctx.fillRect(x - 40 * U, y + h + 8 * U, w + 80 * U, 22 * U);
+}
+
+function chair(t) {
+  // 窗边的藤椅：只是一块暖色剪影，靠窗光勾出边
+  const cx = 1500 * U, cy = 800 * U;
+  ctx.save();
+  ctx.fillStyle = '#1a120e';
+  ctx.beginPath();
+  ctx.moveTo(cx - 150 * U, cy + 120 * U); ctx.quadraticCurveTo(cx - 190 * U, cy - 180 * U, cx - 40 * U, cy - 250 * U);
+  ctx.quadraticCurveTo(cx + 90 * U, cy - 290 * U, cx + 170 * U, cy - 170 * U);
+  ctx.quadraticCurveTo(cx + 200 * U, cy + 20 * U, cx + 160 * U, cy + 120 * U); ctx.closePath(); ctx.fill();
+  ctx.strokeStyle = 'rgba(240,190,130,0.16)'; ctx.lineWidth = 3 * U; ctx.stroke();
+  // 藤编的纹
+  ctx.strokeStyle = 'rgba(240,190,130,0.05)'; ctx.lineWidth = 1.5 * U;
+  for (let i = 0; i < 9; i++) { ctx.beginPath(); ctx.arc(cx, cy + 260 * U, (250 + i * 26) * U, -2.3, -0.85); ctx.stroke(); }
+  // 椅子上的毯子（收尾段才出现，故事里小禾坐进了藤椅）
+  const blanket = seg(t, T_FADE, T_FADE + 10);
+  if (blanket > 0) {
+    ctx.globalAlpha = blanket;
+    ctx.fillStyle = '#5b3b3f';
+    ctx.beginPath(); ctx.moveTo(cx - 120 * U, cy - 10 * U); ctx.quadraticCurveTo(cx, cy - 50 * U, cx + 130 * U, cy - 6 * U);
+    ctx.lineTo(cx + 140 * U, cy + 90 * U); ctx.quadraticCurveTo(cx, cy + 110 * U, cx - 130 * U, cy + 90 * U); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = 'rgba(232,184,196,0.18)'; ctx.lineWidth = 2 * U; ctx.stroke();
+  }
+  ctx.restore();
+}
+
+function table(t) {
+  // 前景的木桌
+  const g = ctx.createLinearGradient(0, TABLE_Y, 0, H);
+  g.addColorStop(0, '#3a271c'); g.addColorStop(0.12, '#2a1b13'); g.addColorStop(1, '#130c09');
+  ctx.fillStyle = g; ctx.fillRect(-100 * U, TABLE_Y, 1300 * U, H - TABLE_Y + 100 * U);
+  ctx.fillStyle = 'rgba(255,210,160,0.12)'; ctx.fillRect(-100 * U, TABLE_Y, 1300 * U, 2 * U);
+  const edge = ctx.createLinearGradient(1080 * U, 0, 1200 * U, 0);
+  edge.addColorStop(0, 'rgba(10,6,5,0)'); edge.addColorStop(1, 'rgba(10,6,5,0.85)');
+  ctx.fillStyle = edge; ctx.fillRect(1080 * U, TABLE_Y, 121 * U, H - TABLE_Y + 100 * U);
+  // 一摞书
+  const books = [['#6b4b34', 380, 46], ['#3f4a3a', 360, 40], ['#7a5a3c', 400, 52]];
+  let by = TABLE_Y;
+  books.forEach(([c, bw, bh], i) => { by -= bh * U; ctx.fillStyle = c; ctx.fillRect((90 + i * 14) * U, by, bw * U, bh * U); ctx.fillStyle = 'rgba(255,235,200,0.08)'; ctx.fillRect((90 + i * 14) * U, by, bw * U, 3 * U); });
+  // 茶杯和热气
+  const cx = 820 * U, cy = TABLE_Y - 4 * U;
+  ctx.fillStyle = '#d9cbb4'; ctx.beginPath(); ctx.ellipse(cx, cy, 70 * U, 14 * U, 0, 0, TAU); ctx.fill();
+  ctx.fillStyle = '#c8b89e'; ctx.beginPath();
+  ctx.moveTo(cx - 44 * U, cy - 70 * U); ctx.lineTo(cx + 44 * U, cy - 70 * U); ctx.quadraticCurveTo(cx + 40 * U, cy - 8 * U, cx, cy - 8 * U); ctx.quadraticCurveTo(cx - 40 * U, cy - 8 * U, cx - 44 * U, cy - 70 * U); ctx.fill();
+  ctx.fillStyle = '#4a2e1c'; ctx.beginPath(); ctx.ellipse(cx, cy - 70 * U, 44 * U, 8 * U, 0, 0, TAU); ctx.fill();
+  ctx.strokeStyle = '#c8b89e'; ctx.lineWidth = 7 * U; ctx.beginPath(); ctx.arc(cx + 50 * U, cy - 46 * U, 18 * U, -1.3, 1.3); ctx.stroke();
+  const steam = 1 - 0.6 * seg(t, T_FADE, T_END); // 茶慢慢凉了
+  ctx.lineWidth = 3 * U; ctx.lineCap = 'round';
+  for (let k = 0; k < 3; k++) {
+    ctx.beginPath();
+    for (let j = 0; j <= 30; j++) {
+      const v = j / 30, yy = cy - 82 * U - v * 170 * U;
+      const xx = cx + (k - 1) * 16 * U + Math.sin(v * 5 + t * 0.9 + k * 2) * 12 * U * v + (noise1(t * 0.3 + k * 4 + v * 2, 9) - 0.5) * 30 * U * v;
+      j ? ctx.lineTo(xx, yy) : ctx.moveTo(xx, yy);
+    }
+    const sg = ctx.createLinearGradient(0, cy - 80 * U, 0, cy - 260 * U);
+    sg.addColorStop(0, `rgba(240,225,205,${0.16 * steam})`); sg.addColorStop(1, 'rgba(240,225,205,0)');
+    ctx.strokeStyle = sg; ctx.stroke();
+  }
+  // 信封：小禾发现以后，放在桌上
+  const env = seg(t, T_LETTER + 1, T_LETTER + 5);
+  if (env > 0) {
+    ctx.save(); ctx.globalAlpha = ease.outCubic(env);
+    ctx.translate(560 * U, TABLE_Y + 70 * U); ctx.rotate(-0.08 + 0.04 * (1 - env));
+    ctx.fillStyle = '#e9dcc3'; ctx.fillRect(-120 * U, -60 * U, 240 * U, 120 * U);
+    ctx.strokeStyle = 'rgba(120,90,60,0.35)'; ctx.lineWidth = 2 * U;
+    ctx.beginPath(); ctx.moveTo(-120 * U, -60 * U); ctx.lineTo(0, 10 * U); ctx.lineTo(120 * U, -60 * U); ctx.stroke();
+    ctx.fillStyle = 'rgba(80,60,40,0.55)'; ctx.font = serif(17); ctx.textAlign = 'center';
+    ctx.fillText('给坐在窗边的人', 0, 42 * U);
+    ctx.restore();
+  }
+}
+
+function lamp(t) {
+  const a = lampAmt(t);
+  ctx.save(); ctx.globalCompositeOperation = 'lighter';
+  const rg = ctx.createRadialGradient(LAMP.x, LAMP.y + 160 * U, 0, LAMP.x, LAMP.y + 160 * U, 820 * U);
+  rg.addColorStop(0, `rgba(255,175,95,${0.30 * a})`); rg.addColorStop(0.35, `rgba(240,140,70,${0.12 * a})`); rg.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.fillStyle = rg; ctx.fillRect(-200 * U, -200 * U, W + 400 * U, H + 400 * U);
+  ctx.restore();
+  // 灯罩
+  ctx.fillStyle = '#3d2a1d';
+  ctx.beginPath(); ctx.moveTo(LAMP.x - 120 * U, LAMP.y); ctx.lineTo(LAMP.x + 120 * U, LAMP.y); ctx.lineTo(LAMP.x + 70 * U, LAMP.y - 100 * U); ctx.lineTo(LAMP.x - 70 * U, LAMP.y - 100 * U); ctx.closePath(); ctx.fill();
+  const rim = ctx.createLinearGradient(0, LAMP.y - 6 * U, 0, LAMP.y + 4 * U);
+  rim.addColorStop(0, 'rgba(255,200,130,0)'); rim.addColorStop(1, `rgba(255,205,140,${0.75 * a})`);
+  ctx.fillStyle = rim; ctx.fillRect(LAMP.x - 120 * U, LAMP.y - 6 * U, 240 * U, 10 * U);
+  ctx.strokeStyle = '#2a1d14'; ctx.lineWidth = 6 * U; ctx.beginPath(); ctx.moveTo(LAMP.x, LAMP.y - 100 * U); ctx.lineTo(LAMP.x, -40 * U); ctx.stroke();
+}
+
+function dust(t) {
+  // 灯光里慢慢飘的灰尘
+  const a = lampAmt(t);
+  ctx.save(); ctx.globalCompositeOperation = 'lighter';
+  for (let i = 0; i < 70; i++) {
+    const period = 40 + hash(i, 41) * 50, ph = ((t / period + hash(i, 42)) % 1);
+    const px = LAMP.x + (hash(i, 43) - 0.5) * 620 * U + Math.sin(t * 0.13 + i) * 40 * U;
+    const py = LAMP.y + 640 * U - ph * 700 * U + Math.cos(t * 0.11 + i * 2) * 20 * U;
+    const d = Math.hypot(px - LAMP.x, py - (LAMP.y + 200 * U)) / (520 * U);
+    const al = clamp(1 - d) * Math.sin(ph * Math.PI) * 0.55 * a * (0.5 + 0.5 * hash(i, 44));
+    if (al <= 0.01) continue;
+    const r = (1.2 + hash(i, 45) * 2.2) * U;
+    ctx.fillStyle = `rgba(255,225,180,${al})`; ctx.beginPath(); ctx.arc(px, py, r, 0, TAU); ctx.fill();
+  }
+  ctx.restore();
+}
+
+function vignette(t) {
+  const v = ctx.createRadialGradient(W * 0.48, H * 0.45, H * 0.35, W * 0.5, H * 0.5, H * 1.05);
+  v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, `rgba(5,3,2,${0.78 + 0.1 * seg(t, T_FADE, T_END)})`);
+  ctx.fillStyle = v; ctx.fillRect(0, 0, W, H);
+  // 底部给字幕压暗
+  const b = ctx.createLinearGradient(0, H * 0.72, 0, H);
+  b.addColorStop(0, 'rgba(8,5,4,0)'); b.addColorStop(1, 'rgba(8,5,4,0.72)');
+  ctx.fillStyle = b; ctx.fillRect(0, H * 0.72, W, H * 0.28);
+}
+
+// 两行平衡换行：一行放得下就一行；否则在最靠近中间的标点或字后切开
+function lines(text, maxW) {
+  if (ctx.measureText(text).width <= maxW) return [text];
+  const chars = [...text], mid = chars.length / 2;
+  let best = Math.round(mid), bestScore = 1e9;
+  chars.forEach((c, i) => {
+    if (i < 3 || i > chars.length - 3) return;
+    const score = Math.abs(i - mid) - ('，、：；'.includes(chars[i - 1]) ? 4 : 0) - ('“「'.includes(c) ? 2 : 0);
+    if (score < bestScore) { bestScore = score; best = i; }
+  });
+  return [chars.slice(0, best).join(''), chars.slice(best).join('')];
+}
+const clean = s => s.replace(/[，。；]$/, '');
+
+function subtitle(t) {
+  const i = SUBS.findIndex(c => t >= c.a - 0.15 && t < c.b + 0.25);
+  if (i < 0) return;
+  const c = SUBS[i];
+  const a = Math.min(ease.outCubic(seg(t, c.a - 0.15, c.a + 0.2)), 1 - ease.inCubic(seg(t, c.b - 0.05, c.b + 0.25)));
+  if (a <= 0) return;
+  ctx.save();
+  ctx.font = serif(46, 500); ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+  const L = lines(clean(c.text), 1400 * U), lh = 66 * U, y0 = H - 92 * U - (L.length - 1) * lh;
+  ctx.shadowColor = 'rgba(0,0,0,0.85)'; ctx.shadowBlur = 18 * U; ctx.shadowOffsetY = 2 * U;
+  ctx.fillStyle = rgba(CREAM, 0.94 * a);
+  L.forEach((s, k) => ctx.fillText(s, W / 2, y0 + k * lh));
+  ctx.restore();
+}
+
+function labels(t) {
+  ctx.save();
+  // 开场标题：居中出现，第 9 秒后缩到左上角，一直留着
+  const k = ease.inOutCubic(seg(t, 8.6, 10.6));
+  const titleIn = ease.outCubic(seg(t, 0.2, 2.4));
+  const endOut = 1 - seg(t, T_END - 2, T_END + 0.5);
+  ctx.globalAlpha = titleIn * endOut;
+  ctx.textAlign = k < 0.5 ? 'center' : 'left';
+  const big = { x: W / 2, y: H * 0.42, s: 72 }, small = { x: 72 * U, y: 92 * U, s: 30 };
+  if (k < 0.5) {
+    const kk = k * 2;
+    ctx.globalAlpha *= 1 - kk;
+    ctx.font = serif(big.s, 600); ctx.fillStyle = CREAM; ctx.shadowColor = 'rgba(0,0,0,0.8)'; ctx.shadowBlur = 30 * U;
+    ctx.fillText('旧书店里夹着的一封信', big.x, big.y);
+    ctx.font = sans(28, 400); ctx.fillStyle = rgba(PINK, 0.9);
+    ctx.fillText('睡前故事 · 完整版 · 约 12 分钟', big.x, big.y + 70 * U);
+  } else {
+    ctx.globalAlpha *= (k - 0.5) * 2;
+    ctx.font = serif(small.s, 600); ctx.fillStyle = rgba(CREAM, 0.82); ctx.shadowColor = 'rgba(0,0,0,0.8)'; ctx.shadowBlur = 14 * U;
+    ctx.fillText('旧书店里夹着的一封信', small.x, small.y);
+    ctx.font = sans(20, 400); ctx.fillStyle = rgba(PINK, 0.7);
+    ctx.fillText('眠屿 · 睡前故事', small.x, small.y + 36 * U);
+  }
+  ctx.restore();
+  // 右上角的 AI 声明，一直在
+  ctx.save();
+  ctx.globalAlpha = ease.outCubic(seg(t, 0.2, 2.4)) * 0.62 * endOut;
+  ctx.font = sans(20, 400); ctx.textAlign = 'right'; ctx.fillStyle = CREAM;
+  ctx.fillText('故事由 AI 撰写 · AI 合成语音朗读', W - 72 * U, 92 * U);
+  ctx.restore();
+}
+
+function endCard(t) {
+  const a = ease.inOutCubic(seg(t, T_END - 0.5, T_END + 2.5));
+  if (a <= 0) return;
+  ctx.save();
+  ctx.fillStyle = `rgba(8,5,4,${0.55 * a})`; ctx.fillRect(0, 0, W, H);
+  ctx.globalAlpha = a; ctx.textAlign = 'center';
+  ctx.font = serif(64, 600); ctx.fillStyle = CREAM; ctx.shadowColor = 'rgba(0,0,0,0.8)'; ctx.shadowBlur = 30 * U;
+  ctx.fillText('晚安', W / 2, H * 0.44);
+  ctx.font = sans(26, 400); ctx.fillStyle = rgba(PINK, 0.85);
+  ctx.fillText('眠屿 · 一个人做的睡前声音 App', W / 2, H * 0.44 + 70 * U);
+  ctx.font = sans(22, 400); ctx.fillStyle = rgba(CREAM, 0.6);
+  ctx.fillText('原创虚构故事 · 由 AI 撰写，AI 合成语音朗读', W / 2, H * 0.44 + 118 * U);
+  ctx.restore();
+}
+
+function draw(t) {
+  // 镜头：非常慢的推近和漂移；收尾段几乎不动
+  const calm = 1 - 0.6 * seg(t, T_FADE, T_END);
+  const zoom = 1.04 + 0.025 * Math.sin(t * TAU / 180) * calm + 0.02 * seg(t, 0, T_END);
+  const dx = Math.sin(t * TAU / 140) * 18 * U * calm, dy = Math.cos(t * TAU / 210) * 10 * U * calm;
+  ctx.save();
+  ctx.translate(W / 2, H / 2); ctx.scale(zoom, zoom); ctx.translate(-W / 2 + dx, -H / 2 + dy);
+  background(t);
+  windowScene(t);
+  chair(t);
+  lamp(t);
+  table(t);
+  dust(t);
+  ctx.restore();
+  vignette(t);
+  if (t !== COVER_T) labels(t); // 封面底图那一帧不画角标（不在 30fps 的帧格上，成片里不会出现）
+  subtitle(t);
+  endCard(t);
+}
+
+window.DUR = DUR;
+window.render = t => { ctx.save(); draw(t); ctx.restore(); };
+await loadFonts([serif(46, 500), serif(72, 600), sans(28, 400)]);
+window.render(0);
+window.READY = true;
+</script>
+</body>
+</html>
