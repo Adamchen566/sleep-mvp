@@ -109,7 +109,7 @@ npm.cmd run build
 
 - 不提交 `.env`、`.env.production`、数据库、恢复码、服务端 AI Key、Apple 私钥。
 - 音频、图标等构建所需资源必须能在全新云端 checkout 中取得，不能只存在于本机。
-- 音频在 Git LFS 中，云端只拉安装包要带的 57 条循环声音（约 140 MB，清单由 `node tools/audio-index.mjs --lfs-include` 给出）。仓库 LFS 总量已超过 10 GB，不要全量拉取。构建时会逐个核对 SHA-256，两份模板都已加上这一步，发现指针文本会直接失败。
+- **待定（2026-12-25）**：音频已经不在仓库里了（见[版本控制说明](../../development/版本控制说明.md)第 5 节），下面模板里「Fetch packaged sounds from Git LFS」这一步拉不到安装包要带的 57 条循环声音（约 140 MB，清单由 `node tools/audio-index.mjs --lfs-include` 给出）。做云端构建之前，要先给这些声音定一个新来源（比如从服务器下载），再改这一步。构建时会逐个核对 SHA-256，拿不到声音会直接失败，不会打出没声音的包。
 - 保留 `apps/client/android/app/build.gradle` 等当前构建仍读取的文件。删除 Android 目录会让现有 Vite 配置报错。
 - 后台依赖若包含原生模块，`npm ci` 也可能需要在 macOS 上编译；Windows 已安装成功不能证明云端成功。
 
@@ -307,6 +307,7 @@ workflows:
         script: |
           set -euo pipefail
           cd "$CM_BUILD_DIR"
+          # TODO (2026-12-25): audio is no longer in the repository, so this step finds nothing. Replace it with another source before building.
           # Only the looping sounds the app packages (about 140 MB). Spoken audio is downloaded by the app from the server and is not needed here;
           # the repository holds over 10 GB of LFS. The build itself fails if any packaged sound is still a pointer or does not match its SHA-256.
           git lfs install --skip-smudge

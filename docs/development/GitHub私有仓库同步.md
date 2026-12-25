@@ -6,7 +6,7 @@
 
 ## 同步范围
 
-纳入源码、依赖锁、说明、MVP阶段/审批/测试记录、原始调研报告、素材及许可证据、现有安卓调试APK。音频与APK使用Git LFS，避免普通Git记录大二进制；调研原件仅用于此私有仓库。
+纳入源码、依赖锁、说明、MVP阶段/审批/测试记录、原始调研报告、素材及许可证据、现有安卓调试APK。APK、视频和Blender工程使用Git LFS；调研原件仅用于此私有仓库。2026-12-25起所有音频不再放进仓库，只留在本机，见[版本控制说明](版本控制说明.md)第5节。
 
 排除.env/密钥、data中的真实账号与反馈数据库、数据库WAL/SHM、node_modules、.tools开发工具/缓存、构建中间产物及签名私钥。它不是家庭电脑所有数据的备份；这些本机配置和用户数据需独立保管。
 
@@ -31,8 +31,8 @@ git -c safe.directory=D:/sleep push
 
 ## 换电脑恢复
 
-安装Git、Git LFS及Node，登录个人GitHub后克隆私有仓库并执行git lfs pull，然后npm.cmd ci。网页可从项目根npm.cmd run dev启动。网页直接下载ZIP可能只获得LFS指针；恢复完整音频/APK应安装Git LFS并执行git lfs pull。安卓构建工具需按本机路径重新准备；.env与真实运行数据库不会随克隆恢复。
+安装Git、Git LFS及Node，登录个人GitHub后克隆私有仓库并执行git lfs pull，然后npm.cmd ci。音频不在仓库里，要从本机备份拷回原来的位置，否则App没有声音。网页可从项目根npm.cmd run dev启动。网页直接下载ZIP可能只获得LFS指针；恢复APK和视频应安装Git LFS并执行git lfs pull。安卓构建工具需按本机路径重新准备；.env与真实运行数据库不会随克隆恢复。
 
-Git LFS有账号级用量限制。2026-11-07 仓库里不重复的LFS文件约10.63 GiB，用户已在2026-11-04扩容，用量记录见[版本控制说明](版本控制说明.md)第5节。音频下载使用LFS流量，不把仓库当作面向用户的流媒体服务器。
+Git LFS有账号级用量限制。仓库LFS曾到约12.7 GiB，超过免费的10 GB；2026-12-25把音频移出全部历史并重建了GitHub仓库，现在约184 MB，见[版本控制说明](版本控制说明.md)第5节。
 
 正式签名APK用npm.cmd run android:release生成到releases/android/眠屿-release.apk（不进Git），未通过真机锁屏验证；DeepSeek此前密钥返回401；人声由本地TTS离线配音，见[本地TTS环境](本地TTS环境.md)。仍以当前实际证据为准。

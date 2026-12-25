@@ -24,9 +24,14 @@ __pycache__/
 *.db-wal
 *.db-shm
 
-# Voice batches: Git keeps finished MP3s and manifests; WAVs stay local to save LFS quota
+# Audio is not kept in Git since 2026-12-25: it took Git LFS past GitHub's free 10 GB.
+# The files stay on this computer and need their own backup (see docs/development/版本控制说明.md, section 5).
+*.wav
+*.mp3
+*.ogg
+*.m4a
+*.flac
 /content-work/lectures/audio/**/segments/
-/content-work/lectures/audio/**/master/*.wav
 
 # User-authorized private backup of the existing APK (stored through Git LFS)
 !releases/android/眠屿-debug.apk
